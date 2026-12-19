@@ -1,0 +1,14 @@
+# Only research documentation, aggregate metrics and the tools that check them.
+*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/CHANGELOG.md
+!/docs/
+!/docs/*.md
+!/results/
+!/results/reading-order.csv
+!/results/reading-order.svg
+!/results/summary.json
+!/tools/
+!/tools/*.py

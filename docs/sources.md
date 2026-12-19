@@ -1,0 +1,54 @@
+# Sources, scope and verification
+
+[Overview](../README.md) · [Methods](evaluation.md) · [Experiment template](experiment-template.md)
+
+## What is tracked
+
+The repository contains a retrospective history, selected case analyses, aggregate measurements, a chart and small Python tools to reproduce and check those measurements. The local archive holds the underlying material and the working inscription reader. This repository can be checked without access to the archive.
+
+The original source labels, modern reference mappings, model predictions and editorial interpretations are separate layers. Position IDs identify occurrences. A catalogue form ID groups occurrences for comparison. Similarity clusters remain provisional. A missing ID does not establish a new form.
+
+## Research materials
+
+These links identify sources recorded in the archive. The table distinguishes the primary inscription collection from other resources catalogued during acquisition. Inclusion in the inventory does not imply that a resource trained every model.
+
+| Material | Role and handling |
+| --- | --- |
+| [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD) | Primary paired inscription material. The archive records conflicting research-only and CC BY terms. The source material remains local pending clarification. |
+| [HUST-OBC](https://figshare.com/articles/dataset/HUST-OBS/25040543) | Isolated glyph reference material. Some samples share origins with other collections. |
+| [EVOBC](https://huggingface.co/datasets/HaisuGuan/EVOBC) | Historical glyph references. Language and organization variants overlap. |
+| [OBWX](https://zenodo.org/records/20037584) | Additional reference collection. Check provenance and duplicates before combining sources. |
+
+The archive keeps an item-level source register and a separate record of terms. This documentation repository includes no source image collection, bulk transcriptions, trained weights, private paths or credentials. No redistribution rights to external collections or models are granted here.
+
+## Calendar evidence
+
+The project uses the sixty-day dating convention described in [Martin Kern’s chapter on early Chinese literature](https://mkern.scholar.princeton.edu/sites/g/files/toruqf2716/files/mkern/files/kern_cambridge_history_of_chinese_literature.pdf#page=15). The [Hong Kong Observatory table of stems and branches](https://www.hko.gov.hk/en/gts/time/stemsandbranches.htm) provides a check on possible pairs. Later directional and divinatory diagrams play no role in scoring.
+
+In a local check of 395 adjacent stem–branch sequences directly before 卜 (*bǔ*) or 貞 (*zhēn*) on test objects, 394 matched the cycle. The exception is preserved. This tests visible pairs. A proposed date for a gap still depends on the reading of the neighboring sign and the date interpretation itself.
+
+## Reproduce the aggregate snapshot
+
+From a fresh checkout with Python 3.10 or newer, run the following command. No model, network access or package installation is needed.
+
+```sh
+python tools/check.py
+```
+
+With authorized access to the original archive, compare the checked-in numbers with the stored reports. Replace the sample path with the local reports directory.
+
+```sh
+python tools/snapshot.py /path/to/reports/inscriptions --check
+```
+
+The [extractor](../tools/snapshot.py) reads these files and emits only the selected totals.
+
+| Inputs in the local reports directory | Output |
+| --- | --- |
+| `vision11.json` through `vision20.json` | V10–V20 order metrics. V10 comes from the previous-model column of the V11 comparison. |
+| `joint5-known.json` | Paired masked sign test |
+| `meaning19-results.json`, `meaning20-known.json`, `meaning20-pipeline.json`, `meaning20-results.json` | Category coverage and known-sign comparisons |
+| `unmapped-forms-v20.csv` | Counts of forms and positions, including forms with proposals on multiple objects |
+| `comparison20.json`, `ranks20.json` | Movement in proposal and passage ranks |
+
+To regenerate the V20 files intentionally, omit `--check` from the snapshot command and run `python tools/check.py --render`. Review the resulting diff. For a new model version, retain the V20 baseline in history and extend the field mapping and checks first. These tools verify the report totals. Running the training or reader tests requires the separate local research environment.

@@ -1,0 +1,108 @@
+{
+  "release": "V20",
+  "rubbings": {
+    "pages": 994,
+    "pages_with_links": 987,
+    "targets": 9370,
+    "matched": 7756,
+    "predictions": 9194,
+    "fp": 1438,
+    "known": 8903,
+    "joint": 6481,
+    "faint_known": 2288,
+    "faint_joint": 1672,
+    "multi_pages": 412,
+    "multi_exact_page": 49,
+    "multi_splits": 153,
+    "multi_true_links": 4428
+  },
+  "link_changes": {
+    "reunited": 21,
+    "introduced_splits": 3,
+    "added_correct": 19,
+    "removed_correct": 4,
+    "added_crossing": 1,
+    "removed_crossing": 1,
+    "changed_pages": 26
+  },
+  "joint5_masked": {
+    "n": 8301,
+    "correct": 7881,
+    "top3": 8157
+  },
+  "meaning": {
+    "unresolved": 2449,
+    "open": 1934,
+    "category_only": 158,
+    "narrower": 357,
+    "wording": 201,
+    "calendar": 79,
+    "adjacent_calendar": 28,
+    "animal": 77,
+    "with_form_id": 223,
+    "forms": 64,
+    "forms_with_leads_on_multiple_objects": 12,
+    "without_reviewed_spelling": 276
+  },
+  "controls": {
+    "known": {
+      "category_supplied": {
+        "n": 6003,
+        "correct": 5126,
+        "common": 2807
+      },
+      "animal_use": {
+        "cases": 56,
+        "matched": 54
+      }
+    },
+    "heldtype": {
+      "category_supplied": {
+        "n": 6001,
+        "correct": 2040,
+        "common": 941
+      },
+      "animal_use": {
+        "cases": 56,
+        "matched": 49
+      }
+    }
+  },
+  "inferred_category_withheld_types": {
+    "all": {
+      "cases": 6001,
+      "matched": 1600
+    },
+    "calendar": {
+      "cases": 1278,
+      "matched": 1262
+    },
+    "wording": {
+      "cases": 250,
+      "matched": 43
+    },
+    "controls": {
+      "cases": 56,
+      "matched": 2
+    },
+    "control_emitted": {
+      "cases": 2,
+      "matched": 2
+    }
+  },
+  "rankings": {
+    "proposals": 196,
+    "proposal_changes": {
+      "moved": 36,
+      "score_changed": 5,
+      "specific_adjusted": 3,
+      "order_points_changed": 2
+    },
+    "passages": 17150,
+    "passages_moved": 6771,
+    "passage_changes": {
+      "higher": 34,
+      "lower": 10
+    }
+  }
+}
