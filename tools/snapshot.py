@@ -1,4 +1,4 @@
-"""Build the small, aggregate V20 record from a local archive's inscription reports."""
+"""Build the small, aggregate V21 record from a local archive's inscription reports."""
 
 import argparse
 import csv
@@ -19,15 +19,15 @@ def aggregate(reports):
         return json.loads((reports / (name + ".json")).read_text(encoding="utf-8"))
 
     # The V11 side-by-side audit first reports V10's number of splits.
-    audit = {i: load(f"vision{i}") for i in range(11, 21)}
+    audit = {i: load(f"vision{i}") for i in range(11, 22)}
     versions = {10: audit[11]["previous"], 11: audit[11]["current"], 12: audit[12]["learned"]}
-    versions.update({i: audit[i][f"v{i}"] for i in range(13, 21)})
+    versions.update({i: audit[i][f"v{i}"] for i in range(13, 22)})
     rows = [{"version": i, **select(row, *KEYS)} for i, row in versions.items()]
     test = load("meaning20-known")
     pipeline = load("meaning20-pipeline")
     cases = load("meaning20-results")
-    review = load("ranks20")
-    bench = audit[20]["v20"]
+    review = load("ranks21")
+    bench = audit[21]["v21"]
     order = select(bench, "pages", "pages_with_links", "targets", "matched", "predictions",
                    "fp", "known", "joint", "faint_known", "faint_joint", "multi_pages",
                    "multi_exact_page", "multi_splits", "multi_true_links")
@@ -46,11 +46,41 @@ def aggregate(reports):
                            "matched": sum(v[1] for v in section["animal"].values())},
         }
     joint = load("joint5-known")["metrics"]["full"]
-    ranks = load("comparison20")["ranking"]
+    ranks = load("comparison21")["ranking"]
+    transfer = load("transfer21-known")
+    profile = load("profile21-known")
+    study = load("recurring21")
+    dictionary = load("dictionary21")
+    cohorts = ["all", "noncalendar", "retained", "noncalendar_retained",
+               "held_class_represented", "held_class_absent", "animals"]
+    metrics = ["n", "correct", "forms", "accuracy", "mean_by_form", "macro_f1"]
+    # Only aggregate numbers are permitted in this public-facing record.
+    def counts(values):
+        if not all(type(v) is int and v >= 0 for v in values.values()):
+            raise ValueError("Expected aggregate counts")
+        return values
+
     return rows, {
-        "release": "V20",
+        "release": "V21",
+        "transfer21": {
+            "arithmetic": {key: select(transfer[key], *metrics)
+                           for key in ("frequency", "local", "other_bones", "combined")},
+            "profile": {key: select(profile[key]["combined"], *metrics) for key in cohorts},
+            "multisense_types": profile["multisense_types"],
+            "forms": study["forms"],
+            "positions": study["occurrences"],
+            "objects": study["unique_objects"],
+            "decisions": counts(study["cases"]),
+            "form_status": counts(study["status"]),
+            "path_sensitivity": counts(study["path"]),
+        },
+        "dictionary21": {
+            **select(dictionary, "entries", "occurrences", "objects"),
+            "categories": counts(dictionary["groups"]),
+            "updated_fragments": sum(g.get("dated_fragments", 0) for g in ranks.values()),
+        },
         "rubbings": order,
-        "link_changes": select(audit[20]["change"], "reunited", "introduced_splits",
+        "link_changes": select(audit[21]["change"], "reunited", "introduced_splits",
                                "added_correct", "removed_correct", "added_crossing",
                                "removed_crossing", "changed_pages"),
         "joint5_masked": select(joint["after"], "n", "correct", "top3"),
@@ -76,7 +106,7 @@ def aggregate(reports):
         "rankings": {
             "proposals": len(review["ranked"]),
             "proposal_changes": select(review["counts"], "moved", "score_changed",
-                                       "specific_adjusted", "order_points_changed"),
+                                       "specific_adjusted", "order_points_changed", "repeated"),
             "passages": sum(v["rows"] for v in ranks.values()),
             "passages_moved": sum(v["moved"] for v in ranks.values()),
             "passage_changes": select(review["archive"], "higher", "lower"),
@@ -97,7 +127,7 @@ def main():
             published = [{k: int(v) for k, v in row.items()} for row in csv.DictReader(f)]
         if published != rows or json.loads(summary_path.read_text(encoding="utf-8")) != summary:
             raise SystemExit("Aggregate snapshot differs from local reports.")
-        print("All published aggregates match the V20 source reports.")
+        print("All published aggregates match the V21 source reports.")
         return
     OUT.mkdir(exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as f:

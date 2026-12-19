@@ -1,4 +1,19 @@
-# Next experiment · Does a proposed use transfer across bones?
+# Next experiment · Can the offering hypothesis survive a change of context?
+
+[Overview](../README.md) · [V21 findings](v21.md) · [Experiment record](experiment-template.md)
+
+The first cross-bone check is complete. Two recurring forms remain plausible candidates for an offering term. The next test should distinguish an animal, a descriptor such as sex, and a counting unit.
+
+1. Collect known examples of each role, including numerals beside non-animal terms. Use at least two independent readings where specialist judgments are available. Record ambiguous labels.
+2. Keep whole objects, immediate wording patterns and closely related inscription families apart. Withhold written types that still have other training examples of the intended use.
+3. Hide each target and its proposed category. Compare context predictions with and without numerals and ritual names. Include controls where an apparently similar construction refers to another kind of object.
+4. Inspect the 71 positions whose local suggestion changed on the predicted rubbing path. Separate boundary errors from missing neighbors before attributing a change to a different sense.
+5. Freeze the rules before looking at an independent collection. Report coverage, disagreement and loss of previously correct links alongside the gains.
+
+## Earlier plan
+
+The original V20 plan for the [completed study](v21.md) is preserved below.
+
 
 [Overview](../README.md) · [Field notes](field-notes.md) · [Blank experiment record](experiment-template.md)
 

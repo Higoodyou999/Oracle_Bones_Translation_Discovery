@@ -35,4 +35,10 @@ The earliest work predates this repository. This retrospective follows the seque
 
 **V19.** Estimated a broad semantic category from the masked context. Grouped repeated catalogue forms, kept 515 category leads and left 1,934 positions open. The context model could propose a category even when the visual candidate remained uncertain.
 
-**V20.** Added 61 finer glossary families and a separate animal-use task. The reader now shows 79 calendar suggestions, 77 conditional animal uses and 201 tentative comparisons with familiar wording. Only three of the 196 reviewed proposals earned an extra point from a compatible adjacent day-name pair. The analysis of 12 recurring forms is [the next experiment](docs/next-experiment.md).
+**V20.** Added 61 finer glossary families and a separate animal-use task. The reader now shows 79 calendar suggestions, 77 conditional animal uses and 201 tentative comparisons with familiar wording. Only three of the 196 reviewed proposals earned an extra point from a compatible adjacent day-name pair. The analysis identified 12 recurring forms for the next stage.
+
+## V21 · Cross-bone evidence and a phrase dictionary
+
+The [recurring-form study](docs/v21.md) tests local predictions against other objects with different wording. It adds a check for changes when the model uses the predicted rubbing order. The [dictionary](docs/dictionary.md) covers 236 attested sequences, and 17 previously generic fragments now include a partial date interpretation.
+
+The order model gained two correct links overall, from 4,739 to 4,741. Splits fell from 227 to 225. Crossings remained at 92. Eight of the 196 readings received a discount for repeated wording and one changed because of rubbing evidence. Twenty-one ranks moved.

@@ -12,3 +12,6 @@
 !/results/summary.json
 !/tools/
 !/tools/*.py
+!/analysis/
+!/analysis/cross-bone-v21.ipynb
+!/results/context-transfer.svg

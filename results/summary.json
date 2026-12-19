@@ -1,5 +1,137 @@
 {
-  "release": "V20",
+  "release": "V21",
+  "transfer21": {
+    "arithmetic": {
+      "frequency": {
+        "n": 5881,
+        "correct": 449,
+        "forms": 181,
+        "accuracy": 0.07635,
+        "mean_by_form": 0.03315,
+        "macro_f1": 0.00429
+      },
+      "local": {
+        "n": 5881,
+        "correct": 1446,
+        "forms": 181,
+        "accuracy": 0.24588,
+        "mean_by_form": 0.2317,
+        "macro_f1": 0.07512
+      },
+      "other_bones": {
+        "n": 5881,
+        "correct": 1710,
+        "forms": 181,
+        "accuracy": 0.29077,
+        "mean_by_form": 0.26151,
+        "macro_f1": 0.07122
+      },
+      "combined": {
+        "n": 5881,
+        "correct": 1685,
+        "forms": 181,
+        "accuracy": 0.28652,
+        "mean_by_form": 0.27387,
+        "macro_f1": 0.08808
+      }
+    },
+    "profile": {
+      "all": {
+        "n": 5881,
+        "correct": 1539,
+        "forms": 181,
+        "accuracy": 0.26169,
+        "mean_by_form": 0.22061,
+        "macro_f1": 0.05914
+      },
+      "noncalendar": {
+        "n": 4286,
+        "correct": 77,
+        "forms": 159,
+        "accuracy": 0.01797,
+        "mean_by_form": 0.12073,
+        "macro_f1": 0.02583
+      },
+      "retained": {
+        "n": 1063,
+        "correct": 1018,
+        "forms": 29,
+        "accuracy": 0.95767,
+        "mean_by_form": 0.93103,
+        "macro_f1": 0.73611
+      },
+      "noncalendar_retained": {
+        "n": 60,
+        "correct": 15,
+        "forms": 11,
+        "accuracy": 0.25,
+        "mean_by_form": 0.81818,
+        "macro_f1": 0.64815
+      },
+      "held_class_represented": {
+        "n": 3441,
+        "correct": 1539,
+        "forms": 160,
+        "accuracy": 0.44725,
+        "mean_by_form": 0.24956,
+        "macro_f1": 0.09852
+      },
+      "held_class_absent": {
+        "n": 2440,
+        "correct": 0,
+        "forms": 21,
+        "accuracy": 0.0,
+        "mean_by_form": 0.0,
+        "macro_f1": 0.0
+      },
+      "animals": {
+        "n": 49,
+        "correct": 4,
+        "forms": 11,
+        "accuracy": 0.08163,
+        "mean_by_form": 0.18831,
+        "macro_f1": 0.06838
+      }
+    },
+    "multisense_types": 1,
+    "forms": 12,
+    "positions": 246,
+    "objects": 131,
+    "decisions": {
+      "open": 161,
+      "fits": 66,
+      "varies": 11,
+      "thin": 3,
+      "repeat": 5
+    },
+    "form_status": {
+      "mixed": 3,
+      "repeats": 2,
+      "limited": 5,
+      "noContrast": 2
+    },
+    "path_sensitivity": {
+      "stable": 128,
+      "changed": 71,
+      "incomplete": 15,
+      "unplaced": 32
+    }
+  },
+  "dictionary21": {
+    "entries": 236,
+    "occurrences": 13510,
+    "objects": 4892,
+    "categories": {
+      "Dated phrases": 136,
+      "Day names": 60,
+      "Divination": 9,
+      "Weather": 13,
+      "Time": 7,
+      "Harvest and ritual": 8,
+      "Names and directions": 3
+    },
+    "updated_fragments": 17
+  },
   "rubbings": {
     "pages": 994,
     "pages_with_links": 987,
@@ -8,22 +140,22 @@
     "predictions": 9194,
     "fp": 1438,
     "known": 8903,
-    "joint": 6481,
+    "joint": 6484,
     "faint_known": 2288,
-    "faint_joint": 1672,
+    "faint_joint": 1673,
     "multi_pages": 412,
     "multi_exact_page": 49,
-    "multi_splits": 153,
+    "multi_splits": 152,
     "multi_true_links": 4428
   },
   "link_changes": {
-    "reunited": 21,
-    "introduced_splits": 3,
-    "added_correct": 19,
-    "removed_correct": 4,
-    "added_crossing": 1,
-    "removed_crossing": 1,
-    "changed_pages": 26
+    "reunited": 3,
+    "introduced_splits": 1,
+    "added_correct": 3,
+    "removed_correct": 1,
+    "added_crossing": 2,
+    "removed_crossing": 2,
+    "changed_pages": 9
   },
   "joint5_masked": {
     "n": 8301,
@@ -93,16 +225,17 @@
   "rankings": {
     "proposals": 196,
     "proposal_changes": {
-      "moved": 36,
-      "score_changed": 5,
+      "moved": 21,
+      "score_changed": 9,
       "specific_adjusted": 3,
-      "order_points_changed": 2
+      "order_points_changed": 1,
+      "repeated": 8
     },
     "passages": 17150,
-    "passages_moved": 6771,
+    "passages_moved": 3060,
     "passage_changes": {
-      "higher": 34,
-      "lower": 10
+      "higher": 15,
+      "lower": 5
     }
   }
 }

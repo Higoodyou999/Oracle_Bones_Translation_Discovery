@@ -4,6 +4,8 @@
 
 These examples describe research questions. Catalogue identifiers locate the evidence in the local reader. Pinyin accompanies modern glosses and reference words. It does not supply a pronunciation for the unknown sign.
 
+[V21 now compares the same forms across different wording patterns.](v21.md) The observations below record the V20 starting hypotheses.
+
 ## A counted offering on HD241 and HD196
 
 **Observation.** The same catalogue form occupies 40 positions on 24 objects. 一 (*yī*, one) immediately follows it on 17 objects. The name 祖甲 (*Zǔ Jiǎ*) occurs immediately before this form on three objects. Other inscriptions place different animal terms in similar wording.

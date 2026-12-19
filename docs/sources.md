@@ -27,7 +27,7 @@ The project uses the sixty-day dating convention described in [Martin Kern’s c
 
 In a local check of 395 adjacent stem–branch sequences directly before 卜 (*bǔ*) or 貞 (*zhēn*) on test objects, 394 matched the cycle. The exception is preserved. This tests visible pairs. A proposed date for a gap still depends on the reading of the neighboring sign and the date interpretation itself.
 
-## Reproduce the aggregate snapshot
+## Reproduce the aggregate snapshot through V21
 
 From a fresh checkout with Python 3.10 or newer, run the following command. No model, network access or package installation is needed.
 
@@ -45,10 +45,18 @@ The [extractor](../tools/snapshot.py) reads these files and emits only the selec
 
 | Inputs in the local reports directory | Output |
 | --- | --- |
-| `vision11.json` through `vision20.json` | V10–V20 order metrics. V10 comes from the previous-model column of the V11 comparison. |
+| `vision11.json` through `vision21.json` | V10–V21 order metrics. V10 comes from the previous-model column of the V11 comparison. |
 | `joint5-known.json` | Paired masked sign test |
 | `meaning19-results.json`, `meaning20-known.json`, `meaning20-pipeline.json`, `meaning20-results.json` | Category coverage and known-sign comparisons |
 | `unmapped-forms-v20.csv` | Counts of forms and positions, including forms with proposals on multiple objects |
-| `comparison20.json`, `ranks20.json` | Movement in proposal and passage ranks |
+| `comparison21.json`, `ranks21.json` | Movement in proposal and passage ranks |
+| `transfer21-known.json`, `profile21-known.json`, `recurring21.json` | Masked controls and recurring form summaries |
+| `dictionary21.json` | Counts of phrases, examples and objects |
 
-To regenerate the V20 files intentionally, omit `--check` from the snapshot command and run `python tools/check.py --render`. Review the resulting diff. For a new model version, retain the V20 baseline in history and extend the field mapping and checks first. These tools verify the report totals. Running the training or reader tests requires the separate local research environment.
+To regenerate the V21 files intentionally, omit `--check` from the snapshot command and run `python tools/check.py --render`. Review the resulting diff. For a new model version, retain the V21 baseline in history and extend the field mapping and checks first. These tools verify the report totals. Running the training or reader tests requires the separate local research environment.
+
+## Chart and notebook provenance
+
+The two SVG charts are intended for a browser. The reading-order plot (940 × 587) uses the CSV and the context comparison (940 × 362) uses `summary.json`. Both start bars at zero, print counts and have text alternatives. The charts are deterministic and require only Python’s standard library. Their bars describe the observed sample, without uncertainty estimates.
+
+The [experiment notebook](../analysis/cross-bone-v21.ipynb) uses a Python 3 kernel, IPython and the tracked aggregates. Run from the repository root or the analysis directory. Notebook outputs are cleared in version control. The repository does not contain the individual predictions or the source image files.
