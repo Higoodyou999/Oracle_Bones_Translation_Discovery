@@ -1,5 +1,859 @@
 {
-  "release": "V21",
+  "release": "V22",
+  "offerings22": {
+    "train": [
+      807,
+      124,
+      9,
+      1178,
+      623
+    ],
+    "dev": [
+      146,
+      7,
+      3,
+      162,
+      74
+    ],
+    "test": [
+      119,
+      13,
+      1,
+      173,
+      65
+    ],
+    "objects": 253,
+    "excluded_objects": 12,
+    "controls": {
+      "ordinary": {
+        "joint": {
+          "n": 371,
+          "hits": 352,
+          "confusion": [
+            [
+              111,
+              1,
+              0,
+              5,
+              2
+            ],
+            [
+              0,
+              13,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              6,
+              0,
+              0,
+              164,
+              3
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              63
+            ]
+          ]
+        },
+        "shape": {
+          "n": 371,
+          "hits": 349,
+          "confusion": [
+            [
+              110,
+              1,
+              0,
+              7,
+              1
+            ],
+            [
+              0,
+              13,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1,
+              0,
+              0
+            ],
+            [
+              4,
+              1,
+              0,
+              164,
+              4
+            ],
+            [
+              1,
+              0,
+              0,
+              3,
+              61
+            ]
+          ]
+        },
+        "context": {
+          "n": 371,
+          "hits": 251,
+          "confusion": [
+            [
+              50,
+              5,
+              0,
+              28,
+              36
+            ],
+            [
+              3,
+              8,
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              26,
+              3,
+              0,
+              141,
+              3
+            ],
+            [
+              10,
+              0,
+              1,
+              2,
+              52
+            ]
+          ]
+        },
+        "animal_kind": {
+          "n": 108,
+          "hits": 102,
+          "confusion": [
+            [
+              57,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              10,
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              12,
+              2,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              9,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              14
+            ]
+          ]
+        }
+      },
+      "held": {
+        "joint": {
+          "n": 371,
+          "hits": 224,
+          "confusion": [
+            [
+              73,
+              10,
+              0,
+              13,
+              23
+            ],
+            [
+              3,
+              9,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              67,
+              6,
+              0,
+              87,
+              13
+            ],
+            [
+              8,
+              0,
+              0,
+              2,
+              55
+            ]
+          ]
+        },
+        "shape": {
+          "n": 371,
+          "hits": 192,
+          "confusion": [
+            [
+              63,
+              24,
+              0,
+              15,
+              17
+            ],
+            [
+              4,
+              8,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              60,
+              11,
+              0,
+              71,
+              31
+            ],
+            [
+              9,
+              1,
+              0,
+              5,
+              50
+            ]
+          ]
+        },
+        "context": {
+          "n": 371,
+          "hits": 221,
+          "confusion": [
+            [
+              35,
+              9,
+              0,
+              27,
+              48
+            ],
+            [
+              2,
+              9,
+              0,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              29,
+              5,
+              0,
+              128,
+              11
+            ],
+            [
+              11,
+              2,
+              1,
+              2,
+              49
+            ]
+          ]
+        },
+        "animal_kind": {
+          "n": 108,
+          "hits": 8,
+          "confusion": [
+            [
+              0,
+              52,
+              1,
+              0,
+              4
+            ],
+            [
+              0,
+              0,
+              6,
+              5,
+              0
+            ],
+            [
+              0,
+              1,
+              8,
+              5,
+              1
+            ],
+            [
+              0,
+              0,
+              8,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3,
+              11,
+              0
+            ]
+          ]
+        }
+      },
+      "held_new_frame": {
+        "joint": {
+          "n": 110,
+          "hits": 61,
+          "confusion": [
+            [
+              20,
+              3,
+              0,
+              5,
+              4
+            ],
+            [
+              1,
+              4,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              27,
+              3,
+              0,
+              27,
+              3
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              10
+            ]
+          ]
+        },
+        "shape": {
+          "n": 110,
+          "hits": 55,
+          "confusion": [
+            [
+              18,
+              3,
+              0,
+              5,
+              6
+            ],
+            [
+              2,
+              3,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              24,
+              5,
+              0,
+              24,
+              7
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              10
+            ]
+          ]
+        },
+        "context": {
+          "n": 110,
+          "hits": 66,
+          "confusion": [
+            [
+              11,
+              4,
+              0,
+              13,
+              4
+            ],
+            [
+              0,
+              4,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              17,
+              1,
+              0,
+              41,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1,
+              10
+            ]
+          ]
+        },
+        "animal_kind": {
+          "n": 26,
+          "hits": 1,
+          "confusion": [
+            [
+              0,
+              9,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              1,
+              1,
+              2,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              2,
+              5,
+              0
+            ]
+          ]
+        }
+      },
+      "HD": {
+        "joint": {
+          "n": 45,
+          "hits": 25,
+          "confusion": [
+            [
+              5,
+              1,
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              8,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              11,
+              4,
+              0,
+              10,
+              0
+            ],
+            [
+              1,
+              0,
+              0,
+              0,
+              2
+            ]
+          ]
+        },
+        "shape": {
+          "n": 45,
+          "hits": 21,
+          "confusion": [
+            [
+              5,
+              0,
+              0,
+              3,
+              0
+            ],
+            [
+              2,
+              7,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              9,
+              6,
+              0,
+              8,
+              2
+            ],
+            [
+              0,
+              1,
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "context": {
+          "n": 45,
+          "hits": 27,
+          "confusion": [
+            [
+              2,
+              2,
+              0,
+              2,
+              2
+            ],
+            [
+              0,
+              8,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              10,
+              1,
+              0,
+              14,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              3
+            ]
+          ]
+        },
+        "animal_kind": {
+          "n": 4,
+          "hits": 0,
+          "confusion": [
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              0,
+              2,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "grammar": {
+      "known": [
+        {
+          "n": 119,
+          "one_after": 2,
+          "count_after": 11,
+          "count_before": 46,
+          "adjacent_animal": 0,
+          "unknown_neighbor": 37
+        },
+        {
+          "n": 13,
+          "one_after": 3,
+          "count_after": 3,
+          "count_before": 0,
+          "adjacent_animal": 0,
+          "unknown_neighbor": 3
+        },
+        {
+          "n": 1,
+          "one_after": 0,
+          "count_after": 0,
+          "count_before": 0,
+          "adjacent_animal": 0,
+          "unknown_neighbor": 0
+        },
+        {
+          "n": 173,
+          "one_after": 1,
+          "count_after": 12,
+          "count_before": 2,
+          "adjacent_animal": 6,
+          "unknown_neighbor": 52
+        },
+        {
+          "n": 65,
+          "one_after": 0,
+          "count_after": 6,
+          "count_before": 57,
+          "adjacent_animal": 0,
+          "unknown_neighbor": 6
+        }
+      ],
+      "targets": [
+        {
+          "n": 13,
+          "one_after": 9,
+          "count_after": 9,
+          "count_before": 2,
+          "adjacent_animal": 0,
+          "unknown_neighbor": 0
+        },
+        {
+          "n": 3,
+          "one_after": 3,
+          "count_after": 3,
+          "count_before": 0,
+          "adjacent_animal": 0,
+          "unknown_neighbor": 0
+        }
+      ]
+    },
+    "path_check": {
+      "known": {
+        "placed": 319,
+        "catalogue": 181,
+        "rubbing": 183,
+        "changed": 33
+      },
+      "targets": {
+        "placed": 13,
+        "stable": 13,
+        "little_context": 0
+      }
+    },
+    "occurrences": 16,
+    "target_objects": 12,
+    "editorial": {
+      "boar": 1,
+      "sow": 11,
+      "disputed": 1,
+      "ewe": 3
+    },
+    "forms": [
+      {
+        "objects": 10,
+        "winners": {
+          "joint": [
+            1,
+            12,
+            0,
+            0,
+            0
+          ],
+          "shape": [
+            2,
+            10,
+            0,
+            1,
+            0
+          ],
+          "context": [
+            1,
+            11,
+            0,
+            0,
+            1
+          ],
+          "species": [
+            0,
+            0,
+            12,
+            1,
+            0
+          ]
+        },
+        "stable": {
+          "noNumeral": 12,
+          "noKinRite": 10,
+          "drawing": 12,
+          "rubbing": 12
+        }
+      },
+      {
+        "objects": 2,
+        "winners": {
+          "joint": [
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "shape": [
+            1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "context": [
+            0,
+            3,
+            0,
+            0,
+            0
+          ],
+          "species": [
+            0,
+            2,
+            0,
+            0,
+            1
+          ]
+        },
+        "stable": {
+          "noNumeral": 1,
+          "noKinRite": 2,
+          "drawing": 3,
+          "rubbing": 3
+        }
+      }
+    ]
+  },
   "transfer21": {
     "arithmetic": {
       "frequency": {
@@ -140,22 +994,25 @@
     "predictions": 9194,
     "fp": 1438,
     "known": 8903,
-    "joint": 6484,
+    "joint": 6485,
     "faint_known": 2288,
-    "faint_joint": 1673,
+    "faint_joint": 1674,
     "multi_pages": 412,
     "multi_exact_page": 49,
     "multi_splits": 152,
     "multi_true_links": 4428
   },
   "link_changes": {
-    "reunited": 3,
-    "introduced_splits": 1,
+    "reunited": 0,
+    "introduced_splits": 0,
     "added_correct": 3,
-    "removed_correct": 1,
-    "added_crossing": 2,
-    "removed_crossing": 2,
-    "changed_pages": 9
+    "removed_correct": 0,
+    "added_crossing": 0,
+    "removed_crossing": 0,
+    "changed_pages": 5,
+    "added_nonadjacent": 1,
+    "removed_unscorable": 10,
+    "added_unscorable": 1
   },
   "joint5_masked": {
     "n": 8301,
@@ -225,17 +1082,19 @@
   "rankings": {
     "proposals": 196,
     "proposal_changes": {
-      "moved": 21,
-      "score_changed": 9,
+      "moved": 84,
+      "score_changed": 6,
       "specific_adjusted": 3,
-      "order_points_changed": 1,
-      "repeated": 8
+      "order_points_changed": 0,
+      "repeated": 8,
+      "reviewed22": 9,
+      "conflicts22": 6
     },
     "passages": 17150,
-    "passages_moved": 3060,
+    "passages_moved": 8329,
     "passage_changes": {
-      "higher": 15,
-      "lower": 5
+      "higher": 49,
+      "lower": 1
     }
   }
 }

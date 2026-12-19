@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="410" viewBox="0 0 940 410" role="img" aria-labelledby="title desc">
+<title id="title">Role matches at 371 known positions</title>
+<desc id="desc">Each row compares familiar vocabulary with whole written types withheld. The test contains just one counting unit.</desc>
+<rect width="940" height="410" rx="14" fill="#f6f5ee"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#143f37">
+<text x="28" y="42" font-size="24" font-weight="700">Can the model recognize the role of an unfamiliar sign?</text>
+<text x="28" y="71" font-size="16" font-weight="400">Correct role assignments on the same 371 known positions across 253 objects</text>
+<text x="28" y="112" font-size="17" font-weight="600">Role in the test</text>
+<text x="265" y="112" font-size="17" font-weight="600">Familiar vocabulary   ·   352/371</text>
+<text x="28" y="152" font-size="16" font-weight="400">Animal</text>
+<rect x="265" y="138" width="210" height="16" rx="3" fill="#dfe6df"/>
+<rect x="265" y="138" width="195.9" height="16" rx="3" fill="#17665c"/>
+<text x="487" y="152" font-size="16" font-weight="600">111/119</text>
+<text x="28" y="195" font-size="16" font-weight="400">Sex-specific animal</text>
+<rect x="265" y="181" width="210" height="16" rx="3" fill="#dfe6df"/>
+<rect x="265" y="181" width="210.0" height="16" rx="3" fill="#17665c"/>
+<text x="487" y="195" font-size="16" font-weight="600">13/13</text>
+<text x="28" y="238" font-size="16" font-weight="400">Unit or measure</text>
+<text x="265" y="238" font-size="15" font-weight="400">One example</text>
+<text x="487" y="238" font-size="16" font-weight="600">1/1</text>
+<text x="28" y="281" font-size="16" font-weight="400">Ritual action</text>
+<rect x="265" y="267" width="210" height="16" rx="3" fill="#dfe6df"/>
+<rect x="265" y="267" width="199.1" height="16" rx="3" fill="#17665c"/>
+<text x="487" y="281" font-size="16" font-weight="600">164/173</text>
+<text x="28" y="324" font-size="16" font-weight="400">Other</text>
+<rect x="265" y="310" width="210" height="16" rx="3" fill="#dfe6df"/>
+<rect x="265" y="310" width="203.5" height="16" rx="3" fill="#17665c"/>
+<text x="487" y="324" font-size="16" font-weight="600">63/65</text>
+<text x="600" y="112" font-size="17" font-weight="600">Sign types withheld   ·   224/371</text>
+<rect x="600" y="138" width="210" height="16" rx="3" fill="#dfe6df"/>
+<rect x="600" y="138" width="128.8" height="16" rx="3" fill="#a64b25"/>
+<text x="822" y="152" font-size="16" font-weight="600">73/119</text>
+<rect x="600" y="181" width="210" height="16" rx="3" fill="#dfe6df"/>
+<rect x="600" y="181" width="145.4" height="16" rx="3" fill="#a64b25"/>
+<text x="822" y="195" font-size="16" font-weight="600">9/13</text>
+<text x="600" y="238" font-size="15" font-weight="400">One example</text>
+<text x="822" y="238" font-size="16" font-weight="600">0/1</text>
+<rect x="600" y="267" width="210" height="16" rx="3" fill="#dfe6df"/>
+<rect x="600" y="267" width="105.6" height="16" rx="3" fill="#a64b25"/>
+<text x="822" y="281" font-size="16" font-weight="600">87/173</text>
+<rect x="600" y="310" width="210" height="16" rx="3" fill="#dfe6df"/>
+<rect x="600" y="310" width="177.7" height="16" rx="3" fill="#a64b25"/>
+<text x="822" y="324" font-size="16" font-weight="600">55/65</text>
+<text x="28" y="365" font-size="15" font-weight="400">Bars show the share of each role recovered. The unit row is too small for a rate.</text>
+<text x="28" y="389" font-size="15" font-weight="600">With types withheld, 9 of 25 predictions of a sex-specific animal were correct.</text>
+</g>
+</svg>

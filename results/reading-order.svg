@@ -1,10 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="940" height="587" viewBox="0 0 940 587" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="624" viewBox="0 0 940 624" role="img" aria-labelledby="title desc">
 <title id="title">Reading order on 994 archive rubbings</title>
-<desc id="desc">From V10 to V21, unnecessary splits fell from 376 to 225 and links across passages from 104 to 92. Correct links rose from 4493 to 4741.</desc>
-<rect width="940" height="587" rx="16" fill="#f6f5ee"/>
+<desc id="desc">From V10 to V22, unnecessary splits fell from 376 to 225 and links across passages from 104 to 92. Correct links rose from 4493 to 4744.</desc>
+<rect width="940" height="624" rx="16" fill="#f6f5ee"/>
 <g font-family="Segoe UI,Arial,sans-serif">
 <text x="28" y="42" fill="#183c35" font-size="24" font-weight="700" text-anchor="start">Reading order on 994 archive rubbings</text>
-<text x="912" y="40" fill="#536963" font-size="14" font-weight="600" text-anchor="end">PROJECT ORACLE   /   V21</text>
+<text x="912" y="40" fill="#536963" font-size="14" font-weight="600" text-anchor="end">PROJECT ORACLE   /   V22</text>
 <text x="29" y="83" fill="#183c35" font-size="16" font-weight="600" text-anchor="start">Version</text>
 <text x="131" y="83" fill="#183c35" font-size="16" font-weight="600" text-anchor="start">Unnecessary splits</text>
 <text x="515" y="83" fill="#183c35" font-size="16" font-weight="600" text-anchor="start">Cross-passage links</text>
@@ -81,13 +81,19 @@
 <rect x="515" y="477" width="74.52" height="13" rx="3" fill="#a54a2e"/>
 <text x="599.52" y="489" fill="#a54a2e" font-size="16" font-weight="700" text-anchor="start">92</text>
 <text x="882" y="489" fill="#183c35" font-size="17" font-weight="500" text-anchor="end">4,739</text>
-<rect x="16" y="504" width="908" height="33" rx="5" fill="#dcece5"/>
-<text x="30" y="526" fill="#183c35" font-size="16" font-weight="700" text-anchor="start">V21</text>
+<text x="30" y="526" fill="#183c35" font-size="16" font-weight="500" text-anchor="start">V21</text>
 <rect x="131" y="514" width="182.25" height="13" rx="3" fill="#166458"/>
 <text x="323.25" y="526" fill="#166458" font-size="16" font-weight="700" text-anchor="start">225</text>
 <rect x="515" y="514" width="74.52" height="13" rx="3" fill="#a54a2e"/>
 <text x="599.52" y="526" fill="#a54a2e" font-size="16" font-weight="700" text-anchor="start">92</text>
-<text x="882" y="526" fill="#183c35" font-size="17" font-weight="700" text-anchor="end">4,741</text>
-<text x="28" y="565" fill="#465f58" font-size="15" font-weight="400" text-anchor="start">Bars use the same scale. Correct links are out of 7,045. V21 uses matching archive drawings.</text>
+<text x="882" y="526" fill="#183c35" font-size="17" font-weight="500" text-anchor="end">4,741</text>
+<rect x="16" y="541" width="908" height="33" rx="5" fill="#dcece5"/>
+<text x="30" y="563" fill="#183c35" font-size="16" font-weight="700" text-anchor="start">V22</text>
+<rect x="131" y="551" width="182.25" height="13" rx="3" fill="#166458"/>
+<text x="323.25" y="563" fill="#166458" font-size="16" font-weight="700" text-anchor="start">225</text>
+<rect x="515" y="551" width="74.52" height="13" rx="3" fill="#a54a2e"/>
+<text x="599.52" y="563" fill="#a54a2e" font-size="16" font-weight="700" text-anchor="start">92</text>
+<text x="882" y="563" fill="#183c35" font-size="17" font-weight="700" text-anchor="end">4,744</text>
+<text x="28" y="602" fill="#465f58" font-size="15" font-weight="400" text-anchor="start">Bars use the same scale. Correct links are out of 7,045. V22 uses matching archive drawings.</text>
 </g>
 </svg>

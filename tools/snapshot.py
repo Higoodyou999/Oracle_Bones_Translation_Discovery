@@ -1,4 +1,4 @@
-"""Build the small, aggregate V21 record from a local archive's inscription reports."""
+"""Build the small, aggregate V22 record from a local archive's inscription reports."""
 
 import argparse
 import csv
@@ -19,15 +19,15 @@ def aggregate(reports):
         return json.loads((reports / (name + ".json")).read_text(encoding="utf-8"))
 
     # The V11 side-by-side audit first reports V10's number of splits.
-    audit = {i: load(f"vision{i}") for i in range(11, 22)}
+    audit = {i: load(f"vision{i}") for i in range(11, 23)}
     versions = {10: audit[11]["previous"], 11: audit[11]["current"], 12: audit[12]["learned"]}
-    versions.update({i: audit[i][f"v{i}"] for i in range(13, 22)})
+    versions.update({i: audit[i][f"v{i}"] for i in range(13, 23)})
     rows = [{"version": i, **select(row, *KEYS)} for i, row in versions.items()]
     test = load("meaning20-known")
     pipeline = load("meaning20-pipeline")
     cases = load("meaning20-results")
-    review = load("ranks21")
-    bench = audit[21]["v21"]
+    review = load("ranks22")
+    bench = audit[22]["v22"]
     order = select(bench, "pages", "pages_with_links", "targets", "matched", "predictions",
                    "fp", "known", "joint", "faint_known", "faint_joint", "multi_pages",
                    "multi_exact_page", "multi_splits", "multi_true_links")
@@ -46,7 +46,11 @@ def aggregate(reports):
                            "matched": sum(v[1] for v in section["animal"].values())},
         }
     joint = load("joint5-known")["metrics"]["full"]
-    ranks = load("comparison21")["ranking"]
+    ranks = load("comparison22")["ranking"]
+    study22 = load("offering22-results")
+    test22 = load("offering22-known")
+    grammar = load("grammar22")
+    changed = audit[22]["change"]
     transfer = load("transfer21-known")
     profile = load("profile21-known")
     study = load("recurring21")
@@ -61,7 +65,21 @@ def aggregate(reports):
         return values
 
     return rows, {
-        "release": "V21",
+        "release": "V22",
+        "offerings22": {
+            **select(test22, "train", "dev", "test", "objects", "excluded_objects"),
+            "controls": {
+                split: {model: select(test22[split][model], "n", "hits", "confusion")
+                        for model in ("joint", "shape", "context", "animal_kind")}
+                for split in ("ordinary", "held", "held_new_frame", "HD")
+            },
+            "grammar": {sample: [counts(row) for row in grammar[sample]] for sample in ("known", "targets")},
+            "path_check": {k: counts(v) for k, v in load("offering22-paths").items()},
+            "occurrences": study22["occurrences"],
+            "target_objects": study22["objects"],
+            "editorial": counts(study22["editorial"]),
+            "forms": [select(case, "objects", "winners", "stable") for case in study22["forms"]],
+        },
         "transfer21": {
             "arithmetic": {key: select(transfer[key], *metrics)
                            for key in ("frequency", "local", "other_bones", "combined")},
@@ -77,12 +95,13 @@ def aggregate(reports):
         "dictionary21": {
             **select(dictionary, "entries", "occurrences", "objects"),
             "categories": counts(dictionary["groups"]),
-            "updated_fragments": sum(g.get("dated_fragments", 0) for g in ranks.values()),
+            "updated_fragments": sum(g.get("dated_fragments", 0) for g in load("comparison21")["ranking"].values()),
         },
         "rubbings": order,
-        "link_changes": select(audit[21]["change"], "reunited", "introduced_splits",
-                               "added_correct", "removed_correct", "added_crossing",
-                               "removed_crossing", "changed_pages"),
+        "link_changes": {k: changed.get(k, 0) for k in
+                         ("reunited", "introduced_splits", "added_correct", "removed_correct",
+                          "added_crossing", "removed_crossing", "changed_pages", "added_nonadjacent",
+                          "removed_unscorable", "added_unscorable")},
         "joint5_masked": select(joint["after"], "n", "correct", "top3"),
         "meaning": {
             "unresolved": groups["total"],
@@ -106,7 +125,8 @@ def aggregate(reports):
         "rankings": {
             "proposals": len(review["ranked"]),
             "proposal_changes": select(review["counts"], "moved", "score_changed",
-                                       "specific_adjusted", "order_points_changed", "repeated"),
+                                       "specific_adjusted", "order_points_changed", "repeated",
+                                       "reviewed22", "conflicts22"),
             "passages": sum(v["rows"] for v in ranks.values()),
             "passages_moved": sum(v["moved"] for v in ranks.values()),
             "passage_changes": select(review["archive"], "higher", "lower"),
@@ -127,7 +147,7 @@ def main():
             published = [{k: int(v) for k, v in row.items()} for row in csv.DictReader(f)]
         if published != rows or json.loads(summary_path.read_text(encoding="utf-8")) != summary:
             raise SystemExit("Aggregate snapshot differs from local reports.")
-        print("All published aggregates match the V21 source reports.")
+        print("All published aggregates match the V22 source reports.")
         return
     OUT.mkdir(exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as f:

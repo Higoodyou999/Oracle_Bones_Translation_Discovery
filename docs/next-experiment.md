@@ -1,4 +1,18 @@
-# Next experiment · Can the offering hypothesis survive a change of context?
+# Next experiment · What distinguishes a sex marker from an animal name?
+
+[Overview](../README.md) · [V22 findings](v22.md) · [Experiment record](experiment-template.md)
+
+The two offering groups have useful published parallels. A general rule for reading them still needs stronger evidence.
+
+1. Compare the forms at HD142, HD267 and HD296 with the original plates. Record disagreements about segmentation, catalogue grouping, animal and sex separately.
+2. Build a reviewed contrast set with explicit sex modifiers beside independent animal words, animal terms used alone, numerical measures and verbs in the same ritual frames. The V22 test contains only one unit example.
+3. Withhold related objects and repeated formulas together. Compare models trained with the same number of seeds. Include abstention when a species has no remaining training type.
+4. Find independent examples beyond the two objects in the ewe group. Test both with and without numerals.
+5. Revisit the three missing alignments and the nonadjacent link on H33292. Measure how often missing detections explain an apparent order error before changing passage boundaries.
+
+## Previous experimental plans
+
+### Next experiment · Can the offering hypothesis survive a change of context?
 
 [Overview](../README.md) · [V21 findings](v21.md) · [Experiment record](experiment-template.md)
 
@@ -10,7 +24,7 @@ The first cross-bone check is complete. Two recurring forms remain plausible can
 4. Inspect the 71 positions whose local suggestion changed on the predicted rubbing path. Separate boundary errors from missing neighbors before attributing a change to a different sense.
 5. Freeze the rules before looking at an independent collection. Report coverage, disagreement and loss of previously correct links alongside the gains.
 
-## Earlier plan
+### Earlier plan
 
 The original V20 plan for the [completed study](v21.md) is preserved below.
 
@@ -21,7 +35,7 @@ The original V20 plan for the [completed study](v21.md) is preserved below.
 
 V20 found narrower leads on more than one object for 12 catalogue forms. Repeated wording can inflate apparent support. A success on the next experiment would mean that the proposed use survives a genuinely different context or that a consistent alternative explains the exceptions.
 
-## Test design
+### Test design
 
 1. Build controls from known forms with multiple objects and more than one wording pattern. Include examples with several legitimate senses. Hide every occurrence of the target type in training and retrieval.
 2. Keep related object views together. Separate near-duplicate formulas before choosing the test cases. Record which objects and formula patterns were withheld.
@@ -29,7 +43,7 @@ V20 found narrower leads on more than one object for 12 catalogue forms. Repeate
 4. Freeze the comparison rules on development data. Test on known signs first, then examine the 12 unresolved forms. Preserve disagreement between contexts and allow the model to leave a position open.
 5. Review the reading path for each surprising case. A false join can place a numeral or an ancestor name next to the wrong sign. Re-run the meaning check using a corrected path and record the sensitivity.
 
-## What to record
+### What to record
 
 - Totals by form, object and position, including abstentions and alternative readings.
 - Cases where a hypothesis fits one formula but fails in another. Test whether it describes a word, a grammatical position or a ritual function.

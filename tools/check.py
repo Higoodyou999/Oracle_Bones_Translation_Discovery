@@ -1,4 +1,4 @@
-"""Check the V21 research record using only Python's standard library."""
+"""Check the V22 research record using only Python's standard library."""
 
 import argparse
 import csv
@@ -19,17 +19,17 @@ def require(ok, subject):
 
 
 def chart(rows):
-    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="940" height="587" viewBox="0 0 940 587" role="img" aria-labelledby="title desc">',
+    parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="940" height="624" viewBox="0 0 940 624" role="img" aria-labelledby="title desc">',
              '<title id="title">Reading order on 994 archive rubbings</title>',
-             '<desc id="desc">From V10 to V21, unnecessary splits fell from 376 to 225 and links across passages from 104 to 92. Correct links rose from 4493 to 4741.</desc>',
-             '<rect width="940" height="587" rx="16" fill="#f6f5ee"/>',
+             '<desc id="desc">From V10 to V22, unnecessary splits fell from 376 to 225 and links across passages from 104 to 92. Correct links rose from 4493 to 4744.</desc>',
+             '<rect width="940" height="624" rx="16" fill="#f6f5ee"/>',
              '<g font-family="Segoe UI,Arial,sans-serif">']
 
     def label(x, y, value, size=16, ink="#183c35", weight=400, anchor="start"):
         parts.append(f'<text x="{x}" y="{y}" fill="{ink}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>')
 
     label(28, 42, "Reading order on 994 archive rubbings", 24, weight=700)
-    label(912, 40, "PROJECT ORACLE   /   V21", 14, "#536963", 600, "end")
+    label(912, 40, "PROJECT ORACLE   /   V22", 14, "#536963", 600, "end")
     for x, title in [(29, "Version"), (131, "Unnecessary splits"), (515, "Cross-passage links"), (777, "Correct links")]:
         label(x, 83, title, 16, weight=600)
     for idx, row in enumerate(rows):
@@ -45,12 +45,12 @@ def chart(rows):
             parts.append(f'<rect x="{x}" y="{y-6}" width="{width:.2f}" height="13" rx="3" fill="{color}"/>')
             label(x+width+10, y+6, count, 16, color, 700)
         label(882, y+6, f'{row["hit_links"]:,}', 17, weight=700 if newest else 500, anchor="end")
-    label(28, 565, "Bars use the same scale. Correct links are out of 7,045. V21 uses matching archive drawings.", 15, "#465f58")
+    label(28, 602, "Bars use the same scale. Correct links are out of 7,045. V22 uses matching archive drawings.", 15, "#465f58")
     return "\n".join(parts + ["</g>", "</svg>", ""])
 
 
 def check_data(rows, summary):
-    require([r["version"] for r in rows] == list(range(10, 22)), "Missing version")
+    require([r["version"] for r in rows] == list(range(10, 23)), "Missing version")
     for r in rows:
         require(0 <= r["hit_links"] <= r["true_links"] == 7045, "Link count")
         require(0 <= r["splits"] <= r["placed_neighbors"], "Split count")
@@ -74,8 +74,26 @@ def check_data(rows, summary):
     require(all(v["n"] == 5881 for v in transfer["arithmetic"].values()), "Known sample")
     dictionary = summary["dictionary21"]
     require(sum(dictionary["categories"].values()) == dictionary["entries"] == 236, "Phrases")
+    offer = summary["offerings22"]
+    require(summary["release"] == "V22" and len(offer["forms"]) == 2, "Offering forms")
+    require(sum(f["objects"] for f in offer["forms"]) == offer["target_objects"] == 12, "Objects")
+    require(sum(offer["editorial"].values()) == offer["occurrences"] == 16, "Parallels")
+    require([c["n"] for c in offer["grammar"]["known"]] == offer["test"], "Grammar controls")
+    require(sum(c["one_after"] for c in offer["grammar"]["targets"]) == 12, "Numeral evidence")
+    for split, models in offer["controls"].items():
+        for key, group in models.items():
+            matrix = group["confusion"]
+            require(sum(map(sum, matrix)) == group["n"], "Control totals")
+            require(sum(row[i] for i, row in enumerate(matrix)) == group["hits"], "Diagonal")
+            if split in ("ordinary", "held") and key != "animal_kind":
+                require(list(map(sum, matrix)) == offer["test"], "Control roles")
+    held = offer["controls"]["held"]["joint"]
+    require(sum(row[1] for row in held["confusion"]) == 25 and held["hits"] == 224, "Role results")
+    require(sum(f["winners"]["joint"][1] for f in offer["forms"]) == 15, "Role votes")
+    changes = summary["rankings"]["proposal_changes"]
+    require(changes["conflicts22"] <= changes["reviewed22"] <= 16, "Edition adjustments")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    for item in [f'{q["matched"]:,} of {q["cases"]:,}', f'{q["matched"]/q["cases"]:.1%}',
+    for item in ["224 of 371", "4,744", f'{q["matched"]:,} of {q["cases"]:,}', f'{q["matched"]/q["cases"]:.1%}',
                  f'{m["forms"]} catalogue forms', f'{m["narrower"]} narrower']:
         require(item in readme, f"Check README against the snapshot for {item}")
 
@@ -107,8 +125,10 @@ def main():
     ElementTree.parse(path)
     from figure import render
     render(args.render)
+    from offering import render as render_offering
+    render_offering(offer=summary["offerings22"], write=args.render)
     check_links()
-    print("Verified V10–V21, V21 totals, README figures, chart and local document links.")
+    print("Verified V10–V22, V22 totals, README figures, chart and local document links.")
 
 
 if __name__ == "__main__":

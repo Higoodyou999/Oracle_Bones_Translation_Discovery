@@ -1,10 +1,20 @@
 # Project Oracle · Reading Oracle Bones with AI
 
-**甲骨文 · Jiǎgǔwén** &nbsp; / &nbsp; Research log through V21
+**甲骨文 · Jiǎgǔwén** &nbsp; / &nbsp; Research log through V22
 
 What can we learn about an unknown sign before we know how to read it? Project Oracle studies whole Shang oracle bone inscriptions. It compares the shape of a sign, its position in a passage and the words that surround similar signs on other bones.
 
 [Research history](CHANGELOG.md) · [Evidence for individual signs](docs/field-notes.md) · [Methods and tests](docs/evaluation.md) · [Data and scope](docs/sources.md)
+
+## V22 · What kind of offering?
+
+The two recurring signs most likely **name an animal and convey its sex together**. In Adam Schwartz’s published readings, the strongest parallels are a [sow, 母豬 (*mǔ zhū*), at HD296](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294-003/pdf#page=214) and a [ewe, 母羊 (*mǔ yáng*), at HD228](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294-003/pdf#page=156). These are modern glosses. A boar at HD142 and disagreement over HD267 caution against applying a single gloss to every example.
+
+With whole written types withheld, the model matched **224 of 371** known roles. Only 9 of its 25 predictions of a sex-specific animal were correct. The published parallels carry more weight for the exact meanings.
+
+[Review the two cases and their sources](docs/v22.md) · [Recheck the numbers](analysis/offerings-v22.ipynb)
+
+![Matches among 371 known signs fell from 352 to 224 with sign types withheld. The unit comparison has one test case.](results/offerings.svg)
 
 ## V21 · Does the meaning travel to a different bone?
 
@@ -35,9 +45,9 @@ Of the **357 narrower hypotheses**, 223 refer to **64 catalogue forms**. The rem
 
 ## Reading a whole rubbing
 
-![V10 to V21 on 994 rubbings. Unnecessary splits fell from 376 to 225, and cross-passage links fell from 104 to 92.](results/reading-order.svg)
+![V10 to V22 on 994 rubbings. Unnecessary splits fell from 376 to 225, and cross-passage links fell from 104 to 92.](results/reading-order.svg)
 
-V21 gained three correct neighboring links and lost one compared with V20. Cross-passage errors stayed at 92. A drawing from the same archive object helps check the reading path. Unmatched uploads still use V19.
+V22 gained three correct neighboring links and lost none on this benchmark, bringing the total to 4,744 of 7,045. Unnecessary splits stayed at 225 and cross-passage errors stayed at 92. A drawing from the same archive object helps check the reading path. Unmatched uploads still use V19.
 
 [Download the chart data](results/reading-order.csv) · [Inspect the aggregate results](results/summary.json) · [Understand the benchmarks](docs/evaluation.md)
 
@@ -51,7 +61,7 @@ V21 gained three correct neighboring links and lost one compared with V20. Cross
 2. Lets a reviewer compare candidate characters with other inscriptions, including examples that disagree.
 3. Separates **By symbol** from **Specific meanings** so a repeated form can be investigated separately from a gap with no form ID.
 4. Provides a searchable phrase dictionary with 236 entries and links to matching passages.
-5. Ranks 196 proposed readings and 17,150 complete or fragmentary catalogue passages for review. A higher rank indicates stronger evidence under the scoring rules.
+5. Ranks 196 proposed readings and 17,150 complete or fragmentary catalogue passages for review. A higher rank indicates stronger evidence under the scoring rules. The offering review distinguishes published parallels from the original predictions.
 
 ## Using this repository
 

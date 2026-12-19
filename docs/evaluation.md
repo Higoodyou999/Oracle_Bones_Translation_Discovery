@@ -1,8 +1,14 @@
-# Methods and evaluation through V20
+# Methods and evaluation through V22
 
 [Overview](../README.md) · [Version history](../CHANGELOG.md) · [Aggregate results](../results/summary.json) · [Source files and verification](sources.md)
 
 The project measures three distinct tasks. A sign can be placed in the right sequence, assigned the wrong reading and still have a plausible contextual gloss. Each test below supplies different information.
+
+## Recent comparisons
+
+The [V22 offering experiment](v22.md) reports familiar and unfamiliar vocabulary, role precision, numeral removal and order sensitivity. The [V21 study](v21.md) tests recurring forms on different objects. Both build on the V20 methods below. The repeated 994-object benchmark is useful for tracking regressions. Repeated inspection limits its value as a fresh test of generalization.
+
+V22 gives no ranking bonus for a published gloss. Where a boar candidate conflicts with a sow reading, its model component is cancelled. The old candidate, original score and prior translation remain available for review. Six proposal scores changed and 84 moved. The separate ranking of 17,150 passages keeps its existing formula.
 
 ## 1. Reading order from whole images
 

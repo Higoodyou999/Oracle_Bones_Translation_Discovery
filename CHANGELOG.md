@@ -42,3 +42,9 @@ The earliest work predates this repository. This retrospective follows the seque
 The [recurring-form study](docs/v21.md) tests local predictions against other objects with different wording. It adds a check for changes when the model uses the predicted rubbing order. The [dictionary](docs/dictionary.md) covers 236 attested sequences, and 17 previously generic fragments now include a partial date interpretation.
 
 The order model gained two correct links overall, from 4,739 to 4,741. Splits fell from 227 to 225. Crossings remained at 92. Eight of the 196 readings received a discount for repeated wording and one changed because of rubbing evidence. Twenty-one ranks moved.
+
+## V22 · Offering terms and interrupted reading paths
+
+The [two offering cases](docs/v22.md) link 16 catalogue positions to published parallels. The joint model matched 224 of 371 known roles with written types withheld. The archive reader preserves the earlier suggestions alongside the provisional readings. Six conflicting predictions lost model points. Eighty-four of the 196 review ranks moved.
+
+The rubbing model gained three correct links and one ordered passage on 994 objects. One new link skipped a sign. Unnecessary splits and cross-passage errors stayed at 225 and 92.
