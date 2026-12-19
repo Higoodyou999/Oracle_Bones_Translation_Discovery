@@ -1,0 +1,92 @@
+{
+  "known_objects": 578,
+  "role_counts": {
+    "Animal name": 490,
+    "Female animal marker": 61,
+    "Male animal marker or boar": 81,
+    "Count or vessel measure": 12,
+    "Ritual action": 182
+  },
+  "role_confusion": [
+    [
+      462,
+      4,
+      22,
+      0,
+      2
+    ],
+    [
+      5,
+      49,
+      6,
+      0,
+      1
+    ],
+    [
+      17,
+      5,
+      58,
+      0,
+      1
+    ],
+    [
+      6,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      180
+    ]
+  ],
+  "shape_training_pairs": 23250,
+  "shape_training_types": 216,
+  "pig_controls": {
+    "paired": {
+      "boar": 7,
+      "sow": 6,
+      "tied": 0
+    },
+    "drawing": {
+      "boar": 7,
+      "sow": 7,
+      "tied": 0
+    },
+    "rubbing": {
+      "boar": 4,
+      "sow": 4,
+      "tied": 0
+    }
+  },
+  "order": {
+    "earlier": {
+      "hit_links": 4744,
+      "splits": 225,
+      "cross_edges": 92,
+      "exact": 597,
+      "exact_page": 275,
+      "pages": 994
+    },
+    "current": {
+      "hit_links": 4745,
+      "splits": 224,
+      "cross_edges": 92,
+      "exact": 598,
+      "exact_page": 276,
+      "pages": 994
+    }
+  },
+  "rankings": {
+    "reviewed": 196,
+    "review_positions_moved": 0,
+    "passages": 17150,
+    "passages_moved": 614,
+    "higher": 9,
+    "lower": 0
+  }
+}

@@ -1,4 +1,16 @@
-# Next experiment · What distinguishes a sex marker from an animal name?
+# Next experiment · Can sex be recognized across species?
+
+[Overview](../README.md) · [The white animal](animal-review.md) · [Experiment record](experiment-template.md)
+
+1. Add independently reviewed boar, sow, ram and ewe examples from other collections. Withhold the entire collection used for final evaluation.
+2. Compare the same animal in both sexes and match the writing style where possible. Separate sex marks written on their own from animal names that include sex.
+3. Check HD142, HD267 and HD170 against the original plates. Record each editor’s proposed graph and translation separately.
+4. Test trade, wine and livestock quantities in separate groups. Avoid using a wine container as proof of a livestock unit.
+5. Keep individual runs in the local archive. Add a milestone to the [update log](../CHANGELOG.md) when the evidence changes a working reading or materially improves the reader.
+
+## Previous plans
+
+### Next experiment · What distinguishes a sex marker from an animal name?
 
 [Overview](../README.md) · [V22 findings](v22.md) · [Experiment record](experiment-template.md)
 
@@ -10,7 +22,7 @@ The two offering groups have useful published parallels. A general rule for read
 4. Find independent examples beyond the two objects in the ewe group. Test both with and without numerals.
 5. Revisit the three missing alignments and the nonadjacent link on H33292. Measure how often missing detections explain an apparent order error before changing passage boundaries.
 
-## Previous experimental plans
+### Previous experimental plans
 
 ### Next experiment · Can the offering hypothesis survive a change of context?
 

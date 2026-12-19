@@ -92,10 +92,10 @@ def check_data(rows, summary):
     require(sum(f["winners"]["joint"][1] for f in offer["forms"]) == 15, "Role votes")
     changes = summary["rankings"]["proposal_changes"]
     require(changes["conflicts22"] <= changes["reviewed22"] <= 16, "Edition adjustments")
-    readme = (ROOT / "README.md").read_text(encoding="utf-8")
+    readme = (ROOT / "docs" / "research-archive.md").read_text(encoding="utf-8")
     for item in ["224 of 371", "4,744", f'{q["matched"]:,} of {q["cases"]:,}', f'{q["matched"]/q["cases"]:.1%}',
                  f'{m["forms"]} catalogue forms', f'{m["narrower"]} narrower']:
-        require(item in readme, f"Check README against the snapshot for {item}")
+        require(item in readme, f"Check archived overview against the snapshot for {item}")
 
 
 def check_links():
@@ -127,8 +127,10 @@ def main():
     render(args.render)
     from offering import render as render_offering
     render_offering(offer=summary["offerings22"], write=args.render)
+    from animal_review import verify
+    verify()
     check_links()
-    print("Verified V10–V22, V22 totals, README figures, chart and local document links.")
+    print("Verified milestone totals, archived benchmarks, figures and local links.")
 
 
 if __name__ == "__main__":

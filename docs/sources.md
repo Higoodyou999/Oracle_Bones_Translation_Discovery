@@ -64,3 +64,7 @@ The two SVG charts are intended for a browser. The reading-order plot (940 × 58
 The [V22 case study](v22.md) links each published comparison to the relevant edition. The [offering notebook](../analysis/offerings-v22.ipynb) recalculates the role metrics and reading order changes.
 
 The [V21 experiment notebook](../analysis/cross-bone-v21.ipynb) uses a Python 3 kernel, IPython and the tracked aggregates. Run from the repository root or the analysis directory. Notebook outputs are cleared in version control. The repository does not contain the individual predictions or the source image files.
+
+## The white animal
+
+The [case study](animal-review.md) gives edition references, competing readings and control sources. The [aggregate snapshot](../results/animal-review.json) contains counts only. To compare it with the local milestone reports, run `python tools/animal_review.py PATH_TO_REPORTS`. This check reads a fixed set of reports for this finding. New training runs do not replace the published snapshot automatically.
