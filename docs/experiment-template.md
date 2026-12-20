@@ -1,11 +1,11 @@
-# Experiment · [version and short title]
+# Experiment · [V# Patch # and short title]
 
 [Research history](../CHANGELOG.md) · [Evaluation conventions](evaluation.md)
 
 ## Question and baseline
 
 - What observation motivates this experiment?
-- Which earlier version is the comparison?
+- Which earlier patch is the comparison?
 - What result would count against the hypothesis?
 
 ## Design

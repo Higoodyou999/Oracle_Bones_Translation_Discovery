@@ -4,9 +4,27 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-## The white animal · 19 December 2026
+[All releases and archive identifiers](docs/releases.md)
 
-**New discovery**
+## V4 Patch 5 · Catalogue gaps and uncertain readings
+
+**Added**
+
+- Separate lists for published readings, conflicts, tentative AI matches and positions needing a closer look.
+- A comparison of published animal names and their sign images. A missing code is no longer treated as proof of an undeciphered sign.
+- A test on 923 examples with explicit reading status. Appearance alone was too unreliable to assign scholarly status.
+
+**Corrected**
+
+- Four gaps in HD170.1 now have an edition-based comparison. The model suggested two of the readings before the comparison.
+- The HD267 family hypothesis stays provisional. The sow and ewe interpretations remain visible.
+- The optional contrast pass recovered four adjacent pairs during development. Held-out order stayed unchanged, so the default is preserved.
+
+[Tests and limitations](docs/V4-Patch-5.md)
+
+## V3 Patch 6 · The white animal · 19 December 2026
+
+**Working readings**
 
 - **HD142** may record a boar. The reader now flags a possible grouping error and keeps the original label visible.
 - **HD267** looks more like a pig than a ewe. Published readings disagree, so both interpretations remain available.
@@ -29,15 +47,15 @@ Major discoveries, new reader features and important corrections appear here. Re
 
 [See the evidence and sources →](docs/animal-review.md)
 
-## Reading across bones
+## V3 Patch 4 and V3 Patch 5 · Reading across bones
 
 - Added a searchable dictionary of 236 phrases with pinyin and English explanations.
 - Compared 12 recurring forms across 131 objects. Two offering signs became candidates for more specific interpretations.
 - Preserved earlier readings when the published parallels disagreed with model predictions.
 
-[Dictionary](docs/dictionary.md) · [Recurring signs](docs/v21.md) · [Offering study](docs/v22.md)
+[Dictionary](docs/dictionary.md) · [Recurring signs](docs/V3-Patch-4.md) · [Offering study](docs/V3-Patch-5.md)
 
-## From broken lines to passages
+## V2 · From broken lines to passages
 
 - Used paired drawings to help read faint rubbings and distinguish neighboring divinations.
 - Added reading-order comparisons and a way to inspect disputed links.
@@ -45,7 +63,7 @@ Major discoveries, new reader features and important corrections appear here. Re
 
 [How the reader is evaluated](docs/evaluation.md)
 
-## The first reader
+## V1 · The first reader
 
 - Brought whole inscriptions, predicted sign locations and translations into one view.
 - Added English interpretations, traditional Chinese and pinyin.

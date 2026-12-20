@@ -13,8 +13,11 @@
 !/tools/
 !/tools/*.py
 !/analysis/
-!/analysis/cross-bone-v21.ipynb
+!/analysis/cross-bone-V3-Patch-4.ipynb
 !/results/context-transfer.svg
-!/analysis/offerings-v22.ipynb
+!/analysis/offerings-V3-Patch-5.ipynb
 !/results/offerings.svg
 !/results/animal-review.json
+
+!/results/releases.json
+!/results/V4-Patch-5.json

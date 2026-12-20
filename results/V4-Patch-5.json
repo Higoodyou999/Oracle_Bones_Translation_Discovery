@@ -1,0 +1,86 @@
+{
+  "release": "V4 Patch 5",
+  "catalogue": {
+    "published": 72,
+    "conflict": 1,
+    "lead": 66,
+    "check": 27,
+    "open": 2273,
+    "related": 10,
+    "undeciphered": 0
+  },
+  "training_examples": 18992,
+  "classes": 247,
+  "masked_test": {
+    "known": 2647,
+    "recognized": 2297,
+    "accepted": 1240,
+    "correct": 1230,
+    "withheld": 418,
+    "false_matches": 6,
+    "auc": 0.88994
+  },
+  "status_test": {
+    "n": 923,
+    "auc": 0.6913,
+    "balanced": 0.6284,
+    "table": [
+      [
+        287,
+        171
+      ],
+      [
+        172,
+        293
+      ]
+    ]
+  },
+  "family": {
+    "examples": 69,
+    "objects": 38,
+    "matrix": [
+      [
+        50,
+        0
+      ],
+      [
+        0,
+        19
+      ]
+    ]
+  },
+  "order": {
+    "follow_up": {
+      "aside_matched": 0,
+      "aside_unmatched": 3,
+      "scans": 265,
+      "changed": 8,
+      "contrast": 5,
+      "pairs": 1259,
+      "before": 745,
+      "after": 749,
+      "restored": 4,
+      "lost": 0,
+      "inside_before": 725,
+      "inside_after": 728,
+      "detected": 4,
+      "unmatched": 0
+    },
+    "supplement": {
+      "aside_matched": 0,
+      "aside_unmatched": 0,
+      "scans": 40,
+      "changed": 0,
+      "contrast": 0,
+      "pairs": 194,
+      "before": 96,
+      "after": 96,
+      "restored": 0,
+      "lost": 0,
+      "inside_before": 91,
+      "inside_after": 91,
+      "detected": 0,
+      "unmatched": 0
+    }
+  }
+}

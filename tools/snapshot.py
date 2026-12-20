@@ -1,4 +1,4 @@
-"""Build the small, aggregate V22 record from a local archive's inscription reports."""
+"""Build the small, aggregate V3 Patch 5 record from a local archive's inscription reports."""
 
 import argparse
 import csv
@@ -10,6 +10,9 @@ KEYS = ("hit_links", "true_links", "splits", "placed_neighbors", "cross_edges",
         "exact", "sequences", "exact_page", "multi_hit_links")
 
 
+RELEASES = json.loads((OUT / "releases.json").read_text(encoding="utf8"))
+
+
 def select(obj, *keys):
     return {key: obj[key] for key in keys}
 
@@ -18,11 +21,11 @@ def aggregate(reports):
     def load(name):
         return json.loads((reports / (name + ".json")).read_text(encoding="utf-8"))
 
-    # The V11 side-by-side audit first reports V10's number of splits.
+    # The V2 Patch 3 side-by-side audit first reports V2 Patch 2's number of splits.
     audit = {i: load(f"vision{i}") for i in range(11, 23)}
     versions = {10: audit[11]["previous"], 11: audit[11]["current"], 12: audit[12]["learned"]}
     versions.update({i: audit[i][f"v{i}"] for i in range(13, 23)})
-    rows = [{"version": i, **select(row, *KEYS)} for i, row in versions.items()]
+    rows = [{"archive_run": i, "release": RELEASES[str(i)]["name"], **select(row, *KEYS)} for i, row in versions.items()]
     test = load("meaning20-known")
     pipeline = load("meaning20-pipeline")
     cases = load("meaning20-results")
@@ -35,7 +38,7 @@ def aggregate(reports):
     with (reports / "unmapped-forms-v20.csv").open(encoding="utf-8-sig", newline="") as stream:
         forms = list(csv.DictReader(stream))
     if len(forms) != cases["forms"] or sum(int(f["positions_with_leads"]) for f in forms) != cases["assigned"]:
-        raise ValueError("Inconsistent V20 form counts")
+        raise ValueError("Inconsistent V3 Patch 3 form counts")
     groups = load("meaning19-results")
     checks = {}
     for label in ("known", "heldtype"):
@@ -65,7 +68,7 @@ def aggregate(reports):
         return values
 
     return rows, {
-        "release": "V22",
+        "release": "V3 Patch 5",
         "offerings22": {
             **select(test22, "train", "dev", "test", "objects", "excluded_objects"),
             "controls": {
@@ -144,10 +147,10 @@ def main():
     summary_path = OUT / "summary.json"
     if args.check:
         with path.open(encoding="utf-8", newline="") as f:
-            published = [{k: int(v) for k, v in row.items()} for row in csv.DictReader(f)]
+            published = [{k: v if k == "release" else int(v) for k, v in row.items()} for row in csv.DictReader(f)]
         if published != rows or json.loads(summary_path.read_text(encoding="utf-8")) != summary:
             raise SystemExit("Aggregate snapshot differs from local reports.")
-        print("All published aggregates match the V22 source reports.")
+        print("All published aggregates match the V3 Patch 5 source reports.")
         return
     OUT.mkdir(exist_ok=True)
     with path.open("w", encoding="utf-8", newline="") as f:

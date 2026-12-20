@@ -4,7 +4,7 @@
 
 These examples describe research questions. Catalogue identifiers locate the evidence in the local reader. Pinyin accompanies modern glosses and reference words. It does not supply a pronunciation for the unknown sign.
 
-[V21 now compares the same forms across different wording patterns.](v21.md) The observations below record the V20 starting hypotheses.
+[V3 Patch 4 now compares the same forms across different wording patterns.](V3-Patch-4.md) The observations below record the V3 Patch 3 starting hypotheses.
 
 ## A counted offering on HD241 and HD196
 

@@ -1,4 +1,4 @@
-"""Check the V22 research record using only Python's standard library."""
+"""Check the V3 Patch 5 research record using only Python's standard library."""
 
 import argparse
 import csv
@@ -21,7 +21,7 @@ def require(ok, subject):
 def chart(rows):
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="940" height="624" viewBox="0 0 940 624" role="img" aria-labelledby="title desc">',
              '<title id="title">Reading order on 994 archive rubbings</title>',
-             '<desc id="desc">From V10 to V22, unnecessary splits fell from 376 to 225 and links across passages from 104 to 92. Correct links rose from 4493 to 4744.</desc>',
+             '<desc id="desc">From V2 Patch 2 to V3 Patch 5, unnecessary splits fell from 376 to 225 and links across passages from 104 to 92. Correct links rose from 4493 to 4744.</desc>',
              '<rect width="940" height="624" rx="16" fill="#f6f5ee"/>',
              '<g font-family="Segoe UI,Arial,sans-serif">']
 
@@ -29,8 +29,8 @@ def chart(rows):
         parts.append(f'<text x="{x}" y="{y}" fill="{ink}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>')
 
     label(28, 42, "Reading order on 994 archive rubbings", 24, weight=700)
-    label(912, 40, "PROJECT ORACLE   /   V22", 14, "#536963", 600, "end")
-    for x, title in [(29, "Version"), (131, "Unnecessary splits"), (515, "Cross-passage links"), (777, "Correct links")]:
+    label(912, 40, "PROJECT ORACLE   /   V3 Patch 5", 14, "#536963", 600, "end")
+    for x, title in [(24, "Release"), (141, "Unnecessary splits"), (515, "Cross-passage links"), (777, "Correct links")]:
         label(x, 83, title, 16, weight=600)
     for idx, row in enumerate(rows):
         y = 113 + idx * 37
@@ -38,19 +38,19 @@ def chart(rows):
         if newest or idx % 2 == 0:
             bg = "#dcece5" if newest else "#fffefa"
             parts.append(f'<rect x="16" y="{y-16}" width="908" height="33" rx="5" fill="{bg}"/>')
-        label(30, y+6, f'V{row["version"]}', weight=700 if newest else 500)
-        for x, name, color in [(131, "splits", "#166458"), (515, "cross_edges", "#a54a2e")]:
+        label(24, y+6, row["release"], size=14, weight=700 if newest else 500)
+        for x, name, color in [(141, "splits", "#166458"), (515, "cross_edges", "#a54a2e")]:
             count = row[name]
             width = count * .81
             parts.append(f'<rect x="{x}" y="{y-6}" width="{width:.2f}" height="13" rx="3" fill="{color}"/>')
             label(x+width+10, y+6, count, 16, color, 700)
         label(882, y+6, f'{row["hit_links"]:,}', 17, weight=700 if newest else 500, anchor="end")
-    label(28, 602, "Bars use the same scale. Correct links are out of 7,045. V22 uses matching archive drawings.", 15, "#465f58")
+    label(28, 602, "Bars use the same scale. Correct links are out of 7,045. V3 Patch 5 uses matching archive drawings.", 15, "#465f58")
     return "\n".join(parts + ["</g>", "</svg>", ""])
 
 
 def check_data(rows, summary):
-    require([r["version"] for r in rows] == list(range(10, 23)), "Missing version")
+    require([r["archive_run"] for r in rows] == list(range(10, 23)), "Missing archive run")
     for r in rows:
         require(0 <= r["hit_links"] <= r["true_links"] == 7045, "Link count")
         require(0 <= r["splits"] <= r["placed_neighbors"], "Split count")
@@ -75,7 +75,7 @@ def check_data(rows, summary):
     dictionary = summary["dictionary21"]
     require(sum(dictionary["categories"].values()) == dictionary["entries"] == 236, "Phrases")
     offer = summary["offerings22"]
-    require(summary["release"] == "V22" and len(offer["forms"]) == 2, "Offering forms")
+    require(summary["release"] == "V3 Patch 5" and len(offer["forms"]) == 2, "Offering forms")
     require(sum(f["objects"] for f in offer["forms"]) == offer["target_objects"] == 12, "Objects")
     require(sum(offer["editorial"].values()) == offer["occurrences"] == 16, "Parallels")
     require([c["n"] for c in offer["grammar"]["known"]] == offer["test"], "Grammar controls")
@@ -114,8 +114,11 @@ def main():
     parser.add_argument("--render", action="store_true", help="Rebuild the SVG from the CSV")
     args = parser.parse_args()
     with (RESULTS / "reading-order.csv").open(encoding="utf-8", newline="") as f:
-        rows = [{k: int(v) for k, v in row.items()} for row in csv.DictReader(f)]
+        rows = [{k: v if k == "release" else int(v) for k, v in row.items()} for row in csv.DictReader(f)]
     summary = json.loads((RESULTS / "summary.json").read_text(encoding="utf-8"))
+    labels = json.loads((RESULTS / "releases.json").read_text(encoding="utf8"))
+    require(all(labels[str(r["archive_run"])]["name"] == r["release"] for r in rows), "Release number mismatch")
+    require(len(set(r["name"] for r in labels.values())) == len(labels), "Duplicate release name")
     check_data(rows, summary)
     path = RESULTS / "reading-order.svg"
     image = chart(rows)
@@ -129,6 +132,13 @@ def main():
     render_offering(offer=summary["offerings22"], write=args.render)
     from animal_review import verify
     verify()
+    current = json.loads((RESULTS / "V4-Patch-5.json").read_text(encoding="utf8"))
+    require(current["release"] == labels["29"]["name"], "Current milestone")
+    require(sum(current["catalogue"].values()) == 2449, "Catalogue total")
+    require(sum(map(sum, current["family"]["matrix"])) == current["family"]["examples"], "Animal panel")
+    require(sum(map(sum, current["status_test"]["table"])) == current["status_test"]["n"], "Status sample")
+    for stats in current["order"].values():
+        require(stats["after"] - stats["before"] == stats["restored"] - stats["lost"], "Order change")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

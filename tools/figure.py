@@ -1,4 +1,4 @@
-"""Render an accessible static comparison of all V21 context estimators."""
+"""Render an accessible static comparison of all V3 Patch 4 context estimators."""
 
 from pathlib import Path
 from xml.etree import ElementTree

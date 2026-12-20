@@ -27,7 +27,7 @@ The project uses the sixty-day dating convention described in [Martin Kern’s c
 
 In a local check of 395 adjacent stem–branch sequences directly before 卜 (*bǔ*) or 貞 (*zhēn*) on test objects, 394 matched the cycle. The exception is preserved. This tests visible pairs. A proposed date for a gap still depends on the reading of the neighboring sign and the date interpretation itself.
 
-## Reproduce the aggregate snapshot through V22
+## Reproduce the aggregate snapshot through V3 Patch 5
 
 From a fresh checkout with Python 3.10 or newer, run the following command. No model, network access or package installation is needed.
 
@@ -45,25 +45,25 @@ The [extractor](../tools/snapshot.py) reads these files and emits only the selec
 
 | Inputs in the local reports directory | Output |
 | --- | --- |
-| `vision11.json` through `vision22.json` | V10–V22 order metrics. V10 comes from the previous-model column of the V11 comparison. |
+| `vision11.json` through `vision22.json` | V2 Patch 2–V3 Patch 5 order metrics. V2 Patch 2 comes from the previous-model column of the V2 Patch 3 comparison. |
 | `joint5-known.json` | Paired masked sign test |
 | `meaning19-results.json`, `meaning20-known.json`, `meaning20-pipeline.json`, `meaning20-results.json` | Category coverage and known-sign comparisons |
 | `unmapped-forms-v20.csv` | Counts of forms and positions, including forms with proposals on multiple objects |
-| `comparison21.json`, `comparison22.json`, `ranks22.json` | V21 date counts and V22 movement in proposal and passage ranks |
+| `comparison21.json`, `comparison22.json`, `ranks22.json` | V3 Patch 4 date counts and V3 Patch 5 movement in proposal and passage ranks |
 | `offering22-known.json`, `offering22-results.json` | Role controls, sensitivity and aggregate published readings |
 | `grammar22.json`, `offering22-paths.json` | Adjacent signs and rubbing order checks |
 | `transfer21-known.json`, `profile21-known.json`, `recurring21.json` | Masked controls and recurring form summaries |
 | `dictionary21.json` | Counts of phrases, examples and objects |
 
-To regenerate the V22 files intentionally, omit `--check` from the snapshot command and run `python tools/check.py --render`. Review the resulting diff. For a new model version, retain the V22 baseline in history and extend the field mapping and checks first. These tools verify the report totals. Running the training or reader tests requires the separate local research environment.
+To regenerate the V3 Patch 5 files intentionally, omit `--check` from the snapshot command and run `python tools/check.py --render`. Review the resulting diff. For a new model version, retain the V3 Patch 5 baseline in history and extend the field mapping and checks first. These tools verify the report totals. Running the training or reader tests requires the separate local research environment.
 
 ## Chart and notebook provenance
 
 The two SVG charts are intended for a browser. The reading-order plot (940 × 587) uses the CSV and the context comparison (940 × 362) uses `summary.json`. Both start bars at zero, print counts and have text alternatives. The charts are deterministic and require only Python’s standard library. Their bars describe the observed sample, without uncertainty estimates.
 
-The [V22 case study](v22.md) links each published comparison to the relevant edition. The [offering notebook](../analysis/offerings-v22.ipynb) recalculates the role metrics and reading order changes.
+The [V3 Patch 5 case study](V3-Patch-5.md) links each published comparison to the relevant edition. The [offering notebook](../analysis/offerings-V3-Patch-5.ipynb) recalculates the role metrics and reading order changes.
 
-The [V21 experiment notebook](../analysis/cross-bone-v21.ipynb) uses a Python 3 kernel, IPython and the tracked aggregates. Run from the repository root or the analysis directory. Notebook outputs are cleared in version control. The repository does not contain the individual predictions or the source image files.
+The [V3 Patch 4 experiment notebook](../analysis/cross-bone-V3-Patch-4.ipynb) uses a Python 3 kernel, IPython and the tracked aggregates. Run from the repository root or the analysis directory. Notebook outputs are cleared in version control. The repository does not contain the individual predictions or the source image files.
 
 ## The white animal
 

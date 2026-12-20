@@ -4,7 +4,13 @@ Can we infer what an undeciphered sign means from its shape and the words around
 
 **[Read the update log](CHANGELOG.md)** · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
 
-## Latest discovery · The white animal
+## V4 Patch 5 · Which signs already have a reading?
+
+An empty catalogue field can hide an ordinary reading. On HD170.1, the masked model proposed 癸 (*guǐ*) and 入 (*rù*). The published edition supports both. It supplies two other readings that the model left open. The new catalogue review separates published interpretations, unresolved conflicts, possible matches and signs that need more evidence.
+
+[Read the milestone](docs/V4-Patch-5.md) · [Browse releases by research phase](docs/releases.md) · [Aggregate checks](results/V4-Patch-5.json)
+
+## V3 Patch 6 · The white animal
 
 Two signs share a catalogue label. Should they have the same translation?
 
@@ -26,8 +32,8 @@ The paired model matched **13 of 16** published pig readings on held-out bones. 
 
 | Question | Evidence |
 |---|---|
-| How do we test an interpretation on different bones? | [Recurring signs](docs/v21.md) · [Notebook](analysis/cross-bone-v21.ipynb) |
-| Can a sign describe an offering and its sex together? | [First offering study](docs/v22.md) · [Notebook](analysis/offerings-v22.ipynb) |
+| How do we test an interpretation on different bones? | [Recurring signs](docs/V3-Patch-4.md) · [Notebook](analysis/cross-bone-V3-Patch-4.ipynb) |
+| Can a sign describe an offering and its sex together? | [First offering study](docs/V3-Patch-5.md) · [Notebook](analysis/offerings-V3-Patch-5.ipynb) |
 | Can the reader distinguish a boar from a sow? | [The white animal](docs/animal-review.md) · [Aggregate results](results/animal-review.json) |
 | How do we measure reading order? | [Methods](docs/evaluation.md) · [Earlier benchmark series](results/reading-order.csv) |
 

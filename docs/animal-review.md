@@ -29,7 +29,7 @@ Five training runs held out groups of objects. All views of a bone stayed togeth
 | Ritual action | 180 | 182 |
 | **Total** | **755** | **826** |
 
-These 826 positions come from 575 objects. They test recognition of familiar signs in new objects. The [previous study](v22.md) withheld entire sign types and used different labels, so the percentages do not measure a change in accuracy.
+These 826 positions come from 575 objects. They test recognition of familiar signs in new objects. The [previous study](V3-Patch-5.md) withheld entire sign types and used different labels, so the percentages do not measure a change in accuracy.
 
 The controls use catalogue readings screened by context and checked against published meanings. They include the [Academia Sinica animal examples](https://museum.sinica.edu.tw/collection/32/item/775/), [cow and bull in HYZ 198.4](https://www.degruyterbrill.com/de/document/doi/10.1515/9781501505294/pdf#page=222) and [CUHK’s discussion of 牝 (*pìn*)](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%89%9D). These are terms that can encode sex within an animal name. We have no separately validated class for a free-standing sex modifier.
 
