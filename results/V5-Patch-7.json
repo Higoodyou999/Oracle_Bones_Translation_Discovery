@@ -1,0 +1,120 @@
+{
+  "release": "V5 Patch 7",
+  "images": {
+    "images": 728,
+    "regions": 2240,
+    "status": {
+      "unmatched": 1481,
+      "aligned": 622,
+      "review": 120,
+      "conflict": 2,
+      "photo review": 15
+    },
+    "matchedPages": 411,
+    "bones": 484,
+    "detector": 28821,
+    "transfers": 4234,
+    "agreement": 3850,
+    "positions": 1526,
+    "forms": 460,
+    "drafts": 5
+  },
+  "signs": {
+    "all": {
+      "n": 1611,
+      "hits": 312,
+      "grammar": 306,
+      "visual": 139,
+      "broad": 798,
+      "top3": 635,
+      "constant": 292
+    },
+    "types": {
+      "n": 34,
+      "hits": 11,
+      "grammar": 11,
+      "visual": 2,
+      "broad": 20,
+      "top3": 17,
+      "constant": 6
+    },
+    "previous": {
+      "n": 18,
+      "hits": 4,
+      "grammar": 4,
+      "visual": 1,
+      "broad": 8,
+      "top3": 7,
+      "constant": 4
+    },
+    "additional": {
+      "n": 16,
+      "hits": 7,
+      "grammar": 7,
+      "visual": 1,
+      "broad": 12,
+      "top3": 10,
+      "constant": 2
+    },
+    "new_views": {
+      "n": 48,
+      "hits": 9,
+      "grammar": 11,
+      "visual": 2,
+      "broad": 26,
+      "top3": 16,
+      "constant": 10
+    },
+    "training": 20707,
+    "newTrain": 713,
+    "device": "NVIDIA GeForce RTX 5070 Ti"
+  },
+  "order": {
+    "train": {
+      "regions": 328,
+      "possible": 2076,
+      "reachable": 1675,
+      "old": 2126,
+      "old_hits": 1554,
+      "pred": 1971,
+      "hits": 1571,
+      "added": 40,
+      "lost": 23
+    },
+    "cal": {
+      "regions": 48,
+      "possible": 284,
+      "reachable": 235,
+      "old": 312,
+      "old_hits": 205,
+      "pred": 283,
+      "hits": 212,
+      "added": 10,
+      "lost": 3
+    },
+    "other view": {
+      "regions": 62,
+      "possible": 304,
+      "reachable": 227,
+      "old": 326,
+      "old_hits": 200,
+      "pred": 285,
+      "hits": 205,
+      "added": 11,
+      "lost": 6
+    },
+    "test": {
+      "regions": 46,
+      "possible": 311,
+      "reachable": 258,
+      "old": 310,
+      "old_hits": 222,
+      "pred": 290,
+      "hits": 233,
+      "added": 13,
+      "lost": 2
+    }
+  },
+  "passages": 17150,
+  "linked": 795
+}

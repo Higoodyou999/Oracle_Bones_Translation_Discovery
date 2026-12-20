@@ -60,4 +60,16 @@ The last column identifies the archived run. These identifiers keep old checkpoi
 | V4 Patch 7 | Shang grammar across 28 bones and rubbing scale checks | 31 |
 | V4 Patch 8 | Recovering sign context and grouping proposed readings | 32 |
 
+## V5 · Shang grammar and passage translation
+
+| Release | Focus | Archive run |
+|---|---|---|
+| V5 Patch 1 | Grammar readings for 1,998 mapped passages | 33 |
+| V5 Patch 2 | Linked phrases and stricter sign review | 34 |
+| V5 Patch 3 | Undeciphered forms and cross-bone grammar | 35 |
+| V5 Patch 4 | Testing dance readings and ranking unresolved forms | 36 |
+| V5 Patch 5 | Action and object clues from joined bones | 37 |
+| V5 Patch 6 | Adding historical rubbing plates and consolidating identical files | 38 |
+| V5 Patch 7 | Matching fragments and testing shape, grammar and reading order | 39 |
+
 The first two joint models are part of V1 Patch 8 and V2 Patch 1. The calendar and parallel-passage work have their own entries, J3 and J4. The fifth joint model is part of V3 Patch 1.

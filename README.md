@@ -2,11 +2,19 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 34 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 41 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 7 · Reading the same bone in another scan
+
+The archive gained **728 images**. We aligned 622 regions on 411 historical plates to existing views and linked 795 passages to the scans. The reader lets you compare the proposed order with an earlier decoder on the same image.
+
+On 46 held-out rubbing regions, correct links rose from 222 to 233 of 311. The joint model predicted the correct category for 11 of 34 withheld sign types. The strongest current hypothesis is a possible ritual location on H33348. The exact sign remains unresolved.
+
+[Inspect the evidence and limits](docs/V5-Patch-7.md) · [Aggregate results](results/V5-Patch-7.json) · [V5 patch guide](docs/patch-guide.md#v5)
 
 ## V4 Patch 8 · What can we read around a missing sign?
 
-The latest reader groups **207 AI proposals under 62 possible readings**. It keeps source-supported readings, disagreements and positions with no proposed character in separate lists. You can compare examples of the same proposed word on different bones.
+At this milestone, the reader grouped **207 AI proposals under 62 possible readings**. It keeps source-supported readings, disagreements and positions with no proposed character in separate lists. You can compare examples of the same proposed word on different bones.
 
 Of 16 positions with no readable local context, four gained a total of nine proposed neighboring signs. All 16 targets remain unverified. The reader now distinguishes a complete catalogue reading from a complete translation.
 

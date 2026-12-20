@@ -236,5 +236,54 @@
     "title": "Recovering sign context and grouping proposed readings",
     "version": 4,
     "patch": 8
+  },
+  "33": {
+    "name": "V5 Patch 1",
+    "phase": "Shang grammar and passage translation",
+    "title": "Grammar readings for 1,998 mapped passages",
+    "version": 5,
+    "patch": 1
+  },
+  "34": {
+    "name": "V5 Patch 2",
+    "phase": "Shang grammar and passage translation",
+    "title": "Linked phrases and stricter sign review",
+    "version": 5,
+    "patch": 2
+  },
+  "35": {
+    "name": "V5 Patch 3",
+    "phase": "Shang grammar and passage translation",
+    "title": "Undeciphered forms and cross-bone grammar",
+    "version": 5,
+    "patch": 3
+  },
+  "36": {
+    "name": "V5 Patch 4",
+    "phase": "Shang grammar and passage translation",
+    "title": "Testing dance readings and ranking unresolved forms",
+    "version": 5,
+    "patch": 4
+  },
+  "37": {
+    "name": "V5 Patch 5",
+    "phase": "Shang grammar and passage translation",
+    "title": "Action and object clues from joined bones",
+    "version": 5,
+    "patch": 5
+  },
+  "38": {
+    "name": "V5 Patch 6",
+    "phase": "Shang grammar and passage translation",
+    "title": "Adding historical rubbing plates and consolidating identical files",
+    "version": 5,
+    "patch": 6
+  },
+  "39": {
+    "name": "V5 Patch 7",
+    "phase": "Shang grammar and passage translation",
+    "title": "Matching fragments and testing shape, grammar and reading order",
+    "version": 5,
+    "patch": 7
   }
 }

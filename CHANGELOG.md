@@ -4,7 +4,25 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 34 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 41 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 · Grammar, image matching and reading order
+
+**Added**
+
+- Ranked grammar notes for 1,998 passages and a separate review list for four unresolved forms.
+- A gallery of 728 new images. It shows proposed signs, matched scans and earlier and new reading paths.
+- A direct comparison of how shape, surrounding grammar and both together classify a gap.
+
+**Changed**
+
+- The new order model recovered 13 correct links and lost two across 46 held-out rubbing regions. Link F1 increased from 71.5% to 77.5% against projected catalogue order.
+- Five passage drafts changed. H33348 now gives priority to a possible place of offering. A recipient remains possible.
+- A repeated scan counts as an additional view of the same object. Shared images now use a single stored copy.
+
+**Still open**
+
+The combined model got the category right for 11 of 34 withheld sign types, matching grammar alone. The reader preserves the original verification levels. [See the tests and all four priorities](docs/V5-Patch-7.md).
 
 ## V4 Patches 6 to 8 · Reading around a gap
 

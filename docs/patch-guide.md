@@ -1,6 +1,6 @@
 # Project Oracle · Patch guide
 
-**34 patches across four versions** · From V1 Patch 1 through V4 Patch 8
+**41 patches across five versions** · From V1 Patch 1 through V5 Patch 7
 
 A **version** begins when the research question changes. A **patch** records an update within that version. Patch numbers restart at 1. Each row below explains what changed and what we learned.
 
@@ -10,6 +10,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 7 patches
 
 [Milestone log](../CHANGELOG.md) · [Archive run numbers](releases.md) · [How we measure results](evaluation.md)
 
@@ -95,9 +96,23 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V4 Patch 7** | **Testing Shang grammar on 28 bones.** We excluded all 28 target bones from training. Of the 30 positions, four had stronger grammatical leads, four had tentative leads and 22 lacked a reliable role. H16708 likely names a diviner, but several names fit. |
 | **V4 Patch 8** | **Recovering context and grouping predictions.** The models proposed nine neighboring signs around four of 16 targets. We revised four provisional passage summaries and grouped 207 AI proposals under 62 candidate readings. All 16 targets remain unverified. |
 
-> **Where translation stands**
+> **Where translation stood at V4 Patch 8**
 >
 > Of 17,150 ranked passages, 6,037 have a catalogue reading for every listed sign. Of those, 1,998 still have only one of two generic notes. The grammar and full translations remain unfinished.
+
+## V5
+
+### Shang grammar and image evidence
+
+| Patch | What changed and what we learned |
+|---|---|
+| **V5 Patch 1** | Reviewed 1,998 passages with catalogue readings but generic interpretations. The reader separates phrase-level clues from whole-clause readings. |
+| **V5 Patch 2** | Revisited 622 difficult passages and proposed 94 revisions. The 23 blind comparisons showed no gain in translation accuracy. |
+| **V5 Patch 3** | Tightened the distinction between a catalogue gap and a genuinely unresolved sign. Examined the linked figures on HD280 in context. |
+| **V5 Patch 4** | Tested a paired-dance proposal and ranked five meaning leads separately. Four forms passed the evidence screen for unresolved status. |
+| **V5 Patch 5** | Compared action and object hypotheses across bones. Added 35 joined views and two further scans. An earlier guess about summoning people remains uncertain. |
+| **V5 Patch 6** | Added 717 historical plates and 11 photographs. Consolidated byte-identical image copies while preserving catalogue paths. |
+| **V5 Patch 7** | Matched 622 regions to existing imagery. The order model gained 11 net correct links on held-out regions. Five passage drafts changed. [Full milestone](V5-Patch-7.md) |
 
 ## Further reading
 
@@ -107,4 +122,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V4 Patch 8. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5 Patch 7. The project keeps full inscriptions, images, models and the working reader in the local research archive.

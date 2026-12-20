@@ -139,6 +139,17 @@ def main():
     require(sum(map(sum, current["status_test"]["table"])) == current["status_test"]["n"], "Status sample")
     for stats in current["order"].values():
         require(stats["after"] - stats["before"] == stats["restored"] - stats["lost"], "Order change")
+    study = json.loads((RESULTS / "V5-Patch-7.json").read_text(encoding="utf8"))
+    require(study["release"] == labels["39"]["name"], "Plate milestone")
+    data = study["images"]
+    require(sum(data["status"].values()) == data["regions"] == 2240, "Region inventory")
+    require(sum(v["regions"] for v in study["order"].values()) == data["bones"] == 484, "Registered catalogue views")
+    for row in study["order"].values():
+        require(row["old_hits"] + row["added"] - row["lost"] == row["hits"], "Order balance")
+        require(row["hits"] <= row["reachable"] <= row["possible"], "Link bounds")
+    signals = study["signs"]
+    for key in ("n", "hits", "top3", "broad"):
+        require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 
