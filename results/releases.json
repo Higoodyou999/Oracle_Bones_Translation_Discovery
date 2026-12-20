@@ -320,5 +320,12 @@
     "title": "Testing similarities to 行 and 祭 across bones and setting place names aside",
     "version": 5,
     "patch": 12
+  },
+  "45": {
+    "name": "V5 Patch 13",
+    "phase": "Shang grammar and passage translation",
+    "title": "Matching handwriting on H9055 and separating H22698 by shape",
+    "version": 5,
+    "patch": 13
   }
 }

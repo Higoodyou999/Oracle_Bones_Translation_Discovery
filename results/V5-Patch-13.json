@@ -1,0 +1,96 @@
+{
+  "release": "V5 Patch 13",
+  "visual": {
+    "held_types": 20,
+    "held_positions": 1800,
+    "training_pairs": 63129,
+    "forced_hits": 1270,
+    "prior_forced_hits": 1528,
+    "recognizer_replaced": false
+  },
+  "handwriting": {
+    "training_positions": 6463,
+    "object_groups": 4023,
+    "neighbor_vocabulary": 91,
+    "matched_pairs": 15,
+    "neighbor_only": 20,
+    "raw": 29,
+    "adjusted": 29,
+    "drawing": 30,
+    "rubbing": 25,
+    "focus_carvings": 2,
+    "confirmed_identity": false
+  },
+  "grammar": {
+    "all": {
+      "n": 3841,
+      "calls": 1078,
+      "hits": 127
+    },
+    "fu_qi": {
+      "n": 20,
+      "calls": 17,
+      "hits": 12
+    },
+    "name_folds": 4,
+    "shared_patterns": {
+      "short": 47,
+      "long": 18,
+      "both": [
+        "H9037",
+        "H9051"
+      ],
+      "exploratory": true
+    }
+  },
+  "shape": {
+    "sizes": {
+      "fork": 4,
+      "stack": 31,
+      "unassigned": 4
+    },
+    "objects": {
+      "fork": 4,
+      "stack": 25,
+      "unassigned": 4
+    },
+    "separate_ji": 7,
+    "ward_score": 0.157108,
+    "ward_threshold": 0.185412,
+    "provisional": true,
+    "control_panels": 48,
+    "same_pair_join": 0.83644,
+    "different_pair_join": 0.05539,
+    "single_sign_panels": 12,
+    "single_sign_intact": {
+      "pair": 3,
+      "ward": 10
+    }
+  },
+  "order": {
+    "training_pairs": 36700,
+    "rivals": 10899,
+    "calibration": {
+      "regions": 48,
+      "before": 216,
+      "after": 218,
+      "lost": 0
+    },
+    "held": {
+      "regions": 46,
+      "reference": 311,
+      "predicted": 293,
+      "before": 236,
+      "after": 236,
+      "changed": 0
+    }
+  },
+  "reader": {
+    "passage_count": 17150,
+    "passage_rank_changes": 0,
+    "active_entries": 14,
+    "paused_groups": 19,
+    "drafts": 5,
+    "confirmed_new_words": 0
+  }
+}

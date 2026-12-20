@@ -4,7 +4,15 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 46 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 47 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 13 · Handwriting and ritual sign groups
+
+- Compared H9055 with ordinary 行 (xíng) after matching surrounding handwriting. Found paired constructions on H9051 and H9037.
+- Separated 39 ritual examples into 4 with a right fork, 31 stacked shapes and 4 unassigned examples. Kept both readings provisional.
+- Revised five passage drafts and added a reading order comparison for H2537 and H22663. The held-out results stayed unchanged.
+
+[Study and controls](docs/V5-Patch-13.md)
 
 ## V5 Patch 12 · Comparing forms across bones
 

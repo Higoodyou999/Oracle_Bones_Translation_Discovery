@@ -2,7 +2,15 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 46 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 47 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 13 · The same question in two spellings?
+
+H9051 uses the H9055 form twice where H9037 uses 行 (xíng) in parallel expressions. The images still separate in 29 of 30 comparisons after a handwriting adjustment. A name is plausible, but the evidence cannot tell us who it names.
+
+The reader also separates H22698’s 39 examples into two provisional comparison sets and four unassigned images. The latest link model recovered two links in calibration and made no changes on held-out rubbings.
+
+[Compare the passages](docs/V5-Patch-13.md) · [Test results](results/V5-Patch-13.json)
 
 ## V5 Patch 12 · A variant, a name or both?
 

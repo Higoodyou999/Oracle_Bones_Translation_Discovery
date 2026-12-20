@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 46 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 47 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -227,6 +227,16 @@ def main():
     require(order["retained"]["predicted"] - order["candidate"]["predicted"] == order["alerts"], "Flagged links")
     require(order["retained"]["hits"] - order["candidate"]["hits"] == order["correct_links_flagged"], "Preserved links")
     require(order["deployed_cuts"] == comparison["reader"]["passage_rank_changes"] == 0, "Stable passage order")
+    shapes = json.loads((RESULTS / "V5-Patch-13.json").read_text(encoding="utf8"))
+    require(shapes["release"] == labels["45"]["name"], "Handwriting milestone")
+    hand = shapes["handwriting"]
+    require(hand["adjusted"] == hand["raw"] == 29 < 2 * hand["matched_pairs"], "Style-matched examples")
+    clusters = shapes["shape"]
+    require(sum(clusters["sizes"].values()) == 39 and sum(clusters["objects"].values()) == 33, "Visual subsets")
+    require(clusters["ward_score"] < clusters["ward_threshold"] and clusters["provisional"], "Provisional comparison")
+    held_links = shapes["order"]["held"]
+    require(held_links["before"] == held_links["after"] == 236 and held_links["changed"] == 0, "Unchanged held-out order")
+    require(shapes["reader"]["passage_rank_changes"] == 0, "Passage ranking")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 
