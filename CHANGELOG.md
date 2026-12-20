@@ -4,7 +4,16 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 49 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 50 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 16 · A food offering and an ancestor’s name
+
+- Revisited H22698 using seven date transitions on four bones. The proposed reading 𩛥 (*zài*) remains provisional.
+- Tested compact names against 548 separated pairs. The method recovered 538 of 990 known names and made more errors on single signs. Five previous suggestions of 羌甲 (*Qiāng Jiǎ*) now merit a comparison with 戔甲 (*Jiān Jiǎ*).
+- Revised 18 interpretations and added seven dictionary entries. Kept the original readings, grades and passage ranks.
+- Added an optional whole-rubbing comparison. It gained 21 correct links and lost eight across 994 rubbings. Links between unrelated passages increased by one, so the default paths stay in place.
+
+[Read the evidence, exceptions and image tests](docs/V5-Patch-16.md)
 
 ## V5 Patch 15 · Five lookalikes and an open reading
 

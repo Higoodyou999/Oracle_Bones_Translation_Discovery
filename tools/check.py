@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 49 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 50 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -260,6 +260,26 @@ def main():
     paths = rivals["reading_order"]
     require(paths["hits"] == paths["prior_hits"] and paths["links"] + 2 == paths["prior_links"], "Checked links")
     require(paths["optional"] and rivals["reader"]["passage_rank_changes"] == 0, "Review scope")
+    calendar = json.loads((RESULTS / "V5-Patch-16.json").read_text(encoding="utf8"))
+    require(calendar["release"] == labels["48"]["name"], "Calendar milestone")
+    dates = calendar["calendar"]
+    require(dates["hits"] == dates["transitions"] == sum(dates["links"].values()) == 7, "Calendar transitions")
+    require(dates["full_sequences"] == 2 and dates["exploratory"], "Exploratory sequences")
+    require(not calendar["H22698"]["confirmed"] and calendar["H22698"]["rank_zai"] > 10, "Visual uncertainty")
+    for row in calendar["record_comparisons"].values():
+        require(row["matching"] <= row["comparable"] <= row["records"] <= row["positions"], "Comparison coverage")
+    parts = calendar["components"]
+    require(parts["synthetic_both"] < parts["natural"]["compound"]["both"], "Compound recovery")
+    require(parts["synthetic_intact"] > parts["natural"]["simple"]["both"], "Single sign trade-off")
+    require(parts["joint"] <= parts["first_part"] <= calendar["record_comparisons"]["name"]["positions"], "Name hypotheses")
+    graph = calendar["reading_order"]
+    a, b = graph["baseline"], graph["selected"]
+    require(b["hit_links"] == a["hit_links"] + b["gained"] - b["lost"], "Path changes")
+    for scores in (a, b):
+        f1 = 2 * scores["hit_links"] / (scores["true_links"] + scores["pred_links"])
+        require(abs(f1 - scores["F1"]) < 1e-8, "Link F1")
+    require(graph["optional"] and b["cross_edges"] > a["cross_edges"], "Optional path policy")
+    require(calendar["reader"]["confirmed_words"] == calendar["reader"]["passage_rank_changes"] == 0, "No automatic claims")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

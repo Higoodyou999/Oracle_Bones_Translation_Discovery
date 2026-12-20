@@ -1,0 +1,343 @@
+{
+  "release": "V5 Patch 16",
+  "calendar": {
+    "rows": 39,
+    "objects": 22,
+    "transitions": 7,
+    "distinctObjects": 4,
+    "links": {
+      "祭 X": 4,
+      "X 協": 3
+    },
+    "hits": 7,
+    "royalPairs": 6,
+    "royalAgreement": 2,
+    "full_sequences": 2,
+    "exploratory": true,
+    "extra_transition_on_relaxed_dates": "repetition as well as support"
+  },
+  "H22698": {
+    "candidate": "𩛥",
+    "pinyin": "zài",
+    "interpretation": "Presenting food to an ancestor",
+    "confirmed": false,
+    "visual_choices": 627,
+    "visual_first": "鼓",
+    "rank_zai": 19,
+    "rank_ji": 27
+  },
+  "record_comparisons": {
+    "rite": {
+      "positions": 40,
+      "records": 33,
+      "comparable": 31,
+      "matching": 26
+    },
+    "name": {
+      "positions": 20,
+      "records": 19,
+      "comparable": 18,
+      "matching": 15
+    }
+  },
+  "components": {
+    "synthetic_both": 117,
+    "synthetic_intact": 313,
+    "natural": {
+      "compound": {
+        "n": 990,
+        "objects": 664,
+        "head": 760,
+        "tail": 737,
+        "both": 538,
+        "jian": 11,
+        "full": 5,
+        "direct": 11,
+        "qiang": 20
+      },
+      "simple": {
+        "n": 330,
+        "objects": 316,
+        "head": 298,
+        "tail": 233,
+        "both": 216,
+        "jian": 1,
+        "full": 0,
+        "direct": 2,
+        "qiang": 32
+      },
+      "separate": {
+        "n": 3,
+        "objects": 3,
+        "head": 1,
+        "tail": 3,
+        "both": 1,
+        "jian": 1,
+        "full": 1,
+        "direct": 0,
+        "qiang": 1
+      },
+      "present": {
+        "n": 884,
+        "whole": 495
+      }
+    },
+    "first_part": 19,
+    "joint": 14,
+    "direct": 17
+  },
+  "image_controls": {
+    "known": {
+      "total": 2936,
+      "inGallery": 2936,
+      "first": 2628,
+      "top3": 2824,
+      "accepted": 2179,
+      "correct": 2126,
+      "outside": 0,
+      "outsideAccepted": 0,
+      "ji": {
+        "n": 43,
+        "top": 37,
+        "calls": 26
+      },
+      "others": {
+        "n": 2893,
+        "top": 5,
+        "calls": 0
+      },
+      "inGalleryOthers": {
+        "n": 2893,
+        "top": 5,
+        "calls": 0
+      }
+    },
+    "drawing": {
+      "total": 2936,
+      "inGallery": 2936,
+      "first": 2639,
+      "top3": 2834,
+      "accepted": 2204,
+      "correct": 2136,
+      "outside": 0,
+      "outsideAccepted": 0,
+      "ji": {
+        "n": 43,
+        "top": 38,
+        "calls": 27
+      },
+      "others": {
+        "n": 2893,
+        "top": 3,
+        "calls": 0
+      },
+      "inGalleryOthers": {
+        "n": 2893,
+        "top": 3,
+        "calls": 0
+      }
+    },
+    "rub": {
+      "total": 2936,
+      "inGallery": 2936,
+      "first": 2029,
+      "top3": 2429,
+      "accepted": 1693,
+      "correct": 1542,
+      "outside": 0,
+      "outsideAccepted": 0,
+      "ji": {
+        "n": 43,
+        "top": 26,
+        "calls": 16
+      },
+      "others": {
+        "n": 2893,
+        "top": 16,
+        "calls": 2
+      },
+      "inGalleryOthers": {
+        "n": 2893,
+        "top": 16,
+        "calls": 2
+      }
+    },
+    "outside": {
+      "total": 5774,
+      "inGallery": 470,
+      "first": 346,
+      "top3": 414,
+      "accepted": 302,
+      "correct": 259,
+      "outside": 5304,
+      "outsideAccepted": 833,
+      "ji": {
+        "n": 15,
+        "top": 9,
+        "calls": 7
+      },
+      "others": {
+        "n": 5759,
+        "top": 115,
+        "calls": 43
+      },
+      "inGalleryOthers": {
+        "n": 455,
+        "top": 1,
+        "calls": 0
+      }
+    },
+    "expanded_rejection": {
+      "internal": {
+        "n": 2936,
+        "ji": 43,
+        "oldTrue": 26,
+        "true": 11,
+        "oldFalse": 0,
+        "false": 0
+      },
+      "external": {
+        "n": 5774,
+        "ji": 15,
+        "oldTrue": 7,
+        "true": 3,
+        "oldFalse": 43,
+        "false": 0
+      }
+    }
+  },
+  "reading_order": {
+    "pages": 994,
+    "optional": true,
+    "baseline": {
+      "F1": 0.70472237,
+      "true_links": 7045,
+      "hit_links": 4753,
+      "pred_links": 6444,
+      "possible_links": 5366,
+      "placed_neighbors": 5227,
+      "splits": 224,
+      "cross_edges": 92,
+      "mixed_pages": 70,
+      "exact": 601,
+      "sequences": 1569,
+      "exact_page": 277,
+      "multi_pages": 412,
+      "multi_hit_links": 2859,
+      "multi_true_links": 4428,
+      "multi_exact": 361,
+      "multi_exact_page": 49,
+      "changed": 0,
+      "gained": 0,
+      "lost": 0,
+      "pages_up": 0,
+      "pages_down": 0
+    },
+    "selected": {
+      "F1": 0.70701676,
+      "true_links": 7045,
+      "hit_links": 4766,
+      "pred_links": 6437,
+      "possible_links": 5366,
+      "placed_neighbors": 5227,
+      "splits": 223,
+      "cross_edges": 93,
+      "mixed_pages": 71,
+      "exact": 604,
+      "sequences": 1569,
+      "exact_page": 281,
+      "multi_pages": 412,
+      "multi_hit_links": 2858,
+      "multi_true_links": 4428,
+      "multi_exact": 360,
+      "multi_exact_page": 50,
+      "changed": 49,
+      "gained": 21,
+      "lost": 8,
+      "pages_up": 16,
+      "pages_down": 7
+    },
+    "bootstrap": {
+      "loops": 20000,
+      "units": 990,
+      "paired": {
+        "hit_links": {
+          "point": 13.0,
+          "lower": 0.0,
+          "upper": 27.0
+        },
+        "true_links": {
+          "point": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "pred_links": {
+          "point": -7.0,
+          "lower": -20.0,
+          "upper": 5.0
+        },
+        "exact": {
+          "point": 3.0,
+          "lower": -3.0,
+          "upper": 9.0
+        },
+        "exact_page": {
+          "point": 4.0,
+          "lower": 0.0,
+          "upper": 9.0
+        },
+        "splits": {
+          "point": -1.0,
+          "lower": -17.0,
+          "upper": 14.0
+        },
+        "cross_edges": {
+          "point": 1.0,
+          "lower": -3.0,
+          "upper": 5.0
+        },
+        "mixed_pages": {
+          "point": 1.0,
+          "lower": -2.0,
+          "upper": 5.0
+        },
+        "multi_hit_links": {
+          "point": -1.0,
+          "lower": -9.0,
+          "upper": 7.0
+        },
+        "multi_exact": {
+          "point": -1.0,
+          "lower": -5.0,
+          "upper": 3.0
+        },
+        "multi_exact_page": {
+          "point": 1.0,
+          "lower": -2.0,
+          "upper": 5.0
+        },
+        "ordered_pairs": {
+          "point": 82.0,
+          "lower": 8.0,
+          "upper": 206.0
+        },
+        "F1": {
+          "point": 0.0022944,
+          "lower": 0.0005682,
+          "upper": 0.0042347
+        }
+      }
+    }
+  },
+  "reader": {
+    "passages": 17150,
+    "revised": 18,
+    "records": 14,
+    "research_ranks": 14,
+    "passage_rank_changes": 0,
+    "confirmed_words": 0,
+    "verification_grades_preserved": 196,
+    "place_groups_held": 19,
+    "dictionary_entries": 243
+  }
+}

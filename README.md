@@ -2,7 +2,13 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 49 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 50 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 16 · The ritual calendar changes the reading
+
+On two bones a recurring sign falls between 祭 (*jì*) and 協 (*xié*) in the same ancestor’s schedule. That led us to reconsider H22698. The leading interpretation is now **𩛥 (*zài*), offering food to an ancestor**. A second transcription supports it. The image model ranked it 19th out of 627 options. Both the rite and a second lead, the name 戔甲 (*Jiān Jiǎ*), have published precedents.
+
+[Follow the dates and see the counterexamples](docs/V5-Patch-16.md) · [Aggregate results](results/V5-Patch-16.json)
 
 ## V5 Patch 15 · How close is H22698?
 
