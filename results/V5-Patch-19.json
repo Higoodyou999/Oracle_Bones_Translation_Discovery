@@ -1,0 +1,471 @@
+{
+  "release": "V5 Patch 19",
+  "reader": {
+    "passages": 17150,
+    "readings": 32,
+    "records": 26,
+    "tokens": 291,
+    "contextual_months": 9,
+    "added_phrases": 20,
+    "dictionary_total": 276,
+    "verification_unchanged": 196,
+    "held_groups": 19,
+    "passage_rank_changes": 0,
+    "strict_unknowns": 2,
+    "confirmed_words": 0
+  },
+  "parallels": {
+    "matching_charges": 3,
+    "on_distinct_objects": 2,
+    "exact_seventh_examples": 58,
+    "exact_seventh_groups": 54
+  },
+  "timing": {
+    "primary": {
+      "correct": 1328,
+      "n": 1377,
+      "macro": 0.91637,
+      "cells": {
+        "month": {
+          "month": 649,
+          "after_yu": 30,
+          "night": 6
+        },
+        "night": {
+          "night": 30,
+          "month": 4,
+          "after_yu": 3
+        },
+        "after_yu": {
+          "after_yu": 649,
+          "night": 1,
+          "month": 5
+        }
+      }
+    },
+    "simple": {
+      "correct": 1302,
+      "n": 1377,
+      "macro": 0.9635,
+      "cells": {
+        "month": {
+          "month": 610,
+          "night": 75
+        },
+        "night": {
+          "night": 37
+        },
+        "after_yu": {
+          "after_yu": 655
+        }
+      }
+    },
+    "reserved": {
+      "correct": 55,
+      "n": 70,
+      "macro": 0.90385,
+      "cells": {
+        "month": {
+          "month": 37,
+          "after_yu": 15
+        },
+        "night": {
+          "night": 4
+        },
+        "after_yu": {
+          "after_yu": 14
+        }
+      }
+    },
+    "after_yu_months": 5,
+    "after_yu_months_right": 0
+  },
+  "month": {
+    "image": {
+      "positive": 204,
+      "negative": 4160,
+      "auc": 0.99139,
+      "average_precision": 0.906857,
+      "month": {
+        "total": 204,
+        "called": 190,
+        "median": 2.902222,
+        "joined": 36
+      },
+      "other": {
+        "total": 4160,
+        "called": 94,
+        "median": -4.591797,
+        "joined": 2773
+      },
+      "tall": {
+        "total": 1470,
+        "called": 21,
+        "median": -4.576172,
+        "joined": 1183
+      },
+      "seventh_fused": {
+        "total": 21,
+        "called": 17,
+        "median": -0.048584,
+        "joined": 9
+      },
+      "seventh_separate": {
+        "total": 37,
+        "called": 33,
+        "median": 0.693848,
+        "joined": 3
+      },
+      "comparisons": {
+        "total": 145,
+        "called": 1,
+        "median": -4.59668,
+        "joined": 121
+      },
+      "month_fused": {
+        "total": 121,
+        "called": 115,
+        "median": 3.478516,
+        "joined": 27
+      },
+      "month_separate": {
+        "total": 83,
+        "called": 75,
+        "median": 1.965698,
+        "joined": 9
+      }
+    },
+    "components": {
+      "cut": 0.05423994,
+      "seventh_fused": {
+        "called": 13,
+        "n": 21,
+        "median": 0.17456186
+      },
+      "seventh_separate": {
+        "called": 23,
+        "n": 37,
+        "median": 0.18226349
+      },
+      "seven_xi": {
+        "called": 16,
+        "n": 25,
+        "median": 0.0645047
+      },
+      "month_other": {
+        "called": 1,
+        "n": 149,
+        "median": 0.01655994
+      },
+      "tall": {
+        "called": 7,
+        "n": 1480,
+        "median": 0.01174691
+      },
+      "alternatives": {
+        "called": 1,
+        "n": 145,
+        "median": 0.01336895
+      },
+      "absent": {
+        "called": 28,
+        "n": 4334,
+        "median": 0.01202807
+      }
+    },
+    "alone_sevens": 13,
+    "full_held_examples": 58,
+    "H33348": {
+      "drawing": true,
+      "rubbing": false,
+      "paired": true,
+      "paired_votes": 1,
+      "paired_models": 3,
+      "components": false
+    }
+  },
+  "role": {
+    "primary": {
+      "correct": 542,
+      "n": 712,
+      "macro": 0.60974,
+      "cells": {
+        "site": {
+          "time": 15,
+          "name": 27,
+          "site": 25
+        },
+        "name": {
+          "name": 452,
+          "site": 43,
+          "time": 45
+        },
+        "time": {
+          "time": 65,
+          "name": 32,
+          "site": 8
+        }
+      }
+    },
+    "simple": {
+      "correct": 571,
+      "n": 712,
+      "macro": 0.6911,
+      "cells": {
+        "site": {
+          "time": 15,
+          "name": 23,
+          "site": 29
+        },
+        "name": {
+          "name": 459,
+          "time": 68,
+          "site": 13
+        },
+        "time": {
+          "time": 83,
+          "name": 18,
+          "site": 4
+        }
+      }
+    },
+    "ritual": {
+      "correct": 345,
+      "n": 377,
+      "macro": 0.31768,
+      "cells": {
+        "name": {
+          "name": 345,
+          "site": 12,
+          "time": 5
+        },
+        "site": {
+          "name": 6
+        },
+        "time": {
+          "name": 9
+        }
+      }
+    },
+    "four_way": {
+      "n": 623,
+      "units": 537,
+      "correct": 388,
+      "matrix": [
+        [
+          44,
+          46,
+          10,
+          8
+        ],
+        [
+          55,
+          315,
+          17,
+          40
+        ],
+        [
+          11,
+          9,
+          0,
+          2
+        ],
+        [
+          5,
+          31,
+          1,
+          29
+        ]
+      ],
+      "balanced": 0.396127,
+      "called": 115,
+      "hits": 44
+    },
+    "restricted_draws": 50000,
+    "as_many_matches": 19862,
+    "disputed_role": "possible recipient",
+    "exact_name": null
+  },
+  "order": {
+    "terminal": {
+      "n": 1686,
+      "groups": 1354,
+      "rightward": 847,
+      "local": {
+        "hits": 1598,
+        "strong": 1575,
+        "strong_hits": 1533
+      },
+      "path": {
+        "hits": 1596,
+        "strong": 1574,
+        "strong_hits": 1530
+      },
+      "ink": {
+        "hits": 1607,
+        "strong": 1578,
+        "strong_hits": 1537
+      },
+      "mean": {
+        "hits": 1599,
+        "strong": 1577,
+        "strong_hits": 1537
+      },
+      "shift_rule": {
+        "hits": 1578,
+        "strong": 1686,
+        "strong_hits": 1578
+      },
+      "flow_rule": {
+        "hits": 1472,
+        "strong": 1686,
+        "strong_hits": 1472
+      }
+    },
+    "same_layout": {
+      "n": 24,
+      "groups": 24,
+      "rightward": 23,
+      "local": {
+        "hits": 23,
+        "strong": 23,
+        "strong_hits": 22
+      },
+      "path": {
+        "hits": 23,
+        "strong": 22,
+        "strong_hits": 21
+      },
+      "ink": {
+        "hits": 23,
+        "strong": 22,
+        "strong_hits": 22
+      },
+      "mean": {
+        "hits": 23,
+        "strong": 23,
+        "strong_hits": 22
+      },
+      "shift_rule": {
+        "hits": 23,
+        "strong": 24,
+        "strong_hits": 23
+      },
+      "flow_rule": {
+        "hits": 23,
+        "strong": 24,
+        "strong_hits": 23
+      }
+    },
+    "models": 30,
+    "reverse_votes": 30,
+    "prefix_given": 7,
+    "attachment": {
+      "n": 77,
+      "units": 76,
+      "positives": 49,
+      "total": {
+        "continuation": 49,
+        "other-passage": 27,
+        "two-sign": 1
+      },
+      "calls": {
+        "continuation": 43,
+        "other-passage": 1
+      },
+      "high": {
+        "continuation": 35
+      },
+      "auc": 0.957
+    },
+    "attach_votes": 19,
+    "attach_models": 20,
+    "default_changed": false
+  },
+  "search": {
+    "ranks": {
+      "H30681": {
+        "whole": 1,
+        "drawing": 2,
+        "rubbing": 1,
+        "no_top": 6,
+        "no_bottom": 4
+      },
+      "H33286": {
+        "whole": 17,
+        "drawing": 11,
+        "rubbing": 76,
+        "no_top": 3,
+        "no_bottom": 161
+      },
+      "H30171": {
+        "whole": 90,
+        "drawing": 417,
+        "rubbing": 18,
+        "no_top": 2,
+        "no_bottom": 60
+      }
+    },
+    "pool": 1324,
+    "controls": {
+      "whole": {
+        "n": 58,
+        "first": 22,
+        "top5": 37,
+        "top20": 44,
+        "median": 3.0
+      },
+      "drawing": {
+        "n": 58,
+        "first": 25,
+        "top5": 38,
+        "top20": 46,
+        "median": 2.0
+      },
+      "rubbing": {
+        "n": 58,
+        "first": 11,
+        "top5": 20,
+        "top20": 32,
+        "median": 17.0
+      },
+      "no_top": {
+        "n": 58,
+        "first": 17,
+        "top5": 29,
+        "top20": 38,
+        "median": 5.0
+      },
+      "no_bottom": {
+        "n": 58,
+        "first": 16,
+        "top5": 29,
+        "top20": 40,
+        "median": 6.0
+      }
+    },
+    "same_form": {
+      "threshold": 0.415,
+      "families": 58,
+      "matched": 25,
+      "random": 0,
+      "lookalike": 14,
+      "auc_hard": 0.63288
+    },
+    "trio_passed": false,
+    "alternative_vocabulary": 600,
+    "known_forms": {
+      "n": 946,
+      "held_words": 131,
+      "one": 624,
+      "five": 820,
+      "accepted": 118,
+      "accepted_right": 109,
+      "outside": 234,
+      "outside_called": 4,
+      "simulated_absence": 946,
+      "simulation_called": 23
+    },
+    "accepted_open_readings": 0
+  }
+}

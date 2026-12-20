@@ -2,7 +2,15 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 52 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 53 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 19 · A crescent can mean a month or a night
+
+On H12538 two crescents occupy different positions. The line most likely asks **“Third month. Will it stay dry tonight?”** We compared matched ten-day charges and found two pairs on separate fragments differing only in their final reference label. Nine readings now mark a possible month in context.
+
+The open sign on H33348 may name the recipient of a burning rite. A month and a place remain possible. The decisive limitation is that the models missed all five known months immediately after *yú*.
+
+[See the readings and the counterexamples](docs/V5-Patch-19.md) · [Aggregate tests](results/V5-Patch-19.json)
 
 ## V5 Patch 18 · How much of a rubbing can we read?
 

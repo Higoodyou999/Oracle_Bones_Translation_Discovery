@@ -362,5 +362,12 @@
     "title": "Recovering faint signs and checking complete passages on whole rubbings",
     "version": 5,
     "patch": 18
+  },
+  "51": {
+    "name": "V5 Patch 19",
+    "phase": "Shang grammar and passage translation",
+    "title": "Telling months from nights and testing the open sign in a burning rite on H33348",
+    "version": 5,
+    "patch": 19
   }
 }

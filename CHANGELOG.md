@@ -4,7 +4,16 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 52 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 53 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 19 · Distinguishing a month from an evening
+
+- Compared two likely roles of the crescent on H12538 and annotated nine proposed month readings. Preserved the original spelling in every case.
+- Tested an alternative month reading on H33348 with all 58 seventh-month examples withheld. A check for the numeral did not confirm it. Three matching ritual openings support a possible recipient without identifying the word.
+- Added a reversible comparison of the last two signs on H33348. The neural and simple direction rules tied on similar endings.
+- Added 32 ranked working interpretations, 291 position notes and 20 dictionary entries. The two active unknowns remain open.
+
+[Read the evidence and limits](docs/V5-Patch-19.md)
 
 ## V5 Patch 18 · Whole rubbings and the cost of crossing passages
 

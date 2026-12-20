@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 52 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 53 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -311,6 +311,25 @@ def main():
     require(rub["secondary"]["images"] == 315 and rub["secondary"]["invalid_boxes"] == 1, "Outside check")
     require(rub["reader"]["order_and_labels"] == rub["diagnostic"]["complete"]["trial_both"] == 308, "Complete transcriptions")
     require(rub["reader"]["confirmed_words"] == rub["reader"]["passage_rank_changes"] == 0, "Preserved evidence")
+    dates = json.loads((RESULTS / "V5-Patch-19.json").read_text(encoding="utf8"))
+    require(dates["release"] == labels["51"]["name"], "Crescent reading milestone")
+    require(dates["reader"]["readings"] == 32 and dates["reader"]["contextual_months"] == 9, "Reading scope")
+    for key in ("primary", "simple", "reserved"):
+        report = dates["timing"][key]
+        cells = report["cells"]
+        require(sum(sum(row.values()) for row in cells.values()) == report["n"], "Timing matrix total")
+        require(sum(row.get(k, 0) for k, row in cells.items()) == report["correct"], "Timing matrix diagonal")
+    require(dates["timing"]["after_yu_months_right"] == 0, "Timing control after yu")
+    for model in ("image", "components"):
+        test = dates["month"][model]
+        require(test["seventh_fused"]["n" if model == "components" else "total"] == 21, "Compact dates")
+        require(test["seventh_separate"]["n" if model == "components" else "total"] == 37, "Separated dates")
+    order = dates["order"]
+    require(order["reverse_votes"] == order["models"] == 30 and not order["default_changed"], "Trial direction")
+    require(order["same_layout"]["mean"]["hits"] == order["same_layout"]["shift_rule"]["hits"], "Order baseline")
+    require(dates["role"]["exact_name"] is None and dates["reader"]["confirmed_words"] == 0, "Open reading")
+    require(dates["reader"]["dictionary_total"] == gaps["reader"]["dictionary_entries"] + dates["reader"]["added_phrases"], "Dictionary history")
+    require(dates["reader"]["passage_rank_changes"] == dates["search"]["accepted_open_readings"] == 0, "Conserved scores")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 
