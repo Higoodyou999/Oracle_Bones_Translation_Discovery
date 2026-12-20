@@ -1,6 +1,6 @@
 # Project Oracle · Patch guide
 
-**50 patches across five versions** · From V1 Patch 1 through V5 Patch 16
+**51 patches across five versions** · From V1 Patch 1 through V5 Patch 17
 
 A **version** begins when the research question changes. A **patch** records an update within that version. Patch numbers restart at 1. Each row below explains what changed and what we learned.
 
@@ -10,7 +10,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 16 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 17 patches
 
 [Milestone log](../CHANGELOG.md) · [Archive run numbers](releases.md) · [How we measure results](evaluation.md)
 
@@ -122,6 +122,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5 Patch 14** | **Testing shared names and competing ritual readings.** H9051 and H9037 may share a grammatical role. The identity is unresolved. One of four forked signs emerged as a candidate for 祭 (jì). The optional order comparison gained two correct links. [Study and tests](V5-Patch-14.md) |
 | **V5 Patch 15** | **Retesting five lookalikes.** H25246 no longer triggered a false reading when its sign type was hidden. H22818 still did. The evidence favors an ancestral rite on H22698, with the precise word open. [Study and daily recap](V5-Patch-15.md) |
 | **V5 Patch 16** | **A food offering and a compact name.** A calendar pattern suggests 𩛥 (*zài*) on H22698. Five possible ancestor names were reconsidered. Neither finding establishes a new word. [Calendar and image checks](V5-Patch-16.md) |
+| **V5 Patch 17** | **The lord and the date.** Four parallel contexts distinguish a title from a day sign. Two open signs on HD280 failed the tests for an exact reading. Added 20 illustrated translations and 13 dictionary entries. [HD280 and its parallels](V5-Patch-17.md) |
 
 ## Further reading
 
@@ -131,4 +132,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5 Patch 16. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5 Patch 17. The project keeps full inscriptions, images, models and the working reader in the local research archive.

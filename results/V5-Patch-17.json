@@ -1,0 +1,367 @@
+{
+  "release": "V5 Patch 17",
+  "controls": {
+    "replicates": 20000,
+    "unit": "related object or plate",
+    "targets": {
+      "form": {
+        "n": 763,
+        "clusters": 659,
+        "before": 675,
+        "after": 718,
+        "delta_pp": 5.636,
+        "CI95_pp": [
+          3.281,
+          8.049
+        ],
+        "gained": 64,
+        "lost": 21
+      },
+      "unseen": {
+        "n": 659,
+        "clusters": 509,
+        "before": 575,
+        "after": 630,
+        "delta_pp": 8.346,
+        "CI95_pp": [
+          6.122,
+          10.753
+        ],
+        "gained": 58,
+        "lost": 3
+      },
+      "object": {
+        "n": 1795,
+        "clusters": 1240,
+        "before": 1623,
+        "after": 1746,
+        "delta_pp": 6.852,
+        "CI95_pp": [
+          5.509,
+          8.22
+        ],
+        "gained": 141,
+        "lost": 18
+      },
+      "rubbing_to_pair": {
+        "n": 1570,
+        "clusters": 861,
+        "before": 1141,
+        "after": 1379,
+        "delta_pp": 15.159,
+        "CI95_pp": [
+          13.142,
+          17.204
+        ],
+        "gained": 260,
+        "lost": 22
+      },
+      "drawing_to_pair": {
+        "n": 1570,
+        "clusters": 861,
+        "before": 1380,
+        "after": 1379,
+        "delta_pp": -0.064,
+        "CI95_pp": [
+          -1.439,
+          1.375
+        ],
+        "gained": 48,
+        "lost": 49
+      },
+      "intact": {
+        "n": 502,
+        "clusters": 421,
+        "before": 338,
+        "after": 328,
+        "delta_pp": -1.992,
+        "CI95_pp": [
+          -4.26,
+          0.206
+        ],
+        "gained": 11,
+        "lost": 21
+      },
+      "clipped": {
+        "n": 502,
+        "clusters": 421,
+        "before": 154,
+        "after": 301,
+        "delta_pp": 29.283,
+        "CI95_pp": [
+          24.9,
+          33.65
+        ],
+        "gained": 157,
+        "lost": 10
+      }
+    },
+    "dance": {
+      "known": 5,
+      "extra": 0,
+      "cal": 4
+    }
+  },
+  "role": {
+    "proxies": true,
+    "exact_masked_contexts_excluded": true,
+    "contrasts": 15,
+    "title_and_date": 4,
+    "held_families": {
+      "groups": 957,
+      "full": {
+        "n": 1293,
+        "correct": 967,
+        "classes": {
+          "branch": [
+            499,
+            531
+          ],
+          "person": [
+            56,
+            128
+          ],
+          "other": [
+            412,
+            634
+          ]
+        }
+      },
+      "hidden": {
+        "n": 1293,
+        "correct": 924,
+        "classes": {
+          "branch": [
+            432,
+            531
+          ],
+          "person": [
+            47,
+            128
+          ],
+          "other": [
+            445,
+            634
+          ]
+        }
+      },
+      "two": {
+        "n": 659,
+        "correct": 630,
+        "classes": {
+          "branch": [
+            504,
+            531
+          ],
+          "person": [
+            126,
+            128
+          ],
+          "other": [
+            0,
+            0
+          ]
+        }
+      },
+      "without_left": {
+        "n": 659,
+        "correct": 593,
+        "classes": {
+          "branch": [
+            476,
+            531
+          ],
+          "person": [
+            117,
+            128
+          ],
+          "other": [
+            0,
+            0
+          ]
+        }
+      },
+      "stem": {
+        "n": 659,
+        "correct": 575,
+        "classes": {
+          "branch": [
+            447,
+            531
+          ],
+          "person": [
+            128,
+            128
+          ],
+          "other": [
+            0,
+            0
+          ]
+        }
+      },
+      "proposed": 187,
+      "confirmed_proxy": 45,
+      "by_truth": {
+        "person": 45,
+        "other": 141,
+        "branch": 1
+      }
+    },
+    "HD_flags": 92,
+    "auto_replacements": 0
+  },
+  "hidden_pairs": {
+    "1": {
+      "all": {
+        "n": 5380,
+        "units": 143,
+        "positive": 14,
+        "positive_units": 6,
+        "calls": 37,
+        "correct": 0,
+        "correct_units": 0,
+        "top3": 1,
+        "false": 37,
+        "accuracy_count": 2632
+      },
+      "ending": {
+        "n": 165,
+        "units": 67,
+        "positive": 1,
+        "positive_units": 1,
+        "calls": 5,
+        "correct": 0,
+        "correct_units": 0,
+        "top3": 0,
+        "false": 5,
+        "accuracy_count": 43
+      }
+    },
+    "2": {
+      "all": {
+        "n": 5380,
+        "units": 143,
+        "positive": 13,
+        "positive_units": 6,
+        "calls": 38,
+        "correct": 0,
+        "correct_units": 0,
+        "top3": 1,
+        "false": 38,
+        "accuracy_count": 2108
+      },
+      "ending": {
+        "n": 165,
+        "units": 67,
+        "positive": 3,
+        "positive_units": 2,
+        "calls": 7,
+        "correct": 0,
+        "correct_units": 0,
+        "top3": 0,
+        "false": 7,
+        "accuracy_count": 40
+      }
+    }
+  },
+  "image": {
+    "labels": 34,
+    "threshold": 0.925,
+    "paired": {
+      "eligible": 1570,
+      "top": 1379,
+      "top3": 1533,
+      "objects": 861,
+      "accepted": 260,
+      "right": 259,
+      "outside": 1939,
+      "false": 30
+    },
+    "rubbing": {
+      "eligible": 1570,
+      "top": 1141,
+      "top3": 1399,
+      "objects": 861,
+      "accepted": 105,
+      "right": 105,
+      "outside": 1939,
+      "false": 24
+    },
+    "drawing": {
+      "eligible": 1570,
+      "top": 1380,
+      "top3": 1534,
+      "objects": 861,
+      "accepted": 663,
+      "right": 662,
+      "outside": 1939,
+      "false": 46
+    },
+    "title_vs_day_HD": {
+      "n": 39,
+      "first": 22,
+      "second": 17,
+      "units": 31,
+      "correct": 18,
+      "auc": 0.537433
+    },
+    "same_character_HD": {
+      "n": 30,
+      "first": 22,
+      "second": 8,
+      "units": 23,
+      "correct": 30,
+      "auc": 1.0
+    }
+  },
+  "exploratory": {
+    "known": {
+      "n": 7050,
+      "top": 6318,
+      "two": 6304,
+      "two_right": 5967,
+      "predicted_exactly_two": 41,
+      "right_exactly_two": 39,
+      "different_candidates": 18
+    },
+    "shortage": {
+      "n": 340,
+      "top": 76,
+      "two": 126,
+      "two_right": 0,
+      "predicted_exactly_two": 0,
+      "right_exactly_two": 0,
+      "different_candidates": 0
+    },
+    "candidates": 295,
+    "original_rank": 1,
+    "expanded_rank": 5
+  },
+  "HD280": {
+    "first_gap": "possible performer or performance",
+    "second_gap": "possible paired activity",
+    "confirmed": false,
+    "visual_first": "舞",
+    "raw": 0.239116,
+    "adjusted": 0.246203,
+    "dance_rank_by_context": {
+      "source": 8,
+      "title": 5,
+      "hidden": 5
+    }
+  },
+  "reader": {
+    "passages": 17150,
+    "updated": 20,
+    "records": 12,
+    "word_positions": 179,
+    "grammar_changes": 1,
+    "passage_rank_changes": 0,
+    "sign_ranks": 14,
+    "dictionary_entries": 256,
+    "verification_grades_preserved": 196,
+    "place_groups_held": 19,
+    "strict_unknowns": 2,
+    "confirmed_words": 0
+  }
+}

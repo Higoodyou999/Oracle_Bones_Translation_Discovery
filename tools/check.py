@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 50 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 51 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -280,6 +280,19 @@ def main():
         require(abs(f1 - scores["F1"]) < 1e-8, "Link F1")
     require(graph["optional"] and b["cross_edges"] > a["cross_edges"], "Optional path policy")
     require(calendar["reader"]["confirmed_words"] == calendar["reader"]["passage_rank_changes"] == 0, "No automatic claims")
+    gaps = json.loads((RESULTS / "V5-Patch-17.json").read_text(encoding="utf8"))
+    require(gaps["release"] == labels["49"]["name"], "HD comparison milestone")
+    role = gaps["role"]
+    require(role["proxies"] and role["auto_replacements"] == 0 and role["title_and_date"] == 4, "Context scope")
+    for comparison in gaps["controls"]["targets"].values():
+        require(comparison["after"] == comparison["before"] + comparison["gained"] - comparison["lost"], "Paired change")
+        require(comparison["clusters"] <= comparison["n"], "Cluster count")
+        lo, hi = comparison["CI95_pp"]
+        require(lo < comparison["delta_pp"] < hi, "Paired interval")
+    second = gaps["hidden_pairs"]["2"]["all"]
+    require(second["correct"] + second["false"] == second["calls"] and second["positive"] == 13, "Dance test")
+    require(not gaps["HD280"]["confirmed"] and gaps["HD280"]["adjusted"] < gaps["image"]["threshold"], "Open HD280")
+    require(gaps["reader"]["passage_rank_changes"] == gaps["reader"]["confirmed_words"] == 0, "Reader preservation")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

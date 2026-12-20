@@ -2,7 +2,13 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 50 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 51 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 17 · A lord and a day on the same bone
+
+On HD239 a sign that helps name a day also appears where a parallel charge names the **lord**. We found four contexts with this contrast and revised 20 working translations. The two open signs after “practise” on HD280 are still uncertain. The model failed to identify any of the 13 known dances in the matching position of a two-gap test.
+
+[Compare the passages and model checks](docs/V5-Patch-17.md) · [Aggregate results](results/V5-Patch-17.json)
 
 ## V5 Patch 16 · The ritual calendar changes the reading
 

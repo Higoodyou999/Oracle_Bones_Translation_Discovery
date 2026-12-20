@@ -4,7 +4,15 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 50 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 51 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 17 · Two roles for a similar shape
+
+- Compared four parallel contexts for 巳 (*sì*) and 子 (*zǐ*). On HD239 the first completes a date and the other position appears to refer to the lord.
+- Tested a proposed paired dance on HD280. The visual ranking changed with the choice of comparisons. The grammar model missed all 13 known dances in the second slot. Both positions stay open.
+- Added 20 illustrated readings with notes on 179 positions and 13 dictionary entries. Existing rankings and verification grades are intact.
+
+[Read the tests and the alternative interpretations](docs/V5-Patch-17.md)
 
 ## V5 Patch 16 · A food offering and an ancestor’s name
 
