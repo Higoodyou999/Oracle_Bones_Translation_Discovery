@@ -4,9 +4,17 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 41 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 42 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
 
-## V5 · Grammar, image matching and reading order
+## V5 Patch 8 · Ritual recipients and new leads
+
+- Tested the role of a missing expression on 469 known examples. H33348 now favors an offering recipient, with a warning about seven misclassified ritual places. The stopping-place hypothesis on H32277 and H32278 moves to first in the research list.
+- Added a comparison of 306 occurrences and three new catalogue checks. A possible destination on H8246 and H8249 leads the checks. Eleven bilingual drafts changed. No new word was verified.
+- Added an optional paired-scan overlay. It recovered two links without losing any earlier links. Two additional proposals disagreed with the projected order.
+
+[See the tests and their limits](docs/V5-Patch-8.md) · [Aggregate results](results/V5-Patch-8.json)
+
+## V5 through Patch 7 · Grammar, image matching and reading order
 
 **Added**
 
@@ -17,7 +25,7 @@ Major discoveries, new reader features and important corrections appear here. Re
 **Changed**
 
 - The new order model recovered 13 correct links and lost two across 46 held-out rubbing regions. Link F1 increased from 71.5% to 77.5% against projected catalogue order.
-- Five passage drafts changed. H33348 now gives priority to a possible place of offering. A recipient remains possible.
+- Five passage drafts changed. Patch 7 gave priority to a possible place of offering on H33348. A recipient remains possible.
 - A repeated scan counts as an additional view of the same object. Shared images now use a single stored copy.
 
 **Still open**

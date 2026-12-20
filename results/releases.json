@@ -285,5 +285,12 @@
     "title": "Matching fragments and testing shape, grammar and reading order",
     "version": 5,
     "patch": 7
+  },
+  "40": {
+    "name": "V5 Patch 8",
+    "phase": "Shang grammar and passage translation",
+    "title": "Ritual recipients, new sign leads and paired rubbing paths",
+    "version": 5,
+    "patch": 8
   }
 }

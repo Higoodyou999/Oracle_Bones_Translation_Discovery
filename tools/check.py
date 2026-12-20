@@ -150,6 +150,28 @@ def main():
     signals = study["signs"]
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
+    patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
+    require(len(labels) == 42 and patch["release"] == labels["40"]["name"], "Release history")
+    roles = patch["roles"]
+    for split in roles["results"].values():
+        for key in ("places", "recipients", "place", "recipient"):
+            require(split["all"][key] == split["ritual"][key] + split["outside"][key], "Role split")
+        require(split["all"]["places"] + split["all"]["recipients"] == roles["known"], "Known roles")
+        for sub in split.values():
+            balanced = (sub["place"] / sub["places"] + sub["recipient"] / sub["recipients"]) / 2
+            require(abs(balanced - sub["balanced"]) <= .000051, "Balanced accuracy")
+    require(roles["ending"]["without_end"] < .5 < roles["ending"]["archive"], "Ending sensitivity")
+    require(patch["actor"]["local"] == {"correct": 0, "total": 8}, "Local prayer controls")
+    screen = patch["screen"]
+    require(screen["forms"] <= screen["slots"] <= screen["all_occurrences"], "Candidate totals")
+    paired = patch["order"]["paired"]
+    for part, row in paired.items():
+        require(row["old_hits"] == study["order"][part]["hits"], "Previous order")
+        require(row["old_hits"] + row["added"] == row["hits"] and not row["lost"], "Preserved links")
+        require(row["hits"] <= row["reachable"] <= row["possible"], "Paired link bounds")
+    comparison = paired["test"]
+    require(comparison["pred"] - comparison["old"] - comparison["added"] == 2, "Unsupported additions")
+    require(patch["reader"]["total"] == 17150 and patch["reader"]["rank_changes"] == 0, "Rank scope")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

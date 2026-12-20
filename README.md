@@ -2,13 +2,21 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 41 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 42 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 8 · Who received the offering?
+
+On **H33348**, grammar favors a recipient over a ritual location. The model also mistook seven of eight known ritual places for recipients. We left the sign unresolved and lowered its review priority. A possible destination on H8246 and H8249 is our strongest new lead.
+
+The reader now compares 306 occurrences across 261 catalogue records. Eleven provisional translations changed. An optional comparison of paired rubbings recovered two correct links and added two errors.
+
+[Read the evidence for H33348](docs/V5-Patch-8.md) · [Aggregate results](results/V5-Patch-8.json) · [Patch guide](docs/patch-guide.md#v5)
 
 ## V5 Patch 7 · Reading the same bone in another scan
 
 The archive gained **728 images**. We aligned 622 regions on 411 historical plates to existing views and linked 795 passages to the scans. The reader lets you compare the proposed order with an earlier decoder on the same image.
 
-On 46 held-out rubbing regions, correct links rose from 222 to 233 of 311. The joint model predicted the correct category for 11 of 34 withheld sign types. The strongest current hypothesis is a possible ritual location on H33348. The exact sign remains unresolved.
+On 46 held-out rubbing regions, correct links rose from 222 to 233 of 311. The joint model predicted the correct category for 11 of 34 withheld sign types. At this stage, a possible ritual location on H33348 led the research list. The exact sign remains unresolved.
 
 [Inspect the evidence and limits](docs/V5-Patch-7.md) · [Aggregate results](results/V5-Patch-7.json) · [V5 patch guide](docs/patch-guide.md#v5)
 

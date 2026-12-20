@@ -1,0 +1,230 @@
+{
+  "release": "V5 Patch 8",
+  "roles": {
+    "groups": 416,
+    "families": 21,
+    "known": 469,
+    "folds": 4,
+    "results": {
+      "main": {
+        "all": {
+          "place": 39,
+          "places": 70,
+          "recipient": 337,
+          "recipients": 399,
+          "balanced": 0.7009
+        },
+        "ritual": {
+          "place": 1,
+          "places": 8,
+          "recipient": 263,
+          "recipients": 276,
+          "balanced": 0.5389
+        },
+        "outside": {
+          "place": 38,
+          "places": 62,
+          "recipient": 74,
+          "recipients": 123,
+          "balanced": 0.6073
+        }
+      },
+      "noTemple": {
+        "all": {
+          "place": 33,
+          "places": 70,
+          "recipient": 355,
+          "recipients": 399,
+          "balanced": 0.6806
+        },
+        "ritual": {
+          "place": 1,
+          "places": 8,
+          "recipient": 267,
+          "recipients": 276,
+          "balanced": 0.5462
+        },
+        "outside": {
+          "place": 32,
+          "places": 62,
+          "recipient": 88,
+          "recipients": 123,
+          "balanced": 0.6158
+        }
+      },
+      "ritual": {
+        "all": {
+          "place": 10,
+          "places": 70,
+          "recipient": 370,
+          "recipients": 399,
+          "balanced": 0.5351
+        },
+        "ritual": {
+          "place": 0,
+          "places": 8,
+          "recipient": 261,
+          "recipients": 276,
+          "balanced": 0.4728
+        },
+        "outside": {
+          "place": 10,
+          "places": 62,
+          "recipient": 109,
+          "recipients": 123,
+          "balanced": 0.5237
+        }
+      },
+      "unique": {
+        "all": {
+          "place": 39,
+          "places": 70,
+          "recipient": 338,
+          "recipients": 399,
+          "balanced": 0.7021
+        },
+        "ritual": {
+          "place": 1,
+          "places": 8,
+          "recipient": 263,
+          "recipients": 276,
+          "balanced": 0.5389
+        },
+        "outside": {
+          "place": 38,
+          "places": 62,
+          "recipient": 75,
+          "recipients": 123,
+          "balanced": 0.6113
+        }
+      }
+    },
+    "score_meaning": "Model preference for recipient from 0 to 1. Uncalibrated.",
+    "comparisons": {
+      "H30178": {
+        "main": 0.31566,
+        "low": 0.04624,
+        "high": 0.96246
+      },
+      "H30681": {
+        "main": 0.66867,
+        "low": 0.30312,
+        "high": 0.98694
+      },
+      "H33348": {
+        "main": 0.75644,
+        "low": 0.37432,
+        "high": 0.98868
+      }
+    },
+    "ending": {
+      "archive": 0.7564,
+      "reverse": 0.9714,
+      "without_end": 0.4146
+    },
+    "status": "unresolved"
+  },
+  "actor": {
+    "all": {
+      "correct": 1122,
+      "total": 2114
+    },
+    "before_prayer": {
+      "correct": 12,
+      "total": 26
+    },
+    "local": {
+      "correct": 0,
+      "total": 8
+    }
+  },
+  "screen": {
+    "slots": 83,
+    "forms": 49,
+    "all_occurrences": 306,
+    "catalogue_records": 261,
+    "new_checks": 3,
+    "new_decipherments": 0
+  },
+  "order": {
+    "reference": "Projected catalogue links. Comparison reused across trials.",
+    "default": "Patch 7",
+    "paired_cutoff": 0.56,
+    "paired_calibration_floor": 0.6,
+    "exploratory": true,
+    "extra": {
+      "regions": 46,
+      "possible": 311,
+      "reachable": 258,
+      "old": 290,
+      "old_hits": 233,
+      "pred": 287,
+      "hits": 232,
+      "added": 0,
+      "lost": 1
+    },
+    "endpoints": {
+      "regions": 46,
+      "possible": 311,
+      "reachable": 268,
+      "old": 290,
+      "old_hits": 233,
+      "pred": 290,
+      "hits": 233,
+      "added": 0,
+      "lost": 0
+    },
+    "paired": {
+      "train": {
+        "regions": 328,
+        "possible": 2076,
+        "reachable": 1858,
+        "old": 1971,
+        "old_hits": 1571,
+        "pred": 2008,
+        "hits": 1607,
+        "added": 36,
+        "lost": 0
+      },
+      "cal": {
+        "regions": 48,
+        "possible": 284,
+        "reachable": 259,
+        "old": 283,
+        "old_hits": 212,
+        "pred": 288,
+        "hits": 215,
+        "added": 3,
+        "lost": 0
+      },
+      "other view": {
+        "regions": 62,
+        "possible": 304,
+        "reachable": 271,
+        "old": 285,
+        "old_hits": 205,
+        "pred": 287,
+        "hits": 207,
+        "added": 2,
+        "lost": 0
+      },
+      "test": {
+        "regions": 46,
+        "possible": 311,
+        "reachable": 280,
+        "old": 290,
+        "old_hits": 233,
+        "pred": 294,
+        "hits": 235,
+        "added": 2,
+        "lost": 0
+      }
+    }
+  },
+  "reader": {
+    "total": 17150,
+    "revised": 11,
+    "rank_changes": 0,
+    "research_priorities": 4
+  }
+}
