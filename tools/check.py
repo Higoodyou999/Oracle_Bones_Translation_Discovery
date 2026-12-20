@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 51 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 52 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -293,6 +293,24 @@ def main():
     require(second["correct"] + second["false"] == second["calls"] and second["positive"] == 13, "Dance test")
     require(not gaps["HD280"]["confirmed"] and gaps["HD280"]["adjusted"] < gaps["image"]["threshold"], "Open HD280")
     require(gaps["reader"]["passage_rank_changes"] == gaps["reader"]["confirmed_words"] == 0, "Reader preservation")
+    rub = json.loads((RESULTS / "V5-Patch-18.json").read_text(encoding="utf8"))
+    require(rub["release"] == labels["50"]["name"] and rub["archive_pages"] == 994, "Whole rubbings")
+    require(not rub["default_changed"] and not rub["calibration"]["met_all_limits"], "Optional status")
+    det = rub["detector"]
+    require(det["trial"]["hit"] == det["earlier"]["hit"] + det["trial"]["recovered"] - det["trial"]["lost"], "Detection gains")
+    for key in ("earlier", "trial", "paired_training", "rubbing_training"):
+        row = det[key]
+        require(row["hit"] + row["unmatched"] == row["pred"], "Proposed boxes")
+        require(row["hit"] + row["misses"] == row["ref"], "Reference boxes")
+        require(abs(2 * row["hit"] / (row["ref"] + row["pred"]) - row["F1"]) < 1e-6, "Box F1")
+    links = rub["order"]
+    left, right = links["earlier"], links["trial"]
+    require(right["hit_links"] == left["hit_links"] + right["gained"] - right["lost"], "Path changes")
+    require(right["exact"] == left["exact"] + links["recovered_paths"] - links["lost_paths"], "Full path changes")
+    require(links["change"]["paired"]["cross_edges"]["lower"] > 0, "Boundary risk disclosed")
+    require(rub["secondary"]["images"] == 315 and rub["secondary"]["invalid_boxes"] == 1, "Outside check")
+    require(rub["reader"]["order_and_labels"] == rub["diagnostic"]["complete"]["trial_both"] == 308, "Complete transcriptions")
+    require(rub["reader"]["confirmed_words"] == rub["reader"]["passage_rank_changes"] == 0, "Preserved evidence")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

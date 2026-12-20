@@ -2,7 +2,13 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 51 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 52 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 18 · How much of a rubbing can we read?
+
+On 994 held rubbings, the new pipeline found 265 more signs and recovered 54 more complete reading paths overall. **More links crossed between passages.** We kept the trial optional. The reader now lets you compare the two orders and see the 308 passages where both the new path and every sign label agree with the reference.
+
+[Read the comparison](docs/V5-Patch-18.md) · [Aggregate results](results/V5-Patch-18.json)
 
 ## V5 Patch 17 · A lord and a day on the same bone
 

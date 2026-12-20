@@ -4,7 +4,16 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 51 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 52 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 18 · Whole rubbings and the cost of crossing passages
+
+- Improved detection F1 from 83.56% to 86.80% on 994 held archive images. The detector found 37 more faint signs and produced 347 fewer unmatched boxes overall.
+- Recovered 405 correct links and lost 81. The trial created 11 more splits and 18 more crossings, so the earlier order stays active by default.
+- Added an optional side-by-side view and a visual ranking of 1,569 passages. The first 308 match both the complete path and every label. Interpretation grades stay independent.
+- Tested detection separately on 315 screened images from a second collection and documented one invalid annotation.
+
+[Read the comparison and limitations](docs/V5-Patch-18.md)
 
 ## V5 Patch 17 · Two roles for a similar shape
 
