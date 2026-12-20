@@ -2,7 +2,15 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read the update log](CHANGELOG.md)** · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 34 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V4 Patch 8 · What can we read around a missing sign?
+
+The latest reader groups **207 AI proposals under 62 possible readings**. It keeps source-supported readings, disagreements and positions with no proposed character in separate lists. You can compare examples of the same proposed word on different bones.
+
+Of 16 positions with no readable local context, four gained a total of nine proposed neighboring signs. All 16 targets remain unverified. The reader now distinguishes a complete catalogue reading from a complete translation.
+
+[Follow the evidence from V4 Patch 6 to Patch 8](docs/patch-guide.md#v4) · [Find an archive run](docs/releases.md)
 
 ## V4 Patch 5 · Which signs already have a reading?
 

@@ -4,7 +4,26 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-[All releases and archive identifiers](docs/releases.md)
+**[All 34 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V4 Patches 6 to 8 · Reading around a gap
+
+**Added**
+
+- A character browser that groups 207 AI proposals under 62 possible readings. Readers can compare occurrences by bone, pinyin or meaning.
+- A coverage check for 17,150 passages. In 6,037, every listed sign has a catalogue reading. Of these, 1,998 still have only one of two generic notes.
+
+**Tested**
+
+- We checked 66 proposals against indexed lines. We found support for 33, partial support for 24, competing readings for three and no secure match for six.
+- We held the 28 bones containing the 30 partial or unmatched positions out of grammar training. Four positions had stronger leads about grammatical function, four had tentative leads and 22 stayed open.
+- The image models proposed nine neighboring signs around four of the 16 targets with no readable local words. We revised four provisional summaries. All 16 target signs still need verification.
+
+**Reading order**
+
+- The optional rubbing trials gained one correct link overall on the same 40 additional scans, from 96 to 97 of 194. The automatic setting stayed unchanged.
+
+[Read each patch and its limits](docs/patch-guide.md#v4)
 
 ## V4 Patch 5 · Catalogue gaps and uncertain readings
 
@@ -60,6 +79,7 @@ Major discoveries, new reader features and important corrections appear here. Re
 - Used paired drawings to help read faint rubbings and distinguish neighboring divinations.
 - Added reading-order comparisons and a way to inspect disputed links.
 - Combined character shape, nearby words and repeated formulas to suggest meanings for unresolved signs.
+- Introduced separate rankings for passages and uncertain signs in V2 Patch 7.
 
 [How the reader is evaluated](docs/evaluation.md)
 
@@ -67,6 +87,5 @@ Major discoveries, new reader features and important corrections appear here. Re
 
 - Brought whole inscriptions, predicted sign locations and translations into one view.
 - Added English interpretations, traditional Chinese and pinyin.
-- Introduced separate rankings for passages and uncertain signs.
 
 [Earlier development history](docs/research-archive.md)

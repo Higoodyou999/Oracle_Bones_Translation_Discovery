@@ -215,5 +215,26 @@
     "title": "Catalogue gaps and open-set recognition",
     "version": 4,
     "patch": 5
+  },
+  "30": {
+    "name": "V4 Patch 6",
+    "phase": "Verification and catalogue evidence",
+    "title": "Checking 66 proposed readings against other inscriptions",
+    "version": 4,
+    "patch": 6
+  },
+  "31": {
+    "name": "V4 Patch 7",
+    "phase": "Verification and catalogue evidence",
+    "title": "Shang grammar across 28 bones and rubbing scale checks",
+    "version": 4,
+    "patch": 7
+  },
+  "32": {
+    "name": "V4 Patch 8",
+    "phase": "Verification and catalogue evidence",
+    "title": "Recovering sign context and grouping proposed readings",
+    "version": 4,
+    "patch": 8
   }
 }

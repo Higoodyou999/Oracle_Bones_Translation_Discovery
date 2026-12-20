@@ -1,0 +1,110 @@
+# Project Oracle · Patch guide
+
+**34 patches across four versions** · From V1 Patch 1 through V4 Patch 8
+
+A **version** begins when the research question changes. A **patch** records an update within that version. Patch numbers restart at 1. Each row below explains what changed and what we learned.
+
+A **position** is one occurrence of a sign. A **reading** is a proposed way to interpret it. One reading can apply to many positions. Pinyin gives the modern Mandarin pronunciation. A plausible role in a sentence can still leave the exact character unknown.
+
+- [V1 · Building the first reader](patch-guide.md#v1) · 8 patches
+- [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
+- [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
+- [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
+
+[Milestone log](../CHANGELOG.md) · [Archive run numbers](releases.md) · [How we measure results](evaluation.md)
+
+## V1
+
+### Building the first reader
+
+*Can we start with a picture of a whole bone and read its signs in context?*
+
+| Patch | What changed and why it matters |
+| --- | --- |
+| **V1 Patch 1** | **Building a traceable archive.** We collected images, labels and research sources, recorded their origins and permissions, and checked for broken files and duplicates. This gave us a way to trace a reading back to its source. |
+| **V1 Patch 2** | **Reading whole inscriptions.** We made 30,385 picture copies easy to browse and connected the viewer to whole inscriptions. Readers could select a sign and see its place in the passage, including paired drawings and rubbings for 10,077 records. |
+| **V1 Patch 3** | **Finding and recognizing signs.** The first visual model located signs and suggested readings. It found and correctly identified 70.7% of the tested signs in drawings and 49.4% in rubbings. Faint strokes were a major obstacle. |
+| **V1 Patch 4** | **Following a reading path.** The reader began numbering signs and tracing separate passages automatically. A classifier compared 758 sign classes. Readers could inspect its top three choices, spot weak connections and correct the sequence on a new scan. |
+| **V1 Patch 5** | **Using drawings to read rubbings.** We aligned drawings with rubbings to recover faint strokes. On H1979 the assisted reading followed seven signs where the earlier pass found two. The reader also added Traditional Chinese explanations, Mandarin pinyin and English interpretations. |
+| **V1 Patch 6** | **Testing TongGu on known inscriptions.** We tested TongGu-7B on known text and added selected paraphrases. For missing signs, we checked whether the model made the same suggestion when we reversed the order of the comparison passages. |
+| **V1 Patch 7** | **Learning Shang wording.** We trained a language model on oracle-bone inscriptions and hid known signs to test it. It recovered the exact sign first on 43.4% of 8,398 trials. In one case it predicted a different word that also expressed negation. |
+| **V1 Patch 8** | **Combining shape and context.** We combined images, surrounding words and historical context to rank possible readings. Of 2,449 positions without a usable catalogue reading, 186 passed the first review rules. We kept the original labels and alternative readings visible. |
+
+> **What counts as a correct reading?**
+>
+> On H11 the source has 弗 (fú). The model chose 不 (bù). Both can express negation, but the exact character prediction was wrong. That distinction shaped how later patches measured success.
+
+## V2
+
+### Putting passages in order
+
+*Which signs belong together when several divinations share one surface?*
+
+| Patch | What changed and why it matters |
+| --- | --- |
+| **V2 Patch 1** | **Comparing other bones.** We improved the detector for rubbings and linked the 186 proposals to similar phrases on other bones. Readers could inspect agreements and competing readings side by side. |
+| **V2 Patch 2** | **Separating nearby passages.** The model learned to distinguish faint writing from surface marks and mark where one passage ends. Readers could trace each proposed path separately on a crowded rubbing. |
+| **V2 Patch 3** | **Learning divination formulas.** We used recurring openings and other formulas to guide joins. Unnecessary splits fell from 376 to 304, but links between different passages rose from 104 to 109. |
+| **V2 Patch 4** | **Knowing when to use grammar.** The model learned how much weight to give wording at each join. Applying grammar everywhere produced 380 unnecessary splits. Selective use brought that down to 301. |
+| **V2 Patch 5** | **Rechecking boundaries and simplifying the reader.** We revisited readings that had worsened and added a boundary check. The reader put the original, predicted path, word definition and bilingual interpretation together. |
+| **V2 Patch 6** | **Recognizing calendar patterns.** We added a source-backed calendar guide and tested 癸 (guǐ) in day names. We also compared other passages on the same bone. The number of proposals passing review rose from 186 to 196. |
+| **V2 Patch 7** | **Ranking translations.** We ranked 196 uncertain positions separately from the full list of 17,150 passages. Readers could follow a proposed reading to similar wording on the same bone and on other objects. |
+| **V2 Patch 8** | **Recovering faint signs.** We trained the model to find overlooked strokes and order multiple passages together. It recovered 雨 (yǔ, rain) on H12968. Correct neighboring links rose from 4,605 to 4,690. |
+| **V2 Patch 9** | **Filtering surface damage.** We screened out likely cracks and background marks. Detections without a reference match fell from 1,599 to 1,438. The filter also left more broken passages, raising unnecessary splits to 318. |
+| **V2 Patch 10** | **Reconnecting fragments.** We reconsidered where short paths should join. Splits fell from 318 to 291. Links crossing between passages rose from 103 to 105. |
+| **V2 Patch 11** | **Protecting nearby links.** The model checked neighboring connections before moving a boundary. Splits fell to 269 and crossings to 93. It still lost 21 previously correct links, which became a focus of V3. |
+
+> **How we count order errors**
+>
+> A split separates signs that should follow each other. A crossing joins signs from different passages. The order comparisons here use 994 archive rubbings.
+
+## V3
+
+### Predicting what a sign means
+
+*Can we infer a role or meaning before we know the exact written sign?*
+
+| Patch | What changed and why it matters |
+| --- | --- |
+| **V3 Patch 1** | **Finding similar shapes and restoring links.** We compared uncertain signs with labelled shapes from other bones and opened all 2,449 unresolved positions for inspection. The order model recovered 11 of the 21 correct links lost in V2 Patch 11. |
+| **V3 Patch 2** | **Predicting broad meanings.** We hid the target sign and used the surrounding passage to suggest a category such as harm, weather or livestock. The model proposed categories for 515 positions and left 1,934 open. |
+| **V3 Patch 3** | **Narrowing the possibilities.** We tested 61 groups of more specific meanings. The reader displayed 357 narrower leads, including 79 possible calendar uses, 77 possible animal uses and 201 comparisons with familiar wording. |
+| **V3 Patch 4** | **Testing recurring forms and adding a dictionary.** We checked 12 recurring forms at 246 positions on 131 objects. Two looked promising as offering terms. We also added a searchable dictionary of 236 phrases with pinyin and English explanations. |
+| **V3 Patch 5** | **Distinguishing offering terms.** For two forms, we tested whether each named an animal, its sex, a counting unit or a ritual. The evidence favored animal terms that may encode sex. The model could not reliably distinguish male from female. |
+| **V3 Patch 6** | **Rechecking the white animal.** HD142 and HD267 shared a catalogue grouping with other animals. Comparing the drawings and rubbings suggested that HD142 might be a boar. HD267 remained disputed. The original grouping stayed available for review. |
+| **V3 Patch 7** | **Comparing pigs and sheep.** We compared four lines on HD267 alongside examples from other bones. The model favored a pig on line 10 and sheep on lines 4 to 6. A published reading of a white ewe on line 10 remained plausible. |
+
+> **One phrase, one useful clue**
+>
+> The dictionary explains 來癸亥 (lái guǐ hài) as “on the coming Guǐhài day.” A familiar date can help locate the start of a passage even when the next sign is hard to read.
+
+## V4
+
+### Checking the evidence
+
+*How do we tell a missing translation from a genuine gap in our knowledge?*
+
+| Patch | What changed and why it matters |
+| --- | --- |
+| **V4 Patch 1** | **Grading individual claims.** We introduced five levels, from a possible meaning to scholarly confirmation. On HD267.10, level 3 applied to the pig hypothesis. It did not settle the animal’s sex, the exact graph or its ancient pronunciation. |
+| **V4 Patch 2** | **Checking independent evidence.** We reviewed 37 level 3 positions on 21 objects. Some publications agreed, but the review could not establish independent confirmation. All 37 stayed at level 3. The order model restored three lost links and added one more. |
+| **V4 Patch 3** | **Separating shape from grammar.** We tested images and grammar separately and together. The combined model matched all 46 known examples in a pig versus sheep or goat test. A closer crop improved reading order on the development set but made no difference on 40 other scans. |
+| **V4 Patch 4** | **Testing sow versus boar.** We built an index of 80 animal positions. The pig-only test matched 11 of 16 references. It leaned toward a sow on HD267 if the animal was a pig, but the two views disagreed and the test excluded sheep. |
+| **V4 Patch 5** | **Finding missing catalogue readings.** We separated catalogue omissions from genuinely uncertain signs and tested recognition of signs outside the model’s vocabulary. On HD170.1, the model proposed two readings that matched the edition. The edition supplied two more. |
+| **V4 Patch 6** | **Checking 66 suggestions.** We checked 66 proposed readings against indexed inscription lines. The sources supported 33, partly supported 24, offered alternatives for three and left six unresolved. The 24 partial and six unresolved cases became the next study. |
+| **V4 Patch 7** | **Testing Shang grammar on 28 bones.** We excluded all 28 target bones from training. Of the 30 positions, four had stronger grammatical leads, four had tentative leads and 22 lacked a reliable role. H16708 likely names a diviner, but several names fit. |
+| **V4 Patch 8** | **Recovering context and grouping predictions.** The models proposed nine neighboring signs around four of 16 targets. We revised four provisional passage summaries and grouped 207 AI proposals under 62 candidate readings. All 16 targets remain unverified. |
+
+> **Where translation stands**
+>
+> Of 17,150 ranked passages, 6,037 have a catalogue reading for every listed sign. Of those, 1,998 still have only one of two generic notes. The grammar and full translations remain unfinished.
+
+## Further reading
+
+- [Archive sources and rights](sources.md)
+- [Reading-order results](../results/reading-order.csv)
+- [Phrase dictionary](dictionary.md) and [recurring signs](V3-Patch-4.md)
+- [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
+- [How a catalogue gap can hide a known sign](V4-Patch-5.md)
+
+This guide summarizes the archive’s research reports through V4 Patch 8. The project keeps full inscriptions, images, models and the working reader in the local research archive.

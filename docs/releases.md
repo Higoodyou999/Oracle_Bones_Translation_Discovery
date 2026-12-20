@@ -1,5 +1,7 @@
 # Project Oracle · Release history
 
+[Full patch guide](patch-guide.md) · [Milestone log](../CHANGELOG.md)
+
 A version begins when the main research question changes. Each update within that phase gets the next patch number. Patch numbers restart at 1 when a new phase begins. The GitHub update log groups important changes. This table also lists routine work.
 
 The last column identifies the archived run. These identifiers keep old checkpoints, citations and reproducibility scripts usable. Historical measurements retain their original evaluation conditions.
@@ -54,5 +56,8 @@ The last column identifies the archived run. These identifiers keep old checkpoi
 | V4 Patch 3 | Shape and grammar tested separately | 27 |
 | V4 Patch 4 | Sow and boar test and animal index | 28 |
 | V4 Patch 5 | Catalogue gaps and open-set recognition | 29 |
+| V4 Patch 6 | Checking 66 proposed readings against other inscriptions | 30 |
+| V4 Patch 7 | Shang grammar across 28 bones and rubbing scale checks | 31 |
+| V4 Patch 8 | Recovering sign context and grouping proposed readings | 32 |
 
 The first two joint models are part of V1 Patch 8 and V2 Patch 1. The calendar and parallel-passage work have their own entries, J3 and J4. The fifth joint model is part of V3 Patch 1.
