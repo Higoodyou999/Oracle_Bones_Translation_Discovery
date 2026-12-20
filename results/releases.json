@@ -334,5 +334,12 @@
     "title": "Testing shared names and four forked signs with rival ritual readings",
     "version": 5,
     "patch": 14
+  },
+  "47": {
+    "name": "V5 Patch 15",
+    "phase": "Shang grammar and passage translation",
+    "title": "Checking five ritual lookalikes and retesting H22698",
+    "version": 5,
+    "patch": 15
   }
 }

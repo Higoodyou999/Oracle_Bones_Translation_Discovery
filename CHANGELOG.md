@@ -4,7 +4,15 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 48 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 49 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 15 · Five lookalikes and an open reading
+
+- Reduced strong false calls for 祭 (jì) from five to one on 1,016 examples of withheld sign types. H22818 remains a challenge.
+- Retested H22698 and moved it to fourth on the research list. Only one of five runs accepted the exact word.
+- Removed two unsupported links from the optional rubbing layer. It retained 238 correct links on the comparison regions, but also dropped three correct additions in calibration.
+
+[Study and daily recap](docs/V5-Patch-15.md)
 
 ## V5 Patch 14 · Shared names and competing ritual readings
 

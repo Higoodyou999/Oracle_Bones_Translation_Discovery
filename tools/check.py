@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 48 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 49 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -248,6 +248,18 @@ def main():
     require(links["hits"] == links["prior_hits"] + links["gained"] - links["lost"], "Correct links")
     require(links["links"] == links["prior_links"] + links["added"] - links["removed"], "Spacing overlay")
     require(names["reader"]["rank_changes"] == names["reader"]["confirmed_words"] == 0, "Preserved claims")
+    rivals = json.loads((RESULTS / "V5-Patch-15.json").read_text(encoding="utf8"))
+    require(rivals["release"] == labels["47"]["name"], "Lookalike milestone")
+    unseen = rivals["type_holdout"]
+    target = rivals["H22698"]
+    for j, field in enumerate(["prior_false", "false"]):
+        require(sum(pair[j] >= target["minimum"] for pair in unseen["case_votes"].values()) == unseen[field], "Lookalike votes")
+    require(target["both"] < target["minimum"] <= target["first"] == target["runs"], "Open reading")
+    extra = rivals["additional"]
+    require(extra["positions"] == extra["positives"] + extra["other"] and extra["hits"] <= extra["positives"], "Additional controls")
+    paths = rivals["reading_order"]
+    require(paths["hits"] == paths["prior_hits"] and paths["links"] + 2 == paths["prior_links"], "Checked links")
+    require(paths["optional"] and rivals["reader"]["passage_rank_changes"] == 0, "Review scope")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

@@ -78,5 +78,6 @@ The last column identifies the archived run. These identifiers keep old checkpoi
 | V5 Patch 12 | Testing similarities to 行 and 祭 across bones and setting place names aside | 44 |
 | V5 Patch 13 | Matching handwriting on H9055 and separating H22698 by shape | 45 |
 | V5 Patch 14 | Testing shared names and four forked signs with rival ritual readings | 46 |
+| V5 Patch 15 | Checking five ritual lookalikes and retesting H22698 | 47 |
 
 The first two joint models are part of V1 Patch 8 and V2 Patch 1. The calendar and parallel-passage work have their own entries, J3 and J4. The fifth joint model is part of V3 Patch 1.

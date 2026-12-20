@@ -2,7 +2,13 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 48 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 49 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 15 · How close is H22698?
+
+The models ranked 祭 (jì) first in five runs. Only one run cleared both checks. The translation keeps the ancestral rite and leaves the word open. With competing sign types hidden, false positives fell from five to one. The stricter model also missed two more known examples of jì on the familiar-label test.
+
+[Compare H25246 and read the daily recap](docs/V5-Patch-15.md) · [Test results](results/V5-Patch-15.json)
 
 ## V5 Patch 14 · Is the name the same?
 
