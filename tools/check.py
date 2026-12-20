@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 54 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 55 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -350,6 +350,18 @@ def main():
     require(notes["family"]["HD391"]["drawing"]["separated"] and notes["family"]["HD391"]["paired"]["separated"], "Dance comparison")
     require(notes["negative"]["inventory"]["n"] == sum(r["n"] for r in notes["negative"]["groups"].values()), "Inventory scope")
     require(notes["components"]["test"]["drawing"]["unseen"]["n"] == 2198 and notes["components"]["direct_accepted"] == 0, "Shape evidence")
+    paths = json.loads((RESULTS / "V5-Patch-21.json").read_text(encoding="utf8"))
+    require(paths["release"] == labels["53"]["name"], "Rubbing comparison milestone")
+    earlier = paths["metrics"]["patch18"]
+    chosen = paths["metrics"][paths["primary"]]
+    details = paths["counts"]
+    require(chosen["exact"] == earlier["exact"] + details["complete_gained"] - details["complete_lost"] == 664, "Paths")
+    require(chosen["hit_links"] == earlier["hit_links"] + details["gained"] - details["lost"] == 5081, "Correct neighbors")
+    require(chosen["splits"] == 232 and chosen["cross_edges"] == 105, "Boundary counts")
+    require(details["after_joint"] == details["before_joint"] + details["joint_gained"] - details["joint_lost"] == 311, "Labels and order")
+    require(details["scored_changes"] == 27 and paths["reader"]["visual_ranks"] == chosen["sequences"] == 1569, "Visual ranking")
+    require(paths["reader"]["archive_ranks_changed"] == 0 and not paths["reader"]["default_order_changed"], "Archive preservation")
+    require(paths["training"]["test_pages"] == 994 and paths["bootstrap"]["units"] == 990 and len(paths["metrics"]) == 13, "Cohort")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

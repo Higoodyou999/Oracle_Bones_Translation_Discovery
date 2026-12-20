@@ -376,5 +376,12 @@
     "title": "Recovering a line ending and distinguishing crack notes from divination questions",
     "version": 5,
     "patch": 20
+  },
+  "53": {
+    "name": "V5 Patch 21",
+    "phase": "Shang grammar and passage translation",
+    "title": "Separating wind passages and checking lost links on whole rubbings",
+    "version": 5,
+    "patch": 21
   }
 }

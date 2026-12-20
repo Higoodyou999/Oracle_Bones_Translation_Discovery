@@ -1,0 +1,808 @@
+{
+  "release": "V5 Patch 21",
+  "reader": {
+    "passages": 17150,
+    "changed_text": 6,
+    "positions": 60,
+    "phrases": 299,
+    "previous_grades": 196,
+    "confirmed_words": 0,
+    "default_order_changed": false,
+    "archive_ranks_changed": 0,
+    "visual_ranks": 1569,
+    "eligible_full_matches": 1161
+  },
+  "training": {
+    "fitting_pages": 7419,
+    "validation_pages": 589,
+    "calibration_pages": 992,
+    "test_pages": 994,
+    "proposals": 9112,
+    "window_examples": 135808,
+    "window_validation": 11705,
+    "policies": 1572,
+    "accepted": 14,
+    "stable": 6,
+    "first_sweep": 1268,
+    "policy": {
+      "mode": "all",
+      "blend": 0.0,
+      "window": "spatial",
+      "pair": 0.18,
+      "barrier": 0.72,
+      "shift": -0.26
+    },
+    "development": {
+      "clean": true,
+      "score": 23.93944,
+      "utility": 23.23509,
+      "folds": [
+        9.8151,
+        3.92274,
+        3.35687,
+        4.36471,
+        8.82591
+      ],
+      "changes": {
+        "hit_links": 4,
+        "pred_links": 2,
+        "F1": 0.00047808,
+        "cross_edges": -3,
+        "mixed_pages": -3,
+        "splits": -4,
+        "exact": 3,
+        "exact_page": 1,
+        "multi_hit_links": 3,
+        "multi_exact": 2,
+        "multi_exact_page": 0
+      },
+      "summary": {
+        "true_links": 6962,
+        "hit_links": 5108,
+        "pred_links": 6629,
+        "possible_links": 5578,
+        "placed_neighbors": 5475,
+        "splits": 163,
+        "cross_edges": 73,
+        "mixed_pages": 54,
+        "exact": 686,
+        "sequences": 1562,
+        "exact_page": 304,
+        "multi_pages": 408,
+        "multi_hit_links": 2971,
+        "multi_true_links": 4177,
+        "multi_exact": 424,
+        "multi_exact_page": 59,
+        "gained": 434,
+        "lost": 92,
+        "pages_up": 209,
+        "pages_down": 44,
+        "gained18": 5,
+        "lost18": 1,
+        "improved18": 5,
+        "hurt18": 1,
+        "exact18up": 3,
+        "exact18down": 0,
+        "tot": 992,
+        "F1": 0.7516739
+      }
+    }
+  },
+  "primary": "selected",
+  "baseline": "patch18",
+  "metrics": {
+    "patch18": {
+      "F1": 0.74263146,
+      "true_links": 7045,
+      "hit_links": 5077,
+      "pred_links": 6628,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 235,
+      "cross_edges": 110,
+      "mixed_pages": 82,
+      "exact": 655,
+      "sequences": 1569,
+      "exact_page": 297,
+      "multi_pages": 412,
+      "multi_hit_links": 3086,
+      "multi_true_links": 4428,
+      "multi_exact": 397,
+      "multi_exact_page": 52,
+      "gained": 405,
+      "lost": 81,
+      "pages_up": 183,
+      "pages_down": 47,
+      "pages_with_links": 987,
+      "multi_known_edges": 3421,
+      "ordered_pairs": 19927,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0321543,
+      "split_per_placed": 0.0423423
+    },
+    "selected": {
+      "F1": 0.74359725,
+      "true_links": 7045,
+      "hit_links": 5081,
+      "pred_links": 6621,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 232,
+      "cross_edges": 105,
+      "mixed_pages": 76,
+      "exact": 664,
+      "sequences": 1569,
+      "exact_page": 298,
+      "multi_pages": 412,
+      "multi_hit_links": 3089,
+      "multi_true_links": 4428,
+      "multi_exact": 405,
+      "multi_exact_page": 53,
+      "gained": 409,
+      "lost": 81,
+      "pages_up": 187,
+      "pages_down": 47,
+      "pages_with_links": 987,
+      "multi_known_edges": 3416,
+      "ordered_pairs": 19998,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0307377,
+      "split_per_placed": 0.0418018
+    },
+    "strict_cross": {
+      "F1": 0.7429992,
+      "true_links": 7045,
+      "hit_links": 5081,
+      "pred_links": 6632,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 230,
+      "cross_edges": 107,
+      "mixed_pages": 80,
+      "exact": 663,
+      "sequences": 1569,
+      "exact_page": 296,
+      "multi_pages": 412,
+      "multi_hit_links": 3092,
+      "multi_true_links": 4428,
+      "multi_exact": 404,
+      "multi_exact_page": 52,
+      "gained": 414,
+      "lost": 86,
+      "pages_up": 189,
+      "pages_down": 52,
+      "pages_with_links": 987,
+      "multi_known_edges": 3423,
+      "ordered_pairs": 19988,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0312591,
+      "split_per_placed": 0.0414414
+    },
+    "fewer_splits": {
+      "F1": 0.74417245,
+      "true_links": 7045,
+      "hit_links": 5092,
+      "pred_links": 6640,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 225,
+      "cross_edges": 108,
+      "mixed_pages": 80,
+      "exact": 661,
+      "sequences": 1569,
+      "exact_page": 298,
+      "multi_pages": 412,
+      "multi_hit_links": 3092,
+      "multi_true_links": 4428,
+      "multi_exact": 402,
+      "multi_exact_page": 52,
+      "gained": 433,
+      "lost": 94,
+      "pages_up": 200,
+      "pages_down": 54,
+      "pages_with_links": 987,
+      "multi_known_edges": 3425,
+      "ordered_pairs": 19985,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0315328,
+      "split_per_placed": 0.0405405
+    },
+    "limited": {
+      "F1": 0.74478519,
+      "true_links": 7045,
+      "hit_links": 5088,
+      "pred_links": 6618,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 232,
+      "cross_edges": 111,
+      "mixed_pages": 81,
+      "exact": 661,
+      "sequences": 1569,
+      "exact_page": 299,
+      "multi_pages": 412,
+      "multi_hit_links": 3088,
+      "multi_true_links": 4428,
+      "multi_exact": 401,
+      "multi_exact_page": 52,
+      "gained": 427,
+      "lost": 92,
+      "pages_up": 196,
+      "pages_down": 53,
+      "pages_with_links": 987,
+      "multi_known_edges": 3419,
+      "ordered_pairs": 19997,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0324656,
+      "split_per_placed": 0.0418018
+    },
+    "window_both": {
+      "F1": 0.74388995,
+      "true_links": 7045,
+      "hit_links": 5083,
+      "pred_links": 6621,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 235,
+      "cross_edges": 104,
+      "mixed_pages": 77,
+      "exact": 663,
+      "sequences": 1569,
+      "exact_page": 298,
+      "multi_pages": 412,
+      "multi_hit_links": 3091,
+      "multi_true_links": 4428,
+      "multi_exact": 404,
+      "multi_exact_page": 53,
+      "gained": 412,
+      "lost": 82,
+      "pages_up": 188,
+      "pages_down": 48,
+      "pages_with_links": 987,
+      "multi_known_edges": 3416,
+      "ordered_pairs": 20008,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.030445,
+      "split_per_placed": 0.0423423
+    },
+    "window_geometry": {
+      "F1": 0.74335895,
+      "true_links": 7045,
+      "hit_links": 5079,
+      "pred_links": 6620,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 232,
+      "cross_edges": 105,
+      "mixed_pages": 77,
+      "exact": 661,
+      "sequences": 1569,
+      "exact_page": 297,
+      "multi_pages": 412,
+      "multi_hit_links": 3086,
+      "multi_true_links": 4428,
+      "multi_exact": 403,
+      "multi_exact_page": 53,
+      "gained": 409,
+      "lost": 83,
+      "pages_up": 187,
+      "pages_down": 48,
+      "pages_with_links": 987,
+      "multi_known_edges": 3414,
+      "ordered_pairs": 19943,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0307557,
+      "split_per_placed": 0.0418018
+    },
+    "window_lexical": {
+      "F1": 0.7453999,
+      "true_links": 7045,
+      "hit_links": 5084,
+      "pred_links": 6596,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 246,
+      "cross_edges": 104,
+      "mixed_pages": 76,
+      "exact": 664,
+      "sequences": 1569,
+      "exact_page": 300,
+      "multi_pages": 412,
+      "multi_hit_links": 3092,
+      "multi_true_links": 4428,
+      "multi_exact": 403,
+      "multi_exact_page": 53,
+      "gained": 411,
+      "lost": 80,
+      "pages_up": 188,
+      "pages_down": 45,
+      "pages_with_links": 987,
+      "multi_known_edges": 3412,
+      "ordered_pairs": 19987,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0304807,
+      "split_per_placed": 0.0443243
+    },
+    "window_all": {
+      "F1": 0.74363104,
+      "true_links": 7045,
+      "hit_links": 5079,
+      "pred_links": 6615,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 234,
+      "cross_edges": 104,
+      "mixed_pages": 76,
+      "exact": 662,
+      "sequences": 1569,
+      "exact_page": 296,
+      "multi_pages": 412,
+      "multi_hit_links": 3089,
+      "multi_true_links": 4428,
+      "multi_exact": 404,
+      "multi_exact_page": 52,
+      "gained": 408,
+      "lost": 82,
+      "pages_up": 187,
+      "pages_down": 48,
+      "pages_with_links": 987,
+      "multi_known_edges": 3413,
+      "ordered_pairs": 19991,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0304717,
+      "split_per_placed": 0.0421622
+    },
+    "no_window": {
+      "F1": 0.74309979,
+      "true_links": 7045,
+      "hit_links": 5075,
+      "pred_links": 6614,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 238,
+      "cross_edges": 108,
+      "mixed_pages": 79,
+      "exact": 656,
+      "sequences": 1569,
+      "exact_page": 296,
+      "multi_pages": 412,
+      "multi_hit_links": 3085,
+      "multi_true_links": 4428,
+      "multi_exact": 399,
+      "multi_exact_page": 52,
+      "gained": 405,
+      "lost": 83,
+      "pages_up": 183,
+      "pages_down": 48,
+      "pages_with_links": 987,
+      "multi_known_edges": 3415,
+      "ordered_pairs": 19930,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0316252,
+      "split_per_placed": 0.0428829
+    },
+    "control": {
+      "F1": 0.74407375,
+      "true_links": 7045,
+      "hit_links": 5085,
+      "pred_links": 6623,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 234,
+      "cross_edges": 109,
+      "mixed_pages": 81,
+      "exact": 658,
+      "sequences": 1569,
+      "exact_page": 295,
+      "multi_pages": 412,
+      "multi_hit_links": 3092,
+      "multi_true_links": 4428,
+      "multi_exact": 399,
+      "multi_exact_page": 51,
+      "gained": 433,
+      "lost": 101,
+      "pages_up": 198,
+      "pages_down": 59,
+      "pages_with_links": 987,
+      "multi_known_edges": 3422,
+      "ordered_pairs": 19962,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0318527,
+      "split_per_placed": 0.0421622
+    },
+    "field": {
+      "F1": 0.74533616,
+      "true_links": 7045,
+      "hit_links": 5094,
+      "pred_links": 6624,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 235,
+      "cross_edges": 107,
+      "mixed_pages": 83,
+      "exact": 658,
+      "sequences": 1569,
+      "exact_page": 301,
+      "multi_pages": 412,
+      "multi_hit_links": 3096,
+      "multi_true_links": 4428,
+      "multi_exact": 399,
+      "multi_exact_page": 53,
+      "gained": 435,
+      "lost": 94,
+      "pages_up": 204,
+      "pages_down": 56,
+      "pages_with_links": 987,
+      "multi_known_edges": 3416,
+      "ordered_pairs": 19938,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0313232,
+      "split_per_placed": 0.0423423
+    },
+    "boundary": {
+      "F1": 0.74380165,
+      "true_links": 7045,
+      "hit_links": 5085,
+      "pred_links": 6628,
+      "possible_links": 5662,
+      "placed_neighbors": 5550,
+      "splits": 237,
+      "cross_edges": 110,
+      "mixed_pages": 83,
+      "exact": 657,
+      "sequences": 1569,
+      "exact_page": 299,
+      "multi_pages": 412,
+      "multi_hit_links": 3088,
+      "multi_true_links": 4428,
+      "multi_exact": 400,
+      "multi_exact_page": 52,
+      "gained": 431,
+      "lost": 99,
+      "pages_up": 204,
+      "pages_down": 58,
+      "pages_with_links": 987,
+      "multi_known_edges": 3416,
+      "ordered_pairs": 20002,
+      "pairs": 27641,
+      "multi_sequences": 994,
+      "cross_per_known": 0.0322014,
+      "split_per_placed": 0.0427027
+    }
+  },
+  "counts": {
+    "gained": 8,
+    "lost": 4,
+    "faint_before": 1728,
+    "faint_after": 1731,
+    "faint_gained": 4,
+    "faint_lost": 1,
+    "after_joint": 311,
+    "before_joint": 308,
+    "after_complete": 664,
+    "before_complete": 655,
+    "joint_gained": 3,
+    "joint_lost": 0,
+    "complete_gained": 10,
+    "complete_lost": 1,
+    "ranks_changed": 1344,
+    "scored_changes": 27
+  },
+  "changed": {
+    "hit_links_up": 8,
+    "hit_links_down": 4,
+    "pred_links_up": 6,
+    "pred_links_down": 12,
+    "exact_up": 8,
+    "exact_down": 1,
+    "splits_up": 5,
+    "splits_down": 8,
+    "cross_edges_up": 1,
+    "cross_edges_down": 5,
+    "mixed_pages_up": 0,
+    "mixed_pages_down": 6,
+    "exact_page_up": 1,
+    "exact_page_down": 0,
+    "ordered_pairs_up": 7,
+    "ordered_pairs_down": 4,
+    "pages": 29
+  },
+  "bootstrap": {
+    "loops": 20000,
+    "units": 990,
+    "paired": {
+      "hit_links": {
+        "point": 4.0,
+        "lower": -3.0,
+        "upper": 11.0
+      },
+      "true_links": {
+        "point": 0.0,
+        "lower": 0.0,
+        "upper": 0.0
+      },
+      "pred_links": {
+        "point": -7.0,
+        "lower": -16.0,
+        "upper": 2.0
+      },
+      "exact": {
+        "point": 9.0,
+        "lower": 2.0,
+        "upper": 18.0
+      },
+      "exact_page": {
+        "point": 1.0,
+        "lower": 0.0,
+        "upper": 3.0
+      },
+      "splits": {
+        "point": -3.0,
+        "lower": -10.0,
+        "upper": 4.0
+      },
+      "cross_edges": {
+        "point": -5.0,
+        "lower": -11.0,
+        "upper": 0.0
+      },
+      "mixed_pages": {
+        "point": -6.0,
+        "lower": -11.0,
+        "upper": -2.0
+      },
+      "multi_hit_links": {
+        "point": 3.0,
+        "lower": -3.0,
+        "upper": 9.0
+      },
+      "multi_exact": {
+        "point": 8.0,
+        "lower": 1.0,
+        "upper": 17.0
+      },
+      "multi_exact_page": {
+        "point": 1.0,
+        "lower": 0.0,
+        "upper": 3.0
+      },
+      "ordered_pairs": {
+        "point": 71.0,
+        "lower": 5.0,
+        "upper": 173.0
+      },
+      "F1": {
+        "point": 0.0009658,
+        "lower": 0.0001099,
+        "upper": 0.0019106
+      }
+    }
+  },
+  "comparisons": {
+    "control to field": {
+      "loops": 20000,
+      "units": 990,
+      "paired": {
+        "hit_links": {
+          "point": 9.0,
+          "lower": -7.0,
+          "upper": 25.0
+        },
+        "true_links": {
+          "point": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "pred_links": {
+          "point": 1.0,
+          "lower": -13.0,
+          "upper": 15.0
+        },
+        "exact": {
+          "point": 0.0,
+          "lower": -10.0,
+          "upper": 10.0
+        },
+        "exact_page": {
+          "point": 6.0,
+          "lower": 0.0,
+          "upper": 12.0
+        },
+        "splits": {
+          "point": 1.0,
+          "lower": -12.0,
+          "upper": 14.0
+        },
+        "cross_edges": {
+          "point": -2.0,
+          "lower": -9.0,
+          "upper": 5.0
+        },
+        "mixed_pages": {
+          "point": 2.0,
+          "lower": -4.0,
+          "upper": 8.0
+        },
+        "multi_hit_links": {
+          "point": 4.0,
+          "lower": -7.0,
+          "upper": 15.0
+        },
+        "multi_exact": {
+          "point": 0.0,
+          "lower": -7.0,
+          "upper": 7.0
+        },
+        "multi_exact_page": {
+          "point": 2.0,
+          "lower": 0.0,
+          "upper": 5.0
+        },
+        "ordered_pairs": {
+          "point": -24.0,
+          "lower": -103.025,
+          "upper": 38.0
+        },
+        "F1": {
+          "point": 0.0012624,
+          "lower": -0.0011458,
+          "upper": 0.0037525
+        }
+      }
+    },
+    "no_window to selected": {
+      "loops": 20000,
+      "units": 990,
+      "paired": {
+        "hit_links": {
+          "point": 6.0,
+          "lower": -1.0,
+          "upper": 13.0
+        },
+        "true_links": {
+          "point": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "pred_links": {
+          "point": 7.0,
+          "lower": -2.0,
+          "upper": 16.0
+        },
+        "exact": {
+          "point": 8.0,
+          "lower": 3.0,
+          "upper": 14.0
+        },
+        "exact_page": {
+          "point": 2.0,
+          "lower": 0.0,
+          "upper": 5.0
+        },
+        "splits": {
+          "point": -6.0,
+          "lower": -13.0,
+          "upper": 0.0
+        },
+        "cross_edges": {
+          "point": -3.0,
+          "lower": -8.0,
+          "upper": 1.0
+        },
+        "mixed_pages": {
+          "point": -3.0,
+          "lower": -8.0,
+          "upper": 1.0
+        },
+        "multi_hit_links": {
+          "point": 4.0,
+          "lower": -1.0,
+          "upper": 10.0
+        },
+        "multi_exact": {
+          "point": 6.0,
+          "lower": 2.0,
+          "upper": 11.0
+        },
+        "multi_exact_page": {
+          "point": 1.0,
+          "lower": 0.0,
+          "upper": 3.0
+        },
+        "ordered_pairs": {
+          "point": 68.0,
+          "lower": 2.0,
+          "upper": 170.0
+        },
+        "F1": {
+          "point": 0.0004975,
+          "lower": -0.0003521,
+          "upper": 0.0014359
+        }
+      }
+    },
+    "window_geometry to selected": {
+      "loops": 20000,
+      "units": 990,
+      "paired": {
+        "hit_links": {
+          "point": 2.0,
+          "lower": -4.0,
+          "upper": 7.0
+        },
+        "true_links": {
+          "point": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "pred_links": {
+          "point": 1.0,
+          "lower": -5.0,
+          "upper": 7.0
+        },
+        "exact": {
+          "point": 3.0,
+          "lower": 0.0,
+          "upper": 7.0
+        },
+        "exact_page": {
+          "point": 1.0,
+          "lower": 0.0,
+          "upper": 3.0
+        },
+        "splits": {
+          "point": 0.0,
+          "lower": -4.0,
+          "upper": 5.0
+        },
+        "cross_edges": {
+          "point": 0.0,
+          "lower": -3.0,
+          "upper": 3.0
+        },
+        "mixed_pages": {
+          "point": -1.0,
+          "lower": -5.0,
+          "upper": 2.0
+        },
+        "multi_hit_links": {
+          "point": 3.0,
+          "lower": 0.0,
+          "upper": 7.0
+        },
+        "multi_exact": {
+          "point": 2.0,
+          "lower": 0.0,
+          "upper": 5.0
+        },
+        "multi_exact_page": {
+          "point": 0.0,
+          "lower": 0.0,
+          "upper": 0.0
+        },
+        "ordered_pairs": {
+          "point": 55.0,
+          "lower": 2.975,
+          "upper": 146.0
+        },
+        "F1": {
+          "point": 0.0002383,
+          "lower": -0.0006566,
+          "upper": 0.0010288
+        }
+      }
+    }
+  }
+}

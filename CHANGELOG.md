@@ -4,7 +4,15 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 54 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 55 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 21 · Separating neighboring passages on whole rubbings
+
+- Compared up to four signs on each side of a potential boundary. On 994 held rubbings, complete paths rose from 655 to 664. Splits fell from 235 to 232 and crossings from 110 to 105.
+- Recovered eight correct links and lost four. On H30349 a new break separates words for receiving help. The local reader exposes all four regressions.
+- Updated 27 measured passage results, the 1,569-entry visual ranking, six interpretations and four dictionary phrases. The historical translation ranks and verification levels stay unchanged.
+
+[Inspect the boundary tests](docs/V5-Patch-21.md)
 
 ## V5 Patch 20 · A probable missing ending and a note beside the question
 

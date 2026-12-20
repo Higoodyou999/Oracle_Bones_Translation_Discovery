@@ -2,7 +2,15 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 54 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 55 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 21 · Ten complete passages recovered on whole rubbings
+
+On **H14294**, removing two mistaken joins restored three separate paths about winds and directions. Across 994 rubbings, ten complete paths returned and one was lost. The model got both the path and every scored label right in 311 passages, up from 308.
+
+The local reader compares both orders and shows all four lost links. Six revised interpretations include a question about rain and a prediction of death or recovery. The new order stays optional.
+
+[Results and limits](docs/V5-Patch-21.md) · [Aggregate checks](results/V5-Patch-21.json)
 
 ## V5 Patch 20 · Recovering a line ending and recognizing crack notes
 

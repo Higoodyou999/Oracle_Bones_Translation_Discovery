@@ -1,6 +1,6 @@
 # Project Oracle · Patch guide
 
-**54 patches across five versions** · From V1 Patch 1 through V5 Patch 20
+**55 patches across five versions** · From V1 Patch 1 through V5 Patch 21
 
 A **version** begins when the research question changes. A **patch** records an update within that version. Patch numbers restart at 1. Each row below explains what changed and what we learned.
 
@@ -10,7 +10,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 20 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 21 patches
 
 [Milestone log](../CHANGELOG.md) · [Archive run numbers](releases.md) · [How we measure results](evaluation.md)
 
@@ -126,6 +126,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5 Patch 18** | **Whole rubbings.** More faint signs and 54 more complete paths overall. Crossings increased, so a separate visual ranking lets readers check the trial against the earlier order. [Evidence and limits](V5-Patch-18.md) |
 | **V5 Patch 19** | **A month or an evening?** Nine likely month readings and two uses on H12538. An alternative ending on H33348 has support, but the recipient remains uncertain. [Matched charges and tests](V5-Patch-19.md) |
 | **V5 Patch 20** | **Where does the question end?** A loose mark likely belongs to HD454, a negative on H30528 needs review, and 14 separately indexed crack notes clarify a recurrent formula. [Checks and alternatives](V5-Patch-20.md) |
+| **V5 Patch 21** | **Which lines belong together?** A wider view of the signs on both sides of a break recovered ten complete paths and lost one. H14294 and H30349 illustrate both outcomes. [Results](V5-Patch-21.md) |
 
 ## Further reading
 
@@ -135,4 +136,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5 Patch 20. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5 Patch 21. The project keeps full inscriptions, images, models and the working reader in the local research archive.
