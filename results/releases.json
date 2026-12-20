@@ -292,5 +292,12 @@
     "title": "Ritual recipients, new sign leads and paired rubbing paths",
     "version": 5,
     "patch": 8
+  },
+  "41": {
+    "name": "V5 Patch 9",
+    "phase": "Shang grammar and passage translation",
+    "title": "Predicting specific meanings across bones and comparing paired reading paths",
+    "version": 5,
+    "patch": 9
   }
 }

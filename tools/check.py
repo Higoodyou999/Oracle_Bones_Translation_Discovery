@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 42 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 43 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -172,6 +172,22 @@ def main():
     comparison = paired["test"]
     require(comparison["pred"] - comparison["old"] - comparison["added"] == 2, "Unsupported additions")
     require(patch["reader"]["total"] == 17150 and patch["reader"]["rank_changes"] == 0, "Rank scope")
+    cross = json.loads((RESULTS / "V5-Patch-9.json").read_text(encoding="utf8"))
+    require(cross["release"] == labels["41"]["name"], "Cross-bone milestone")
+    for test in ("controls", "types", "exact"):
+        scores = cross["grammar"][test]
+        require(0 <= scores["hits"] <= scores["three"] <= scores["n"], "Recovery bounds")
+    require(cross["secondary"]["n"] == cross["grammar"]["types"]["n"] == 40, "Withheld types")
+    campaign = cross["campaign"]
+    require(sum(campaign["total"]) == 59 and sum(campaign["hits"]["full"]) == 57, "Campaign controls")
+    for row in campaign["hits"].values():
+        require(all(0 <= v <= n for v, n in zip(row, campaign["total"])), "Campaign bounds")
+    screen = cross["screen"]
+    require(screen["consistent"] <= screen["recurring"] <= screen["grouped"] <= screen["usable_positions"], "Cross-bone screen")
+    for key, row in cross["order"].items():
+        require(row["old_hits"] == study["order"][key]["hits"], "Patch 7 paths")
+        require(row["old_hits"] + row["added"] == row["hits"] and row["lost"] == 0, "Link changes")
+    require(cross["reader"]["total"] == 17150 and not cross["reader"]["rank_changes"], "Passage counts")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

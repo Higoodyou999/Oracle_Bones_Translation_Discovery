@@ -72,5 +72,6 @@ The last column identifies the archived run. These identifiers keep old checkpoi
 | V5 Patch 6 | Adding historical rubbing plates and consolidating identical files | 38 |
 | V5 Patch 7 | Matching fragments and testing shape, grammar and reading order | 39 |
 | V5 Patch 8 | Ritual recipients, new sign leads and paired rubbing paths | 40 |
+| V5 Patch 9 | Predicting specific meanings across bones and comparing paired reading paths | 41 |
 
 The first two joint models are part of V1 Patch 8 and V2 Patch 1. The calendar and parallel-passage work have their own entries, J3 and J4. The fifth joint model is part of V3 Patch 1.

@@ -2,11 +2,19 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 42 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 43 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 9 · A name in two campaign questions
+
+**H33042 and H33043** likely name the people or territory targeted in a campaign. A known pair uses the same name with and without 方 (fāng). The historical name in our pair remains open.
+
+Combining contexts gave the correct meaning group for 21 of 40 withheld sign types, up from 14 with one example. Fifteen of 153 recurring labels stayed consistent across two ways of grouping the evidence. The reader now shows the failures alongside the strongest cases.
+
+[Read the campaign comparison](docs/V5-Patch-9.md) · [Aggregate results](results/V5-Patch-9.json) · [Patch guide](docs/patch-guide.md#v5)
 
 ## V5 Patch 8 · Who received the offering?
 
-On **H33348**, grammar favors a recipient over a ritual location. The model also mistook seven of eight known ritual places for recipients. We left the sign unresolved and lowered its review priority. A possible destination on H8246 and H8249 is our strongest new lead.
+On **H33348**, grammar favors a recipient over a ritual location. The model also mistook seven of eight known ritual places for recipients. We left the sign unresolved and lowered its review priority. A possible destination on H8246 and H8249 led the new checks in Patch 8.
 
 The reader now compares 306 occurrences across 261 catalogue records. Eleven provisional translations changed. An optional comparison of paired rubbings recovered two correct links and added two errors.
 

@@ -1,6 +1,6 @@
 # Project Oracle · Patch guide
 
-**42 patches across five versions** · From V1 Patch 1 through V5 Patch 8
+**43 patches across five versions** · From V1 Patch 1 through V5 Patch 9
 
 A **version** begins when the research question changes. A **patch** records an update within that version. Patch numbers restart at 1. Each row below explains what changed and what we learned.
 
@@ -10,7 +10,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 8 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 9 patches
 
 [Milestone log](../CHANGELOG.md) · [Archive run numbers](releases.md) · [How we measure results](evaluation.md)
 
@@ -114,6 +114,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5 Patch 6** | Added 717 historical plates and 11 photographs. Consolidated byte-identical image copies while preserving catalogue paths. |
 | **V5 Patch 7** | Matched 622 regions to existing imagery. The order model gained 11 net correct links on held-out regions. Five passage drafts changed. [Full milestone](V5-Patch-7.md) |
 | **V5 Patch 8** | **Place or recipient?** The grammar test favored a recipient on H33348 but missed seven of eight ritual places. We added a comparison of 306 occurrences, three leads and an optional paired-scan overlay with two gains and two errors. [Study and evidence](V5-Patch-8.md) |
+| **V5 Patch 9** | **A campaign target.** Comparing contexts recovered the meaning group for 21 of 40 unseen sign types. H33042 and H33043 likely name a group under attack. Nine drafts changed. The optional paired order added one fewer error overall. [Study and tests](V5-Patch-9.md) |
 
 ## Further reading
 
@@ -123,4 +124,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5 Patch 8. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5 Patch 9. The project keeps full inscriptions, images, models and the working reader in the local research archive.

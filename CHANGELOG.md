@@ -4,7 +4,15 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 42 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 43 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 9 · Testing specific meanings across bones
+
+- Moved H33042 and H33043 to first in the research rankings. A focused grammar test distinguished campaign targets from sacrificial counts or victims in 57 of 59 known examples. The group’s name remains unresolved.
+- Added a comparison of 153 recurring labels, with 15 consistent leads and four detailed catalogue checks. Nine draft translations changed. No new sign was verified.
+- Added a paired-scan reading path for H4087. The new comparison matches 235 reference links with one fewer false link overall. H6661 still benefits from the previous overlay.
+
+[Read the study](docs/V5-Patch-9.md) · [Aggregate results](results/V5-Patch-9.json)
 
 ## V5 Patch 8 · Ritual recipients and new leads
 

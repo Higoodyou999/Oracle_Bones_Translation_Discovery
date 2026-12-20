@@ -1,0 +1,114 @@
+{
+  "release": "V5 Patch 9",
+  "grammar": {
+    "controls": {
+      "n": 4445,
+      "hits": 1429,
+      "three": 2261
+    },
+    "types": {
+      "n": 40,
+      "hits": 21,
+      "three": 31
+    },
+    "exact": {
+      "n": 1158,
+      "hits": 402,
+      "three": 638
+    },
+    "single_first": 14,
+    "commonest": 94
+  },
+  "secondary": {
+    "n": 40,
+    "hits": 22,
+    "three": 32
+  },
+  "campaign": {
+    "columns": [
+      "campaign targets",
+      "counts or victims"
+    ],
+    "total": [
+      34,
+      25
+    ],
+    "hits": {
+      "full": [
+        33,
+        24
+      ],
+      "blind": [
+        33,
+        23
+      ],
+      "left": [
+        31,
+        20
+      ]
+    }
+  },
+  "screen": {
+    "usable_positions": 1535,
+    "grouped": 449,
+    "recurring": 153,
+    "consistent": 15,
+    "known_selected": 12,
+    "known_correct": 10,
+    "admissions": 0,
+    "decipherments": 0
+  },
+  "order": {
+    "train": {
+      "regions": 328,
+      "possible": 2076,
+      "reachable": 1858,
+      "old": 1971,
+      "old_hits": 1571,
+      "pred": 2007,
+      "hits": 1607,
+      "added": 36,
+      "lost": 0
+    },
+    "cal": {
+      "regions": 48,
+      "possible": 284,
+      "reachable": 259,
+      "old": 283,
+      "old_hits": 212,
+      "pred": 285,
+      "hits": 214,
+      "added": 2,
+      "lost": 0
+    },
+    "other view": {
+      "regions": 62,
+      "possible": 304,
+      "reachable": 271,
+      "old": 285,
+      "old_hits": 205,
+      "pred": 287,
+      "hits": 207,
+      "added": 2,
+      "lost": 0
+    },
+    "test": {
+      "regions": 46,
+      "possible": 311,
+      "reachable": 280,
+      "old": 290,
+      "old_hits": 233,
+      "pred": 293,
+      "hits": 235,
+      "added": 2,
+      "lost": 0
+    }
+  },
+  "reader": {
+    "total": 17150,
+    "revised": 9,
+    "rank_changes": 0,
+    "research_priorities": 4,
+    "overlays": 39
+  }
+}
