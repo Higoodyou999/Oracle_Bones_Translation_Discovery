@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 44 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 45 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -202,6 +202,21 @@ def main():
     for key, row in shape["order"].items():
         require(row["old_hits"] == study["order"][key]["hits"], "Reference paths")
         require(row["old_hits"] + row["added"] == row["hits"] and not row["lost"], "Path preservation")
+    parts = json.loads((RESULTS / "V5-Patch-11.json").read_text(encoding="utf8"))
+    require(parts["release"] == labels["43"]["name"], "Component study")
+    trials = parts["visual"]["controls"]
+    for metric in ("n", "top", "three", "whole"):
+        require(trials["all"][metric] == trials["names and actions"][metric] + trials["ritual"][metric], "Part totals")
+    require(trials["all"]["n"] == parts["visual"]["resampled"]["all"]["n"] == 1800, "Reference comparisons")
+    for row in parts["focus"].values():
+        require(0 <= row["votes"] <= row["sets"] == 48, "Reference sets")
+    for panel in parts["grammar"].values():
+        for row in panel.values():
+            require(row["hits"] <= min(row["truth"], row["called"]) <= row["n"], "Grammar controls")
+    protected = parts["order"]["protected"]
+    raw = parts["order"]["raw"]
+    require(protected["hits"] == raw["hits"] and protected["pred"] + 1 == raw["pred"], "Separate paths")
+    require(parts["order"]["post_hoc"] and parts["reader"]["rank_changes"] == 0, "Comparison scope")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

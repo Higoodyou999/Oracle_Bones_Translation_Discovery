@@ -2,7 +2,15 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 44 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 45 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 11 · A name and a ritual
+
+On **H9055**, the missing subject could be a person. Both carvings resemble 行 (xíng), but neither establishes the name. On **H22698**, the libation sign 祼 (guàn) came first in none of 48 repeated comparisons. The translation now leaves the type of ancestral rite open.
+
+The reader compares stroke ends, junctions and individual regions across 64 carvings. Eight provisional translations changed. A new reading-order layer keeps established paths separate.
+
+[Study the two cases](docs/V5-Patch-11.md) · [Aggregate results](results/V5-Patch-11.json) · [Patch guide](docs/patch-guide.md#v5)
 
 ## V5 Patch 10 · What did the drawings add?
 

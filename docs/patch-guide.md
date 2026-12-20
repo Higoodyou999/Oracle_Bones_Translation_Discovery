@@ -1,6 +1,6 @@
 # Project Oracle · Patch guide
 
-**44 patches across five versions** · From V1 Patch 1 through V5 Patch 10
+**45 patches across five versions** · From V1 Patch 1 through V5 Patch 11
 
 A **version** begins when the research question changes. A **patch** records an update within that version. Patch numbers restart at 1. Each row below explains what changed and what we learned.
 
@@ -10,7 +10,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 10 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 11 patches
 
 [Milestone log](../CHANGELOG.md) · [Archive run numbers](releases.md) · [How we measure results](evaluation.md)
 
@@ -116,6 +116,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5 Patch 8** | **Place or recipient?** The grammar test favored a recipient on H33348 but missed seven of eight ritual places. We added a comparison of 306 occurrences, three leads and an optional paired-scan overlay with two gains and two errors. [Study and evidence](V5-Patch-8.md) |
 | **V5 Patch 9** | **A campaign target.** Comparing contexts recovered the meaning group for 21 of 40 unseen sign types. H33042 and H33043 likely name a group under attack. Nine drafts changed. The optional paired order added one fewer error overall. [Study and tests](V5-Patch-9.md) |
 | **V5 Patch 10** | **Comparing shape and grammar.** The model recognized 1,031 of 1,158 familiar words and tied grammar alone on unseen types. We ranked 15 leads and revised 13 drafts. H31983 has a published reading of Bì. [Study and tests](V5-Patch-10.md) |
+| **V5 Patch 11** | **Comparing individual strokes.** We tested a possible personal name on H9055 and found weaker evidence for a libation on H22698. Eight drafts changed. The reader can compare separate areas of the same sign. [Study and tests](V5-Patch-11.md) |
 
 ## Further reading
 
@@ -125,4 +126,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5 Patch 10. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5 Patch 11. The project keeps full inscriptions, images, models and the working reader in the local research archive.

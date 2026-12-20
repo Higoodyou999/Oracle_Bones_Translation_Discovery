@@ -4,7 +4,15 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 44 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 45 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 11 · Comparing parts of a sign
+
+- Compared 64 carvings against 20 withheld sign types. Regional scoring recovered 1,601 of 1,800 known labels, three more than whole-sign scoring.
+- Kept a possible name on H9055 and lowered the libation hypothesis on H22698. Eight provisional passages changed. Neither case is a new decipherment.
+- Added an optional order layer that preserved the Patch 10 links and recovered two more on H20208 and H542. We introduced the rule after seeing a mistaken connection on H4087. A fresh test is still needed.
+
+[Compare the evidence](docs/V5-Patch-11.md) · [Aggregate results](results/V5-Patch-11.json)
 
 ## V5 Patch 10 · Sign shape and grammar
 

@@ -306,5 +306,12 @@
     "title": "Combining sign shape and grammar to test fifteen recurring readings",
     "version": 5,
     "patch": 10
+  },
+  "43": {
+    "name": "V5 Patch 11",
+    "phase": "Shang grammar and passage translation",
+    "title": "Testing sign components, names and libations on H9055 and H22698",
+    "version": 5,
+    "patch": 11
   }
 }

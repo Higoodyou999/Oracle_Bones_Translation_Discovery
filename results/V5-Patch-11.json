@@ -1,0 +1,271 @@
+{
+  "release": "V5 Patch 11",
+  "visual": {
+    "training_examples": 22539,
+    "training_types": 302,
+    "held_types": 20,
+    "reference_objects": 100,
+    "choices": 10,
+    "controls": {
+      "all": {
+        "n": 1800,
+        "top": 1601,
+        "whole": 1598,
+        "drawing": 1584,
+        "rubbing": 1348,
+        "upper": 1482,
+        "lower": 1435,
+        "left": 1519,
+        "right": 1438,
+        "three": 1753
+      },
+      "names and actions": {
+        "n": 783,
+        "top": 696,
+        "whole": 690,
+        "drawing": 691,
+        "rubbing": 607,
+        "upper": 664,
+        "lower": 630,
+        "left": 639,
+        "right": 659,
+        "three": 760
+      },
+      "ritual": {
+        "n": 1017,
+        "top": 905,
+        "whole": 908,
+        "drawing": 893,
+        "rubbing": 741,
+        "upper": 818,
+        "lower": 805,
+        "left": 880,
+        "right": 779,
+        "three": 993
+      },
+      "行": {
+        "n": 84,
+        "top": 83,
+        "whole": 83,
+        "drawing": 84,
+        "rubbing": 73,
+        "upper": 84,
+        "lower": 81,
+        "left": 83,
+        "right": 74,
+        "three": 84
+      },
+      "祼": {
+        "n": 226,
+        "top": 189,
+        "whole": 189,
+        "drawing": 190,
+        "rubbing": 149,
+        "upper": 152,
+        "lower": 161,
+        "left": 178,
+        "right": 168,
+        "three": 216
+      },
+      "祭": {
+        "n": 46,
+        "top": 37,
+        "whole": 37,
+        "drawing": 38,
+        "rubbing": 28,
+        "upper": 33,
+        "lower": 34,
+        "left": 36,
+        "right": 23,
+        "three": 42
+      }
+    },
+    "resampled": {
+      "all": {
+        "n": 1800,
+        "right": 1647
+      },
+      "行": {
+        "n": 84,
+        "right": 83,
+        "calls": 126
+      },
+      "祼": {
+        "n": 226,
+        "right": 184,
+        "calls": 193
+      },
+      "祭": {
+        "n": 46,
+        "right": 43,
+        "calls": 49
+      }
+    }
+  },
+  "focus": {
+    "H9055": {
+      "candidate": "行",
+      "votes": 45,
+      "sets": 48,
+      "grammar": {
+        "full": 3,
+        "trim": 4
+      }
+    },
+    "H9055 second": {
+      "candidate": "行",
+      "votes": 44,
+      "sets": 48,
+      "grammar": {
+        "full": 3,
+        "trim": 4
+      }
+    },
+    "H22698": {
+      "candidate": "祼",
+      "votes": 0,
+      "sets": 48,
+      "grammar": {
+        "full": 3,
+        "trim": 0
+      }
+    },
+    "H30920": {
+      "candidate": "祼",
+      "votes": 43,
+      "sets": 48,
+      "grammar": null
+    }
+  },
+  "grammar": {
+    "all roles": {
+      "full": {
+        "n": 3841,
+        "correct": 1768,
+        "truth": 350,
+        "called": 1121,
+        "hits": 126
+      },
+      "trim": {
+        "n": 3841,
+        "correct": 1718,
+        "truth": 350,
+        "called": 1205,
+        "hits": 143
+      }
+    },
+    "negation": {
+      "full": {
+        "n": 91,
+        "correct": 54,
+        "truth": 24,
+        "called": 40,
+        "hits": 17
+      },
+      "trim": {
+        "n": 91,
+        "correct": 45,
+        "truth": 24,
+        "called": 37,
+        "hits": 14
+      }
+    },
+    "before fu qi": {
+      "full": {
+        "n": 20,
+        "correct": 11,
+        "truth": 13,
+        "called": 18,
+        "hits": 11
+      },
+      "trim": {
+        "n": 20,
+        "correct": 8,
+        "truth": 13,
+        "called": 9,
+        "hits": 6
+      }
+    },
+    "all rites": {
+      "full": {
+        "n": 1236,
+        "correct": 1085,
+        "truth": 172,
+        "called": 247,
+        "hits": 134
+      },
+      "trim": {
+        "n": 1236,
+        "correct": 1029,
+        "truth": 172,
+        "called": 289,
+        "hits": 127
+      }
+    },
+    "king": {
+      "full": {
+        "n": 185,
+        "correct": 139,
+        "truth": 64,
+        "called": 104,
+        "hits": 61
+      },
+      "trim": {
+        "n": 185,
+        "correct": 117,
+        "truth": 64,
+        "called": 116,
+        "hits": 56
+      }
+    },
+    "ending": {
+      "full": {
+        "n": 81,
+        "correct": 47,
+        "truth": 45,
+        "called": 77,
+        "hits": 44
+      },
+      "trim": {
+        "n": 81,
+        "correct": 51,
+        "truth": 45,
+        "called": 59,
+        "hits": 37
+      }
+    }
+  },
+  "order": {
+    "raw": {
+      "regions": 46,
+      "possible": 311,
+      "reachable": 280,
+      "old": 290,
+      "old_hits": 233,
+      "pred": 294,
+      "hits": 236,
+      "added": 3,
+      "lost": 0
+    },
+    "protected": {
+      "regions": 46,
+      "possible": 311,
+      "reachable": 280,
+      "old": 290,
+      "old_hits": 233,
+      "pred": 293,
+      "hits": 236,
+      "added": 3,
+      "lost": 0
+    },
+    "post_hoc": true
+  },
+  "reader": {
+    "total": 17150,
+    "changed": 8,
+    "rank_changes": 0,
+    "carvings": 64,
+    "overlays": 73,
+    "new_decipherments": 0
+  }
+}
