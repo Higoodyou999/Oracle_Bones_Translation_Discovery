@@ -1,0 +1,86 @@
+{
+  "release": "V5 Patch 14",
+  "name_proxy": {
+    "labels": 12,
+    "comparisons": 364,
+    "correct": 134,
+    "ties": 26,
+    "masked_ties": 4,
+    "identity_verified": false
+  },
+  "visual": {
+    "train_contrasts": 19389,
+    "cross_subtype": 6317,
+    "held_types": 20,
+    "known": 1799,
+    "hits": 1192,
+    "swapped_known": 100,
+    "swapped_hits": 66,
+    "prior_recognizer_retained": true
+  },
+  "rite_controls": {
+    "n": 1067,
+    "positives": 51,
+    "correct_calls": 43,
+    "false_calls": 0,
+    "unseen_rival_types": 9,
+    "unseen_rival_positions": 1016,
+    "four_or_more_false_votes": 5,
+    "lookalike": "H25246",
+    "pair_n": 170,
+    "pair_correct": 169
+  },
+  "fork": {
+    "folds": 5,
+    "records": {
+      "H22698": {
+        "shape": 1,
+        "joint": 4,
+        "two_choices": 5,
+        "visual_rank": 5
+      },
+      "H22706": {
+        "shape": 0,
+        "joint": 0,
+        "two_choices": 0,
+        "visual_rank": 6
+      },
+      "H23038": {
+        "shape": 0,
+        "joint": 0,
+        "two_choices": 0,
+        "visual_rank": 6
+      },
+      "H4104": {
+        "shape": 0,
+        "joint": 0,
+        "two_choices": 0,
+        "visual_rank": 5
+      }
+    }
+  },
+  "order": {
+    "training": 36700,
+    "rivals": 10899,
+    "calibration_regions": 48,
+    "held_regions": 46,
+    "reference": 311,
+    "prior_hits": 236,
+    "prior_links": 293,
+    "hits": 238,
+    "links": 295,
+    "added": 4,
+    "removed": 2,
+    "gained": 2,
+    "lost": 0,
+    "optional": true
+  },
+  "reader": {
+    "drafts": 8,
+    "research_entries": 14,
+    "paused_groups": 19,
+    "passages": 17150,
+    "rank_changes": 0,
+    "confirmed_words": 0
+  }
+}

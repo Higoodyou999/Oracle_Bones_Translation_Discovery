@@ -4,7 +4,15 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 47 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 48 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 14 · Shared names and competing ritual readings
+
+- Compared H9051 and H9037 after removing their shared formula. The person’s identity remains open.
+- Tested the four forked signs separately. H22698 is the strongest candidate for 祭 (jì). The other three readings are withheld.
+- Revised eight drafts. The optional rubbing layer gained two correct links without losing a correct one. Two additions lack reference support.
+
+[Study and controls](docs/V5-Patch-14.md)
 
 ## V5 Patch 13 · Handwriting and ritual sign groups
 

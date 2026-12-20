@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 47 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 48 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -237,6 +237,17 @@ def main():
     held_links = shapes["order"]["held"]
     require(held_links["before"] == held_links["after"] == 236 and held_links["changed"] == 0, "Unchanged held-out order")
     require(shapes["reader"]["passage_rank_changes"] == 0, "Passage ranking")
+    names = json.loads((RESULTS / "V5-Patch-14.json").read_text(encoding="utf8"))
+    require(names["release"] == labels["46"]["name"], "Name and ritual comparison")
+    require(not names["name_proxy"]["identity_verified"], "Identity withheld")
+    rites = names["rite_controls"]
+    require(rites["correct_calls"] <= rites["positives"] <= rites["n"], "Ritual checks")
+    require(rites["unseen_rival_positions"] + rites["positives"] == rites["n"], "Withheld alternatives")
+    require(sorted(v["joint"] for v in names["fork"]["records"].values()) == [0, 0, 0, 4], "Four forked examples")
+    links = names["order"]
+    require(links["hits"] == links["prior_hits"] + links["gained"] - links["lost"], "Correct links")
+    require(links["links"] == links["prior_links"] + links["added"] - links["removed"], "Spacing overlay")
+    require(names["reader"]["rank_changes"] == names["reader"]["confirmed_words"] == 0, "Preserved claims")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

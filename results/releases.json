@@ -327,5 +327,12 @@
     "title": "Matching handwriting on H9055 and separating H22698 by shape",
     "version": 5,
     "patch": 13
+  },
+  "46": {
+    "name": "V5 Patch 14",
+    "phase": "Shang grammar and passage translation",
+    "title": "Testing shared names and four forked signs with rival ritual readings",
+    "version": 5,
+    "patch": 14
   }
 }

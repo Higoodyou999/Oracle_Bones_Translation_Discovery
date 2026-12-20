@@ -2,7 +2,15 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 47 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 48 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 14 · Is the name the same?
+
+H9051 and H9037 have parallel questions. After masking the repeated wording, neither record supplies a date, title or other clue that could identify the person.
+
+Of four forked signs, only H22698 received strong support for 祭 (jì) in the combined model. A close visual alternative also misled the model when its type was withheld. The reading remains provisional. The new rubbing comparison recovered two correct links and added two unsupported ones.
+
+[See the comparisons](docs/V5-Patch-14.md) · [Test results](results/V5-Patch-14.json)
 
 ## V5 Patch 13 · The same question in two spellings?
 
