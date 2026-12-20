@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 55 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 56 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -362,6 +362,26 @@ def main():
     require(details["scored_changes"] == 27 and paths["reader"]["visual_ranks"] == chosen["sequences"] == 1569, "Visual ranking")
     require(paths["reader"]["archive_ranks_changed"] == 0 and not paths["reader"]["default_order_changed"], "Archive preservation")
     require(paths["training"]["test_pages"] == 994 and paths["bootstrap"]["units"] == 990 and len(paths["metrics"]) == 13, "Cohort")
+    safety = json.loads((RESULTS / "V5-Patch-22.json").read_text(encoding="utf8"))
+    require(safety["release"] == labels["54"]["name"], "Safety questions milestone")
+    sr = safety["reader"]
+    require(sr["passages"] == 17150 and sr["readings"] == 77 and sr["positions"] == 1363, "Reader coverage")
+    require(sr["strict"] == 2 and sr["confirmed_words"] == sr["archive_ranks_changed"] == 0, "Unresolved signs")
+    g = safety["grammar"]
+    require(g["known"]["wuw"]["correct_family"] == 158 and g["known"]["wuw"]["passed"] == 160, "Family test")
+    require(g["adversarial"]["n"] == 9 and g["adversarial"]["exact"] == 0, "Exceptions")
+    require(g["query"]["full"]["ten"]["passed"] == sr["accepted_contexts"] == 73, "Eligible interpretations")
+    ri = safety["recognition"]
+    jj = ri["control"]
+    require(jj["joint"] == jj["shape"] + jj["recovered"] - jj["lost"] == 13947, "Joint label comparison")
+    require(ri["target_accepts"] == 0 and not ri["parts"]["passed"], "Withheld assignments")
+    follow = safety["follow_up"]
+    rb = follow["rubbing"]
+    require(rb["all"]["n"] == jj["samples"] == 14462 and follow["changed"] == 2575, "Held positions")
+    for segment in ("all", "low", "higher"):
+        subset = rb[segment]
+        require(subset["pred"] == subset["raw"] + subset["recovered"] - subset["lost"], "Rubbing changes")
+    require(rb["all"]["pred"] == rb["low"]["pred"] + rb["higher"]["pred"] == 12643, "Rubbing totals")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

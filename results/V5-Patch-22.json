@@ -1,0 +1,1103 @@
+{
+  "release": "V5 Patch 22",
+  "reader": {
+    "date_pairs": 52,
+    "judgments": 29,
+    "readings": 77,
+    "objects": 36,
+    "ranks": 77,
+    "positions": 1363,
+    "ranked_paths": 6,
+    "old16": 11,
+    "changed": 4,
+    "eligible": 110,
+    "strict": 2,
+    "positions_with_pinyin": 1179,
+    "phrases": 305,
+    "prior_grade_changes": 0,
+    "archive_ranks_changed": 0,
+    "passages": 17150,
+    "confirmed_words": 0,
+    "held_places": 81,
+    "accepted_contexts": 73
+  },
+  "training": {
+    "vocabulary": 713,
+    "groups": {
+      "fit": 6520,
+      "dev": 1157,
+      "test": 1972,
+      "none": 183
+    },
+    "fit": 54317,
+    "development": 9211,
+    "test": 16706,
+    "excluded": 183,
+    "gpu": "NVIDIA GeForce RTX 5070 Ti",
+    "images": 47045,
+    "image_labels": 167,
+    "image_dev": 7948,
+    "models": {
+      "language": 3,
+      "visual": 2
+    },
+    "fusion": [
+      0.6977139115333557,
+      0.8820221424102783,
+      0.30685287714004517
+    ]
+  },
+  "grammar": {
+    "known": {
+      "all": {
+        "n": 16706,
+        "objects": 1972,
+        "passed": 169,
+        "objects_passed": 125,
+        "huo": 131,
+        "you": 174,
+        "shoulder": 0,
+        "huo3": 335,
+        "you3": 351,
+        "group_mean": 0.018982,
+        "unseen": 14369,
+        "covered": 16476,
+        "exact": 6746,
+        "five": 11165,
+        "pair": 4240,
+        "four": 3574,
+        "correct_family": 167,
+        "correct_exact": 156,
+        "group_truth": 315,
+        "lower": 0.95788,
+        "objects_clean": 123,
+        "objects_lower": 0.94354
+      },
+      "novel": {
+        "n": 14369,
+        "objects": 1805,
+        "passed": 119,
+        "objects_passed": 102,
+        "huo": 92,
+        "you": 137,
+        "shoulder": 0,
+        "huo3": 264,
+        "you3": 245,
+        "group_mean": 0.01696,
+        "unseen": 14369,
+        "covered": 14165,
+        "exact": 5637,
+        "five": 9474,
+        "pair": 3494,
+        "four": 2465,
+        "correct_family": 118,
+        "correct_exact": 108,
+        "group_truth": 243,
+        "lower": 0.95393,
+        "objects_clean": 101,
+        "objects_lower": 0.94654
+      },
+      "wuw": {
+        "n": 239,
+        "objects": 184,
+        "passed": 160,
+        "objects_passed": 118,
+        "huo": 88,
+        "you": 114,
+        "shoulder": 0,
+        "huo3": 199,
+        "you3": 176,
+        "group_mean": 0.778811,
+        "unseen": 182,
+        "covered": 238,
+        "exact": 178,
+        "five": 218,
+        "pair": 162,
+        "four": 140,
+        "correct_family": 158,
+        "correct_exact": 147,
+        "group_truth": 189,
+        "lower": 0.95557,
+        "objects_clean": 116,
+        "objects_lower": 0.9403
+      },
+      "novel_wuw": {
+        "n": 182,
+        "objects": 157,
+        "passed": 111,
+        "objects_passed": 96,
+        "huo": 54,
+        "you": 93,
+        "shoulder": 0,
+        "huo3": 144,
+        "you3": 147,
+        "group_mean": 0.745237,
+        "unseen": 182,
+        "covered": 181,
+        "exact": 127,
+        "five": 166,
+        "pair": 112,
+        "four": 90,
+        "correct_family": 110,
+        "correct_exact": 100,
+        "group_truth": 139,
+        "lower": 0.95073,
+        "objects_clean": 95,
+        "objects_lower": 0.94333
+      },
+      "ten": {
+        "n": 54,
+        "objects": 31,
+        "passed": 49,
+        "objects_passed": 29,
+        "huo": 54,
+        "you": 0,
+        "shoulder": 0,
+        "huo3": 54,
+        "you3": 11,
+        "group_mean": 0.914818,
+        "unseen": 22,
+        "covered": 54,
+        "exact": 54,
+        "five": 54,
+        "pair": 54,
+        "four": 47,
+        "correct_family": 49,
+        "correct_exact": 49,
+        "group_truth": 54,
+        "lower": 0.9273,
+        "objects_clean": 29,
+        "objects_lower": 0.88303
+      },
+      "king": {
+        "n": 68,
+        "objects": 58,
+        "passed": 68,
+        "objects_passed": 58,
+        "huo": 17,
+        "you": 51,
+        "shoulder": 0,
+        "huo3": 67,
+        "you3": 68,
+        "group_mean": 0.972083,
+        "unseen": 64,
+        "covered": 68,
+        "exact": 59,
+        "five": 68,
+        "pair": 59,
+        "four": 55,
+        "correct_family": 68,
+        "correct_exact": 59,
+        "group_truth": 68,
+        "lower": 0.94653,
+        "objects_clean": 58,
+        "objects_lower": 0.93788
+      },
+      "after": {
+        "n": 117,
+        "objects": 105,
+        "passed": 43,
+        "objects_passed": 38,
+        "huo": 17,
+        "you": 63,
+        "shoulder": 0,
+        "huo3": 78,
+        "you3": 97,
+        "group_mean": 0.60371,
+        "unseen": 96,
+        "covered": 116,
+        "exact": 65,
+        "five": 96,
+        "pair": 49,
+        "four": 38,
+        "correct_family": 41,
+        "correct_exact": 39,
+        "group_truth": 67,
+        "lower": 0.84545,
+        "objects_clean": 36,
+        "objects_lower": 0.82715
+      }
+    },
+    "adversarial": {
+      "n": 9,
+      "objects": 4,
+      "passed": 8,
+      "objects_passed": 4,
+      "huo": 9,
+      "you": 0,
+      "shoulder": 0,
+      "huo3": 9,
+      "you3": 3,
+      "group_mean": 0.879499,
+      "unseen": 9,
+      "covered": 9,
+      "exact": 0,
+      "five": 0,
+      "pair": 0,
+      "four": 0,
+      "correct_family": 0,
+      "correct_exact": 0,
+      "group_truth": 0,
+      "lower": 0.0,
+      "objects_clean": 0,
+      "objects_lower": 0.0
+    },
+    "ordinary_and_challenge": {
+      "n": 57,
+      "right": 49,
+      "lower": 0.74676
+    },
+    "temperatures": [
+      1.12,
+      1.1,
+      1.1
+    ],
+    "upper_group_count": 74,
+    "guard_threshold": 0.8,
+    "query": {
+      "full": {
+        "all": {
+          "n": 110,
+          "objects": 49,
+          "passed": 74,
+          "objects_passed": 36,
+          "huo": 89,
+          "you": 9,
+          "shoulder": 0,
+          "huo3": 94,
+          "you3": 64,
+          "group_mean": 0.723738,
+          "unseen": 109
+        },
+        "ten": {
+          "n": 76,
+          "objects": 35,
+          "passed": 73,
+          "objects_passed": 35,
+          "huo": 76,
+          "you": 0,
+          "shoulder": 0,
+          "huo3": 76,
+          "you3": 45,
+          "group_mean": 0.892189,
+          "unseen": 76
+        },
+        "after": {
+          "n": 19,
+          "objects": 17,
+          "passed": 1,
+          "objects_passed": 1,
+          "huo": 10,
+          "you": 8,
+          "shoulder": 0,
+          "huo3": 15,
+          "you3": 17,
+          "group_mean": 0.536626,
+          "unseen": 19
+        }
+      },
+      "local": {
+        "all": {
+          "n": 110,
+          "objects": 49,
+          "passed": 80,
+          "objects_passed": 37,
+          "huo": 79,
+          "you": 19,
+          "shoulder": 0,
+          "huo3": 97,
+          "you3": 76,
+          "group_mean": 0.739971,
+          "unseen": 109
+        },
+        "ten": {
+          "n": 76,
+          "objects": 35,
+          "passed": 74,
+          "objects_passed": 35,
+          "huo": 76,
+          "you": 0,
+          "shoulder": 0,
+          "huo3": 76,
+          "you3": 48,
+          "group_mean": 0.862147,
+          "unseen": 76
+        },
+        "after": {
+          "n": 19,
+          "objects": 17,
+          "passed": 6,
+          "objects_passed": 5,
+          "huo": 1,
+          "you": 17,
+          "shoulder": 0,
+          "huo3": 17,
+          "you3": 19,
+          "group_mean": 0.71825,
+          "unseen": 19
+        }
+      },
+      "no_ten": {
+        "all": {
+          "n": 110,
+          "objects": 49,
+          "passed": 27,
+          "objects_passed": 17,
+          "huo": 74,
+          "you": 22,
+          "shoulder": 0,
+          "huo3": 93,
+          "you3": 79,
+          "group_mean": 0.618498,
+          "unseen": 109
+        },
+        "ten": {
+          "n": 76,
+          "objects": 35,
+          "passed": 26,
+          "objects_passed": 16,
+          "huo": 64,
+          "you": 12,
+          "shoulder": 0,
+          "huo3": 76,
+          "you3": 58,
+          "group_mean": 0.750277,
+          "unseen": 76
+        },
+        "after": {
+          "n": 19,
+          "objects": 17,
+          "passed": 1,
+          "objects_passed": 1,
+          "huo": 10,
+          "you": 8,
+          "shoulder": 0,
+          "huo3": 15,
+          "you3": 18,
+          "group_mean": 0.532141,
+          "unseen": 19
+        }
+      },
+      "no_pair": {
+        "all": {
+          "n": 110,
+          "objects": 49,
+          "passed": 0,
+          "objects_passed": 0,
+          "huo": 50,
+          "you": 17,
+          "shoulder": 0,
+          "huo3": 72,
+          "you3": 47,
+          "group_mean": 0.164195,
+          "unseen": 109
+        },
+        "ten": {
+          "n": 76,
+          "objects": 35,
+          "passed": 0,
+          "objects_passed": 0,
+          "huo": 47,
+          "you": 14,
+          "shoulder": 0,
+          "huo3": 63,
+          "you3": 40,
+          "group_mean": 0.204288,
+          "unseen": 76
+        },
+        "after": {
+          "n": 19,
+          "objects": 17,
+          "passed": 0,
+          "objects_passed": 0,
+          "huo": 3,
+          "you": 1,
+          "shoulder": 0,
+          "huo3": 7,
+          "you3": 4,
+          "group_mean": 0.08592,
+          "unseen": 19
+        }
+      },
+      "left": {
+        "all": {
+          "n": 110,
+          "objects": 49,
+          "passed": 78,
+          "objects_passed": 36,
+          "huo": 90,
+          "you": 8,
+          "shoulder": 0,
+          "huo3": 98,
+          "you3": 41,
+          "group_mean": 0.757917,
+          "unseen": 109
+        },
+        "ten": {
+          "n": 76,
+          "objects": 35,
+          "passed": 74,
+          "objects_passed": 34,
+          "huo": 76,
+          "you": 0,
+          "shoulder": 0,
+          "huo3": 76,
+          "you3": 20,
+          "group_mean": 0.934157,
+          "unseen": 76
+        },
+        "after": {
+          "n": 19,
+          "objects": 17,
+          "passed": 4,
+          "objects_passed": 4,
+          "huo": 11,
+          "you": 8,
+          "shoulder": 0,
+          "huo3": 19,
+          "you3": 19,
+          "group_mean": 0.599586,
+          "unseen": 19
+        }
+      },
+      "no_dates": {
+        "all": {
+          "n": 110,
+          "objects": 49,
+          "passed": 79,
+          "objects_passed": 38,
+          "huo": 86,
+          "you": 12,
+          "shoulder": 0,
+          "huo3": 94,
+          "you3": 69,
+          "group_mean": 0.713083,
+          "unseen": 109
+        },
+        "ten": {
+          "n": 76,
+          "objects": 35,
+          "passed": 75,
+          "objects_passed": 35,
+          "huo": 76,
+          "you": 0,
+          "shoulder": 0,
+          "huo3": 76,
+          "you3": 48,
+          "group_mean": 0.868639,
+          "unseen": 76
+        },
+        "after": {
+          "n": 19,
+          "objects": 17,
+          "passed": 4,
+          "objects_passed": 4,
+          "huo": 7,
+          "you": 11,
+          "shoulder": 0,
+          "huo3": 14,
+          "you3": 18,
+          "group_mean": 0.558969,
+          "unseen": 19
+        }
+      }
+    }
+  },
+  "recognition": {
+    "control": {
+      "samples": 14462,
+      "objects": 1962,
+      "grammar": 6541,
+      "drawing": 13468,
+      "rubbing": 11368,
+      "shape": 13466,
+      "joint": 13947,
+      "recovered": 547,
+      "lost": 66,
+      "contrasts": {
+        "古吉": {
+          "n": 59,
+          "second": 43,
+          "grammar": {
+            "pair_right": 52,
+            "whole_right": 5,
+            "first_right": 16,
+            "second_right": 36
+          },
+          "drawing": {
+            "pair_right": 59,
+            "whole_right": 59,
+            "first_right": 16,
+            "second_right": 43
+          },
+          "rubbing": {
+            "pair_right": 56,
+            "whole_right": 51,
+            "first_right": 16,
+            "second_right": 40
+          },
+          "shape": {
+            "pair_right": 59,
+            "whole_right": 58,
+            "first_right": 16,
+            "second_right": 43
+          },
+          "joint": {
+            "pair_right": 59,
+            "whole_right": 59,
+            "first_right": 16,
+            "second_right": 43
+          }
+        },
+        "甲在": {
+          "n": 286,
+          "second": 90,
+          "grammar": {
+            "pair_right": 270,
+            "whole_right": 96,
+            "first_right": 190,
+            "second_right": 80
+          },
+          "drawing": {
+            "pair_right": 282,
+            "whole_right": 274,
+            "first_right": 196,
+            "second_right": 86
+          },
+          "rubbing": {
+            "pair_right": 267,
+            "whole_right": 222,
+            "first_right": 187,
+            "second_right": 80
+          },
+          "shape": {
+            "pair_right": 282,
+            "whole_right": 273,
+            "first_right": 196,
+            "second_right": 86
+          },
+          "joint": {
+            "pair_right": 281,
+            "whole_right": 278,
+            "first_right": 195,
+            "second_right": 86
+          }
+        },
+        "未巳": {
+          "n": 337,
+          "second": 206,
+          "grammar": {
+            "pair_right": 199,
+            "whole_right": 36,
+            "first_right": 76,
+            "second_right": 123
+          },
+          "drawing": {
+            "pair_right": 335,
+            "whole_right": 309,
+            "first_right": 130,
+            "second_right": 205
+          },
+          "rubbing": {
+            "pair_right": 328,
+            "whole_right": 264,
+            "first_right": 125,
+            "second_right": 203
+          },
+          "shape": {
+            "pair_right": 335,
+            "whole_right": 311,
+            "first_right": 129,
+            "second_right": 206
+          },
+          "joint": {
+            "pair_right": 336,
+            "whole_right": 324,
+            "first_right": 130,
+            "second_right": 206
+          }
+        }
+      }
+    },
+    "review": {
+      "samples": 239,
+      "objects": 44,
+      "grammar": 127,
+      "drawing": 214,
+      "rubbing": 144,
+      "shape": 209,
+      "joint": 227,
+      "recovered": 18,
+      "lost": 0,
+      "contrasts": {
+        "古吉": {
+          "n": 39,
+          "second": 38,
+          "grammar": {
+            "pair_right": 38,
+            "whole_right": 11,
+            "first_right": 0,
+            "second_right": 38
+          },
+          "drawing": {
+            "pair_right": 38,
+            "whole_right": 34,
+            "first_right": 1,
+            "second_right": 37
+          },
+          "rubbing": {
+            "pair_right": 31,
+            "whole_right": 15,
+            "first_right": 1,
+            "second_right": 30
+          },
+          "shape": {
+            "pair_right": 38,
+            "whole_right": 35,
+            "first_right": 1,
+            "second_right": 37
+          },
+          "joint": {
+            "pair_right": 38,
+            "whole_right": 36,
+            "first_right": 0,
+            "second_right": 38
+          }
+        },
+        "甲在": {
+          "n": 174,
+          "second": 80,
+          "grammar": {
+            "pair_right": 154,
+            "whole_right": 115,
+            "first_right": 77,
+            "second_right": 77
+          },
+          "drawing": {
+            "pair_right": 166,
+            "whole_right": 156,
+            "first_right": 91,
+            "second_right": 75
+          },
+          "rubbing": {
+            "pair_right": 137,
+            "whole_right": 109,
+            "first_right": 80,
+            "second_right": 57
+          },
+          "shape": {
+            "pair_right": 162,
+            "whole_right": 152,
+            "first_right": 88,
+            "second_right": 74
+          },
+          "joint": {
+            "pair_right": 169,
+            "whole_right": 166,
+            "first_right": 91,
+            "second_right": 78
+          }
+        },
+        "未巳": {
+          "n": 26,
+          "second": 13,
+          "grammar": {
+            "pair_right": 14,
+            "whole_right": 1,
+            "first_right": 8,
+            "second_right": 6
+          },
+          "drawing": {
+            "pair_right": 25,
+            "whole_right": 24,
+            "first_right": 13,
+            "second_right": 12
+          },
+          "rubbing": {
+            "pair_right": 25,
+            "whole_right": 20,
+            "first_right": 12,
+            "second_right": 13
+          },
+          "shape": {
+            "pair_right": 25,
+            "whole_right": 22,
+            "first_right": 13,
+            "second_right": 12
+          },
+          "joint": {
+            "pair_right": 25,
+            "whole_right": 25,
+            "first_right": 13,
+            "second_right": 12
+          }
+        }
+      }
+    },
+    "open_test": {
+      "calibration": {
+        "n": 9177,
+        "passed": 2687,
+        "correct": 2672,
+        "covered": {
+          "n": 7948,
+          "passed": 2675,
+          "right": 7643,
+          "hits": 2672,
+          "labels": 167,
+          "objects": 1144
+        },
+        "absent": {
+          "n": 1229,
+          "passed": 12,
+          "right": 0,
+          "hits": 0,
+          "labels": 467,
+          "objects": 654
+        }
+      },
+      "cutoff": 0.9802013,
+      "test": {
+        "n": 16640,
+        "passed": 4911,
+        "correct": 4875,
+        "covered": {
+          "n": 14462,
+          "passed": 4877,
+          "right": 13947,
+          "hits": 4875,
+          "labels": 167,
+          "objects": 1962
+        },
+        "absent": {
+          "n": 2178,
+          "passed": 34,
+          "right": 0,
+          "hits": 0,
+          "labels": 616,
+          "objects": 1144
+        }
+      },
+      "interventions": {
+        "raw": {
+          "n": 54,
+          "passed": 49,
+          "huo": 54
+        },
+        "在": {
+          "n": 54,
+          "passed": 49,
+          "huo": 54
+        },
+        "甲": {
+          "n": 54,
+          "passed": 26,
+          "huo": 54
+        },
+        "blank": {
+          "n": 54,
+          "passed": 49,
+          "huo": 54
+        }
+      },
+      "replicates": 20000,
+      "paired": {
+        "groups": 1962,
+        "difference": 481,
+        "interval": [
+          431.0,
+          534.0
+        ]
+      }
+    },
+    "target_accepts": 0,
+    "index": {
+      "records": 92394,
+      "groups": 9894,
+      "rare": {
+        "n": 265,
+        "first": 48,
+        "five": 78,
+        "accepted": 2,
+        "correct": 0
+      },
+      "target": {
+        "drawing": {
+          "n": 112,
+          "same": 106,
+          "accepted": 0
+        },
+        "rubbing": {
+          "n": 112,
+          "same": 58,
+          "accepted": 0
+        },
+        "paired": {
+          "n": 112,
+          "same": 104,
+          "accepted": 0
+        }
+      }
+    },
+    "parts": {
+      "virtual": {
+        "recognized": 1957,
+        "detected": 2574,
+        "n": 2576
+      },
+      "real": {
+        "drawing": {
+          "n": 67,
+          "whole": 0,
+          "real": 17,
+          "real5": 42,
+          "detected": 32
+        },
+        "rubbing": {
+          "n": 67,
+          "whole": 0,
+          "real": 4,
+          "real5": 24,
+          "detected": 20
+        },
+        "paired": {
+          "n": 67,
+          "whole": 0,
+          "real": 14,
+          "real5": 39,
+          "detected": 19
+        }
+      },
+      "passed": false
+    }
+  },
+  "sensitivity": {
+    "known": {
+      "raw": {
+        "n": 54,
+        "passed": 49,
+        "huo": 54
+      },
+      "在": {
+        "n": 54,
+        "passed": 49,
+        "huo": 54
+      },
+      "甲": {
+        "n": 54,
+        "passed": 26,
+        "huo": 54
+      },
+      "blank": {
+        "n": 54,
+        "passed": 49,
+        "huo": 54
+      }
+    },
+    "examples": {
+      "H35748": {
+        "raw": 0.639874,
+        "在": 0.912845,
+        "blank": 0.85778
+      },
+      "H35749": {
+        "raw": 0.682491,
+        "在": 0.93247,
+        "blank": 0.94456
+      }
+    }
+  },
+  "follow_up": {
+    "ablation": {
+      "objects": 1962,
+      "n": 14462,
+      "weights": [
+        1.0406512022018433,
+        0.3892361521720886
+      ],
+      "full": 13947,
+      "tests": {
+        "equal_images": {
+          "right": 13466,
+          "difference": 481,
+          "gains": 547,
+          "losses": 66,
+          "interval": [
+            431.0,
+            532.0
+          ]
+        },
+        "fixed_images": {
+          "right": 13531,
+          "difference": 416,
+          "gains": 477,
+          "losses": 61,
+          "interval": [
+            368.0,
+            464.0
+          ]
+        },
+        "fitted_images": {
+          "right": 13522,
+          "difference": 425,
+          "gains": 479,
+          "losses": 54,
+          "interval": [
+            377.0,
+            473.0
+          ]
+        },
+        "drawing_and_language": {
+          "right": 13922,
+          "difference": 25,
+          "gains": 69,
+          "losses": 44,
+          "interval": [
+            5.0,
+            45.0
+          ]
+        },
+        "rubbing_and_language": {
+          "right": 12283,
+          "difference": 1664,
+          "gains": 1732,
+          "losses": 68,
+          "interval": [
+            1486.975,
+            1864.0
+          ]
+        },
+        "no_labels": {
+          "right": 13620,
+          "difference": 327,
+          "gains": 369,
+          "losses": 42,
+          "interval": [
+            285.0,
+            369.0
+          ]
+        },
+        "read_neighbors": {
+          "right": 13901,
+          "difference": 46,
+          "gains": 62,
+          "losses": 16,
+          "interval": [
+            28.0,
+            64.0
+          ]
+        },
+        "rubbing_with_read_neighbors": {
+          "right": 11325,
+          "difference": 2622,
+          "gains": 2682,
+          "losses": 60,
+          "interval": [
+            2376.0,
+            2899.0
+          ]
+        }
+      },
+      "rubbing": {
+        "raw": 11368,
+        "with_context": 11325,
+        "gains": 1437,
+        "losses": 1480,
+        "interval": [
+          -175.0,
+          84.0
+        ]
+      },
+      "both": {
+        "raw": 13466,
+        "with_context": 13901,
+        "gains": 514,
+        "losses": 79,
+        "interval": [
+          387.0,
+          484.0
+        ]
+      },
+      "both_fitted": {
+        "raw": 13522,
+        "with_context": 13901,
+        "gains": 444,
+        "losses": 65,
+        "interval": [
+          333.0,
+          424.0
+        ]
+      },
+      "both_fixed": {
+        "raw": 13531,
+        "with_context": 13901,
+        "gains": 442,
+        "losses": 72,
+        "interval": [
+          325.0,
+          416.0
+        ]
+      }
+    },
+    "rubbing": {
+      "inputs": 16978,
+      "all": {
+        "n": 14462,
+        "groups": 1962,
+        "raw": 11368,
+        "pred": 12643,
+        "untuned": 11099,
+        "improvement": 1275,
+        "recovered": 1502,
+        "lost": 227,
+        "interval": [
+          1172.0,
+          1383.0
+        ]
+      },
+      "low": {
+        "n": 3651,
+        "groups": 1145,
+        "raw": 2991,
+        "pred": 3253,
+        "untuned": 2844,
+        "improvement": 262,
+        "recovered": 325,
+        "lost": 63,
+        "interval": [
+          219.0,
+          308.0
+        ]
+      },
+      "higher": {
+        "n": 10811,
+        "groups": 1867,
+        "raw": 8377,
+        "pred": 9390,
+        "untuned": 8255,
+        "improvement": 1013,
+        "recovered": 1177,
+        "lost": 164,
+        "interval": [
+          925.0,
+          1105.0
+        ]
+      }
+    },
+    "development": {
+      "weights": [
+        1.053153395652771,
+        0.3904915750026703,
+        0.3619779646396637,
+        0.1660882979631424
+      ],
+      "raw": 6238,
+      "pred": 6967,
+      "n": 7948,
+      "inputs": 9383,
+      "low_cut": 53.75952911376953
+    },
+    "changed": 2575,
+    "reused": true
+  }
+}

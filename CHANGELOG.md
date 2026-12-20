@@ -4,7 +4,16 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 55 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 56 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 22 · A recurring sign in a question about safety
+
+- Found contextual support for the sense “trouble” in 73 ten-day charges. Nine challenging spellings show why the final character stays unidentified.
+- Compared four disputed labels. The images and date sequence on H35530 favor Guǐsì. On H35748 and H35749, the rubbing and the drawing suggest different readings for a possible month marker.
+- Trained a model to use neighboring marks read directly from rubbings. The result rose from 11,368 to 12,643 correct labels out of 14,462. This follow-up used the same held groups with known boxes and order. All 2,575 label changes can be inspected.
+- Added 77 reviewed readings, 1,363 position notes and six dictionary phrases. The historical ranks, place holds and two open cases are unchanged.
+
+[See the comparison tests](docs/V5-Patch-22.md)
 
 ## V5 Patch 21 · Separating neighboring passages on whole rubbings
 

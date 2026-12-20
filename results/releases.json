@@ -383,5 +383,12 @@
     "title": "Separating wind passages and checking lost links on whole rubbings",
     "version": 5,
     "patch": 21
+  },
+  "54": {
+    "name": "V5 Patch 22",
+    "phase": "Shang grammar and passage translation",
+    "title": "A ten-day safety question and a test of competing sign readings",
+    "version": 5,
+    "patch": 22
   }
 }

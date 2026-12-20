@@ -2,7 +2,15 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 55 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 56 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 22 · What did the king hope to avoid?
+
+A composite sign probably refers to **trouble or misfortune** in 73 questions about the next ten days. H35589 asks whether the coming days will pass safely. Its favorable judgment is an interpretation of the cracks. The actual outcome remains unknown.
+
+The new model combined the rubbing with its own estimates of neighboring signs. It recovered **1,502 labels and lost 227** across 14,462 known positions, with boxes and order supplied. The reader shows every change. The 77 reviewed interpretations include four weaker comparisons. No new word has been verified.
+
+[Methods, examples and limits](docs/V5-Patch-22.md) · [Aggregate checks](results/V5-Patch-22.json)
 
 ## V5 Patch 21 · Ten complete passages recovered on whole rubbings
 

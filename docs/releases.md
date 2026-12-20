@@ -85,5 +85,6 @@ The last column identifies the archived run. These identifiers keep old checkpoi
 | V5 Patch 19 | Telling months from nights and testing the open sign in a burning rite on H33348 | 51 |
 | V5 Patch 20 | Recovering a line ending and distinguishing crack notes from divination questions | 52 |
 | V5 Patch 21 | Separating wind passages and checking lost links on whole rubbings | 53 |
+| V5 Patch 22 | A ten-day safety question and a test of competing sign readings | 54 |
 
 The first two joint models are part of V1 Patch 8 and V2 Patch 1. The calendar and parallel-passage work have their own entries, J3 and J4. The fifth joint model is part of V3 Patch 1.
