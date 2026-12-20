@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 53 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 54 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -330,6 +330,26 @@ def main():
     require(dates["role"]["exact_name"] is None and dates["reader"]["confirmed_words"] == 0, "Open reading")
     require(dates["reader"]["dictionary_total"] == gaps["reader"]["dictionary_entries"] + dates["reader"]["added_phrases"], "Dictionary history")
     require(dates["reader"]["passage_rank_changes"] == dates["search"]["accepted_open_readings"] == 0, "Conserved scores")
+    notes = json.loads((RESULTS / "V5-Patch-20.json").read_text(encoding="utf8"))
+    require(notes["release"] == labels["52"]["name"], "Crack notes milestone")
+    require(notes["reader"]["readings"] == 52 and notes["reader"]["notes"] == 438, "Corrections and notes")
+    require(notes["reader"]["confirmed_words"] == 0 and notes["reader"]["passage_rank_changes"] == 0, "Provisional status")
+    controls = notes["placement"]["test"]
+    ends = controls["terminal"]
+    require(ends["winner"] == ends["near"] + ends["recovered"] - ends["lost"] == 238, "Endpoint comparison")
+    require(ends["passed_right"] <= ends["passed"] <= ends["n"] and controls["mark"]["passed"] == 1, "Placement gate")
+    block = notes["blocks"]
+    for label0 in ("swap", "missing"):
+        subset = block["known"][label0]
+        require(subset["raw"] == subset["bigrams"] + subset["recovered"] - subset["lost"], "Order contrast")
+    require(block["physical"]["test"]["position"] == block["physical"]["test"]["n"] == 174, "Two-choice test")
+    require(not block["default_changed"], "Reading order comparison stays optional")
+    aux = notes["notes"]
+    require(aux["complete_sentence"] + aux["complete_outside"] == aux["horizontal"] == 28, "Complete groups")
+    require(aux["sentence"] + aux["outside"] == 31 and aux["groups"] == 30, "Annotation coverage")
+    require(notes["family"]["HD391"]["drawing"]["separated"] and notes["family"]["HD391"]["paired"]["separated"], "Dance comparison")
+    require(notes["negative"]["inventory"]["n"] == sum(r["n"] for r in notes["negative"]["groups"].values()), "Inventory scope")
+    require(notes["components"]["test"]["drawing"]["unseen"]["n"] == 2198 and notes["components"]["direct_accepted"] == 0, "Shape evidence")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

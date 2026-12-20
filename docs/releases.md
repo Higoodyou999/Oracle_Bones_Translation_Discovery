@@ -83,5 +83,6 @@ The last column identifies the archived run. These identifiers keep old checkpoi
 | V5 Patch 17 | Distinguishing a lord from a calendar sign and testing the two gaps on HD280 | 49 |
 | V5 Patch 18 | Recovering faint signs and checking complete passages on whole rubbings | 50 |
 | V5 Patch 19 | Telling months from nights and testing the open sign in a burning rite on H33348 | 51 |
+| V5 Patch 20 | Recovering a line ending and distinguishing crack notes from divination questions | 52 |
 
 The first two joint models are part of V1 Patch 8 and V2 Patch 1. The calendar and parallel-passage work have their own entries, J3 and J4. The fifth joint model is part of V3 Patch 1.

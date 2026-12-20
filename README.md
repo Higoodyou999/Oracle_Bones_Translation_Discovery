@@ -2,7 +2,15 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 53 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 54 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 20 · Recovering a line ending and recognizing crack notes
+
+A loose mark on **HD454** probably belongs after “retainers” in the second passage. On **H30528**, the first of two negatives looks like a different sign. Both the rubbing and the drawing support reviewing that label. The identity of the word remains open.
+
+Fourteen more examples of a short formula surfaced outside the sentence index. The pattern helps us separate a weather question from a comment on its divination crack. The local reader adds 52 ranked interpretations and 19 phrases.
+
+[Evidence and competing readings](docs/V5-Patch-20.md) · [Aggregate checks](results/V5-Patch-20.json)
 
 ## V5 Patch 19 · A crescent can mean a month or a night
 

@@ -4,7 +4,16 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 53 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 54 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 20 · A probable missing ending and a note beside the question
+
+- Matched an unplaced mark on HD454 to the second summons. On held controls, the placement model restored 238 of 242 endings. The nearest rule restored 230.
+- Flagged one questionable negative on H30528. The physical and language models disagree about the order of a neighboring passage. Both options remain available.
+- Found 14 additional marks on separate objects in the outcome layer. The repeated formula may comment on a divination crack. Its middle word is unresolved.
+- Added 52 reviewed interpretations, 438 position notes and 19 dictionary entries. The earlier rankings and verification levels are retained.
+
+[How we tested the changes](docs/V5-Patch-20.md)
 
 ## V5 Patch 19 · Distinguishing a month from an evening
 

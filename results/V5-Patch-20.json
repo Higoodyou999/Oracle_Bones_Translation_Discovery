@@ -1,0 +1,667 @@
+{
+  "release": "V5 Patch 20",
+  "reader": {
+    "passages": 17150,
+    "readings": 52,
+    "records": 39,
+    "notes": 438,
+    "pronounced": 368,
+    "comparisons": 89,
+    "added_phrases": 19,
+    "dictionary_total": 295,
+    "verification_unchanged": 196,
+    "held_groups": 19,
+    "passage_rank_changes": 0,
+    "strict_unknowns": 2,
+    "confirmed_words": 0
+  },
+  "family": {
+    "sentence_marks": 53,
+    "groups": 43,
+    "additional_unplaced": 1,
+    "HD_matched": 15,
+    "HD_total_including_unplaced": 15,
+    "same_object_controls": {
+      "drawing": {
+        "n": 873,
+        "units": 369,
+        "words": 151,
+        "closer": 816,
+        "same_low": 45,
+        "different_low": 593,
+        "same_high": 508,
+        "different_high": 12
+      },
+      "rubbing": {
+        "n": 873,
+        "units": 369,
+        "words": 151,
+        "closer": 626,
+        "same_low": 49,
+        "different_low": 50,
+        "same_high": 225,
+        "different_high": 18
+      },
+      "paired": {
+        "n": 873,
+        "units": 369,
+        "words": 151,
+        "closer": 810,
+        "same_low": 49,
+        "different_low": 466,
+        "same_high": 458,
+        "different_high": 18
+      }
+    },
+    "HD391": {
+      "drawing": {
+        "within_min": 0.5578597,
+        "between_max": 0.3314168,
+        "separated": true
+      },
+      "paired": {
+        "within_min": 0.2036722,
+        "between_max": 0.1935369,
+        "separated": true
+      },
+      "rubbing": {
+        "within_min": -0.1550435,
+        "between_max": 0.1366556,
+        "separated": false
+      }
+    },
+    "role_tests": {
+      "all": {
+        "n": 4109,
+        "fine": 1502,
+        "broad": 1873
+      },
+      "unique": {
+        "n": 3765,
+        "fine": 1307,
+        "broad": 1659
+      },
+      "unseen_pair": {
+        "n": 1479,
+        "fine": 457,
+        "broad": 593
+      },
+      "HD": {
+        "n": 196,
+        "fine": 56,
+        "broad": 78
+      },
+      "after_king": {
+        "n": 99,
+        "fine": 28,
+        "broad": 39
+      },
+      "negative": {
+        "n": 85,
+        "fine": 68,
+        "broad": 62
+      },
+      "performance": {
+        "n": 23,
+        "fine": 1,
+        "broad": 14
+      },
+      "left": {
+        "n": 4109,
+        "fine": 807,
+        "broad": 1249
+      },
+      "right": {
+        "n": 4109,
+        "fine": 1238,
+        "broad": 1424
+      }
+    },
+    "after_king_activity": 16
+  },
+  "components": {
+    "training_pairs": 10065,
+    "trained_labels": 253,
+    "reference_labels": 537,
+    "models": 3,
+    "test": {
+      "drawing": {
+        "unseen": {
+          "n": 2198,
+          "groups": 1217,
+          "terms": 248,
+          "one": 1579,
+          "five": 1961,
+          "accepted": 90,
+          "correct": 87,
+          "hidden_called": 28,
+          "word_mean": 0.521858
+        },
+        "familiar": {
+          "n": 2884,
+          "groups": 1377,
+          "terms": 233,
+          "one": 2518,
+          "five": 2759,
+          "accepted": 866,
+          "correct": 864,
+          "hidden_called": 23,
+          "word_mean": 0.822751
+        },
+        "absent": {
+          "n": 433,
+          "groups": 333,
+          "terms": 291,
+          "one": 0,
+          "five": 0,
+          "accepted": 1,
+          "correct": 0,
+          "hidden_called": 1,
+          "word_mean": 0.0
+        }
+      },
+      "paired": {
+        "unseen": {
+          "n": 2198,
+          "groups": 1217,
+          "terms": 248,
+          "one": 1431,
+          "five": 1917,
+          "accepted": 18,
+          "correct": 17,
+          "hidden_called": 18,
+          "word_mean": 0.427325
+        },
+        "familiar": {
+          "n": 2884,
+          "groups": 1377,
+          "terms": 233,
+          "one": 2458,
+          "five": 2732,
+          "accepted": 699,
+          "correct": 695,
+          "hidden_called": 30,
+          "word_mean": 0.774859
+        },
+        "absent": {
+          "n": 433,
+          "groups": 333,
+          "terms": 291,
+          "one": 0,
+          "five": 0,
+          "accepted": 2,
+          "correct": 0,
+          "hidden_called": 2,
+          "word_mean": 0.0
+        }
+      },
+      "rubbing": {
+        "unseen": {
+          "n": 2198,
+          "groups": 1217,
+          "terms": 248,
+          "one": 839,
+          "five": 1450,
+          "accepted": 26,
+          "correct": 23,
+          "hidden_called": 24,
+          "word_mean": 0.21349
+        },
+        "familiar": {
+          "n": 2884,
+          "groups": 1377,
+          "terms": 233,
+          "one": 1845,
+          "five": 2292,
+          "accepted": 603,
+          "correct": 596,
+          "hidden_called": 47,
+          "word_mean": 0.533999
+        },
+        "absent": {
+          "n": 433,
+          "groups": 333,
+          "terms": 291,
+          "one": 0,
+          "five": 0,
+          "accepted": 3,
+          "correct": 0,
+          "hidden_called": 3,
+          "word_mean": 0.0
+        }
+      },
+      "top": {
+        "unseen": {
+          "n": 2198,
+          "groups": 1217,
+          "terms": 248,
+          "one": 1193,
+          "five": 1726,
+          "accepted": 72,
+          "correct": 69,
+          "hidden_called": 20,
+          "word_mean": 0.351621
+        },
+        "familiar": {
+          "n": 2884,
+          "groups": 1377,
+          "terms": 233,
+          "one": 1834,
+          "five": 2395,
+          "accepted": 364,
+          "correct": 354,
+          "hidden_called": 40,
+          "word_mean": 0.526707
+        },
+        "absent": {
+          "n": 433,
+          "groups": 333,
+          "terms": 291,
+          "one": 0,
+          "five": 0,
+          "accepted": 0,
+          "correct": 0,
+          "hidden_called": 0,
+          "word_mean": 0.0
+        }
+      },
+      "bottom": {
+        "unseen": {
+          "n": 2198,
+          "groups": 1217,
+          "terms": 248,
+          "one": 996,
+          "five": 1599,
+          "accepted": 87,
+          "correct": 74,
+          "hidden_called": 26,
+          "word_mean": 0.257939
+        },
+        "familiar": {
+          "n": 2884,
+          "groups": 1377,
+          "terms": 233,
+          "one": 1605,
+          "five": 2244,
+          "accepted": 257,
+          "correct": 246,
+          "hidden_called": 31,
+          "word_mean": 0.466292
+        },
+        "absent": {
+          "n": 433,
+          "groups": 333,
+          "terms": 291,
+          "one": 0,
+          "five": 0,
+          "accepted": 2,
+          "correct": 0,
+          "hidden_called": 2,
+          "word_mean": 0.0
+        }
+      }
+    },
+    "direct_accepted": 0
+  },
+  "notes": {
+    "sentence": 17,
+    "outside": 14,
+    "groups": 30,
+    "complete_sentence": 15,
+    "complete_outside": 13,
+    "horizontal": 28,
+    "matched_outside": {
+      "drawing": 12,
+      "rubbing": 2,
+      "paired": 8
+    },
+    "controls": {
+      "sentence2": {
+        "n": 1093,
+        "yes": 58,
+        "horizontal": 178,
+        "median": 0.0695,
+        "size": 1.127,
+        "sep": 0.983,
+        "no_peers": 0
+      },
+      "outcome2": {
+        "n": 31,
+        "yes": 15,
+        "horizontal": 12,
+        "median": 0.6419,
+        "size": 0.93,
+        "sep": 1.46,
+        "no_peers": 0,
+        "auc": 0.8828
+      },
+      "sequence2": {
+        "n": 69,
+        "yes": 65,
+        "horizontal": 36,
+        "median": 0.998,
+        "size": 0.738,
+        "sep": 1.247,
+        "no_peers": 0
+      },
+      "negated2": {
+        "n": 45,
+        "yes": 2,
+        "horizontal": 10,
+        "median": 0.0765,
+        "size": 1.231,
+        "sep": 0.935,
+        "no_peers": 0
+      },
+      "horizontal2": {
+        "n": 178,
+        "yes": 18,
+        "horizontal": 178,
+        "median": 0.1123,
+        "size": 1.189,
+        "sep": 1.022,
+        "no_peers": 0
+      },
+      "sentence3": {
+        "n": 788,
+        "yes": 35,
+        "horizontal": 36,
+        "median": 0.0801,
+        "size": 1.111,
+        "sep": 0.923,
+        "no_peers": 0
+      },
+      "outcome3": {
+        "n": 9,
+        "yes": 8,
+        "horizontal": 1,
+        "median": 0.8928,
+        "size": 0.824,
+        "sep": 1.442,
+        "no_peers": 0,
+        "auc": 0.9846
+      },
+      "sequence3": {
+        "n": 75,
+        "yes": 75,
+        "horizontal": 21,
+        "median": 0.9974,
+        "size": 0.737,
+        "sep": 1.248,
+        "no_peers": 0
+      },
+      "negated3": {
+        "n": 29,
+        "yes": 1,
+        "horizontal": 1,
+        "median": 0.0981,
+        "size": 1.16,
+        "sep": 0.914,
+        "no_peers": 0
+      },
+      "horizontal3": {
+        "n": 36,
+        "yes": 3,
+        "horizontal": 36,
+        "median": 0.0866,
+        "size": 1.189,
+        "sep": 0.974,
+        "no_peers": 0
+      }
+    },
+    "query": {
+      "sentence": {
+        "n": 15,
+        "yes": 11,
+        "horizontal": 15,
+        "median": 0.8406,
+        "size": 0.684,
+        "sep": 2.237,
+        "no_peers": 0
+      },
+      "sentence_partial": {
+        "n": 2,
+        "yes": 0,
+        "horizontal": 2,
+        "median": 0.4365,
+        "size": 0.937,
+        "sep": 1.114,
+        "no_peers": 0
+      },
+      "outcome": {
+        "n": 13,
+        "yes": 3,
+        "horizontal": 13,
+        "median": 0.3067,
+        "size": 0.664,
+        "sep": 1.105,
+        "no_peers": 0
+      },
+      "outcome_partial": {
+        "n": 1,
+        "yes": 1,
+        "horizontal": 1,
+        "median": 0.6688,
+        "size": 1.117,
+        "sep": 1.716,
+        "no_peers": 0
+      },
+      "control": {
+        "n": 1,
+        "yes": 1,
+        "horizontal": 1,
+        "median": 0.8387,
+        "size": 0.775,
+        "sep": 5.423,
+        "no_peers": 0
+      },
+      "unlabelled": {
+        "n": 1,
+        "yes": 0,
+        "horizontal": 1,
+        "median": 0.516,
+        "size": 0.495,
+        "sep": 1.623,
+        "no_peers": 0
+      }
+    },
+    "independent_publication_of_specific_word": false
+  },
+  "negative": {
+    "comparison": {
+      "comparisons": 434,
+      "unique": 226,
+      "called": 406,
+      "correct": 401,
+      "direct": 422
+    },
+    "inventory": {
+      "left": "不",
+      "right": "royal",
+      "label": "不",
+      "n": 1323,
+      "left_votes": 1198,
+      "right_votes": 5,
+      "right_drawing": 14,
+      "right_rubbing": 117,
+      "right_paired": 17
+    },
+    "groups": {
+      "cal": {
+        "n": 151,
+        "right": 0
+      },
+      "dev": {
+        "n": 66,
+        "right": 0
+      },
+      "reference": {
+        "n": 301,
+        "right": 2
+      },
+      "study": {
+        "n": 75,
+        "right": 1
+      },
+      "test": {
+        "n": 221,
+        "right": 0
+      },
+      "train": {
+        "n": 401,
+        "right": 2
+      },
+      "unused": {
+        "n": 108,
+        "right": 0
+      }
+    },
+    "H30528": {
+      "margin_ranks": [
+        1,
+        1,
+        1
+      ],
+      "unchanged_on_record": 5,
+      "raw_votes_for_change": 5,
+      "adjusted_votes_for_change": 6,
+      "models": 6
+    }
+  },
+  "placement": {
+    "test": {
+      "threshold": 3.29197,
+      "terminal": {
+        "n": 242,
+        "winner": 238,
+        "near": 230,
+        "scaled": 228,
+        "recovered": 9,
+        "lost": 1,
+        "passed": 205,
+        "passed_right": 202
+      },
+      "terminal_HD": {
+        "n": 26,
+        "winner": 26,
+        "near": 26,
+        "scaled": 26,
+        "recovered": 0,
+        "lost": 0,
+        "passed": 18,
+        "passed_right": 18
+      },
+      "terminal_not_HD": {
+        "n": 216,
+        "winner": 212,
+        "near": 204,
+        "scaled": 202,
+        "recovered": 9,
+        "lost": 1,
+        "passed": 187,
+        "passed_right": 184
+      },
+      "mark": {
+        "n": 75,
+        "passed": 1
+      },
+      "header": {
+        "n": 39,
+        "winner": 39,
+        "near": 39,
+        "scaled": 39,
+        "recovered": 0,
+        "lost": 0
+      }
+    },
+    "HD454": {
+      "sites": 4,
+      "votes_for_second": 4,
+      "above_cut": true
+    },
+    "H30732": {
+      "keep_pairings": 4,
+      "models": 4,
+      "month_tested": false
+    }
+  },
+  "blocks": {
+    "train": 9852,
+    "networks": 6,
+    "known": {
+      "swap": {
+        "raw": 169,
+        "adjusted": 169,
+        "bigrams": 156,
+        "fw": 168,
+        "bw": 167,
+        "n": 174,
+        "unanimous": 151,
+        "all_wrong": 1,
+        "recovered": 16,
+        "lost": 3
+      },
+      "missing": {
+        "raw": 165,
+        "adjusted": 165,
+        "bigrams": 154,
+        "fw": 162,
+        "bw": 165,
+        "n": 174,
+        "unanimous": 135,
+        "all_wrong": 1,
+        "recovered": 15,
+        "lost": 4
+      },
+      "rare": {
+        "raw": 511,
+        "adjusted": 860,
+        "bigrams": 513,
+        "fw": 516,
+        "bw": 518,
+        "n": 959,
+        "unanimous": 316,
+        "all_wrong": 240
+      },
+      "negative": {
+        "raw": 157,
+        "adjusted": 134,
+        "bigrams": 155,
+        "fw": 157,
+        "bw": 156,
+        "n": 157,
+        "unanimous": 149,
+        "all_wrong": 0
+      }
+    },
+    "physical": {
+      "test": {
+        "direct": 139,
+        "position": 174,
+        "language": 169,
+        "joint_language": 173,
+        "obscured": 165,
+        "joint_obscured": 174,
+        "n": 174,
+        "agree": 169,
+        "agree_right": 169
+      },
+      "parallel": {
+        "direct": 47,
+        "position": 59,
+        "language": 56,
+        "joint_language": 58,
+        "obscured": 54,
+        "joint_obscured": 59,
+        "n": 59,
+        "agree": 56,
+        "agree_right": 56
+      }
+    },
+    "third_charge": {
+      "language_exchange": 6,
+      "layout_keep": 5
+    },
+    "default_changed": false
+  }
+}

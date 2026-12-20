@@ -369,5 +369,12 @@
     "title": "Telling months from nights and testing the open sign in a burning rite on H33348",
     "version": 5,
     "patch": 19
+  },
+  "52": {
+    "name": "V5 Patch 20",
+    "phase": "Shang grammar and passage translation",
+    "title": "Recovering a line ending and distinguishing crack notes from divination questions",
+    "version": 5,
+    "patch": 20
   }
 }
