@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 43 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 44 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -188,6 +188,20 @@ def main():
         require(row["old_hits"] == study["order"][key]["hits"], "Patch 7 paths")
         require(row["old_hits"] + row["added"] == row["hits"] and row["lost"] == 0, "Link changes")
     require(cross["reader"]["total"] == 17150 and not cross["reader"]["rank_changes"], "Passage counts")
+    shape = json.loads((RESULTS / "V5-Patch-10.json").read_text(encoding="utf8"))
+    require(shape["release"] == labels["42"]["name"], "Paired shape milestone")
+    for task, expected in [("known", 1158), ("unseen", 4445), ("types", 40), ("sparse", 40)]:
+        for trial in shape["tasks"][task].values():
+            require(0 <= trial["top1"] <= trial["top3"] <= trial["n"] == expected, "Word test bounds")
+    for detail in shape["gallery"].values():
+        require(0 <= detail["correct"] <= detail["kept"] <= detail["n"], "Gallery counts")
+    leads = shape["screen"]
+    require(sum(leads["statuses"].values()) == leads["leads"] == screen["consistent"], "Fifteen leads")
+    require(leads["selected"] <= leads["positions"] == 160, "Occurrence totals")
+    require(shape["reader"]["total"] == cross["reader"]["total"] and not shape["reader"]["rank_changes"], "Passage ranks")
+    for key, row in shape["order"].items():
+        require(row["old_hits"] == study["order"][key]["hits"], "Reference paths")
+        require(row["old_hits"] + row["added"] == row["hits"] and not row["lost"], "Path preservation")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

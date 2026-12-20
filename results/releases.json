@@ -299,5 +299,12 @@
     "title": "Predicting specific meanings across bones and comparing paired reading paths",
     "version": 5,
     "patch": 9
+  },
+  "42": {
+    "name": "V5 Patch 10",
+    "phase": "Shang grammar and passage translation",
+    "title": "Combining sign shape and grammar to test fifteen recurring readings",
+    "version": 5,
+    "patch": 10
   }
 }

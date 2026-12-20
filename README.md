@@ -2,7 +2,15 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 43 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 44 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 10 · What did the drawings add?
+
+The clearest match among 15 recurring forms was **畢 (Bì)** on H31983. A published transcription supports that name. A separate source check corrected the reading of a violent gust on H13359. Neither is a new decipherment.
+
+Combining shape and grammar recovered 1,031 of 1,158 familiar words on unfamiliar objects. For completely hidden sign types, the combined model and grammar alone each recovered 21 of 40 meaning groups. The reader now shows how the predictions differ for all 160 occurrences.
+
+[Explore the 15 readings](docs/V5-Patch-10.md) · [Aggregate results](results/V5-Patch-10.json) · [Patch guide](docs/patch-guide.md#v5)
 
 ## V5 Patch 9 · A name in two campaign questions
 

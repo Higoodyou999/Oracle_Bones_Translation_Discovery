@@ -4,7 +4,15 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 43 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 44 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 10 · Sign shape and grammar
+
+- Compared 160 occurrences of 15 recurring forms. A published reading supports the model’s choice of Bì on H31983. A published weather reading corrects its guess on H13359.
+- Revised 13 bilingual drafts. The reader shows the original rubbing, drawing, nearest visual example and separate model choices. No new sign entered the strict list.
+- Added a conservative two-scan overlay. It kept the gain on H4087 and avoided the error on H10194, but missed the earlier gain on H8154. Both comparisons remain available.
+
+[Study and limits](docs/V5-Patch-10.md) · [Aggregate results](results/V5-Patch-10.json)
 
 ## V5 Patch 9 · Testing specific meanings across bones
 

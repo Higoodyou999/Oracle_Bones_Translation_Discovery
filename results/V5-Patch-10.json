@@ -1,0 +1,212 @@
+{
+  "release": "V5 Patch 10",
+  "tasks": {
+    "unseen": {
+      "grammar": {
+        "n": 4445,
+        "top1": 1429,
+        "top3": 2261
+      },
+      "drawing": {
+        "n": 4445,
+        "top1": 624,
+        "top3": 1045
+      },
+      "rubbing": {
+        "n": 4445,
+        "top1": 470,
+        "top3": 948
+      },
+      "shape": {
+        "n": 4445,
+        "top1": 593,
+        "top3": 1045
+      },
+      "joint": {
+        "n": 4445,
+        "top1": 1376,
+        "top3": 2187
+      }
+    },
+    "types": {
+      "grammar": {
+        "n": 40,
+        "top1": 21,
+        "top3": 31
+      },
+      "drawing": {
+        "n": 40,
+        "top1": 11,
+        "top3": 15
+      },
+      "rubbing": {
+        "n": 40,
+        "top1": 10,
+        "top3": 13
+      },
+      "shape": {
+        "n": 40,
+        "top1": 11,
+        "top3": 14
+      },
+      "joint": {
+        "n": 40,
+        "top1": 21,
+        "top3": 30
+      }
+    },
+    "sparse": {
+      "grammar": {
+        "n": 40,
+        "top1": 15,
+        "top3": 23
+      },
+      "drawing": {
+        "n": 40,
+        "top1": 10,
+        "top3": 12
+      },
+      "rubbing": {
+        "n": 40,
+        "top1": 9,
+        "top3": 11
+      },
+      "shape": {
+        "n": 40,
+        "top1": 9,
+        "top3": 13
+      },
+      "joint": {
+        "n": 40,
+        "top1": 17,
+        "top3": 25
+      }
+    },
+    "known": {
+      "grammar": {
+        "n": 1158,
+        "top1": 401,
+        "top3": 638
+      },
+      "drawing": {
+        "n": 1158,
+        "top1": 980,
+        "top3": 1086
+      },
+      "rubbing": {
+        "n": 1158,
+        "top1": 779,
+        "top3": 941
+      },
+      "shape": {
+        "n": 1158,
+        "top1": 981,
+        "top3": 1090
+      },
+      "joint": {
+        "n": 1158,
+        "top1": 1031,
+        "top3": 1110
+      }
+    }
+  },
+  "views": {
+    "both": 5584,
+    "all": 5603
+  },
+  "gallery": {
+    "novel": {
+      "n": 4445,
+      "kept": 183,
+      "correct": 0
+    },
+    "known": {
+      "n": 1158,
+      "kept": 569,
+      "correct": 550
+    }
+  },
+  "roles": {
+    "n": 9287,
+    "correct": 4643
+  },
+  "screen": {
+    "statuses": {
+      "Published parallel": 1,
+      "Published correction": 1,
+      "Working hypothesis": 2,
+      "Role only": 5,
+      "Withheld": 6
+    },
+    "leads": 15,
+    "positions": 160,
+    "selected": 128,
+    "strict_additions": 0,
+    "new_decipherments": 0,
+    "reference_matches": 2
+  },
+  "order": {
+    "train": {
+      "regions": 328,
+      "possible": 2076,
+      "reachable": 1858,
+      "old": 1971,
+      "old_hits": 1571,
+      "pred": 2012,
+      "hits": 1612,
+      "added": 41,
+      "lost": 0
+    },
+    "cal": {
+      "regions": 48,
+      "possible": 284,
+      "reachable": 259,
+      "old": 283,
+      "old_hits": 212,
+      "pred": 286,
+      "hits": 215,
+      "added": 3,
+      "lost": 0
+    },
+    "other view": {
+      "regions": 62,
+      "possible": 304,
+      "reachable": 271,
+      "old": 285,
+      "old_hits": 205,
+      "pred": 287,
+      "hits": 207,
+      "added": 2,
+      "lost": 0
+    },
+    "test": {
+      "regions": 46,
+      "possible": 311,
+      "reachable": 280,
+      "old": 290,
+      "old_hits": 233,
+      "pred": 291,
+      "hits": 234,
+      "added": 1,
+      "lost": 0
+    }
+  },
+  "combined": {
+    "regions": 46,
+    "possible": 311,
+    "reachable": 280,
+    "old": 290,
+    "old_hits": 233,
+    "pred": 293,
+    "hits": 235,
+    "added": 2,
+    "lost": 0
+  },
+  "reader": {
+    "total": 17150,
+    "revised": 13,
+    "rank_changes": 0,
+    "linked": 157,
+    "overlays": 40
+  }
+}
