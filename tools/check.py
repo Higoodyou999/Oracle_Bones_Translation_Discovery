@@ -151,7 +151,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 45 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 46 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -217,6 +217,16 @@ def main():
     raw = parts["order"]["raw"]
     require(protected["hits"] == raw["hits"] and protected["pred"] + 1 == raw["pred"], "Separate paths")
     require(parts["order"]["post_hoc"] and parts["reader"]["rank_changes"] == 0, "Comparison scope")
+    comparison = json.loads((RESULTS / "V5-Patch-12.json").read_text(encoding="utf8"))
+    require(comparison["release"] == labels["44"]["name"], "Cross-bone milestone")
+    visual = comparison["visual"]
+    require(visual["accepted_correct"] <= visual["accepted"] <= visual["known_positions"] == 1800, "Rejection controls")
+    royal = comparison["grammar"]["matched_formula"]
+    require(royal["hits"] <= min(royal["truth"], royal["called"]) <= royal["n"], "Ritual context")
+    order = comparison["order"]
+    require(order["retained"]["predicted"] - order["candidate"]["predicted"] == order["alerts"], "Flagged links")
+    require(order["retained"]["hits"] - order["candidate"]["hits"] == order["correct_links_flagged"], "Preserved links")
+    require(order["deployed_cuts"] == comparison["reader"]["passage_rank_changes"] == 0, "Stable passage order")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

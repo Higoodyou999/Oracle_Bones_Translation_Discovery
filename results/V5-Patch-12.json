@@ -1,0 +1,103 @@
+{
+  "release": "V5 Patch 12",
+  "visual": {
+    "held_types": 20,
+    "known_positions": 1800,
+    "reference_objects": 100,
+    "matcher_training": {
+      "types": 239,
+      "positions": 5268
+    },
+    "calibration": {
+      "types": 36,
+      "positions": 534
+    },
+    "paired_gallery_correct": 1735,
+    "forced_correct": 1528,
+    "accepted": 1369,
+    "accepted_correct": 1269,
+    "wrong_when_truth_removed": 280,
+    "threshold": 0.7
+  },
+  "group_checks": {
+    "known_xing_vs_yan": [
+      39,
+      40
+    ],
+    "random_xing_halves": [
+      20,
+      40
+    ],
+    "known_ji_vs_guan": [
+      38,
+      40
+    ],
+    "random_ji_halves": [
+      10,
+      40
+    ]
+  },
+  "focus": {
+    "H9055": {
+      "visual_group_size": 25,
+      "nearest_xing": 24,
+      "accepted_xing": 23,
+      "other_objects_separated": 37,
+      "other_objects_tested": 38,
+      "focus_carvings": 2,
+      "distinct_identity_confirmed": false
+    },
+    "H22698": {
+      "visual_group_size": 39,
+      "nearest_ji": 1,
+      "accepted_ji": 0,
+      "nearest_paired": "H35441",
+      "ji_rank_in_small_gallery": 4,
+      "known_ji_accepted": 27,
+      "known_ji_tested": 46,
+      "exact_word_confirmed": false
+    }
+  },
+  "grammar": {
+    "held_contexts": 1236,
+    "matched_formula": {
+      "n": 185,
+      "truth": 15,
+      "called": 58,
+      "hits": 9
+    },
+    "folds": 4,
+    "ji_votes": 4,
+    "ji_vs_guan_votes": 1,
+    "ji_vs_guan_without_ending": 4
+  },
+  "order": {
+    "regions": 46,
+    "reference": 311,
+    "calibration_regions": 48,
+    "retained": {
+      "hits": 236,
+      "predicted": 293
+    },
+    "candidate": {
+      "hits": 234,
+      "predicted": 289
+    },
+    "alerts": 4,
+    "cross_passage": 1,
+    "correct_links_flagged": 2,
+    "unmapped": 1,
+    "deployed_cuts": 0
+  },
+  "reader": {
+    "active_leads": 13,
+    "paused_groups": 19,
+    "paused_occurrences": 81,
+    "screened_active": 2,
+    "screened_total": 4,
+    "revised_drafts": 3,
+    "passages": 17150,
+    "passage_rank_changes": 0,
+    "new_decipherments": 0
+  }
+}

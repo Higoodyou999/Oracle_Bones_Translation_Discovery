@@ -313,5 +313,12 @@
     "title": "Testing sign components, names and libations on H9055 and H22698",
     "version": 5,
     "patch": 11
+  },
+  "44": {
+    "name": "V5 Patch 12",
+    "phase": "Shang grammar and passage translation",
+    "title": "Testing similarities to 行 and 祭 across bones and setting place names aside",
+    "version": 5,
+    "patch": 12
   }
 }

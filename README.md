@@ -2,7 +2,15 @@
 
 Can we infer what an undeciphered sign means from its shape and the words around it? Project Oracle compares whole Shang oracle bones, paired drawings and rubbings, and parallel inscriptions. The reader shows where the models agree with published interpretations and where the evidence runs out.
 
-**[Read all 45 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+**[Read all 46 patches](docs/patch-guide.md)** · [Milestone log](CHANGELOG.md) · [Explore the evidence](docs/animal-review.md) · [Research archive](docs/research-archive.md) · [Sources](docs/sources.md)
+
+## V5 Patch 12 · A variant, a name or both?
+
+The sign on **H9055** resembles 行 (xíng). A model trained to distinguish the two groups separated 37 of 38 examples from other objects. The same form could still be a variant used to write a name. On **H22698**, 祭 (jì) is plausible, but just 9 of 58 similar grammar predictions were right.
+
+The reader now sets 19 possible geographic forms aside. A new overlay flags four disputed reading links while preserving the existing paths.
+
+[Read the comparison](docs/V5-Patch-12.md) · [Test results](results/V5-Patch-12.json)
 
 ## V5 Patch 11 · A name and a ritual
 

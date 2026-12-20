@@ -4,7 +4,15 @@
 
 Major discoveries, new reader features and important corrections appear here. Related experiments are grouped into one update.
 
-**[All 45 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+**[All 46 patches explained](docs/patch-guide.md)** · [Archive identifiers](docs/releases.md)
+
+## V5 Patch 12 · Comparing forms across bones
+
+- Added a visual test that can decline every candidate. It accepted 1,369 of 1,800 masked known signs, including 1,269 correct matches.
+- Compared H9055 with 行 (xíng) and H22698 with 祭 (jì). Revised three drafts while leaving both readings provisional.
+- Set 19 potential geographic forms aside. Kept the earlier rubbing paths after a boundary test lost two correct links.
+
+[Study and controls](docs/V5-Patch-12.md)
 
 ## V5 Patch 11 · Comparing parts of a sign
 
