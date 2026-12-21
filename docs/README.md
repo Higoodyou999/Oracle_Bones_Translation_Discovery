@@ -16,6 +16,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 | Question | Where to look |
 | --- | --- |
+| When can another passage restore a sign? | [Shared images and competing readings](V5-Patch-25.md) |
 | How much can shape tell us about an unfamiliar word? | [Words held out of training](V5-Patch-24.md) |
 | How do we tell a missing label from a possible discovery? | [Millet in requests and offerings](V5-Patch-23.md) |
 | Can we understand a sentence while one word stays open? | [The ten-day question](V5-Patch-22.md) |

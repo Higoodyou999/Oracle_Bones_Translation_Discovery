@@ -139,6 +139,43 @@ def check_links():
             require(ROOT in path.parents and path.is_file(), f"{doc.name} links to missing file {link}")
 
 
+def check_patch_25(labels):
+    report = json.loads((RESULTS / "V5-Patch-25.json").read_text(encoding="utf8"))
+    require(report["release"] == labels["57"]["name"], "Patch 25 release")
+    shared = report["overlap"]
+    require(shared["groups"]["base"] - shared["groups"]["visual"] == shared["visual"] == 30, "Image screen")
+    require(shared["groups"]["inclusive"] < shared["groups"]["visual"], "Further catalogue precautions")
+    require(sum(shared["by_label"].values()) == shared["positions"] == 218, "Position matches")
+    known = report["known"]
+    for name, row in known["held"].items():
+        require(row["n"] == known["split"][name]["n"], "Known-label totals")
+        require(row["correct"]["shapes"] + row["recovered"] - row["lost"] == row["correct"]["mixture"], "Net change")
+        require(0 <= row["changed_frame"]["correct"] <= row["changed_frame"]["n"] <= row["n"], "New contexts")
+    require(sum(row["correct"]["mixture"] for row in known["held"].values()) == 12025, "Known-label recovery")
+    for pair in known["pairs"].values():
+        eligible = all(s["n"] >= 10 and 10 * s["correct"] >= 7 * s["n"] for s in pair["sides"].values())
+        require(eligible == pair["eligible"], "Pair example count and performance")
+        require(not pair["suggested"] or (eligible and pair["agreed"] and pair["suggested"] in pair["sides"]), "Pair choice")
+    require({v["suggested"] for v in known["pairs"].values()} == {None, "午", "巳"}, "Supported dates")
+    matches = report["matching"]
+    for panel in matches["panels"].values():
+        require(panel["n"] == panel["present"] + panel["absent"], "Other-passage matches")
+        require(panel["calls"] == panel["correct"] + panel["wrong"] <= panel["n"], "Attempt totals")
+        require(panel["wrong"] == panel["without_donor"] + panel["other_word"], "Types of mismatch")
+        require(panel["correct"] <= panel["present"] and panel["without_donor"] <= panel["absent"], "Available references")
+        require(panel["outside"]["calls"] == panel["outside"]["correct"] + panel["outside"]["wrong"], "Wider vocabulary")
+    totals = [sum(p[k] for p in matches["panels"].values()) for k in ("n", "calls", "correct", "without_donor")]
+    require(totals == [7019, 2070, 2035, 33], "Cross-passage retrieval")
+    require(matches["passed"] == matches["supported"] + matches["rejected"] == 2, "Two comparisons reviewed")
+    previous = report["earlier_categories"]
+    require(previous["combined"] == previous["context"] + previous["gained"] - previous["lost"] == 1383, "Earlier sensitivity")
+    for row in report["three_way"].values():
+        require(0 <= row["correct"] + row["wrong"] <= row["n"], "Triplet comparison totals")
+    reader = report["reader"]
+    require(reader["comparisons"] == 15 and reader["revised"] == reader["different_english"] == 30, "Reviewed passages")
+    require(reader["total"] == 17150 and reader["rank_changes"] == reader["new_decipherments"] == 0, "Research limits")
+
+
 def check_patch_24(labels):
     data = json.loads((RESULTS / "V5-Patch-24.json").read_text(encoding="utf8"))
     require(data["release"] == labels["56"]["name"], "Patch 24 release")
@@ -249,7 +286,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 58 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 59 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -491,6 +528,7 @@ def main():
     require(sorted(listed) == sorted(entry["name"] for entry in labels.values()), "Patch guide coverage")
     check_patch_23(labels)
     check_patch_24(labels)
+    check_patch_25(labels)
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

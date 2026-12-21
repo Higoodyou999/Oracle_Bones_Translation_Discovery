@@ -1,0 +1,308 @@
+{
+  "release": "V5 Patch 25",
+  "scope": "Paired images with supplied positions, neighboring words and reading order. Two held panels from the local archive.",
+  "overlap": {
+    "groups": {
+      "base": 9894,
+      "visual": 9864,
+      "inclusive": 9759
+    },
+    "visual": 30,
+    "positions": 218,
+    "by_label": {
+      "one known": 18,
+      "same word": 187,
+      "conflicting label": 8,
+      "same code": 4,
+      "no reading": 1
+    }
+  },
+  "known": {
+    "split": {
+      "fit": {
+        "n": 39186,
+        "groups": 5481,
+        "labels": 243
+      },
+      "dev": {
+        "n": 3156,
+        "groups": 435,
+        "labels": 222
+      },
+      "cal": {
+        "n": 5247,
+        "groups": 738,
+        "labels": 238
+      },
+      "test": {
+        "n": 7197,
+        "groups": 924,
+        "labels": 240
+      },
+      "reserve": {
+        "n": 5271,
+        "groups": 755,
+        "labels": 235
+      }
+    },
+    "candidates": 243,
+    "held": {
+      "test": {
+        "correct": {
+          "drawing": 6759,
+          "rubbing": 5872,
+          "grammar": 3044,
+          "joint": 6913,
+          "shapes": 6744,
+          "seed_1": 6882,
+          "seed_2": 6924,
+          "mixture": 6925
+        },
+        "changed_frame": {
+          "n": 3785,
+          "correct": 3633
+        },
+        "n": 7197,
+        "recovered": 228,
+        "lost": 47,
+        "gain_interval_by_group": [
+          0.0204137,
+          0.029995
+        ]
+      },
+      "reserve": {
+        "correct": {
+          "drawing": 4972,
+          "rubbing": 4429,
+          "grammar": 2239,
+          "joint": 5090,
+          "shapes": 4972,
+          "seed_1": 5075,
+          "seed_2": 5106,
+          "mixture": 5100
+        },
+        "changed_frame": {
+          "n": 2683,
+          "correct": 2590
+        },
+        "n": 5271,
+        "recovered": 148,
+        "lost": 20,
+        "gain_interval_by_group": [
+          0.0195566,
+          0.0294118
+        ]
+      }
+    },
+    "pairs": {
+      "舞 / 黍": {
+        "sides": {
+          "舞": {
+            "n": 8,
+            "correct": 8,
+            "restored": 8,
+            "eligible": false
+          },
+          "黍": {
+            "n": 14,
+            "correct": 14,
+            "restored": 13,
+            "eligible": true
+          }
+        },
+        "eligible": false,
+        "agreed": false,
+        "suggested": null
+      },
+      "御 / 午": {
+        "sides": {
+          "御": {
+            "n": 62,
+            "correct": 45,
+            "restored": 41,
+            "eligible": true
+          },
+          "午": {
+            "n": 62,
+            "correct": 62,
+            "restored": 58,
+            "eligible": true
+          }
+        },
+        "eligible": true,
+        "agreed": true,
+        "suggested": "午"
+      },
+      "夕 / 月": {
+        "sides": {
+          "夕": {
+            "n": 61,
+            "correct": 26,
+            "restored": 26,
+            "eligible": false
+          },
+          "月": {
+            "n": 120,
+            "correct": 105,
+            "restored": 103,
+            "eligible": true
+          }
+        },
+        "eligible": false,
+        "agreed": true,
+        "suggested": null
+      },
+      "咸 / 成": {
+        "sides": {
+          "咸": {
+            "n": 7,
+            "correct": 6,
+            "restored": 6,
+            "eligible": false
+          },
+          "成": {
+            "n": 4,
+            "correct": 1,
+            "restored": 0,
+            "eligible": false
+          }
+        },
+        "eligible": false,
+        "agreed": false,
+        "suggested": null
+      },
+      "巳 / 子": {
+        "sides": {
+          "巳": {
+            "n": 143,
+            "correct": 137,
+            "restored": 136,
+            "eligible": true
+          },
+          "子": {
+            "n": 153,
+            "correct": 127,
+            "restored": 124,
+            "eligible": true
+          }
+        },
+        "eligible": true,
+        "agreed": true,
+        "suggested": "巳"
+      },
+      "午 / 酉": {
+        "sides": {
+          "午": {
+            "n": 62,
+            "correct": 61,
+            "restored": 58,
+            "eligible": true
+          },
+          "酉": {
+            "n": 112,
+            "correct": 111,
+            "restored": 105,
+            "eligible": true
+          }
+        },
+        "eligible": true,
+        "agreed": false,
+        "suggested": null
+      }
+    }
+  },
+  "matching": {
+    "panels": {
+      "test": {
+        "n": 3830,
+        "present": 1616,
+        "absent": 2214,
+        "calls": 1158,
+        "correct": 1143,
+        "wrong": 15,
+        "without_donor": 13,
+        "other_word": 2,
+        "visual": {
+          "calls": 1006,
+          "correct": 995,
+          "wrong": 11
+        },
+        "outside": {
+          "n": 290,
+          "present": 63,
+          "calls": 39,
+          "correct": 38,
+          "wrong": 1
+        },
+        "precision_interval_by_group": [
+          0.9776892,
+          0.9945705
+        ]
+      },
+      "reserve": {
+        "n": 3189,
+        "present": 1194,
+        "absent": 1995,
+        "calls": 912,
+        "correct": 892,
+        "wrong": 20,
+        "without_donor": 20,
+        "other_word": 0,
+        "visual": {
+          "calls": 813,
+          "correct": 794,
+          "wrong": 19
+        },
+        "outside": {
+          "n": 208,
+          "present": 29,
+          "calls": 15,
+          "correct": 13,
+          "wrong": 2
+        },
+        "precision_interval_by_group": [
+          0.9650437,
+          0.9883201
+        ]
+      }
+    },
+    "eligible_gaps": 568,
+    "passed": 2,
+    "supported": 1,
+    "rejected": 1
+  },
+  "three_way": {
+    "clean": {
+      "n": 1960,
+      "correct": 0,
+      "wrong": 92
+    },
+    "random": {
+      "n": 2074,
+      "correct": 1280,
+      "wrong": 2
+    },
+    "near_shape": {
+      "n": 2081,
+      "correct": 13,
+      "wrong": 29
+    }
+  },
+  "earlier_categories": {
+    "n": 4602,
+    "context": 1302,
+    "combined": 1383,
+    "gained": 140,
+    "lost": 59
+  },
+  "reader": {
+    "comparisons": 15,
+    "positions": 39,
+    "passages": 37,
+    "revised": 30,
+    "different_english": 30,
+    "total": 17150,
+    "rank_changes": 0,
+    "new_decipherments": 0
+  }
+}

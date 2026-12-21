@@ -4,6 +4,17 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 22 December 2026
+
+### 00:57 · One missing name and a misleading negative
+
+[Patch 25](V5-Patch-25.md) compares two ways to fill a catalogue gap. On HD226, two neighboring lines supply **妣丁** (*Bǐ Dīng*, Ancestress Dīng). The published edition agrees. On H30528, the model copied a questionable negative from the next passage. We rejected it and kept the royal action open.
+
+- **Known signs.** Among 7,019 hidden signs, 2,810 had a matching word in a different passage on the same bone. The model tried 2,070 and got 2,035 right. It supplied a wrong answer 33 times when no match existed.
+- **Dates.** The calendar and two runs of a separate recognition model support **庚午** (*gēngwǔ*) and **乙巳** (*yǐsì*) in two pairs of overlapping records.
+- **Reader.** Fifteen ranked comparisons show the evidence for each reading. Thirty interpretations changed. The browser’s export matched all 17,150 rows of the local table.
+- **Shape experiment.** The component model recovered both parts and detected the join in 159 of 188 familiar combinations, but only 116 of 495 combinations withheld from training. On H30073, H30065 and H30444 all three drawings suggest a rain-like upper part. Only one rubbing agrees on its own. The entire sign remains open.
+
 ## 21 December 2026
 
 ### 23:57 · When two catalogue numbers show one fragment

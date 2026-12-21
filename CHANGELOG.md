@@ -4,7 +4,17 @@
 
 Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
 
-[Earlier updates](CHANGELOG.md#earlier-updates) · [All 58 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+[Earlier updates](CHANGELOG.md#earlier-updates) · [All 59 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+
+## V5 Patch 25 · What can a second passage tell us?
+
+On HD226, the model restored a missing ancestor’s name. On H30528, the same method copied a questionable label. Putting the two results side by side shows why even a strong visual match needs another check.
+
+- **Name restored.** Two nearby lines and a published edition support 妣丁 (*Bǐ Dīng*, Ancestress Dīng).
+- **Two dates clarified.** The models and the calendar favor 庚午 (*gēngwǔ*) and 乙巳 (*yǐsì*) in conflicting records.
+- **Evidence checked.** Thirty overlapping image pairs now stay together in the new tests. The reader shows 15 ranked comparisons and 30 revised interpretations.
+
+[Full study](docs/V5-Patch-25.md) · [Data](results/V5-Patch-25.json) · *Published 22 December 2026*
 
 ## V5 Patch 24 · Can images help with a word the model has never seen?
 

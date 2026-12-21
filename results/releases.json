@@ -404,5 +404,12 @@
     "title": "Unseen words, visual comparisons and seven order reviews",
     "version": 5,
     "patch": 24
+  },
+  "57": {
+    "name": "V5 Patch 25",
+    "phase": "Shang grammar and passage translation",
+    "title": "Competing readings, shared fragments and repeated passages",
+    "version": 5,
+    "patch": 25
   }
 }
