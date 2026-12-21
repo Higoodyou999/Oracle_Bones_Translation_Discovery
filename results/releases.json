@@ -418,5 +418,12 @@
     "title": "Arrival, offerings and disputed passage endings",
     "version": 5,
     "patch": 26
+  },
+  "59": {
+    "name": "V5 Patch 27",
+    "phase": "Shang grammar and passage translation",
+    "title": "Reading whole rubbings and testing a possible hunting rite",
+    "version": 5,
+    "patch": 27
   }
 }

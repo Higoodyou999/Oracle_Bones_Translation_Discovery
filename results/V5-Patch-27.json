@@ -1,0 +1,924 @@
+{
+  "release": "V5 Patch 27",
+  "scope": "Full rubbing tests use whole pages. Components, sign retrieval and grammar use supplied sign positions. Spelling labels are a proxy for meaning.",
+  "whole_rubbings": {
+    "screened": {
+      "pages": 964,
+      "objects": 964,
+      "targets": 8988,
+      "covered": 8408,
+      "faint": 2303,
+      "true_links": 6755,
+      "sequences": 1509,
+      "vocab_paths": 1121,
+      "multi_pages": 394,
+      "multi_sequences": 946,
+      "multi_true_links": 4194,
+      "scores": {
+        "original": {
+          "detected": 8760,
+          "localized": 7714,
+          "extra_boxes": 1046,
+          "faint_hit": 1917,
+          "correct": 6096,
+          "hit_links": 4892,
+          "pred_links": 6359,
+          "F1": 0.7460729,
+          "splits": 228,
+          "cross_edges": 96,
+          "exact": 642,
+          "joint": 303,
+          "multi_hit_links": 2942,
+          "multi_exact": 389,
+          "detection_F1": 0.869281
+        },
+        "primary": {
+          "detected": 8772,
+          "localized": 7739,
+          "extra_boxes": 1033,
+          "faint_hit": 1941,
+          "correct": 6302,
+          "hit_links": 4960,
+          "pred_links": 6442,
+          "F1": 0.751686,
+          "splits": 245,
+          "cross_edges": 92,
+          "exact": 663,
+          "joint": 342,
+          "multi_hit_links": 2986,
+          "multi_exact": 401,
+          "detection_F1": 0.871509
+        },
+        "labels": {
+          "detected": 8760,
+          "localized": 7714,
+          "extra_boxes": 1046,
+          "faint_hit": 1917,
+          "correct": 6275,
+          "hit_links": 4892,
+          "pred_links": 6359,
+          "F1": 0.7460729,
+          "splits": 228,
+          "cross_edges": 96,
+          "exact": 642,
+          "joint": 338,
+          "multi_hit_links": 2942,
+          "multi_exact": 389,
+          "detection_F1": 0.869281
+        },
+        "pure": {
+          "detected": 8906,
+          "localized": 7654,
+          "extra_boxes": 1252,
+          "faint_hit": 1901,
+          "correct": 5153,
+          "hit_links": 4740,
+          "pred_links": 6340,
+          "F1": 0.7239404,
+          "splits": 323,
+          "cross_edges": 109,
+          "exact": 601,
+          "joint": 191,
+          "multi_hit_links": 2782,
+          "multi_exact": 361,
+          "detection_F1": 0.8554823
+        }
+      },
+      "changes": {
+        "labels": {
+          "correct_plus": 254,
+          "correct_minus": 75,
+          "links_plus": 0,
+          "links_minus": 0,
+          "perfect_plus": 0,
+          "perfect_minus": 0,
+          "joint_plus": 48,
+          "joint_minus": 13,
+          "localized_plus": 0,
+          "localized_minus": 0
+        },
+        "primary": {
+          "correct_plus": 294,
+          "correct_minus": 88,
+          "links_plus": 107,
+          "links_minus": 39,
+          "perfect_plus": 43,
+          "perfect_minus": 22,
+          "joint_plus": 59,
+          "joint_minus": 20,
+          "localized_plus": 69,
+          "localized_minus": 44
+        }
+      },
+      "intervals": {
+        "labels": {
+          "F1": [
+            0.0,
+            0.0
+          ],
+          "detection_F1": [
+            0.0,
+            0.0
+          ],
+          "hits": [
+            0.0,
+            0.0
+          ],
+          "exact": [
+            0.0,
+            0.0
+          ],
+          "joint": [
+            20.0,
+            50.0
+          ],
+          "crossings": [
+            0.0,
+            0.0
+          ],
+          "splits": [
+            0.0,
+            0.0
+          ],
+          "correct": [
+            141.0,
+            219.0
+          ],
+          "localized": [
+            0.0,
+            0.0
+          ],
+          "faint_hit": [
+            0.0,
+            0.0
+          ]
+        },
+        "primary": {
+          "F1": [
+            0.0016592,
+            0.0095705
+          ],
+          "detection_F1": [
+            -0.0001237,
+            0.0044952
+          ],
+          "hits": [
+            40.0,
+            97.0
+          ],
+          "exact": [
+            5.0,
+            37.0
+          ],
+          "joint": [
+            22.0,
+            57.0
+          ],
+          "crossings": [
+            -18.0,
+            7.0
+          ],
+          "splits": [
+            -3.0,
+            38.0
+          ],
+          "correct": [
+            164.0,
+            250.0
+          ],
+          "localized": [
+            -1.0,
+            54.0
+          ],
+          "faint_hit": [
+            10.0,
+            40.0
+          ]
+        }
+      },
+      "decision": {
+        "test": {
+          "correct_links": true,
+          "link_f1": true,
+          "localization_f1": true,
+          "exact": true,
+          "no_more_splits": false,
+          "no_more_crossings": true,
+          "labels": true,
+          "joint": true,
+          "faint": true,
+          "reliable_link_gain": true
+        },
+        "all_conditions": false,
+        "word_test": true
+      },
+      "transition_counts": {
+        "correct": {
+          "correct": 4853,
+          "unmatched": 13,
+          "aside": 0,
+          "split": 7,
+          "interrupted": 18,
+          "reversed": 1
+        },
+        "unmatched": {
+          "correct": 43,
+          "unmatched": 1246,
+          "aside": 0,
+          "split": 7,
+          "interrupted": 5,
+          "reversed": 1
+        },
+        "aside": {
+          "correct": 48,
+          "unmatched": 9,
+          "aside": 23,
+          "split": 28,
+          "interrupted": 0,
+          "reversed": 1
+        },
+        "split": {
+          "correct": 14,
+          "unmatched": 9,
+          "aside": 0,
+          "split": 201,
+          "interrupted": 3,
+          "reversed": 1
+        },
+        "interrupted": {
+          "correct": 1,
+          "unmatched": 0,
+          "aside": 0,
+          "split": 1,
+          "interrupted": 127,
+          "reversed": 0
+        },
+        "reversed": {
+          "correct": 1,
+          "unmatched": 4,
+          "aside": 0,
+          "split": 1,
+          "interrupted": 1,
+          "reversed": 88
+        }
+      },
+      "edits": {
+        "recovered": 254,
+        "unmatched": 196,
+        "both miss": 142,
+        "outside vocabulary": 51,
+        "loss": 75
+      },
+      "evening_to_month": {
+        "both miss": 1,
+        "loss": 9,
+        "recovered": 3,
+        "unmatched": 3
+      }
+    },
+    "historical": {
+      "pages": 994,
+      "objects": 990,
+      "targets": 9370,
+      "covered": 8764,
+      "faint": 2394,
+      "true_links": 7045,
+      "sequences": 1569,
+      "vocab_paths": 1161,
+      "multi_pages": 412,
+      "multi_sequences": 994,
+      "multi_true_links": 4428,
+      "scores": {
+        "original": {
+          "detected": 9112,
+          "localized": 8021,
+          "extra_boxes": 1091,
+          "faint_hit": 1989,
+          "correct": 6324,
+          "hit_links": 5082,
+          "pred_links": 6620,
+          "F1": 0.743798,
+          "splits": 232,
+          "cross_edges": 105,
+          "exact": 665,
+          "joint": 311,
+          "multi_hit_links": 3089,
+          "multi_exact": 405,
+          "detection_F1": 0.8679797
+        },
+        "primary": {
+          "detected": 9137,
+          "localized": 8048,
+          "extra_boxes": 1089,
+          "faint_hit": 2016,
+          "correct": 6545,
+          "hit_links": 5155,
+          "pred_links": 6704,
+          "F1": 0.7498727,
+          "splits": 253,
+          "cross_edges": 99,
+          "exact": 686,
+          "joint": 352,
+          "multi_hit_links": 3138,
+          "multi_exact": 417,
+          "detection_F1": 0.869725
+        },
+        "labels": {
+          "detected": 9112,
+          "localized": 8021,
+          "extra_boxes": 1091,
+          "faint_hit": 1989,
+          "correct": 6513,
+          "hit_links": 5082,
+          "pred_links": 6620,
+          "F1": 0.743798,
+          "splits": 232,
+          "cross_edges": 105,
+          "exact": 665,
+          "joint": 348,
+          "multi_hit_links": 3089,
+          "multi_exact": 405,
+          "detection_F1": 0.8679797
+        },
+        "pure": {
+          "detected": 9276,
+          "localized": 7949,
+          "extra_boxes": 1327,
+          "faint_hit": 1976,
+          "correct": 5342,
+          "hit_links": 4913,
+          "pred_links": 6586,
+          "F1": 0.7208569,
+          "splits": 333,
+          "cross_edges": 110,
+          "exact": 622,
+          "joint": 197,
+          "multi_hit_links": 2914,
+          "multi_exact": 379,
+          "detection_F1": 0.8526225
+        }
+      },
+      "changes": {
+        "labels": {
+          "correct_plus": 264,
+          "correct_minus": 75,
+          "links_plus": 0,
+          "links_minus": 0,
+          "perfect_plus": 0,
+          "perfect_minus": 0,
+          "joint_plus": 50,
+          "joint_minus": 13,
+          "localized_plus": 0,
+          "localized_minus": 0
+        },
+        "primary": {
+          "correct_plus": 310,
+          "correct_minus": 89,
+          "links_plus": 113,
+          "links_minus": 40,
+          "perfect_plus": 43,
+          "perfect_minus": 22,
+          "joint_plus": 61,
+          "joint_minus": 20,
+          "localized_plus": 76,
+          "localized_minus": 49
+        }
+      },
+      "intervals": {
+        "labels": {
+          "F1": [
+            0.0,
+            0.0
+          ],
+          "detection_F1": [
+            0.0,
+            0.0
+          ],
+          "hits": [
+            0.0,
+            0.0
+          ],
+          "exact": [
+            0.0,
+            0.0
+          ],
+          "joint": [
+            22.0,
+            53.0
+          ],
+          "crossings": [
+            0.0,
+            0.0
+          ],
+          "splits": [
+            0.0,
+            0.0
+          ],
+          "correct": [
+            150.0,
+            229.0
+          ],
+          "localized": [
+            0.0,
+            0.0
+          ],
+          "faint_hit": [
+            0.0,
+            0.0
+          ]
+        },
+        "primary": {
+          "F1": [
+            0.002198,
+            0.0099881
+          ],
+          "detection_F1": [
+            -0.0007221,
+            0.0040623
+          ],
+          "hits": [
+            45.0,
+            102.0
+          ],
+          "exact": [
+            5.0,
+            37.0
+          ],
+          "joint": [
+            24.0,
+            59.0
+          ],
+          "crossings": [
+            -21.0,
+            6.0
+          ],
+          "splits": [
+            0.0,
+            42.0
+          ],
+          "correct": [
+            176.0,
+            266.0
+          ],
+          "localized": [
+            1.0,
+            56.0
+          ],
+          "faint_hit": [
+            13.0,
+            43.0
+          ]
+        }
+      },
+      "decision": {
+        "test": {
+          "correct_links": true,
+          "link_f1": true,
+          "localization_f1": true,
+          "exact": true,
+          "no_more_splits": false,
+          "no_more_crossings": true,
+          "labels": true,
+          "joint": true,
+          "faint": true,
+          "reliable_link_gain": true
+        },
+        "all_conditions": false,
+        "word_test": true
+      }
+    },
+    "independent": {
+      "pages": 748,
+      "objects": 748,
+      "targets": 5948,
+      "covered": 5762,
+      "faint": 1708,
+      "true_links": 4408,
+      "sequences": 1109,
+      "vocab_paths": 985,
+      "multi_pages": 294,
+      "multi_sequences": 660,
+      "multi_true_links": 2381,
+      "scores": {
+        "pure": {
+          "detected": 6018,
+          "localized": 5318,
+          "extra_boxes": 700,
+          "faint_hit": 1486,
+          "correct": 3941,
+          "hit_links": 3380,
+          "pred_links": 4365,
+          "F1": 0.770546,
+          "splits": 177,
+          "cross_edges": 104,
+          "exact": 504,
+          "joint": 194,
+          "multi_hit_links": 1796,
+          "multi_exact": 298,
+          "detection_F1": 0.8888517
+        },
+        "single-57011": {
+          "detected": 5955,
+          "localized": 5260,
+          "extra_boxes": 695,
+          "faint_hit": 1478,
+          "correct": 3778,
+          "hit_links": 3161,
+          "pred_links": 4004,
+          "F1": 0.7515454,
+          "splits": 382,
+          "cross_edges": 94,
+          "exact": 446,
+          "joint": 161,
+          "multi_hit_links": 1721,
+          "multi_exact": 284,
+          "detection_F1": 0.8838108
+        },
+        "single-57012": {
+          "detected": 5923,
+          "localized": 5264,
+          "extra_boxes": 659,
+          "faint_hit": 1466,
+          "correct": 3860,
+          "hit_links": 3105,
+          "pred_links": 3835,
+          "F1": 0.7533665,
+          "splits": 477,
+          "cross_edges": 80,
+          "exact": 432,
+          "joint": 178,
+          "multi_hit_links": 1697,
+          "multi_exact": 278,
+          "detection_F1": 0.8868672
+        },
+        "single-57013": {
+          "detected": 5965,
+          "localized": 5274,
+          "extra_boxes": 691,
+          "faint_hit": 1485,
+          "correct": 3796,
+          "hit_links": 3198,
+          "pred_links": 4063,
+          "F1": 0.7550466,
+          "splits": 351,
+          "cross_edges": 105,
+          "exact": 454,
+          "joint": 174,
+          "multi_hit_links": 1726,
+          "multi_exact": 281,
+          "detection_F1": 0.8854193
+        }
+      }
+    }
+  },
+  "unseen_spelling_roles": {
+    "test": {
+      "n": 2714,
+      "objects": 731,
+      "words": 147,
+      "contrast_n": 197,
+      "contrast_good": 163,
+      "correct": {
+        "intact": 1113,
+        "line only": 1149,
+        "no animal or kin": 1071,
+        "no nearest": 710,
+        "unrelated": 418
+      },
+      "roles": {
+        "rite": {
+          "support": 160,
+          "guesses": 246,
+          "right": 61,
+          "qualified": 0
+        },
+        "capture": {
+          "support": 37,
+          "guesses": 72,
+          "right": 5,
+          "qualified": 0
+        },
+        "animal": {
+          "support": 131,
+          "guesses": 186,
+          "right": 63,
+          "qualified": 0
+        },
+        "number": {
+          "support": 153,
+          "guesses": 169,
+          "right": 96,
+          "qualified": 0
+        },
+        "time": {
+          "support": 356,
+          "guesses": 262,
+          "right": 131,
+          "qualified": 0
+        },
+        "participant": {
+          "support": 386,
+          "guesses": 291,
+          "right": 93,
+          "qualified": 0
+        },
+        "other action": {
+          "support": 321,
+          "guesses": 435,
+          "right": 112,
+          "qualified": 0
+        },
+        "function": {
+          "support": 793,
+          "guesses": 655,
+          "right": 326,
+          "qualified": 0
+        },
+        "condition": {
+          "support": 344,
+          "guesses": 372,
+          "right": 220,
+          "qualified": 0
+        },
+        "material": {
+          "support": 33,
+          "guesses": 26,
+          "right": 6,
+          "qualified": 0
+        }
+      }
+    },
+    "reserve": {
+      "n": 2403,
+      "objects": 673,
+      "words": 145,
+      "contrast_n": 180,
+      "contrast_good": 152,
+      "correct": {
+        "intact": 948,
+        "line only": 957,
+        "no animal or kin": 929,
+        "no nearest": 644,
+        "unrelated": 337
+      },
+      "roles": {
+        "rite": {
+          "support": 146,
+          "guesses": 215,
+          "right": 43,
+          "qualified": 0
+        },
+        "capture": {
+          "support": 34,
+          "guesses": 57,
+          "right": 8,
+          "qualified": 0
+        },
+        "animal": {
+          "support": 140,
+          "guesses": 166,
+          "right": 63,
+          "qualified": 0
+        },
+        "number": {
+          "support": 152,
+          "guesses": 220,
+          "right": 102,
+          "qualified": 0
+        },
+        "time": {
+          "support": 284,
+          "guesses": 202,
+          "right": 104,
+          "qualified": 0
+        },
+        "participant": {
+          "support": 350,
+          "guesses": 267,
+          "right": 80,
+          "qualified": 0
+        },
+        "other action": {
+          "support": 303,
+          "guesses": 384,
+          "right": 109,
+          "qualified": 0
+        },
+        "function": {
+          "support": 736,
+          "guesses": 557,
+          "right": 286,
+          "qualified": 0
+        },
+        "condition": {
+          "support": 230,
+          "guesses": 300,
+          "right": 143,
+          "qualified": 0
+        },
+        "material": {
+          "support": 28,
+          "guesses": 35,
+          "right": 10,
+          "qualified": 0
+        }
+      }
+    }
+  },
+  "components": {
+    "paired": {
+      "groups": 1660,
+      "type_count": 7,
+      "positive": 158,
+      "found": 90,
+      "negative": 1813,
+      "false_calls": 37,
+      "hard": 480,
+      "hard_errors": 17,
+      "lower_total": 6,
+      "lower_detected": 6,
+      "qualified": 1,
+      "lower_sufficient": 0
+    },
+    "drawing": {
+      "groups": 1660,
+      "type_count": 7,
+      "positive": 158,
+      "found": 92,
+      "negative": 1813,
+      "false_calls": 37,
+      "hard": 480,
+      "hard_errors": 18,
+      "lower_total": 6,
+      "lower_detected": 5,
+      "qualified": 1,
+      "lower_sufficient": 0
+    },
+    "rubbing": {
+      "groups": 1660,
+      "type_count": 7,
+      "positive": 158,
+      "found": 61,
+      "negative": 1813,
+      "false_calls": 54,
+      "hard": 480,
+      "hard_errors": 24,
+      "lower_total": 6,
+      "lower_detected": 3,
+      "qualified": 0,
+      "lower_sufficient": 0
+    }
+  },
+  "recurring_form": {
+    "positions": 19,
+    "objects": 16,
+    "hits": 12,
+    "lower": 12,
+    "consistent": 9,
+    "grammar": {
+      "rite": {
+        "n": 16,
+        "objects": 14,
+        "hits": 1,
+        "stable": 1,
+        "contexts": 1,
+        "supported": 0
+      },
+      "capture": {
+        "n": 16,
+        "objects": 14,
+        "hits": 2,
+        "stable": 2,
+        "contexts": 2,
+        "supported": 0
+      },
+      "animal": {
+        "n": 16,
+        "objects": 14,
+        "hits": 1,
+        "stable": 1,
+        "contexts": 1,
+        "supported": 0
+      },
+      "number": {
+        "n": 16,
+        "objects": 14,
+        "hits": 1,
+        "stable": 0,
+        "contexts": 0,
+        "supported": 0
+      },
+      "time": {
+        "n": 16,
+        "objects": 14,
+        "hits": 0,
+        "stable": 0,
+        "contexts": 0,
+        "supported": 0
+      },
+      "participant": {
+        "n": 16,
+        "objects": 14,
+        "hits": 0,
+        "stable": 0,
+        "contexts": 0,
+        "supported": 0
+      },
+      "other action": {
+        "n": 16,
+        "objects": 14,
+        "hits": 7,
+        "stable": 2,
+        "contexts": 2,
+        "supported": 0
+      },
+      "function": {
+        "n": 16,
+        "objects": 14,
+        "hits": 1,
+        "stable": 1,
+        "contexts": 1,
+        "supported": 0
+      },
+      "condition": {
+        "n": 16,
+        "objects": 14,
+        "hits": 2,
+        "stable": 0,
+        "contexts": 0,
+        "supported": 0
+      },
+      "material": {
+        "n": 16,
+        "objects": 14,
+        "hits": 1,
+        "stable": 0,
+        "contexts": 0,
+        "supported": 0
+      }
+    },
+    "comparison_labels": 1771,
+    "example_ranks": {
+      "薦": 119,
+      "祭": 1101,
+      "祼": 179,
+      "獲": 435,
+      "逐": 42,
+      "射": 950
+    },
+    "assigned": 0
+  },
+  "sign_retrieval": {
+    "known_groups": 482,
+    "groups": 652,
+    "tests": {
+      "test": {
+        "n": 1007,
+        "objects": 593,
+        "words": 207,
+        "available": 893,
+        "absent": 114,
+        "correct": 662,
+        "top5": 831,
+        "tried": 90,
+        "right": 65,
+        "errors": 25,
+        "false_absent": 0,
+        "false_removed": 40,
+        "qualified": 0
+      },
+      "reserve": {
+        "n": 966,
+        "objects": 556,
+        "words": 212,
+        "available": 859,
+        "absent": 107,
+        "correct": 641,
+        "top5": 805,
+        "tried": 85,
+        "right": 74,
+        "errors": 11,
+        "false_absent": 1,
+        "false_removed": 37,
+        "qualified": 0
+      }
+    }
+  },
+  "picture_references": {
+    "groups": 502,
+    "references": 438,
+    "shared": 57,
+    "groups_involved": 121
+  },
+  "reader": {
+    "comparisons": 13,
+    "positions": 36,
+    "passages": 34,
+    "revised": 34,
+    "different_english": 34,
+    "total": 17150,
+    "rank_changes": 0,
+    "new_decipherments": 0,
+    "default_order_changed": false
+  }
+}

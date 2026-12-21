@@ -128,6 +128,21 @@ def context_chart(query):
     return "\n".join([*parts, '</g>', '</svg>', ''])
 
 
+def section_ids(doc):
+    """Check the simple ATX headings and explicit IDs used by these reports."""
+    text = doc.read_text(encoding="utf-8")
+    seen = set(re.findall(r'<a (?:name|id)="([^"]+)"', text))
+    for title in re.findall(r"^#{1,6}[ \t]+(.+)$", text, re.MULTILINE):
+        slug = re.sub(r"[^\w -]", "", title.strip().lower()).replace(" ", "-")
+        name = slug
+        number = 0
+        while name in seen:
+            number += 1
+            name = f"{slug}-{number}"
+        seen.add(name)
+    return seen
+
+
 def check_links():
     for doc in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), *RESULTS.glob("*.md")]:
         for link in re.findall(r"\]\(([^)]+)\)", doc.read_text(encoding="utf-8")):
@@ -135,8 +150,64 @@ def check_links():
             if url.scheme:
                 require(url.scheme == "https", f"Unexpected scheme in {doc.name}")
                 continue
-            path = (doc.parent / unquote(url.path)).resolve()
+            path = (doc.parent / unquote(url.path)).resolve() if url.path else doc.resolve()
             require(ROOT in path.parents and path.is_file(), f"{doc.name} links to missing file {link}")
+            if url.fragment and path.suffix == ".md":
+                require(unquote(url.fragment) in section_ids(path), f"{doc.name} links to missing section {link}")
+
+
+def check_patch_27(labels):
+    report = json.loads((RESULTS / "V5-Patch-27.json").read_text(encoding="utf8"))
+    require(report["release"] == labels["59"]["name"], "Patch 27 release")
+    groups = report["whole_rubbings"]
+    for key, n in [("screened", 964), ("historical", 994), ("independent", 748)]:
+        row = groups[key]
+        require(row["pages"] == n and (key == "historical" or n == row["objects"]), "Page coverage")
+        for s in row["scores"].values():
+            require(s["localized"] + s["extra_boxes"] == s["detected"], "Detection accounting")
+            require(0 <= s["joint"] <= s["exact"] <= row["sequences"], "Whole passages")
+            f1 = 2 * s["hit_links"] / (s["pred_links"] + row["true_links"])
+            require(abs(s["F1"] - f1) < 0.000001, "Link F1")
+        if key == "independent":
+            require(len(row["scores"]) == 4 and "original" not in row["scores"], "Reserve comparison")
+            continue
+        scores = row["scores"]
+        baseline = scores["original"]
+        for method in ("labels", "primary"):
+            delta = row["changes"][method]
+            for name, field in [("correct", "correct"), ("joint", "joint"), ("links", "hit_links")]:
+                gain = delta[name + "_plus"] - delta[name + "_minus"]
+                require(scores[method][field] - baseline[field] == gain, "Paired gains and losses")
+        for field in ["pred_links", "hit_links", "exact", "splits", "cross_edges", "detected"]:
+            require(baseline[field] == scores["labels"][field], "Fixed predictions in label trial")
+        rule = row["decision"]
+        require(rule["word_test"] and not rule["all_conditions"] and not rule["test"]["no_more_splits"], "Order decision")
+    screened = groups["screened"]
+    require(screened["edits"]["recovered"] == 254 and screened["edits"]["loss"] == 75, "Label changes")
+    require(screened["intervals"]["labels"]["joint"] == [20, 50], "Whole reading interval")
+    flow = screened["transition_counts"]
+    require(sum(sum(r.values()) for r in flow.values()) == screened["true_links"], "All link states")
+    for i, field in [("split", "splits"), ("correct", "hit_links")]:
+        require(sum(flow[i].values()) == screened["scores"]["original"][field], "Previous links")
+        require(sum(row[i] for row in flow.values()) == screened["scores"]["primary"][field], "Trial links")
+    require(flow["aside"]["split"] + flow["unmatched"]["split"] == 35, "Newly visible splits")
+    roles = list(report["unseen_spelling_roles"].values())
+    require(sum(r["contrast_n"] for r in roles) == 377 and sum(r["contrast_good"] for r in roles) == 315, "Binary control")
+    require(sum(r["roles"]["rite"]["support"] for r in roles) == 306, "Majority control")
+    for s in roles:
+        require(sum(v["support"] for v in s["roles"].values()) == s["n"], "Role coverage")
+        require(sum(v["right"] for v in s["roles"].values()) == s["correct"]["intact"], "Role totals")
+    c = report["components"]["paired"]
+    require(c["found"] == 90 < c["positive"] == 158 and not c["lower_sufficient"], "Component limits")
+    a = report["picture_references"]
+    require(a["shared"] == 57 and a["groups_involved"] == 121 and a["groups"] == 502, "Picture families")
+    x = report["recurring_form"]
+    require(x["assigned"] == 0 and x["hits"] == 12 < x["objects"] == 16 < x["positions"] == 19, "Unresolved group")
+    for v in report["sign_retrieval"]["tests"].values():
+        require(v["right"] + v["errors"] == v["tried"] and not v["qualified"], "Retrieval control")
+    reader = report["reader"]
+    require(reader["comparisons"] == 13 and reader["positions"] == 36 and reader["different_english"] == 34, "Ranked studies")
+    require(reader["total"] == 17150 and reader["rank_changes"] == reader["new_decipherments"] == 0, "Archive preserved")
 
 
 def check_patch_26(labels):
@@ -318,7 +389,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 60 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 61 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -562,6 +633,7 @@ def main():
     check_patch_24(labels)
     check_patch_25(labels)
     check_patch_26(labels)
+    check_patch_27(labels)
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

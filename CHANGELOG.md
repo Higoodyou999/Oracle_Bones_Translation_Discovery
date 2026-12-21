@@ -4,7 +4,17 @@
 
 Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
 
-[Earlier updates](CHANGELOG.md#earlier-updates) · [All 60 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+[Earlier updates](CHANGELOG.md#earlier-updates) · [All 61 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+
+## V5 Patch 27 · A possible hunting rite and 964 whole rubbings
+
+What could the king offer to Ancestor Jiǎ? Five parallel questions narrow the role of a recurring sign. They leave room for several different rites.
+
+- **Compare whole rubbings.** The local reader shows each original, the predicted signs and the reading order. Revising words alone raised fully matched passages from 303 to 338. You can inspect the 48 gains and the 13 losses.
+- **Follow one sign across 16 objects.** A possible rite involving game has published precedents. The reader keeps the sign open and explains where the hunting interpretation breaks down.
+- **Compare 13 ranked cases.** On one rubbing, a change from “this evening” to “this month” matches the catalogue but conflicts with a second transcription.
+
+[Full study](docs/V5-Patch-27.md) · [Data](results/V5-Patch-27.json) · *Published 22 December 2026*
 
 ## V5 Patch 26 · Arrival, offerings and disputed endings
 

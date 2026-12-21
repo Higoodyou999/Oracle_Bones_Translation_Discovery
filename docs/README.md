@@ -6,6 +6,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## From a rubbing to a sentence
 
+- **Reading whole rubbings.** The [964-object comparison](V5-Patch-27.md#reading-whole-rubbings) separates changes in the predicted words from changes in reading order.
 - **When two positions tie.** [Seven order reviews](V5-Patch-24.md) include a date that reads differently in the catalogue and a line where the model made the order worse.
 - **Finding faint signs.** [Compare rubbings and drawings](V5-Patch-18.md) to see how recovering more signs can also create false links between passages.
 - **Finding the boundaries.** Three [questions about wind on H14294](V5-Patch-21.md) became readable once two mistaken links were removed. H30349 shows a split that made a reading worse.
@@ -16,8 +17,9 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 | Question | Where to look |
 | --- | --- |
-| When can another passage restore a sign? | [Shared images and competing readings](V5-Patch-25.md) |
+| What did the king offer to Ancestor Jiǎ? | [A possible hunting rite and 964 whole rubbings](V5-Patch-27.md) |
 | Can one expression refer to a visitor and an ancestor? | [Arrival, offerings and disputed passage endings](V5-Patch-26.md) |
+| When can another passage restore a sign? | [Shared images and competing readings](V5-Patch-25.md) |
 | How much can shape tell us about an unfamiliar word? | [Words held out of training](V5-Patch-24.md) |
 | How do we tell a missing label from a possible discovery? | [Millet in requests and offerings](V5-Patch-23.md) |
 | Can we understand a sentence while one word stays open? | [The ten-day question](V5-Patch-22.md) |

@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 03:57 · A hunting rite and a warning about shared drawings
+
+[V5 Patch 27](V5-Patch-27.md) lets readers inspect 964 whole rubbings and compare 13 ranked cases. The word model recovered 254 catalogue labels and changed 75 that were already right. Holding the order fixed gave 35 more complete passages overall. The experimental order added 44 splits and removed 27. Of those 44, 35 involved a previously missed or ignored sign. The new order stays optional.
+
+**H35903.** Five comparable inscriptions put four different words after Ancestor Jiǎ. A rite involving game remains plausible and already has published precedents. The model’s choice between a rite and a capture beat the majority answer by only nine in 377 tests. We left the sign open.
+
+**Catalogue correction.** Fifty-seven picture references appeared under more than one archive code. The reader keeps all 121 affected groups separate and links them for comparison. A shared drawing alone cannot establish identity.
+
+**Next test.** H32296 has a short line ending with 焚同 (*fén tóng*) and another with 焚 followed by an unlabelled sign. We are comparing this shape with 27 other objects. A separate screen will test 137 unreviewed recurring groups after two known panels. Both tests include a check in which the correct answer is removed.
+
 ### 02:57 · More complete readings on whole rubbings
 
 [V5 Patch 26](V5-Patch-26.md) adds ten ranked comparisons, four interactive passage endings and 30 revised English interpretations to the local reader. The study distinguishes six published readings from open questions about a rain rite and a possible kinship title.

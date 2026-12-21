@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5 Patch 27 | [A possible hunting rite and 964 whole rubbings](../docs/V5-Patch-27.md) | [JSON](V5-Patch-27.json) |
 | V5 Patch 26 | [Arrival, offerings and disputed passage endings](../docs/V5-Patch-26.md) | [JSON](V5-Patch-26.json) |
 | V5 Patch 25 | [Shared images and competing readings](../docs/V5-Patch-25.md) | [JSON](V5-Patch-25.json) |
 | V5 Patch 24 | [Words held out of training and seven order reviews](../docs/V5-Patch-24.md) | [JSON](V5-Patch-24.json) |
