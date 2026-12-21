@@ -4,7 +4,18 @@
 
 Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
 
-[Earlier updates](CHANGELOG.md#earlier-updates) · [All 62 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+[Earlier updates](CHANGELOG.md#earlier-updates) · [All 63 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+
+## V5 Patch 29 · A familiar name in an unfamiliar hand
+
+On H16769 two passages ask about the coming ten days. They use the same formula, but the marks in the name position look different. The reader now shows why we left one name open.
+
+- **Compare names across bones.** All 22 marks in the complete formula resembled their own group more closely than the best of twelve known names. A shared spelling remains unconfirmed.
+- **Check a count.** Three uprights support thirty in three disputed records. Compare the readings, the earlier translations and an example where a fragment edge fooled the counter.
+- **Read shortened questions.** The model recognized the action in both long questions and missed all four short endings.
+- **Review 11 cases.** Open 26 passage notes with images, Traditional Chinese, pinyin and English. The revised model recovered 347 more first choices on known signs. Whole-rubbing order stays unchanged.
+
+[Full study](docs/V5-Patch-29.md) · [Data](results/V5-Patch-29.json) · *Published 22 December 2026*
 
 ## V5 Patch 28 · One shape, four different questions
 

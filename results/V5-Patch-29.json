@@ -1,0 +1,679 @@
+{
+  "release": "V5 Patch 29",
+  "purpose": "Compare similar forms in numbers, names and commands. Labels are unchanged. All identity probes use annotated crops and supplied local order.",
+  "hardware": "NVIDIA GeForce RTX 5070 Ti",
+  "retrieval": {
+    "reference": 488,
+    "scorers": 6,
+    "epochs": 24,
+    "fit": 10300,
+    "calibration": 4561,
+    "floor": {
+      "calls": 50,
+      "precision": 0.9,
+      "absence_ceiling": 0.03
+    },
+    "panels": {
+      "fresh": {
+        "objects": 1090,
+        "positions": 7575,
+        "available": 7308,
+        "absent": 267,
+        "sparse": 138,
+        "first": {
+          "shape": 5029,
+          "fixed": 5711,
+          "drawing": 5307,
+          "adaptive": 5887,
+          "visual": 5452,
+          "rubbing": 2654,
+          "shuffled": 5101
+        },
+        "first_sparse": {
+          "shape": 76,
+          "fixed": 67,
+          "drawing": 81,
+          "adaptive": 83,
+          "visual": 83,
+          "rubbing": 38,
+          "shuffled": 76
+        },
+        "first_cap_two": {
+          "shape": 4075,
+          "fixed": 4776,
+          "drawing": 4272,
+          "adaptive": 5070,
+          "visual": 4426,
+          "rubbing": 1772,
+          "shuffled": 4315
+        },
+        "first_unfitted": {
+          "shape": 81,
+          "fixed": 77,
+          "drawing": 84,
+          "adaptive": 89,
+          "visual": 87,
+          "rubbing": 37,
+          "shuffled": 82
+        },
+        "unfitted": 133,
+        "decision": {
+          "tried": 2321,
+          "right": 2307,
+          "false_absent": 2,
+          "false_removed": 101
+        },
+        "group": {
+          "n": 357,
+          "available": 305,
+          "missing": 52,
+          "first": 268,
+          "accepted": 29,
+          "correct": 29,
+          "false_absent": 0,
+          "false_removed": 0
+        },
+        "fixed_comparison": {
+          "object": {
+            "gained": 359,
+            "lost": 183,
+            "groups": 1088,
+            "interval": [
+              0.018044,
+              0.0301595
+            ]
+          },
+          "spelling": {
+            "gained": 359,
+            "lost": 183,
+            "groups": 379,
+            "interval": [
+              0.0247151,
+              0.071547
+            ]
+          }
+        },
+        "sensitivity": {
+          "-1": {
+            "objects": 1089,
+            "available": 7297,
+            "adaptive": 5877,
+            "fixed": 5702,
+            "accepted": 2319,
+            "right": 2305,
+            "false_absent": 2,
+            "absent": 265
+          },
+          "3": {
+            "objects": 873,
+            "available": 4843,
+            "adaptive": 3841,
+            "fixed": 3711,
+            "accepted": 1446,
+            "right": 1440,
+            "false_absent": 0,
+            "absent": 212
+          }
+        }
+      },
+      "reserve": {
+        "objects": 1053,
+        "positions": 7761,
+        "available": 7455,
+        "absent": 306,
+        "sparse": 182,
+        "first": {
+          "shape": 5069,
+          "fixed": 5769,
+          "drawing": 5407,
+          "adaptive": 5940,
+          "visual": 5498,
+          "rubbing": 2765,
+          "shuffled": 5227
+        },
+        "first_sparse": {
+          "shape": 96,
+          "fixed": 99,
+          "drawing": 100,
+          "adaptive": 123,
+          "visual": 110,
+          "rubbing": 47,
+          "shuffled": 104
+        },
+        "first_cap_two": {
+          "shape": 4280,
+          "fixed": 4957,
+          "drawing": 4430,
+          "adaptive": 5174,
+          "visual": 4612,
+          "rubbing": 1838,
+          "shuffled": 4487
+        },
+        "first_unfitted": {
+          "shape": 82,
+          "fixed": 83,
+          "drawing": 86,
+          "adaptive": 100,
+          "visual": 91,
+          "rubbing": 46,
+          "shuffled": 85
+        },
+        "unfitted": 157,
+        "decision": {
+          "tried": 2373,
+          "right": 2353,
+          "false_absent": 5,
+          "false_removed": 145
+        },
+        "group": {
+          "n": 378,
+          "available": 316,
+          "missing": 62,
+          "first": 278,
+          "accepted": 30,
+          "correct": 30,
+          "false_absent": 0,
+          "false_removed": 2
+        },
+        "fixed_comparison": {
+          "object": {
+            "gained": 383,
+            "lost": 212,
+            "groups": 1047,
+            "interval": [
+              0.0165818,
+              0.0294518
+            ]
+          },
+          "spelling": {
+            "gained": 383,
+            "lost": 212,
+            "groups": 398,
+            "interval": [
+              0.0155222,
+              0.0627685
+            ]
+          }
+        },
+        "sensitivity": {
+          "-1": {
+            "objects": 1052,
+            "available": 7435,
+            "adaptive": 5927,
+            "fixed": 5758,
+            "accepted": 2368,
+            "right": 2350,
+            "false_absent": 4,
+            "absent": 304
+          },
+          "3": {
+            "objects": 844,
+            "available": 4933,
+            "adaptive": 3872,
+            "fixed": 3742,
+            "accepted": 1465,
+            "right": 1453,
+            "false_absent": 1,
+            "absent": 225
+          }
+        }
+      }
+    },
+    "sparse_called": 16,
+    "sparse_correct": 15,
+    "reviewed_groups": 137,
+    "reviewed_positions": 455,
+    "individual_calls": 1,
+    "group_calls": 0
+  },
+  "limited_choice": {
+    "fit_labels": 254,
+    "fit_positions": 9596,
+    "fit_objects": 2799,
+    "training_runs": 2,
+    "epochs": 46,
+    "excluded_as_targets": 60,
+    "contrasts": 24,
+    "names": 12,
+    "rules": {
+      "pairs": {
+        "track": "pairs",
+        "alpha": 0.5,
+        "beta": 0.25,
+        "first": 1419,
+        "available": 1543,
+        "words": 47,
+        "balanced": 0.9345929
+      },
+      "names": {
+        "track": "names",
+        "alpha": 0.0,
+        "beta": 0.0,
+        "first": 19,
+        "available": 19,
+        "words": 10,
+        "balanced": 1.0
+      }
+    },
+    "panels": {
+      "test": {
+        "pairs": {
+          "probes": 1569,
+          "words": 47,
+          "objects": 731,
+          "first": {
+            "drawing": 1431,
+            "rubbing": 1318,
+            "paired": 1389,
+            "literal": 1053,
+            "context": 1048,
+            "shuffled": 1362,
+            "joint": 1451
+          },
+          "vs_paired": {
+            "gain": 101,
+            "lost": 39,
+            "interval": [
+              0.024984,
+              0.0538463
+            ]
+          },
+          "macro": {
+            "drawing": 0.9091714,
+            "rubbing": 0.8652269,
+            "paired": 0.9037259,
+            "literal": 0.7139881,
+            "context": 0.7451771,
+            "shuffled": 0.8432458,
+            "joint": 0.9388241
+          }
+        },
+        "names": {
+          "probes": 25,
+          "words": 11,
+          "objects": 25,
+          "first": {
+            "drawing": 24,
+            "rubbing": 23,
+            "paired": 24,
+            "literal": 2,
+            "context": 2,
+            "shuffled": 24,
+            "joint": 24
+          },
+          "vs_paired": {
+            "gain": 0,
+            "lost": 0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "macro": {
+            "drawing": 0.969697,
+            "rubbing": 0.9545455,
+            "paired": 0.969697,
+            "literal": 0.1212121,
+            "context": 0.1818182,
+            "shuffled": 0.969697,
+            "joint": 0.969697
+          }
+        }
+      },
+      "reserve": {
+        "pairs": {
+          "probes": 1595,
+          "words": 47,
+          "objects": 709,
+          "first": {
+            "drawing": 1461,
+            "rubbing": 1366,
+            "paired": 1414,
+            "literal": 1026,
+            "context": 1024,
+            "shuffled": 1378,
+            "joint": 1468
+          },
+          "vs_paired": {
+            "gain": 86,
+            "lost": 32,
+            "interval": [
+              0.0204082,
+              0.0475617
+            ]
+          },
+          "macro": {
+            "drawing": 0.9105534,
+            "rubbing": 0.84899,
+            "paired": 0.9122391,
+            "literal": 0.7074994,
+            "context": 0.7058597,
+            "shuffled": 0.8241867,
+            "joint": 0.9132887
+          }
+        },
+        "names": {
+          "probes": 23,
+          "words": 11,
+          "objects": 23,
+          "first": {
+            "drawing": 22,
+            "rubbing": 21,
+            "paired": 22,
+            "literal": 4,
+            "context": 2,
+            "shuffled": 22,
+            "joint": 22
+          },
+          "vs_paired": {
+            "gain": 0,
+            "lost": 0,
+            "interval": [
+              0.0,
+              0.0
+            ]
+          },
+          "macro": {
+            "drawing": 0.9090909,
+            "rubbing": 0.8909091,
+            "paired": 0.9090909,
+            "literal": 0.1893939,
+            "context": 0.1212121,
+            "shuffled": 0.9090909,
+            "joint": 0.9090909
+          }
+        }
+      }
+    }
+  },
+  "count_check": {
+    "positions": 101,
+    "other_cases": 93,
+    "agreement": 89,
+    "labelled_forty": 7,
+    "three_strokes": 4,
+    "selected_after_review": true
+  },
+  "diviner": {
+    "positions": 35,
+    "records": 34,
+    "frame": 22,
+    "objects": 21,
+    "gu_choices": 21,
+    "screen_calls": 11,
+    "known": {
+      "cal": {
+        "probes": 19,
+        "calls": 12,
+        "right": 12,
+        "false_removed": 0
+      },
+      "test": {
+        "probes": 25,
+        "calls": 18,
+        "right": 18,
+        "false_removed": 0
+      },
+      "reserve": {
+        "probes": 23,
+        "calls": 19,
+        "right": 19,
+        "false_removed": 0
+      }
+    },
+    "peers": {
+      "cal": {
+        "n": 10,
+        "full_above": 0,
+        "full_positive": 2,
+        "hidden_above": 9,
+        "hidden_positive": 10
+      },
+      "test": {
+        "n": 22,
+        "full_above": 4,
+        "full_positive": 10,
+        "hidden_above": 20,
+        "hidden_positive": 20
+      },
+      "reserve": {
+        "n": 20,
+        "full_above": 3,
+        "full_positive": 13,
+        "hidden_above": 19,
+        "hidden_positive": 19
+      },
+      "held": {
+        "n": 42,
+        "full_above": 7,
+        "full_positive": 23,
+        "hidden_above": 39,
+        "hidden_positive": 39
+      },
+      "held_gu": {
+        "n": 9,
+        "full_above": 0,
+        "full_positive": 6,
+        "hidden_above": 9,
+        "hidden_positive": 9
+      },
+      "review": {
+        "n": 22,
+        "full_above": 22,
+        "full_positive": 22
+      }
+    },
+    "code_records": {
+      "unchecked": 10,
+      "D006": 19,
+      "古": 1,
+      "D007": 4
+    },
+    "shared_label": false,
+    "peer_study": "Post hoc. Calibration peers separate. Pooled held peers induce dependence. Full denotes a correct reference exists in controls. No reference answer is known for review."
+  },
+  "order": {
+    "test": {
+      "base": "original",
+      "methods": {
+        "original": {
+          "objects": 964,
+          "hit_links": 4892,
+          "true_links": 6755,
+          "pred_links": 6359,
+          "splits": 228,
+          "cross_edges": 96,
+          "exact": 642,
+          "joint": 303,
+          "sequences": 1509,
+          "f1": 0.7460729
+        },
+        "labels": {
+          "objects": 964,
+          "hit_links": 4892,
+          "true_links": 6755,
+          "pred_links": 6359,
+          "splits": 228,
+          "cross_edges": 96,
+          "exact": 642,
+          "joint": 338,
+          "sequences": 1509,
+          "f1": 0.7460729
+        },
+        "trial": {
+          "objects": 964,
+          "hit_links": 4960,
+          "true_links": 6755,
+          "pred_links": 6442,
+          "splits": 245,
+          "cross_edges": 92,
+          "exact": 663,
+          "joint": 342,
+          "sequences": 1509,
+          "f1": 0.751686
+        },
+        "visual": {
+          "objects": 964,
+          "hit_links": 4965,
+          "true_links": 6755,
+          "pred_links": 6447,
+          "splits": 240,
+          "cross_edges": 93,
+          "exact": 662,
+          "joint": 342,
+          "sequences": 1509,
+          "f1": 0.7521588
+        },
+        "text": {
+          "objects": 964,
+          "hit_links": 4962,
+          "true_links": 6755,
+          "pred_links": 6447,
+          "splits": 242,
+          "cross_edges": 92,
+          "exact": 662,
+          "joint": 342,
+          "sequences": 1509,
+          "f1": 0.7517043
+        },
+        "pair": {
+          "objects": 964,
+          "hit_links": 4964,
+          "true_links": 6755,
+          "pred_links": 6447,
+          "splits": 240,
+          "cross_edges": 93,
+          "exact": 662,
+          "joint": 342,
+          "sequences": 1509,
+          "f1": 0.7520073
+        },
+        "shuffle": {
+          "objects": 964,
+          "hit_links": 4963,
+          "true_links": 6755,
+          "pred_links": 6445,
+          "splits": 242,
+          "cross_edges": 93,
+          "exact": 662,
+          "joint": 342,
+          "sequences": 1509,
+          "f1": 0.7519697
+        },
+        "blank": {
+          "objects": 964,
+          "hit_links": 4964,
+          "true_links": 6755,
+          "pred_links": 6446,
+          "splits": 241,
+          "cross_edges": 93,
+          "exact": 662,
+          "joint": 342,
+          "sequences": 1509,
+          "f1": 0.7520642
+        }
+      },
+      "interval": [
+        0.0016779,
+        0.0096456
+      ],
+      "eligible": false,
+      "links_plus": 109,
+      "links_minus": 39
+    },
+    "reserve": {
+      "base": "trial",
+      "methods": {
+        "trial": {
+          "objects": 748,
+          "hit_links": 3380,
+          "true_links": 4408,
+          "pred_links": 4365,
+          "splits": 177,
+          "cross_edges": 104,
+          "exact": 504,
+          "joint": 194,
+          "sequences": 1109,
+          "f1": 0.770546
+        },
+        "visual": {
+          "objects": 748,
+          "hit_links": 3394,
+          "true_links": 4408,
+          "pred_links": 4407,
+          "splits": 159,
+          "cross_edges": 103,
+          "exact": 507,
+          "joint": 197,
+          "sequences": 1109,
+          "f1": 0.770051
+        },
+        "text": {
+          "objects": 748,
+          "hit_links": 3396,
+          "true_links": 4408,
+          "pred_links": 4404,
+          "splits": 155,
+          "cross_edges": 102,
+          "exact": 509,
+          "joint": 198,
+          "sequences": 1109,
+          "f1": 0.7707671
+        },
+        "pair": {
+          "objects": 748,
+          "hit_links": 3396,
+          "true_links": 4408,
+          "pred_links": 4394,
+          "splits": 157,
+          "cross_edges": 101,
+          "exact": 512,
+          "joint": 199,
+          "sequences": 1109,
+          "f1": 0.7716428
+        },
+        "shuffle": {
+          "objects": 748,
+          "hit_links": 3393,
+          "true_links": 4408,
+          "pred_links": 4402,
+          "splits": 156,
+          "cross_edges": 102,
+          "exact": 509,
+          "joint": 196,
+          "sequences": 1109,
+          "f1": 0.7702611
+        },
+        "blank": {
+          "objects": 748,
+          "hit_links": 3391,
+          "true_links": 4408,
+          "pred_links": 4404,
+          "splits": 158,
+          "cross_edges": 103,
+          "exact": 507,
+          "joint": 197,
+          "sequences": 1109,
+          "f1": 0.7696323
+        }
+      },
+      "interval": [
+        -0.0018411,
+        0.0022951
+      ],
+      "eligible": false,
+      "links_plus": 21,
+      "links_minus": 5
+    }
+  },
+  "reader": {
+    "cases": 11,
+    "positions": 32,
+    "passages": 26,
+    "archive": 17150,
+    "columns": 221,
+    "rank_changes": 0,
+    "promoted_order": false,
+    "decipherments": 0
+  }
+}

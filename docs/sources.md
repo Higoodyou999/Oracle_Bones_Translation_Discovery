@@ -23,6 +23,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Published readings
 
+[Patch 29](V5-Patch-29.md) compares [Li Fa’s analysis of diviner names](https://wxs.swu.edu.cn/info/1024/1410.htm) with the catalogue entries for H16769 and H16695. [Li Rui’s examples](https://ejournals.lib.hkbu.edu.hk/index.php/sinohumanitas/article/download/2157/2123/2523#page=11) and [Liu Yuan’s discussion](https://img.dpm.org.cn/Uploads/File/2020/12/04/u5fc9d2fc14338.pdf#page=6) help check the counts. [Example 92 in the study of 于](https://journal.kci.go.kr/ksclc/archive/articlePdf?artiId=ART002932525#page=27) shows the related questions on H32277. The study separates proposed word identities from the grammatical roles.
+
 [Patch 28](V5-Patch-28.md) checks H32296 against [Wang Ziyang, examples 48–49](https://fdgwz.org.cn/Web/Show/1588) after the model comparisons. [Schwartz on the three related shells](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=36) explains why similar names do not provide three independent examples. [The HD467 discussion and note 568](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=379) help separate a short decision note from its neighboring column. The study links each alternative to its passage.
 
 

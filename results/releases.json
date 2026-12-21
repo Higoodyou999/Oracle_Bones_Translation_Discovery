@@ -432,5 +432,12 @@
     "title": "Recognizing a missing word and separating five readings on one shell",
     "version": 5,
     "patch": 28
+  },
+  "61": {
+    "name": "V5 Patch 29",
+    "phase": "Shang grammar and passage translation",
+    "title": "Reading similar signs in counts, names and commands",
+    "version": 5,
+    "patch": 29
   }
 }

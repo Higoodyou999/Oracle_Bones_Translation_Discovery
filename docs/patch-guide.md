@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**62 patches across five versions** · From V1 Patch 1 through V5 Patch 28
+**63 patches across five versions** · From V1 Patch 1 through V5 Patch 29
 
 A **version** begins when the research question changes. A **patch** records an update within that version. Patch numbers restart at 1. Each row below explains what changed and what we learned.
 
@@ -136,6 +136,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5 Patch 26** | **Who is expected to arrive?** Six catalogue gaps have published readings. Compare two possible endings on four bones and test the number and ritual-title hypotheses. [Evidence and tests](V5-Patch-26.md) |
 | **V5 Patch 27** | **Could the king be offering game?** Follow one sign across 16 objects. Compare new word labels and reading orders on 964 rubbings, including the cases that got worse. [Evidence and tests](V5-Patch-27.md) |
 | **V5 Patch 28** | Compared a missing label on H32296 with three other contexts, tested how well context helps rare words and traced five separate readings on HD467. [Evidence and tests](V5-Patch-28.md) |
+| **V5 Patch 29** | Compared the names in two questions on H16769, checked three disputed counts and traced how shortened questions can confuse a name with an action. The reader adds 11 ranked cases. [Evidence and tests](V5-Patch-29.md) |
 
 ## Further reading
 
@@ -147,4 +148,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5 Patch 28. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5 Patch 29. The project keeps full inscriptions, images, models and the working reader in the local research archive.

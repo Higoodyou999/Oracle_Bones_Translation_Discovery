@@ -156,6 +156,44 @@ def check_links():
                 require(unquote(url.fragment) in section_ids(path), f"{doc.name} links to missing section {link}")
 
 
+def check_patch_29(labels):
+    report = json.loads((RESULTS / "V5-Patch-29.json").read_text(encoding="utf8"))
+    require(report["release"] == labels["61"]["name"], "Patch 29 release")
+    b = report["retrieval"]
+    require(b["reference"] == 488 and b["group_calls"] == 0, "No group transfer")
+    require(b["sparse_correct"] == 15 and b["sparse_called"] == 16, "Sparse calls")
+    f = b["floor"]
+    for panel, n in [("fresh", 7308), ("reserve", 7455)]:
+        p = b["panels"][panel]
+        require(p["positions"] == p["absent"] + n and n == p["available"], "Bank size")
+        for delta in p["fixed_comparison"].values():
+            change = p["first"]["adaptive"] - p["first"]["fixed"]
+            require(delta["gained"] - delta["lost"] == change, "Fixed comparison")
+        c = p["decision"]
+        require(c["tried"] >= f["calls"] and c["tried"] >= c["right"] >= f["precision"] * c["tried"], "Calls")
+        require(c["false_absent"] <= f["absence_ceiling"] * p["absent"], "Missing references")
+        require(c["false_removed"] <= f["absence_ceiling"] * n, "Removed references")
+        require(p["group"]["accepted"] < f["calls"], "Group calls below minimum")
+    d = report["diviner"]
+    require(d["frame"] == d["peers"]["review"]["full_above"] == 22, "Names in context")
+    require(sum(d["code_records"].values()) == d["records"] == 34 and not d["shared_label"], "Editorial codes")
+    require(d["peers"]["held"]["full_above"] == 7 and d["peers"]["held_gu"]["full_above"] == 0, "Peer warnings")
+    count = report["count_check"]
+    require(count["agreement"] == 89 and count["other_cases"] == 93, "Numeral comparison")
+    for panel, n in [("test", 1569), ("reserve", 1595)]:
+        trial = report["limited_choice"]["panels"][panel]
+        pair = trial["pairs"]
+        diff = pair["first"]["joint"] - pair["first"]["paired"]
+        require(pair["probes"] == n and pair["vs_paired"]["gain"] - pair["vs_paired"]["lost"] == diff, "Two choices")
+        require(trial["names"]["first"]["joint"] == trial["names"]["first"]["paired"], "Name rule")
+        o = report["order"][panel]
+        links = o["methods"]["text"]["hit_links"] - o["methods"][o["base"]]["hit_links"]
+        require(not o["eligible"] and links == o["links_plus"] - o["links_minus"], "Order decision")
+    r = report["reader"]
+    require([r[k] for k in ("cases", "positions", "passages", "archive", "columns")] == [11, 32, 26, 17150, 221], "Reader")
+    require(not r["promoted_order"] and not r["rank_changes"] and not r["decipherments"], "Preserve reader")
+
+
 def check_patch_28(labels):
     report = json.loads((RESULTS / "V5-Patch-28.json").read_text(encoding="utf8"))
     require(report["release"] == labels["60"]["name"], "Patch 28 release")
@@ -455,7 +493,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 62 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 63 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -701,6 +739,7 @@ def main():
     check_patch_26(labels)
     check_patch_27(labels)
     check_patch_28(labels)
+    check_patch_29(labels)
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

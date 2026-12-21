@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 05:57 · How a familiar name can hide an unfamiliar mark
+
+[V5 Patch 29](V5-Patch-29.md) follows up on H2483. On H16769, a sixth-month charge and a twelfth-month charge have different marks in the same name position. The model could distinguish 46 of 48 known names. Yet it chose 古 (*Gǔ*) for 21 of the 22 open positions when restricted to its list. All 22 were closer to peers on other bones. We retained the diviner role and left the spelling open. The reader also compares disputed numerals and a command that loses its subject in shorter versions.
+
+**Rubbing order.** The new model recovered 21 correct links and lost five on 748 reserve objects. The uncertainty interval still includes no improvement. On the 964-object comparison it split 14 more passages than the reader. We kept the current order.
+
+**Detector trial.** Training on overlapping image crops reduced extra boxes by 442 across two panels. It also lost 218 correct localizations, including 79 faint signs. Overall F1 rose on both panels, but that cost failed the adoption rule. Of the 318 lost matches, 280 fell below the cutoff and 38 moved too far. The trial picked up 100 other matches. An independent crop verifier is training to recheck borderline decisions.
+
 ### 04:57 · A missing label and five separate readings on one shell
 
 [V5 Patch 28](V5-Patch-28.md) follows 同 (*tóng*) from a possible rain rite to a meeting, a proposed name and a fragment. Both models ranked it first for H32296. [Wang Ziyang’s example 49](https://fdgwz.org.cn/Web/Show/1588) confirms the reading appeared in print. The local reader now compares ten cases and lets readers trace five sequences on HD467. The [overlap check](V5-Patch-28.md#what-changes-when-passages-repeat) revisits the earlier rubbing benchmark after we noticed the unusually similar layouts of H32277 and H32278.
