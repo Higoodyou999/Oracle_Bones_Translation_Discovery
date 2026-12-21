@@ -57,6 +57,8 @@ The target spelling was excluded from role training and hidden in the surroundin
 
 ## Reading whole rubbings
 
+> **Follow-up in Patch 28.** H32277 and H32278 share three passages in a similar layout and fell on opposite sides of this training split. The [repeated-passage check](V5-Patch-28.md#what-changes-when-passages-repeat) reports results with this pair and wider parallels excluded.
+
 **Changing word labels alone recovered 48 complete passages and lost 13.** The reader now lets you compare all 964 screened rubbings, including the losses. The original order remains the default.
 
 | On the same 964 objects | Reader | Words only | New boxes and order |

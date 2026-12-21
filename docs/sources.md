@@ -23,6 +23,9 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Published readings
 
+[Patch 28](V5-Patch-28.md) checks H32296 against [Wang Ziyang, examples 48–49](https://fdgwz.org.cn/Web/Show/1588) after the model comparisons. [Schwartz on the three related shells](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=36) explains why similar names do not provide three independent examples. [The HD467 discussion and note 568](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=379) help separate a short decision note from its neighboring column. The study links each alternative to its passage.
+
+
 [Patch 27](V5-Patch-27.md) compares [Huei-Shian Peng’s printed examples, pp. 62–63](https://lib1.ypu.edu.tw/var/file/21/1021/img/234974522.pdf#page=10) with [Jiang Boyi’s discussion of the ritual sign, figure 19](https://case.ntu.edu.tw/blog/?p=44785). The proposed relationship to hunting predates the model. The [Chinese University of Hong Kong entry on 夕 (*xī*)](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E5%A4%95) explains the visual ambiguity of evening and month. [Tianyitang](https://eoracle.asia/) entries 36278 and 36307 give parallel transcriptions for H24831 and H24846. [Academia Sinica’s introduction to the oracle bone calendar](https://museum.sinica.edu.tw/resources/category/4/item/60/) explains how a stem and branch specify a day.
 
 

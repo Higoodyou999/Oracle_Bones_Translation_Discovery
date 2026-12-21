@@ -17,6 +17,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 | Question | Where to look |
 | --- | --- |
+| What follows the word for burning? | [One shape, four contexts and five readings on HD467](V5-Patch-28.md) |
 | What did the king offer to Ancestor Jiǎ? | [A possible hunting rite and 964 whole rubbings](V5-Patch-27.md) |
 | Can one expression refer to a visitor and an ancestor? | [Arrival, offerings and disputed passage endings](V5-Patch-26.md) |
 | When can another passage restore a sign? | [Shared images and competing readings](V5-Patch-25.md) |

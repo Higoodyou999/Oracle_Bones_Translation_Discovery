@@ -4,7 +4,18 @@
 
 Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
 
-[Earlier updates](CHANGELOG.md#earlier-updates) · [All 61 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+[Earlier updates](CHANGELOG.md#earlier-updates) · [All 62 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+
+## V5 Patch 28 · One shape, four different questions
+
+Both models ranked 同 (*tóng*) first for the gap after “burn” on H32296. A published reading of the same bone supports the match. What the word refers to remains open.
+
+- **Compare four contexts.** A burning rite, a gathering, a possible personal name and a fragment show why similar shapes can call for different translations.
+- **Trace five readings on HD467.** Switch between the rubbing and drawing to see how one short negative changes the decision recorded by the diviner.
+- **Inspect ten ranked cases.** Fifteen translations now include the earlier draft and evidence. Two disagreements with the catalogue match a published edition.
+- **Check the weak spot.** Context added 457 correct first choices overall but lost 15 for the sparsest spellings. Both methods missed the standard for automatic transfer.
+
+[Full study](docs/V5-Patch-28.md) · [Data](results/V5-Patch-28.json) · *Published 22 December 2026*
 
 ## V5 Patch 27 · A possible hunting rite and 964 whole rubbings
 

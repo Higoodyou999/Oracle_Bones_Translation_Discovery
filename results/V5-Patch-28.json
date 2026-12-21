@@ -1,0 +1,420 @@
+{
+  "release": "V5 Patch 28",
+  "scope": "The retrieval task uses supplied sign crops and local word order. The case study of a single shell uses frozen predictions from Patch 27.",
+  "protocol": {
+    "spelling_folds": 4,
+    "seeds_per_fold": 2,
+    "epochs": 48,
+    "reference_labels": 488,
+    "reference_crops": 2673,
+    "calibration": 4805,
+    "threshold": {
+      "min_attempts": 50,
+      "min_precision": 0.9,
+      "max_absent": 0.03,
+      "max_removed": 0.03
+    },
+    "joint": {
+      "fitted": true,
+      "weight": 0.35,
+      "rule": {
+        "mode": 0,
+        "minimum": 0.79,
+        "margin": 0.22
+      }
+    },
+    "visual": {
+      "fitted": true,
+      "weight": 0.0,
+      "rule": {
+        "mode": 0,
+        "minimum": 0.76,
+        "margin": 0.22
+      }
+    }
+  },
+  "controls": {
+    "test": {
+      "objects": 819,
+      "n": 5670,
+      "available": 5476,
+      "missing": 194,
+      "words": 532,
+      "supported": 383,
+      "first": {
+        "shape": 4315,
+        "joint": 4568,
+        "shuffled": 4047,
+        "context": 780,
+        "drawing": 4441,
+        "rubbing": 2668,
+        "single-donor": 4292,
+        "network-1": 4269,
+        "network-2": 4241
+      },
+      "five": {
+        "shape": 5157,
+        "joint": 5230,
+        "shuffled": 5061,
+        "context": 1654,
+        "drawing": 5169,
+        "rubbing": 4148,
+        "single-donor": 5141,
+        "network-1": 5128,
+        "network-2": 5116
+      },
+      "macro": {
+        "shape": 0.670535,
+        "joint": 0.691967
+      },
+      "added_context": {
+        "object": {
+          "delta": 0.0462016,
+          "ci": [
+            0.0378786,
+            0.0542818
+          ],
+          "clusters": 819,
+          "gained": 391,
+          "lost": 138
+        },
+        "spelling": {
+          "delta": 0.0214326,
+          "ci": [
+            -0.0016061,
+            0.0435142
+          ],
+          "clusters": 383,
+          "gained": 391,
+          "lost": 138
+        }
+      },
+      "two_or_three_references": {
+        "n": 157,
+        "shape": 71,
+        "joint": 65
+      },
+      "confidence": {
+        "shape": {
+          "tried": 921,
+          "right": 911,
+          "errors": 10,
+          "false_absent": 3,
+          "false_removed": 77,
+          "passed": true
+        },
+        "joint": {
+          "tried": 978,
+          "right": 967,
+          "errors": 11,
+          "false_absent": 1,
+          "false_removed": 72,
+          "passed": true
+        }
+      },
+      "repeated": {
+        "groups": 329,
+        "present": 296,
+        "absent": 33,
+        "tried": 9,
+        "correct": 9,
+        "wrong": 0,
+        "bad_absent": 0,
+        "removed": 0
+      }
+    },
+    "reserve": {
+      "objects": 637,
+      "n": 4386,
+      "available": 4254,
+      "missing": 132,
+      "words": 489,
+      "supported": 369,
+      "first": {
+        "shape": 3371,
+        "joint": 3575,
+        "shuffled": 3107,
+        "context": 569,
+        "drawing": 3471,
+        "rubbing": 2088,
+        "single-donor": 3343,
+        "network-1": 3323,
+        "network-2": 3302
+      },
+      "five": {
+        "shape": 4014,
+        "joint": 4060,
+        "shuffled": 3931,
+        "context": 1278,
+        "drawing": 4040,
+        "rubbing": 3258,
+        "single-donor": 4005,
+        "network-1": 3993,
+        "network-2": 3985
+      },
+      "macro": {
+        "shape": 0.680842,
+        "joint": 0.69809
+      },
+      "added_context": {
+        "object": {
+          "delta": 0.0479549,
+          "ci": [
+            0.0377312,
+            0.0583025
+          ],
+          "clusters": 637,
+          "gained": 308,
+          "lost": 104
+        },
+        "spelling": {
+          "delta": 0.0172483,
+          "ci": [
+            -0.0114322,
+            0.0453753
+          ],
+          "clusters": 369,
+          "gained": 308,
+          "lost": 104
+        }
+      },
+      "two_or_three_references": {
+        "n": 120,
+        "shape": 60,
+        "joint": 51
+      },
+      "confidence": {
+        "shape": {
+          "tried": 720,
+          "right": 708,
+          "errors": 12,
+          "false_absent": 4,
+          "false_removed": 69,
+          "passed": false
+        },
+        "joint": {
+          "tried": 768,
+          "right": 758,
+          "errors": 10,
+          "false_absent": 4,
+          "false_removed": 60,
+          "passed": false
+        }
+      },
+      "repeated": {
+        "groups": 279,
+        "present": 269,
+        "absent": 10,
+        "tried": 11,
+        "correct": 11,
+        "wrong": 0,
+        "bad_absent": 0,
+        "removed": 3
+      }
+    }
+  },
+  "recurring_groups": {
+    "words": 137,
+    "positions": 455,
+    "objects": 432,
+    "passed": 0
+  },
+  "tong": {
+    "illustrations": 4,
+    "known_comparisons": 4,
+    "first": 8,
+    "accepted_illustrations": 0,
+    "accepted_comparisons": 1,
+    "reference_sensitivity": {
+      "H32296": {
+        "n": 512,
+        "top": 446,
+        "accepted": 21
+      },
+      "HD455": {
+        "n": 512,
+        "top": 469,
+        "accepted": 0
+      },
+      "HD441": {
+        "n": 512,
+        "top": 429,
+        "accepted": 34
+      },
+      "H5348": {
+        "n": 512,
+        "top": 499,
+        "accepted": 41
+      }
+    },
+    "automatic_transfer": false
+  },
+  "huayuanzhuang": {
+    "models": {
+      "shape": {
+        "objects": 116,
+        "n": 3001,
+        "available": 2696,
+        "hidden_top": 1997,
+        "attempts": 170,
+        "right": 169,
+        "false_absent": 0,
+        "false_removed": 24
+      },
+      "joint": {
+        "objects": 116,
+        "n": 3001,
+        "available": 2696,
+        "hidden_top": 2112,
+        "attempts": 201,
+        "right": 199,
+        "false_absent": 0,
+        "false_removed": 21
+      }
+    },
+    "disagreements": 2,
+    "alternate_edition_support": 2,
+    "unlabelled": 375,
+    "suggested": 3
+  },
+  "HD467": {
+    "row": 37,
+    "positions": 26,
+    "unassigned": 11,
+    "adjacencies": 21,
+    "hits": {
+      "catalogue": 5,
+      "old": 17,
+      "test": 19
+    },
+    "excerpts": {
+      "467.1": {
+        "positions": 5,
+        "catalogue": 4,
+        "old": 4,
+        "test": 4
+      },
+      "467.8": {
+        "positions": 6,
+        "catalogue": 0,
+        "old": 5,
+        "test": 5
+      },
+      "467.10": {
+        "positions": 6,
+        "catalogue": 1,
+        "old": 4,
+        "test": 4
+      },
+      "467.11": {
+        "positions": 6,
+        "catalogue": 0,
+        "old": 4,
+        "test": 4
+      },
+      "467.7": {
+        "positions": 3,
+        "catalogue": 0,
+        "old": 0,
+        "test": 2
+      }
+    },
+    "selected_after_review": true
+  },
+  "reader": {
+    "comparisons": 10,
+    "positions": 22,
+    "passages": 15,
+    "total": 17150,
+    "rank_changes": 0,
+    "new_decipherments": 0,
+    "default_order_changed": false,
+    "fields": 203
+  },
+  "overlap_sensitivity": {
+    "reported": {
+      "order": {
+        "objects": 964,
+        "sequences": 1509,
+        "known_links": 6755,
+        "original_links": 4892,
+        "trial_links": 4960,
+        "original_complete": 303,
+        "words_complete": 338,
+        "trial_complete": 342,
+        "original_splits": 228,
+        "trial_splits": 245,
+        "original_cross": 96,
+        "trial_cross": 92
+      },
+      "retrieval": {
+        "available": 9730,
+        "shape": 7686,
+        "combined": 8143
+      }
+    },
+    "without_pair": {
+      "order": {
+        "objects": 963,
+        "sequences": 1505,
+        "known_links": 6739,
+        "original_links": 4879,
+        "trial_links": 4947,
+        "original_complete": 303,
+        "words_complete": 338,
+        "trial_complete": 342,
+        "original_splits": 228,
+        "trial_splits": 245,
+        "original_cross": 96,
+        "trial_cross": 92
+      },
+      "retrieval": {
+        "available": 9730,
+        "shape": 7686,
+        "combined": 8143
+      }
+    },
+    "shared_seven": {
+      "order": {
+        "objects": 930,
+        "sequences": 1398,
+        "known_links": 5867,
+        "original_links": 4260,
+        "trial_links": 4321,
+        "original_complete": 292,
+        "words_complete": 326,
+        "trial_complete": 329,
+        "original_splits": 194,
+        "trial_splits": 207,
+        "original_cross": 87,
+        "trial_cross": 82
+      },
+      "retrieval": {
+        "available": 9288,
+        "shape": 7339,
+        "combined": 7763
+      }
+    },
+    "shared_three": {
+      "order": {
+        "objects": 755,
+        "sequences": 1058,
+        "known_links": 3802,
+        "original_links": 2777,
+        "trial_links": 2824,
+        "original_complete": 230,
+        "words_complete": 249,
+        "trial_complete": 251,
+        "original_splits": 127,
+        "trial_splits": 134,
+        "original_cross": 69,
+        "trial_cross": 62
+      },
+      "retrieval": {
+        "available": 6507,
+        "shape": 5053,
+        "combined": 5330
+      }
+    }
+  }
+}

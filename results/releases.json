@@ -425,5 +425,12 @@
     "title": "Reading whole rubbings and testing a possible hunting rite",
     "version": 5,
     "patch": 27
+  },
+  "60": {
+    "name": "V5 Patch 28",
+    "phase": "Shang grammar and passage translation",
+    "title": "Recognizing a missing word and separating five readings on one shell",
+    "version": 5,
+    "patch": 28
   }
 }

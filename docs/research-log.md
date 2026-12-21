@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 04:57 · A missing label and five separate readings on one shell
+
+[V5 Patch 28](V5-Patch-28.md) follows 同 (*tóng*) from a possible rain rite to a meeting, a proposed name and a fragment. Both models ranked it first for H32296. [Wang Ziyang’s example 49](https://fdgwz.org.cn/Web/Show/1588) confirms the reading appeared in print. The local reader now compares ten cases and lets readers trace five sequences on HD467. The [overlap check](V5-Patch-28.md#what-changes-when-passages-repeat) revisits the earlier rubbing benchmark after we noticed the unusually similar layouts of H32277 and H32278.
+
+**In progress.** Words with just two or three examples got worse in the patch study. We trained a model to adjust how it combines the drawing, rubbing and neighboring words. On two new test sets it ranked 206 of 320 sparse examples correctly, compared with 166 for a fixed mix and 193 for a learned image-only score. Only 16 of those 320 cleared its confidence rule, 15 correctly. Removing both sides of every pair that shared at least three distinct three-sign sequences still left a gain of 260 over the fixed mix across 9,776 reference-supported positions.
+
+**Open signs.** None of the 137 repeated groups earned a shared label. The model made one confident suggestion among 455 individual positions. On H2483 it chose 古 (*gǔ*) between the cracking and testing verbs. [Tianyitang, entry 09572](https://eoracle.asia/), gives the same spelling. This is another possible catalogue recovery. The reading cannot be assigned to the rest of the group.
+
 ### 03:57 · A hunting rite and a warning about shared drawings
 
 [V5 Patch 27](V5-Patch-27.md) lets readers inspect 964 whole rubbings and compare 13 ranked cases. The word model recovered 254 catalogue labels and changed 75 that were already right. Holding the order fixed gave 35 more complete passages overall. The experimental order added 44 splits and removed 27. Of those 44, 35 involved a previously missed or ignored sign. The new order stays optional.

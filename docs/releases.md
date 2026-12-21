@@ -91,5 +91,6 @@ The last column identifies the archived run. These identifiers keep old checkpoi
 | V5 Patch 25 | Competing readings, shared fragments and repeated passages | 57 |
 | V5 Patch 26 | Arrival, offerings and disputed passage endings | 58 |
 | V5 Patch 27 | Reading whole rubbings and testing a possible hunting rite | 59 |
+| V5 Patch 28 | Recognizing a missing word and separating five readings on one shell | 60 |
 
 The first two joint models are part of V1 Patch 8 and V2 Patch 1. The calendar and parallel-passage work have their own entries, J3 and J4. The fifth joint model is part of V3 Patch 1.

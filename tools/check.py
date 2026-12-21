@@ -156,6 +156,72 @@ def check_links():
                 require(unquote(url.fragment) in section_ids(path), f"{doc.name} links to missing section {link}")
 
 
+def check_patch_28(labels):
+    report = json.loads((RESULTS / "V5-Patch-28.json").read_text(encoding="utf8"))
+    require(report["release"] == labels["60"]["name"], "Patch 28 release")
+    threshold = report["protocol"]["threshold"]
+    gained = lost = available = total = 0
+    scarce = [0, 0, 0]
+    for panel, n in [("test", 5670), ("reserve", 4386)]:
+        row = report["controls"][panel]
+        require(row["n"] == n == row["available"] + row["missing"], "Known probes")
+        for method, score in row["first"].items():
+            require(0 <= score <= row["five"][method] <= row["available"], "Top five")
+        change = row["added_context"]["object"]
+        require(change["gained"] - change["lost"] == row["first"]["joint"] - row["first"]["shape"], "Paired changes")
+        for unit in ("object", "spelling"):
+            delta = row["added_context"][unit]
+            require(delta["ci"][0] <= delta["delta"] <= delta["ci"][1], "Context intervals")
+        for call in row["confidence"].values():
+            require(call["tried"] == call["right"] + call["errors"], "Calls")
+            passed = (call["tried"] >= threshold["min_attempts"]
+                      and call["right"] >= call["tried"] * threshold["min_precision"]
+                      and call["false_absent"] <= row["missing"] * threshold["max_absent"]
+                      and call["false_removed"] <= row["available"] * threshold["max_removed"])
+            require(passed == call["passed"] == (panel == "test"), "No relaxed cutoff")
+        repeated = row["repeated"]
+        require(repeated["tried"] < threshold["min_attempts"], "Too few group calls")
+        require(repeated["present"] + repeated["absent"] == repeated["groups"], "Group totals")
+        gained += change["gained"]
+        lost += change["lost"]
+        available += row["available"]
+        total += row["n"]
+        small = row["two_or_three_references"]
+        for j, key in enumerate(("n", "shape", "joint")):
+            scarce[j] += small[key]
+    require((gained, lost, available, total) == (699, 242, 9730, 10056), "Retrieval comparison")
+    require(scarce == [277, 131, 116], "Sparse references")
+    require(report["recurring_groups"]["passed"] == 0, "Unresolved groups")
+    t = report["tong"]
+    require(not t["automatic_transfer"] and t["accepted_illustrations"] == 0, "Presentation only")
+    for r in t["reference_sensitivity"].values():
+        require(0 <= r["accepted"] <= r["top"] <= r["n"] == 512, "Resampling")
+    hd = report["huayuanzhuang"]
+    joined = hd["models"]["joint"]
+    require(joined["attempts"] - joined["right"] == hd["disagreements"] == 2, "Edition disagreement")
+    shell = report["HD467"]
+    lines = list(shell["excerpts"].values())
+    require(shell["positions"] == sum(t["positions"] for t in lines), "HD467 boxes")
+    require(shell["positions"] + shell["unassigned"] == shell["row"] == 37, "HD467 scope")
+    require(shell["adjacencies"] == shell["positions"] - len(lines) == 21, "HD467 pairs")
+    for key, value in shell["hits"].items():
+        require(value == sum(t[key] for t in lines) <= shell["adjacencies"], "HD467 links")
+    overlap = report["overlap_sensitivity"]
+    primary = overlap["reported"]
+    filtered = overlap["without_pair"]
+    require(filtered["retrieval"] == primary["retrieval"], "No target-pair overlap in retrieval")
+    require(filtered["order"]["objects"] == 963, "Single pair exclusion")
+    for k, n in (("reported", 964), ("without_pair", 963), ("shared_seven", 930), ("shared_three", 755)):
+        o = overlap[k]["order"]
+        require(o["objects"] == n and o["trial_links"] <= o["known_links"], "Link accounting")
+        require(o["original_complete"] < o["words_complete"] <= o["sequences"], "Rechecked passages")
+        t = overlap[k]["retrieval"]
+        require(t["shape"] < t["combined"] <= t["available"], "Rechecked spellings")
+    r = report["reader"]
+    require(r["total"] == 17150 and r["passages"] == 15 and r["positions"] == 22, "Patch 28 reader")
+    require(not r["default_order_changed"] and not r["rank_changes"] and not r["new_decipherments"], "Preserve archive")
+
+
 def check_patch_27(labels):
     report = json.loads((RESULTS / "V5-Patch-27.json").read_text(encoding="utf8"))
     require(report["release"] == labels["59"]["name"], "Patch 27 release")
@@ -389,7 +455,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 61 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 62 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -634,6 +700,7 @@ def main():
     check_patch_25(labels)
     check_patch_26(labels)
     check_patch_27(labels)
+    check_patch_28(labels)
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 
