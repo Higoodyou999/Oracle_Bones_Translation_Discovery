@@ -1,0 +1,535 @@
+{
+  "release": "V5 Patch 24",
+  "date": "2026-12-21",
+  "grammar": [
+    {
+      "panel": "held",
+      "task": "seen",
+      "n": 2418,
+      "hit": 1448,
+      "words": 146,
+      "type_hit": 114,
+      "macro": 0.503213,
+      "above": 49,
+      "right": 46,
+      "exact_label": 1176
+    },
+    {
+      "panel": "held",
+      "task": "hidden",
+      "n": 2418,
+      "hit": 673,
+      "words": 146,
+      "type_hit": 68,
+      "macro": 0.2946952,
+      "above": 27,
+      "right": 24,
+      "exact_label": ""
+    },
+    {
+      "panel": "test",
+      "task": "seen",
+      "n": 2317,
+      "hit": 1421,
+      "words": 140,
+      "type_hit": 110,
+      "macro": 0.48082,
+      "above": 46,
+      "right": 44,
+      "exact_label": 1187
+    },
+    {
+      "panel": "test",
+      "task": "hidden",
+      "n": 2317,
+      "hit": 667,
+      "words": 140,
+      "type_hit": 58,
+      "macro": 0.2532896,
+      "above": 20,
+      "right": 14,
+      "exact_label": ""
+    }
+  ],
+  "visual": [
+    {
+      "panel": "held",
+      "task": "hidden",
+      "method": "context",
+      "n": 2409,
+      "hit": 671,
+      "words": 146,
+      "type_hit": 68,
+      "macro": 0.2945562
+    },
+    {
+      "panel": "held",
+      "task": "hidden",
+      "method": "visual",
+      "n": 2409,
+      "hit": 387,
+      "words": 146,
+      "type_hit": 33,
+      "macro": 0.198584
+    },
+    {
+      "panel": "held",
+      "task": "hidden",
+      "method": "combined",
+      "n": 2409,
+      "hit": 716,
+      "words": 146,
+      "type_hit": 76,
+      "macro": 0.3247593
+    },
+    {
+      "panel": "test",
+      "task": "hidden",
+      "method": "context",
+      "n": 2310,
+      "hit": 664,
+      "words": 140,
+      "type_hit": 58,
+      "macro": 0.2534646
+    },
+    {
+      "panel": "test",
+      "task": "hidden",
+      "method": "visual",
+      "n": 2310,
+      "hit": 332,
+      "words": 140,
+      "type_hit": 22,
+      "macro": 0.1400634
+    },
+    {
+      "panel": "test",
+      "task": "hidden",
+      "method": "combined",
+      "n": 2310,
+      "hit": 702,
+      "words": 140,
+      "type_hit": 60,
+      "macro": 0.2779171
+    }
+  ],
+  "visual_effect": [
+    {
+      "panel": "held",
+      "recovered": 78,
+      "lost": 33,
+      "diff": 0.030203,
+      "lo": 0.0112232,
+      "hi": 0.052991
+    },
+    {
+      "panel": "test",
+      "recovered": 64,
+      "lost": 26,
+      "diff": 0.0244525,
+      "lo": 0.008167,
+      "hi": 0.0454503
+    }
+  ],
+  "retrieval": [
+    {
+      "panel": "held",
+      "view": "drawing",
+      "n": 2409,
+      "familiar_matches": 2243,
+      "accepted": 723,
+      "correct": 723,
+      "false_hidden": 25
+    },
+    {
+      "panel": "held",
+      "view": "rubbing",
+      "n": 2409,
+      "familiar_matches": 1936,
+      "accepted": 842,
+      "correct": 841,
+      "false_hidden": 25
+    },
+    {
+      "panel": "held",
+      "view": "paired",
+      "n": 2409,
+      "familiar_matches": 2238,
+      "accepted": 928,
+      "correct": 927,
+      "false_hidden": 24
+    },
+    {
+      "panel": "test",
+      "view": "drawing",
+      "n": 2310,
+      "familiar_matches": 2138,
+      "accepted": 676,
+      "correct": 674,
+      "false_hidden": 28
+    },
+    {
+      "panel": "test",
+      "view": "rubbing",
+      "n": 2310,
+      "familiar_matches": 1814,
+      "accepted": 730,
+      "correct": 728,
+      "false_hidden": 22
+    },
+    {
+      "panel": "test",
+      "view": "paired",
+      "n": 2310,
+      "familiar_matches": 2135,
+      "accepted": 851,
+      "correct": 850,
+      "false_hidden": 23
+    }
+  ],
+  "cross_object": [
+    {
+      "panel": "held",
+      "view": "drawing",
+      "op": "mirror",
+      "items": 2147,
+      "pairs": 2124,
+      "correct": 697,
+      "wrong": 55,
+      "nearest": 2018
+    },
+    {
+      "panel": "held",
+      "view": "rubbing",
+      "op": "mirror",
+      "items": 2147,
+      "pairs": 2124,
+      "correct": 244,
+      "wrong": 67,
+      "nearest": 1781
+    },
+    {
+      "panel": "held",
+      "view": "paired",
+      "op": "plain",
+      "items": 2147,
+      "pairs": 2124,
+      "correct": 694,
+      "wrong": 75,
+      "nearest": 2022
+    },
+    {
+      "panel": "test",
+      "view": "drawing",
+      "op": "mirror",
+      "items": 2002,
+      "pairs": 1989,
+      "correct": 596,
+      "wrong": 70,
+      "nearest": 1877
+    },
+    {
+      "panel": "test",
+      "view": "rubbing",
+      "op": "mirror",
+      "items": 2002,
+      "pairs": 1989,
+      "correct": 234,
+      "wrong": 48,
+      "nearest": 1638
+    },
+    {
+      "panel": "test",
+      "view": "paired",
+      "op": "plain",
+      "items": 2002,
+      "pairs": 1989,
+      "correct": 598,
+      "wrong": 75,
+      "nearest": 1881
+    }
+  ],
+  "actions": [
+    {
+      "panel": "held",
+      "mask": "full",
+      "n": 5135,
+      "hit": 2343,
+      "first3": 3280,
+      "action_n": 649,
+      "action_hit": 246,
+      "action3": 360,
+      "forced_hit": 329
+    },
+    {
+      "panel": "held",
+      "mask": "local",
+      "n": 5135,
+      "hit": 2314,
+      "first3": 3274,
+      "action_n": 649,
+      "action_hit": 242,
+      "action3": 358,
+      "forced_hit": 335
+    },
+    {
+      "panel": "held",
+      "mask": "edges",
+      "n": 5135,
+      "hit": 720,
+      "first3": 1257,
+      "action_n": 649,
+      "action_hit": 34,
+      "action3": 88,
+      "forced_hit": 90
+    },
+    {
+      "panel": "test",
+      "mask": "full",
+      "n": 5045,
+      "hit": 2389,
+      "first3": 3267,
+      "action_n": 516,
+      "action_hit": 204,
+      "action3": 286,
+      "forced_hit": 272
+    },
+    {
+      "panel": "test",
+      "mask": "local",
+      "n": 5045,
+      "hit": 2348,
+      "first3": 3240,
+      "action_n": 516,
+      "action_hit": 193,
+      "action3": 279,
+      "forced_hit": 261
+    },
+    {
+      "panel": "test",
+      "mask": "edges",
+      "n": 5045,
+      "hit": 757,
+      "first3": 1333,
+      "action_n": 516,
+      "action_hit": 36,
+      "action3": 90,
+      "forced_hit": 86
+    }
+  ],
+  "substitution": [
+    {
+      "panel": "held",
+      "known": 34,
+      "eligible": 12,
+      "correct": 12
+    },
+    {
+      "panel": "test",
+      "known": 33,
+      "eligible": 16,
+      "correct": 16
+    }
+  ],
+  "automatic": [
+    {
+      "arm": "retained",
+      "hit_links": 5082,
+      "true_links": 7045,
+      "exact": 665,
+      "sequences": 1569,
+      "joint": 311,
+      "splits": 232,
+      "cross_edges": 105,
+      "F1": 0.743798
+    },
+    {
+      "arm": "direct",
+      "hit_links": 4994,
+      "true_links": 7045,
+      "exact": 638,
+      "sequences": 1569,
+      "joint": 301,
+      "splits": 232,
+      "cross_edges": 102,
+      "F1": 0.7309184
+    }
+  ],
+  "order_reviews": [
+    {
+      "order_review": 1,
+      "bone": "H27",
+      "action": "proposed"
+    },
+    {
+      "order_review": 2,
+      "bone": "HD132",
+      "action": "retained"
+    },
+    {
+      "order_review": 3,
+      "bone": "H15642",
+      "action": "proposed"
+    },
+    {
+      "order_review": 4,
+      "bone": "H17415",
+      "action": "proposed"
+    },
+    {
+      "order_review": 5,
+      "bone": "H14828",
+      "action": "proposed"
+    },
+    {
+      "order_review": 6,
+      "bone": "H32925",
+      "action": "held"
+    },
+    {
+      "order_review": 7,
+      "bone": "H18066",
+      "action": "held"
+    }
+  ],
+  "screen": {
+    "forms": 408,
+    "positions": 1016,
+    "multiple": 115,
+    "linked_appearing": 59,
+    "catalogue_checks": 2,
+    "grammar_agree": 14,
+    "additional_checks": 5
+  },
+  "decisions": {
+    "visual_combination": true,
+    "paired_retrieval": true,
+    "paired_links": true,
+    "analogy": true,
+    "automatic_order_changed": false
+  },
+  "reader": {
+    "archive": 17150,
+    "columns": 141,
+    "order_cases": 7,
+    "proposals": 4,
+    "open_signs": 3,
+    "new_decipherments": 0,
+    "edition_comparisons": 11,
+    "order_paraphrases": 6,
+    "edition_paraphrases": 10
+  },
+  "sensitivity": [
+    {
+      "panel": "held",
+      "part": "repetitive",
+      "n": 697,
+      "prior": 268,
+      "with_shape": 304,
+      "up": 50,
+      "down": 14,
+      "words": 28
+    },
+    {
+      "panel": "held",
+      "part": "remaining",
+      "n": 1712,
+      "prior": 403,
+      "with_shape": 412,
+      "up": 28,
+      "down": 19,
+      "words": 118
+    },
+    {
+      "panel": "test",
+      "part": "repetitive",
+      "n": 716,
+      "prior": 254,
+      "with_shape": 292,
+      "up": 47,
+      "down": 9,
+      "words": 29
+    },
+    {
+      "panel": "test",
+      "part": "remaining",
+      "n": 1594,
+      "prior": 410,
+      "with_shape": 410,
+      "up": 17,
+      "down": 17,
+      "words": 111
+    }
+  ],
+  "short_tests": [
+    {
+      "panel": "held",
+      "size": 3,
+      "labels": 29,
+      "draws": 6960,
+      "correct": 3643,
+      "scored": 1629,
+      "scored_right": 1456
+    },
+    {
+      "panel": "test",
+      "size": 3,
+      "labels": 33,
+      "draws": 7920,
+      "correct": 4418,
+      "scored": 2095,
+      "scored_right": 1920
+    }
+  ],
+  "substitution_errors": [
+    {
+      "panel": "held",
+      "condition": "relation",
+      "n": 118,
+      "total": 20,
+      "called": 56,
+      "correct": 17
+    },
+    {
+      "panel": "held",
+      "condition": "kin",
+      "n": 31,
+      "total": 6,
+      "called": 17,
+      "correct": 6
+    },
+    {
+      "panel": "held",
+      "condition": "negative",
+      "n": 4,
+      "total": 2,
+      "called": 4,
+      "correct": 2
+    },
+    {
+      "panel": "test",
+      "condition": "relation",
+      "n": 98,
+      "total": 14,
+      "called": 45,
+      "correct": 12
+    },
+    {
+      "panel": "test",
+      "condition": "kin",
+      "n": 21,
+      "total": 6,
+      "called": 12,
+      "correct": 5
+    },
+    {
+      "panel": "test",
+      "condition": "negative",
+      "n": 4,
+      "total": 2,
+      "called": 4,
+      "correct": 2
+    }
+  ],
+  "scope": "Publication aggregates. Known labels are proxies for common uses. The two panels contain different physical groups and may share test words. Cases were inspected after evaluation. No readings established for new signs."
+}

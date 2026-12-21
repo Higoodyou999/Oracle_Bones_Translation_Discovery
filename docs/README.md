@@ -6,6 +6,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## From a rubbing to a sentence
 
+- **When two positions tie.** [Seven order reviews](V5-Patch-24.md) include a date that reads differently in the catalogue and a line where the model made the order worse.
 - **Finding faint signs.** [Compare rubbings and drawings](V5-Patch-18.md) to see how recovering more signs can also create false links between passages.
 - **Finding the boundaries.** Three [questions about wind on H14294](V5-Patch-21.md) became readable once two mistaken links were removed. H30349 shows a split that made a reading worse.
 - **Reading the margins.** A [loose mark on HD454](V5-Patch-20.md) may complete a line. Other nearby marks may describe the divination crack itself.
@@ -15,6 +16,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 | Question | Where to look |
 | --- | --- |
+| How much can shape tell us about an unfamiliar word? | [Words held out of training](V5-Patch-24.md) |
 | How do we tell a missing label from a possible discovery? | [Millet in requests and offerings](V5-Patch-23.md) |
 | Can we understand a sentence while one word stays open? | [The ten-day question](V5-Patch-22.md) |
 | Can the same shape mean month or evening? | [Two crescents on H12538](V5-Patch-19.md) |

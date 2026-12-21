@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**57 patches across five versions** · From V1 Patch 1 through V5 Patch 23
+**58 patches across five versions** · From V1 Patch 1 through V5 Patch 24
 
 A **version** begins when the research question changes. A **patch** records an update within that version. Patch numbers restart at 1. Each row below explains what changed and what we learned.
 
@@ -131,6 +131,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5 Patch 21** | **Which lines belong together?** A wider view of the signs on both sides of a break recovered ten complete paths and lost one. H14294 and H30349 illustrate both outcomes. [Results](V5-Patch-21.md) |
 | **V5 Patch 22** | **What does the king hope to avoid?** The repeated sign probably indicates trouble in a ten-day question. A rubbing model also recovers 1,502 labels while losing 227, with order and boxes given. [Evidence and limits](V5-Patch-22.md) |
 | **V5 Patch 23** | **When does a blank have a reading?** The edition identifies millet in five positions. A revised warning finds eight of nine exceptional endings. Drawings improve reading order when locations are supplied. [Evidence and tests](V5-Patch-23.md) |
+| **V5 Patch 24** | **Can a drawing help with a word the AI never learned?** Paired images improve 83 decisions overall. The reader compares seven disputed sequences and eleven readings with external sources. [Evidence and tests](V5-Patch-24.md) |
 
 ## Further reading
 

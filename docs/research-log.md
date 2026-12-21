@@ -6,6 +6,15 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 21 December 2026
 
+### 22:57 · Why a common ritual guess can mislead
+
+[V5 Patch 24](V5-Patch-24.md) adds eleven ranked comparisons with published readings and seven reading-order reviews. The image model linked two catalogue gaps on HD124 and HD446. Both resemble 丙 (*bǐng*), a day stem in [Schwartz’s edition](V5-Patch-24.md#two-bones-two-different-questions). The reader credits the published interpretation.
+
+- **A check on H1448.** Before 于 (*yú*), the model guessed 㞢 101 times and got 29 right. With 勿 (*wù*) also preceding the gap it made that guess in all eight examples, only four correctly. A rite remains plausible. The word is open.
+- **Reader.** Sixteen revised interpretations. All 17,150 exported rows matched the local report across 141 columns.
+- **Whole rubbings.** Three designs passed initial GPU checks. Training began on 6,157 pages, with 486 development pages, 818 for calibration and two separate evaluation groups of 994 and 775 pages. The models learn to locate signs and follow the passages together.
+- **Why look for missed signs?** Of 1,336 missed links on the calibration pages, 972 involved at least one sign without a matching detection. Even perfect reordering of the current boxes could only recover the other 364.
+
 ### 22:31 · What the images add when the word is unfamiliar
 
 **Timing gap.** The session clock advanced from 17:42 to 22:30 during a test run. Five hourly posts were missed. This entry records the available results at the time of the check.

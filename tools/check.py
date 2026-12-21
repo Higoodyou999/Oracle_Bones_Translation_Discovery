@@ -139,6 +139,41 @@ def check_links():
             require(ROOT in path.parents and path.is_file(), f"{doc.name} links to missing file {link}")
 
 
+def check_patch_24(labels):
+    data = json.loads((RESULTS / "V5-Patch-24.json").read_text(encoding="utf8"))
+    require(data["release"] == labels["56"]["name"], "Patch 24 release")
+    reader = data["reader"]
+    require(reader["archive"] == 17150 and reader["columns"] == 141, "Archive coverage")
+    require(reader["order_paraphrases"] + reader["edition_paraphrases"] == 16, "Reader interpretations")
+    require(len(data["order_reviews"]) == reader["order_cases"] == 7, "Order case count")
+    require(sum(r["action"] == "proposed" for r in data["order_reviews"]) == 4, "Order proposals")
+    require(reader["new_decipherments"] == 0 and reader["open_signs"] == 3, "Open signs")
+    total = 0
+    for panel in ("held", "test"):
+        visual = {r["method"]: r for r in data["visual"] if r["panel"] == panel}
+        effect = next(r for r in data["visual_effect"] if r["panel"] == panel)
+        require(len({v["n"] for v in visual.values()}) == 1, "Comparable images")
+        gain = visual["combined"]["hit"] - visual["context"]["hit"]
+        require(gain == effect["recovered"] - effect["lost"] and effect["lo"] > 0, "Paired gain")
+        subs = [r for r in data["sensitivity"] if r["panel"] == panel]
+        for subfield, method in (("prior", "context"), ("with_shape", "combined")):
+            require(sum(r[subfield] for r in subs) == visual[method]["hit"], "Subgroup sums")
+        require(sum(r["n"] for r in subs) == visual["context"]["n"], "Panel totals")
+        total += gain
+    require(total == 83 and sum(r["with_shape"] - r["prior"] for r in data["sensitivity"]
+                                if r["part"] == "repetitive") == 74, "Sources of improvement")
+    require(sum(r["hit"] for r in data["grammar"] if r["task"] == "hidden") == 1340, "Whole-word task")
+    require(sum(r["hit"] for r in data["grammar"] if r["task"] == "seen") == 2869, "Familiar-word task")
+    require(sum(r["n"] for r in data["actions"] if r["mask"] == "full") == 10180, "Action controls")
+    rivals = [s for s in data["substitution_errors"] if s["condition"] == "relation"]
+    require(sum(r["called"] for r in rivals) == 101 and sum(r["correct"] for r in rivals) == 29, "False analogies")
+    screen = data["screen"]
+    require(screen["linked_appearing"] == 59 <= screen["multiple"] == 115 <= screen["forms"] == 408, "Visual comparisons")
+    old, new = data["automatic"]
+    require(old["hit_links"] == 5082 and new["hit_links"] == old["hit_links"] + 41 - 129, "Detector comparison")
+    require(not data["decisions"]["automatic_order_changed"], "Retain detector order")
+
+
 def check_patch_23(labels):
     data = json.loads((RESULTS / "V5-Patch-23.json").read_text(encoding="utf8"))
     require(data["release"] == labels["55"]["name"], "Patch 23 release")
@@ -214,7 +249,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 57 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 58 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -455,6 +490,7 @@ def main():
     listed = re.findall(r"^\| \*\*(V\d+ Patch \d+)\*\* \|", guide, re.M)
     require(sorted(listed) == sorted(entry["name"] for entry in labels.values()), "Patch guide coverage")
     check_patch_23(labels)
+    check_patch_24(labels)
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

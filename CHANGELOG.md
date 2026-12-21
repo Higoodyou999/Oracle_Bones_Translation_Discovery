@@ -4,7 +4,18 @@
 
 Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
 
-[Earlier updates](CHANGELOG.md#earlier-updates) · [All 57 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+[Earlier updates](CHANGELOG.md#earlier-updates) · [All 58 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+
+## V5 Patch 24 · Can images help with a word the model has never seen?
+
+Adding drawings and rubbings to grammar improved the broad meaning category on both held-out panels. Of the 83 extra correct predictions, 74 concerned negatives, numbers or time expressions.
+
+- **A published reading recovered.** Two bones link a question about sheep with one about inviting Dīng. The missing sign in both can name a day, 丙 (*bǐng*).
+- **A ritual still in question.** H1448 and H575 share a form. The model overuses one familiar substitute, so the ritual remains unnamed.
+- **Reader.** Compare seven disputed sequences and eleven source checks. Sixteen passages have new or revised interpretations. The original 17,150 ranks remain available.
+- **Rejected change.** Reordering automatic detections gained 41 links but lost 129. The existing automatic paths stay in place.
+
+[Full study](docs/V5-Patch-24.md) · [Data](results/V5-Patch-24.json) · *Published 21 December 2026*
 
 ## V5 Patch 23 · When a blank already has a reading
 
