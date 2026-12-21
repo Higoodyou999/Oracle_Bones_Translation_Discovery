@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 21 December 2026
 
+### 23:57 · When two catalogue numbers show one fragment
+
+Two sign matches appear to repeat fragments under different catalogue numbers. On H15829 and H5291 even the break across the fragment matches. The date is transcribed differently. H17973 and H5644 also appear to repeat one fragment. Treating related images and repeated questions conservatively leaves **55 of the original 59 catalogue groups** with a visual match in different contexts. These groups include known readings and catalogue gaps.
+
+- **Independence.** An image search across 10,077 pages followed by visual inspection flagged 30 possible overlaps. The [Tianyitang index](https://eoracle.asia/) lists 21 of those pairs together, including H13014 and H26048 in entry 30495. Those pages had been assigned to calibration and training. We excluded suspected overlaps from the new comparisons. The archive retains every original.
+- **Do images still help?** On 4,602 known positions after the broader exclusions, adding shape to grammar corrected 140 category errors and introduced 59 new ones. The net gain was 81, down from 83 in [Patch 24](V5-Patch-24.md). These are the same models rescored on fewer examples.
+- **Lookalikes.** In sets of three known signs, the model picked out 1,280 of 2,074 randomly substituted signs. Against the closest visual substitute it made only 42 choices in 2,081 tests, with 29 errors. It also flagged 92 of 1,960 consistent sets. Those flags can guide inspection, never a reassignment.
+- **Two competing readings.** H22345 gives 舞 (*wǔ*, dance) where H9993 gives 黍 (*shǔ*, millet) in a harvest question. Training on other bones covers 243 labels, including both words. Both versions of each disputed example are excluded from fitting.
+- **Whole rubbings.** The first new detector proposed 225 extra boxes at a trial setting on 801 calibration pages. Only 66 recovered a missed sign, including 14 faint ones. We kept the current reader’s detections. The next test will check whether the neighboring signs help reject the extra boxes.
+
 ### 22:57 · Why a common ritual guess can mislead
 
 [V5 Patch 24](V5-Patch-24.md) adds eleven ranked comparisons with published readings and seven reading-order reviews. The image model linked two catalogue gaps on HD124 and HD446. Both resemble 丙 (*bǐng*), a day stem in [Schwartz’s edition](V5-Patch-24.md#two-bones-two-different-questions). The reader credits the published interpretation.
