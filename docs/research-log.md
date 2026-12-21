@@ -6,6 +6,20 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 07:57 · Two ways to read a crescent and a new test on HD475
+
+**[V5 Patch 30](V5-Patch-30.md)** adds 14 ranked comparisons. On H12507, a small 二 (*èr*, two) turns a likely evening into **今二月** (*jīn èr yuè*, this second month). Given a box for the preceding sign, the model read 19 of 20 difficult numbers in paired images. The reader now links 26 dictionary entries to reviewed examples.
+
+**Reader checks.** All 17,150 exported rows matched the saved rankings across 239 columns. We tested the reader offline and through the local server. All 3,038 images opened at the expected dimensions. Per-bone records reproduced all six sets of rubbing scores.
+
+**New work on HD475.** A mark beside 亦 (*yì*, also) resembles it. Both reference sets separated this pair. On 14 HD examples of the open form, one set got ten right and the other got 14. The grammar model missed all eight held-out examples of 亦. It also lacked enough examples to offer 燕 (*yàn*).
+
+After saving those predictions we checked [Sun Yabing’s examples 10–17 and 46](https://www.aisixiang.com/data/190945.html) and [Zhang Guo’an’s discussion of H5250 and H5280](https://tsla.ecnu.edu.cn/CN/article/downloadArticleFile.do?attachType=PDF&id=366#page=9). The readings under discussion include a group of people, a rite to stop rain and a banquet.
+
+A second comparison included 燕 among 133 spellings. Adding grammar raised first choices from 3,292 to 3,440 correct out of 4,280. With the answer removed it accepted 101 wrong matches, above our 2% limit.
+
+**H5257, H5280 and H5281** each have the open mark early and a separate sign labelled 燕 after 吉 (*jí*, auspicious). The model ranked 燕 first at all four labelled positions and none of the three earlier ones. Even the four labelled examples fell below the confidence threshold. **All 53 open positions remain unresolved.**
+
 ### 06:57 · When a better score changes tonight to this month
 
 **H12202.** The newer reader gets credit for changing 今夕 (*jīn xī*, tonight) to 今月 (*jīn yuè*, this month). Yet [the second catalogue, entry 30188](https://eoracle.asia/), reads 夕. The charge is probably asking whether it will stay dry tonight. [Early forms of both words share a crescent](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E6%9C%88&sub=1). [Chen Mengjia’s grammar](https://www.ritsumei.ac.jp/file.jsp?research%2Fshirakawa%2Ffile%2F8-11.pdf=#page=10) distinguishes 今夕 from 今 followed by a numbered month.

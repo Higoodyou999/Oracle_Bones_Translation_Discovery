@@ -156,6 +156,50 @@ def check_links():
                 require(unquote(url.fragment) in section_ids(path), f"{doc.name} links to missing section {link}")
 
 
+def check_patch_30(labels):
+    report = json.loads((RESULTS / "V5-Patch-30.json").read_text(encoding="utf8"))
+    require(report["release"] == labels["62"]["name"], "Patch 30 release")
+    guide = report["guide"]
+    require([guide[k] for k in ("cases", "positions", "bones", "reviewed_passages", "readings_changed")]
+            == [14, 37, 24, 28, 20], "Crescent comparisons")
+    require(guide["paired_both_supported"] == 9 and guide["paired_bones"] == 11, "Source coverage")
+    require(not guide["open_signs_resolved"] and not guide["order_adopted"], "Unchanged decisions")
+    recovered = {(t["scope"], t["arm"]): t for t in report["cue_recovery"]}
+    for t in recovered.values():
+        require(t["correct"] == t["now_hit"] + t["number_hit"] <= t["total"], "Cue counts")
+        require(t["total"] == t["now"] + t["number"], "Cue denominators")
+    for group, n, got in [("nonfinal", 91, 88), ("test", 194, 191), ("novel", 43, 40),
+                          ("challenge", 20, 10), ("paired", 22, 22)]:
+        t = recovered[group, "both"]
+        require((t["total"], t["correct"]) == (n, got), "Cue recovery")
+    cues = {(t["panel"], t["arm"], t["scope"]): t for t in report["cue_images"]}
+    pair = cues["controls", "pair", "all"]
+    require([pair[k] for k in ("cue_exact", "target", "false_cue", "other")] == [803, 835, 24, 962], "Cue images")
+    require(cues["challenge", "pair", "all"]["cue_exact"] == 19, "Numeral follow-up")
+    gallery = report["gallery"]
+    require(gallery["classes"] == 132 and gallery["per_class"] == 4, "Shape references")
+    scores = [t for t in gallery["scores"] if t["group"] == "all" and t["portion"] == "whole"]
+    require([sum(t[k] for t in scores) for k in ("n", "correct", "calls", "correct_calls", "false_removed")]
+            == [4584, 3790, 1292, 1275, 119], "Withheld sign types")
+    for t in gallery["challenge"]:
+        f = gallery["thresholds"][t["view"]]
+        require(not t["accepted"] and (t["similarity"] < f["min"] or t["lead"] < f["margin"]), "B004 stays open")
+    methods = {(t["panel"], t["method"]): t for t in report["rubbing_methods"]}
+    changes = {t["versus"]: t for t in report["label_changes"]}
+    for panel, tag, size in [("wide", "base-latest", 964), ("separate", "prior-same", 555)]:
+        old, new, trial = [methods[panel, p] for p in ("original", "labels", "primary")]
+        c = changes[tag]
+        require(c["same_layout"] and old["pages"] == new["pages"] == trial["pages"] == size, "Rubbing sets")
+        for key in ("correct", "joint"):
+            require(new[key] - old[key] == c[key + "_plus"] - c[key + "_minus"] > 0, "Net recovery")
+        require(old["hit_links"] == new["hit_links"] and trial["splits"] > old["splits"], "Layout tradeoff")
+    for t in report["line_integrity"]:
+        require(t["eligible"] == sum(t[k] for k in ("missed", "order", "label", "ok")), "Every position")
+        require(t["total"] == t["eligible"] + sum(t[k] for k in ("incomplete", "tied", "unlabelled", "outside")),
+                "All multi-sign lines")
+    require(not report["competition_check"]["reserve"]["selective"]["passed"], "Reserve safeguard")
+
+
 def check_patch_29(labels):
     report = json.loads((RESULTS / "V5-Patch-29.json").read_text(encoding="utf8"))
     require(report["release"] == labels["61"]["name"], "Patch 29 release")
@@ -493,7 +537,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 63 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 64 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -740,6 +784,7 @@ def main():
     check_patch_27(labels)
     check_patch_28(labels)
     check_patch_29(labels)
+    check_patch_30(labels)
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

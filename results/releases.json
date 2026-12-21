@@ -439,5 +439,12 @@
     "title": "Reading similar signs in counts, names and commands",
     "version": 5,
     "patch": 29
+  },
+  "62": {
+    "name": "V5 Patch 30",
+    "phase": "Shang grammar and passage translation",
+    "title": "Distinguishing evenings from numbered months on oracle bones",
+    "version": 5,
+    "patch": 30
   }
 }

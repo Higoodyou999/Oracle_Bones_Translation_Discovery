@@ -17,6 +17,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 | Question | Where to look |
 | --- | --- |
+| How can the same crescent mean “evening” and “month”? | [Tonight or this month?](V5-Patch-30.md) |
 | Can a confident match hide an unfamiliar name? | [Reading numbers, names and commands](V5-Patch-29.md) |
 | What follows the word for burning? | [One shape, four contexts and five readings on HD467](V5-Patch-28.md) |
 | What did the king offer to Ancestor Jiǎ? | [A possible hunting rite and 964 whole rubbings](V5-Patch-27.md) |

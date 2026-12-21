@@ -4,7 +4,19 @@
 
 Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
 
-[Earlier updates](CHANGELOG.md#earlier-updates) · [All 63 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+[Earlier updates](CHANGELOG.md#earlier-updates) · [All 64 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+
+## V5 Patch 30 · Tonight or this month?
+
+On H12538, a rain question contains two crescent marks. The first means “tonight” with 今 (*jīn*). The second follows three and dates the question to the third month.
+
+- **Compare two signs on one bone.** Select either crescent on 11 bones. Nine have both readings in the comparison source. Two have a gap.
+- **See where a number changes the translation.** On 20 difficult examples the model inferred the right kind of preceding word only ten times. With the preceding image supplied, it read 19 numbers correctly.
+- **Inspect 1,519 rubbings.** On 555 held-out pages the new labels recovered nine exact sequences and lost one. A separate order trial introduced five extra splits. We kept the existing order.
+- **Look up 345 phrases.** Sixteen new expressions and ten revised entries link to the images and show the difference between a catalogue match and a reviewed reading.
+- **Review 14 ranked cases.** The reader includes Traditional Chinese, pinyin and English for 28 passages. The mark after seven pigs on H22356 remains open.
+
+[Full study](docs/V5-Patch-30.md) · [Data](results/V5-Patch-30.json) · *Published 22 December 2026*
 
 ## V5 Patch 29 · A familiar name in an unfamiliar hand
 
