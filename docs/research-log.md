@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 01:57 · Testing a number against a ritual title
+
+On H32033 and H32086, the same sign precedes 示 (*shì*, a ritual power). The grammar model favored a numeral. Across these two inscriptions and H18214, all twelve image comparisons ranked every familiar numeral below twentieth place. In a separate test, the model recognized only one of 26 known numbers when we withheld this construction from training. We cannot assign a number to the sign. [Tsai Che-mao](https://wxs.swu.edu.cn/info/1024/1380.htm) proposes a kinship title in related contexts. That interpretation remains separate from our results.
+
+- **Context.** Three passages raised broad category accuracy from 39.2% for an average single line to 52.5% across 221 trials. Substituting unrelated contexts dropped it to 23.5%.
+- **Published readings.** Three positions with 各 (*gè*, to arrive) and three with 登 (*dēng*, to present an offering) have readings in [Schwartz’s edition](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=279). We are checking how the reader presents these catalogue gaps.
+- **Passage endings.** Grammar and layout together matched 1,160 of 1,174 known placements across 530 screened objects, seven more than layout alone. This trial supplied the boxes and two possible endings. The new comparison view will preserve both readings where the catalogue and an edition disagree.
+
 ### 00:57 · One missing name and a misleading negative
 
 [Patch 25](V5-Patch-25.md) compares two ways to fill a catalogue gap. On HD226, two neighboring lines supply **妣丁** (*Bǐ Dīng*, Ancestress Dīng). The published edition agrees. On H30528, the model copied a questionable negative from the next passage. We rejected it and kept the royal action open.
