@@ -6,6 +6,15 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 21 December 2026
 
+### 22:31 · What the images add when the word is unfamiliar
+
+**Timing gap.** The session clock advanced from 17:42 to 22:30 during a test run. Five hourly posts were missed. This entry records the available results at the time of the check.
+
+- **Unseen words.** Hiding whole words from the grammar model cut correct broad categories from 2,869 to 1,340 out of 4,735 positions. Among the 4,719 positions with usable paired images, adding shape improved the count from 1,335 to 1,418. The gain was positive in both panels. Negatives, numbers and time expressions accounted for 74 of the 83 additional correct decisions.
+- **An ancestral rite.** The H1448 and H575 shapes matched across bones. A separate grammar model preferred the conventional label 㞢 in the parallel questions. The same model also confuses other actions with that label. The cattle example on H8132 lacked a strong visual link. The specific rite remains open.
+- **Reading order.** Four of seven proposed changes have supporting evidence. A neighboring inscription and [Schwartz’s edition](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=182) support the stored order on HD132. Two other cases remain unresolved. Applying the reordering model directly to automatically detected signs gained 41 links and lost 129, so the existing automatic order stays in use.
+- **Reader checks.** The order comparison passed tests on 58 sign positions. The exported 17,150 passages matched all 134 columns of the local report. A training process returned an error after saving the six grammar models. File integrity checks and a fresh test process verified all six.
+
 ### 16:57 · A missing grain name and a test of reading order
 
 The reader now separates a published interpretation from the model’s own proposals on five lines. On three bones, the visual evidence suggested grain while the grammar model favored an action. [Schwartz’s edition](V5-Patch-23.md#the-missing-grain) reads **黍 (*shǔ*, millet)**. Removing the tested words from training dropped the cereal score from 21 to 1 correct out of 39.
