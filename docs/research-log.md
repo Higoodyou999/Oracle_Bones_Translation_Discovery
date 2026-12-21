@@ -6,6 +6,20 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 06:57 · When a better score changes tonight to this month
+
+**H12202.** The newer reader gets credit for changing 今夕 (*jīn xī*, tonight) to 今月 (*jīn yuè*, this month). Yet [the second catalogue, entry 30188](https://eoracle.asia/), reads 夕. The charge is probably asking whether it will stay dry tonight. [Early forms of both words share a crescent](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E6%9C%88&sub=1). [Chen Mengjia’s grammar](https://www.ritsumei.ac.jp/file.jsp?research%2Fshirakawa%2Ffile%2F8-11.pdf=#page=10) distinguishes 今夕 from 今 followed by a numbered month.
+
+We hid the word before the crescent and asked whether it was 今 or a numeral. Where another sign followed, context recovered 88 of 91 held-out cues, the image alone 65. The combined model got both cues on 11 of 11 paired bones. A simple line-ending rule got nine pairs. With 今 **and** a number together, the model got only 10 of 20. [The concordance](https://eoracle.asia/) supports both readings on nine paired bones, including H12538 (39546) and H12560 (30352). H20802 and H29933 lack one counterpart there. The test measures the cue, and the source readings remain intact.
+
+**Rubbings.** On 555 objects held out of whole-page model development, changing the recognizer alone recovered 293 labels and lost 59. Exact matches to the scored sequences rose from 31 to 39 of 959. Some sequences skip gaps. Requiring every catalogue position gave 16 to 22 matches among 148 complete, orderable lines within the vocabulary. We kept the same boxes and order for this comparison.
+
+A second pass on 40 pages with at least 25 predicted boxes found 43 more signs overall and removed 51 extra boxes. It gained 16 correct links, added five splits and produced no further fully correct sequences. On 964 previously screened rubbings the new label trial gained 12 exact sequences over [Patch 27](V5-Patch-27.md). We kept the current order.
+
+**Follow-up.** Keeping competing boxes through the crop check and using them on dense pages gave 101 more matches and 60 fewer extra boxes than the original detector on the same 555 rubbings. On 748 reserve objects, 12 more matches cost 13 extra boxes. The change stays experimental.
+
+**Unresolved name.** On H3206 and H3207 the model still favored a person when we hid 子 (*zǐ*). [Wei-Chieh Chang, pp. 720–721](https://www1.ihp.sinica.edu.tw/storage/w2_file/2818edwNiXV.pdf#page=43), lists the forms together. That supports the role. The spelling and the person’s identity remain open.
+
 ### 05:57 · How a familiar name can hide an unfamiliar mark
 
 [V5 Patch 29](V5-Patch-29.md) follows up on H2483. On H16769, a sixth-month charge and a twelfth-month charge have different marks in the same name position. The model could distinguish 46 of 48 known names. Yet it chose 古 (*Gǔ*) for 21 of the 22 open positions when restricted to its list. All 22 were closer to peers on other bones. We retained the diviner role and left the spelling open. The reader also compares disputed numerals and a command that loses its subject in shorter versions.
