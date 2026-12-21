@@ -89,5 +89,6 @@ The last column identifies the archived run. These identifiers keep old checkpoi
 | V5 Patch 23 | Ten-day exceptions, a possible ritual action and reading order on rubbings | 55 |
 | V5 Patch 24 | Unseen words, visual comparisons and seven order reviews | 56 |
 | V5 Patch 25 | Competing readings, shared fragments and repeated passages | 57 |
+| V5 Patch 26 | Arrival, offerings and disputed passage endings | 58 |
 
 The first two joint models are part of V1 Patch 8 and V2 Patch 1. The calendar and parallel-passage work have their own entries, J3 and J4. The fifth joint model is part of V3 Patch 1.

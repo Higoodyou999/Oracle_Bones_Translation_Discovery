@@ -411,5 +411,12 @@
     "title": "Competing readings, shared fragments and repeated passages",
     "version": 5,
     "patch": 25
+  },
+  "58": {
+    "name": "V5 Patch 26",
+    "phase": "Shang grammar and passage translation",
+    "title": "Arrival, offerings and disputed passage endings",
+    "version": 5,
+    "patch": 26
   }
 }

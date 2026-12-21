@@ -4,7 +4,17 @@
 
 Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
 
-[Earlier updates](CHANGELOG.md#earlier-updates) · [All 59 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+[Earlier updates](CHANGELOG.md#earlier-updates) · [All 60 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+
+## V5 Patch 26 · Arrival, offerings and disputed endings
+
+A visitor may arrive late. A ritual may bring an ancestress into someone’s presence. The same verb, 各 (*gè*, to arrive), connects those questions.
+
+- **Six readings clarified.** A published edition supplies three instances of 各 and three of 登 (*dēng*, to present an offering). The reader keeps them separate from undeciphered signs.
+- **Four endings to compare.** Switch between adjacent passages to see how a single sign changes the recipient, date or offering.
+- **A number in doubt.** Context suggests a number before 示 (*shì*, a ritual power). The images give little support for any familiar numeral. A proposed title remains open.
+
+[Full study](docs/V5-Patch-26.md) · [Data](results/V5-Patch-26.json) · *Published 22 December 2026*
 
 ## V5 Patch 25 · What can a second passage tell us?
 

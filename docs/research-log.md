@@ -6,6 +6,24 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 02:57 · More complete readings on whole rubbings
+
+[V5 Patch 26](V5-Patch-26.md) adds ten ranked comparisons, four interactive passage endings and 30 revised English interpretations to the local reader. The study distinguishes six published readings from open questions about a rain rite and a possible kinship title.
+
+The next experiment starts from the whole rubbing. We froze the rules on 801 calibration objects, then scored the 994-page historical benchmark. A stricter comparison retained 964 objects after checking for shared fragments and links to training material.
+
+| Measure on 964 objects | Existing reader | Revise words only | Revise boxes, words and order |
+| --- | ---: | ---: | ---: |
+| Correct character labels | 6,096 | 6,275 | 6,302 |
+| Correct neighbor links | 4,892 | 4,892 | 4,960 |
+| Unnecessary splits | 228 | 228 | 245 |
+| Cross-passage links | 96 | 96 | 92 |
+| Entire passages with every label and link right | 303 | 338 | 342 |
+
+The word-only comparison recovered 48 whole passages and lost 13. That is a net gain of 35 out of 1,509 scored passages. The larger change recovered 24 more faint signs but introduced 17 extra splits. It failed the adoption rule, so the reader keeps its existing order. A separate training run is testing a stricter way of separating neighboring passages.
+
+One repeated error matters for translation. In the scored words, changing **夕** (*xī*, evening) to **月** (*yuè*, month) repaired three readings and spoiled nine. On H24831 it changes the time span of a rain question. We will keep both options available for inspection.
+
 ### 01:57 · Testing a number against a ritual title
 
 On H32033 and H32086, the same sign precedes 示 (*shì*, a ritual power). The grammar model favored a numeral. Across these two inscriptions and H18214, all twelve image comparisons ranked every familiar numeral below twentieth place. In a separate test, the model recognized only one of 26 known numbers when we withheld this construction from training. We cannot assign a number to the sign. [Tsai Che-mao](https://wxs.swu.edu.cn/info/1024/1380.htm) proposes a kinship title in related contexts. That interpretation remains separate from our results.

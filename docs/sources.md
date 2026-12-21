@@ -23,6 +23,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Published readings
 
+[Patch 26](V5-Patch-26.md) compares Schwartz’s readings for [arrival in HD276](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=279) and [offerings in HD39](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=128). [Tsai Che-mao’s 1987 study](https://www11.ihp.sinica.edu.tw/storage/w2_file/3445EcbYXeX.pdf#page=2) and [his later discussion](https://wxs.swu.edu.cn/info/1024/1380.htm) give one scholar’s interpretation of a turtle-shaped graph. A [printed example of H30444](https://www.xianqin.org/paper/czm20130423_shi_yinxu_buci_xiong_ji.pdf#page=4) is a parallel for a possible rain rite. We preserve discrepancies with the [Tianyitang concordance](https://eoracle.asia/).
+
 [Patch 25](V5-Patch-25.md) checks an ancestor in [HD226.2–4](https://www.degruyterbrill.com/de/document/doi/10.1515/9781501505294/pdf#page=237), a [ritual term in H35438](https://ccjournal.ccu.edu.tw/var/file/58/1058/img/173/13_06.pdf#page=7) and a [rare form in H35361](https://www.cuhk.edu.hk/ics/clrc/scl_10/jao.pdf#page=8). We used the [Tianyitang index](https://eoracle.asia/) to check for overlapping records. Shared references trigger a closer review. They do not establish that two fragments belong together.
 
 [Adam Schwartz’s edition of the Huayuanzhuang East inscriptions](https://doi.org/10.1515/9781501505294) supplies a comparison for the [millet passages](V5-Patch-23.md). [Zhang Weijie, example 27](https://www11.ihp.sinica.edu.tw/storage/w2_file/2818edwNiXV.pdf#page=18), gives a different reading of an ending in a ten-day question. Source checks are recorded separately from the predictions.

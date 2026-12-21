@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**59 patches across five versions** · From V1 Patch 1 through V5 Patch 25
+**60 patches across five versions** · From V1 Patch 1 through V5 Patch 26
 
 A **version** begins when the research question changes. A **patch** records an update within that version. Patch numbers restart at 1. Each row below explains what changed and what we learned.
 
@@ -133,6 +133,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5 Patch 23** | **When does a blank have a reading?** The edition identifies millet in five positions. A revised warning finds eight of nine exceptional endings. Drawings improve reading order when locations are supplied. [Evidence and tests](V5-Patch-23.md) |
 | **V5 Patch 24** | **Can a drawing help with a word the AI never learned?** Paired images improve 83 decisions overall. The reader compares seven disputed sequences and eleven readings with external sources. [Evidence and tests](V5-Patch-24.md) |
 | **V5 Patch 25** | **When is a copied sign trustworthy?** Another line restores an ancestor’s name. A second example shows how a reference can repeat a doubtful reading. Two dates pass a comparison of competing labels. [Evidence and tests](V5-Patch-25.md) |
+| **V5 Patch 26** | **Who is expected to arrive?** Six catalogue gaps have published readings. Compare two possible endings on four bones and test the number and ritual-title hypotheses. [Evidence and tests](V5-Patch-26.md) |
 
 ## Further reading
 
@@ -144,4 +145,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5 Patch 25. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5 Patch 26. The project keeps full inscriptions, images, models and the working reader in the local research archive.

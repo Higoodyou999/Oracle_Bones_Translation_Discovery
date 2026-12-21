@@ -1,0 +1,339 @@
+{
+  "release": "V5 Patch 26",
+  "scope": "Supplied sign boundaries. Known-sign controls with two additional stress tests. The ending test supplies both alternatives.",
+  "visual_context": {
+    "test": {
+      "positions": 5370,
+      "supported": 5234,
+      "words": 413,
+      "correct": {
+        "drawing": 4378,
+        "rubbing": 2907,
+        "shape": 4350,
+        "grammar": 694,
+        "selected": 4463
+      },
+      "interval": {
+        "unit": [
+          0.0152157,
+          0.0281221
+        ],
+        "label": [
+          0.0116781,
+          0.0332603
+        ]
+      },
+      "strict": {
+        "accepted": 886,
+        "correct": 881,
+        "natural": 1,
+        "without": 136,
+        "removed": 59,
+        "pass_gate": 0
+      }
+    },
+    "reserve": {
+      "positions": 4969,
+      "supported": 4841,
+      "words": 418,
+      "correct": {
+        "drawing": 4028,
+        "rubbing": 2726,
+        "shape": 4024,
+        "grammar": 565,
+        "selected": 4159
+      },
+      "interval": {
+        "unit": [
+          0.0215118,
+          0.0343351
+        ],
+        "label": [
+          0.0178042,
+          0.0396782
+        ]
+      },
+      "strict": {
+        "accepted": 809,
+        "correct": 804,
+        "natural": 0,
+        "without": 128,
+        "removed": 59,
+        "pass_gate": 0
+      }
+    },
+    "HD": {
+      "positions": 1457,
+      "supported": 1356,
+      "words": 214,
+      "correct": {
+        "drawing": 1060,
+        "rubbing": 525,
+        "shape": 1043,
+        "grammar": 40,
+        "selected": 1081
+      },
+      "interval": {
+        "unit": [
+          0.0155367,
+          0.0401007
+        ],
+        "label": [
+          0.0087818,
+          0.0490268
+        ]
+      },
+      "strict": {
+        "accepted": 98,
+        "correct": 98,
+        "natural": 0,
+        "without": 101,
+        "removed": 2,
+        "pass_gate": 0
+      }
+    }
+  },
+  "three_contexts": {
+    "broad": {
+      "n": 221,
+      "spellings": 126,
+      "correct": {
+        "different words": 52,
+        "full": 116,
+        "line 1": 83,
+        "line 2": 86,
+        "line 3": 91,
+        "local": 116,
+        "mean of three": 112,
+        "no sides": 65
+      },
+      "mean_single": 86.6667,
+      "gain_interval": [
+        0.079877,
+        0.186012
+      ]
+    },
+    "family": {
+      "n": 221,
+      "spellings": 126,
+      "correct": {
+        "different words": 32,
+        "full": 81,
+        "line 1": 54,
+        "line 2": 59,
+        "line 3": 51,
+        "local": 82,
+        "mean of three": 78,
+        "no sides": 45
+      },
+      "mean_single": 54.6667,
+      "gain_interval": [
+        0.071749,
+        0.167428
+      ]
+    }
+  },
+  "number_before_shi": {
+    "context": {
+      "strict": {
+        "n": 98,
+        "numbers": 26,
+        "guesses": 0,
+        "correct": 0,
+        "false": 0
+      },
+      "diagnostic": {
+        "n": 98,
+        "numbers": 26,
+        "guesses": 2,
+        "correct": 1,
+        "false": 1
+      }
+    },
+    "signs": {
+      "test": {
+        "numbers": 155,
+        "hits": 97,
+        "numeral_five": 151
+      },
+      "reserve": {
+        "numbers": 148,
+        "hits": 94,
+        "numeral_five": 146
+      },
+      "shi": {
+        "numbers": 10,
+        "hits": 9,
+        "numeral_five": 10
+      }
+    },
+    "queries": 3,
+    "comparisons": 12,
+    "nearest_numeral_range": [
+      22,
+      474
+    ]
+  },
+  "endings": {
+    "test": {
+      "n": 695,
+      "units": 303,
+      "gained": 6,
+      "lost": 0,
+      "correct": {
+        "geometry": 679,
+        "grammar": 622,
+        "equal": 685,
+        "gated": 685,
+        "distance": 646
+      },
+      "conservative": {
+        "decided": 681,
+        "recovered": 677,
+        "damaged": 4
+      },
+      "gain_interval": [
+        0.001466,
+        0.017468
+      ]
+    },
+    "reserve": {
+      "n": 479,
+      "units": 227,
+      "gained": 1,
+      "lost": 0,
+      "correct": {
+        "geometry": 474,
+        "grammar": 419,
+        "equal": 475,
+        "gated": 475,
+        "distance": 458
+      },
+      "conservative": {
+        "decided": 477,
+        "recovered": 474,
+        "damaged": 3
+      },
+      "gain_interval": [
+        0.0,
+        0.006579
+      ]
+    }
+  },
+  "components": {
+    "unseen": {
+      "n": 495,
+      "words": 19,
+      "both": 163,
+      "one": 467,
+      "split": 354,
+      "complete": 116
+    },
+    "ligature": {
+      "n": 188,
+      "words": 32,
+      "both": 164,
+      "one": 186,
+      "split": 179,
+      "complete": 159
+    },
+    "single": {
+      "n": 18973,
+      "words": 264,
+      "both": 0,
+      "one": 17853,
+      "split": 145,
+      "complete": 17694
+    },
+    "compound": {
+      "n": 561,
+      "words": 8,
+      "both": 3,
+      "one": 39,
+      "split": 42,
+      "complete": 2
+    },
+    "rain": {
+      "all": {
+        "n": 8021,
+        "units": 2065,
+        "upper_rain": 34,
+        "above": 31
+      },
+      "rain": {
+        "n": 23,
+        "units": 20,
+        "upper_rain": 23,
+        "above": 23
+      },
+      "other": {
+        "n": 7998,
+        "units": 2064,
+        "upper_rain": 11,
+        "above": 8
+      },
+      "reverse": {
+        "n": 141,
+        "units": 120,
+        "upper_rain": 1,
+        "above": 1
+      },
+      "tall": {
+        "n": 7890,
+        "units": 2049,
+        "upper_rain": 31,
+        "above": 29
+      }
+    }
+  },
+  "reference_test": {
+    "n": 6738,
+    "labels": 796,
+    "objects": 4424,
+    "available": 6734,
+    "forced": 4897,
+    "five": 6169,
+    "attempts": 791,
+    "hits": 753,
+    "errors": 38,
+    "missing_calls": 0,
+    "removed": 148
+  },
+  "retrospective_rotation": {
+    "joint": {
+      "n": 3422,
+      "units": 154,
+      "available": 3272,
+      "correct": 2955,
+      "gain": 0,
+      "lost": 0
+    },
+    "other joint": {
+      "n": 3422,
+      "units": 154,
+      "available": 3272,
+      "correct": 1255,
+      "gain": 27,
+      "lost": 1727
+    },
+    "two way": {
+      "n": 3422,
+      "units": 154,
+      "available": 3272,
+      "correct": 2955,
+      "gain": 3,
+      "lost": 3
+    }
+  },
+  "reader": {
+    "comparisons": 10,
+    "positions": 33,
+    "passages": 32,
+    "revised": 30,
+    "different_english": 30,
+    "total": 17150,
+    "rank_changes": 0,
+    "new_decipherments": 0,
+    "ending_reviews": 4
+  }
+}

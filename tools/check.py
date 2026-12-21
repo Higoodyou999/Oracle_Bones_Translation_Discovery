@@ -139,6 +139,38 @@ def check_links():
             require(ROOT in path.parents and path.is_file(), f"{doc.name} links to missing file {link}")
 
 
+def check_patch_26(labels):
+    report = json.loads((RESULTS / "V5-Patch-26.json").read_text(encoding="utf8"))
+    require(report["release"] == labels["58"]["name"], "Patch 26 release")
+    for kind, n in [("broad", 116), ("family", 81)]:
+        a = report["three_contexts"][kind]
+        x = a["correct"]
+        require(n == x["full"] < a["n"] == 221 and a["spellings"] == 126, "Context trials")
+        mean = sum(x[f"line {i}"] for i in range(1, 4)) / 3
+        require(abs(a["mean_single"] - mean) < 1e-4, "Single passage control")
+        require(0 < a["gain_interval"][0] <= (n - mean) / a["n"] <= a["gain_interval"][1], "Paired difference")
+    for a in report["visual_context"].values():
+        s = a["strict"]
+        require(a["positions"] == a["supported"] + s["without"], "Gallery coverage")
+        require(0 <= s["correct"] <= s["accepted"] <= a["positions"], "High confidence subset")
+        require(s["pass_gate"] == 0 and (s["removed"] > 0.01 * a["supported"] or s["correct"] < 100), "No automatic transfer")
+    counts = report["number_before_shi"]
+    require(counts["context"]["diagnostic"]["correct"] == 1 and counts["context"]["strict"]["guesses"] == 0, "Context caution")
+    require(counts["comparisons"] == 4 * counts["queries"] == 12 and counts["nearest_numeral_range"][0] > 20, "Numeral comparisons")
+    require(report["components"]["rain"]["all"]["n"] == 8021, "Vertical sign pairs")
+    ends = list(report["endings"].values())
+    for a in ends:
+        c = a["correct"]
+        require(c["geometry"] + a["gained"] - a["lost"] == c["gated"] <= a["n"], "Paired placement")
+        t = a["conservative"]
+        require(t["recovered"] + t["damaged"] == t["decided"] <= a["n"], "Conservative placement")
+    require(sum(r["correct"]["gated"] for r in ends) == 1160 and sum(r["n"] for r in ends) == 1174, "Known placements")
+    reader = report["reader"]
+    require(reader["ending_reviews"] == 4 and reader["comparisons"] == 10, "Ranked cases and order reviews")
+    require(reader["revised"] == reader["different_english"] == 30 < reader["passages"] == 32 < reader["positions"] == 33, "Patch coverage")
+    require(reader["total"] == 17150 and reader["rank_changes"] == reader["new_decipherments"] == 0, "Archive preserved")
+
+
 def check_patch_25(labels):
     report = json.loads((RESULTS / "V5-Patch-25.json").read_text(encoding="utf8"))
     require(report["release"] == labels["57"]["name"], "Patch 25 release")
@@ -286,7 +318,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 59 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 60 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -529,6 +561,7 @@ def main():
     check_patch_23(labels)
     check_patch_24(labels)
     check_patch_25(labels)
+    check_patch_26(labels)
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 
