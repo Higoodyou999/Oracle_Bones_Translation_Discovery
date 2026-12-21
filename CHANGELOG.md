@@ -2,7 +2,7 @@
 
 [Home](README.md) · **Patch Notes** · [Research](docs/README.md) · [Results](results/README.md)
 
-Major findings, reader improvements and corrections appear here, newest first. A new version marks a change in research focus. Patches track the work within it.
+Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
 
 [Earlier updates](CHANGELOG.md#earlier-updates) · [All 56 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
 

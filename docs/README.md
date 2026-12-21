@@ -2,7 +2,7 @@
 
 [Home](../README.md) · **[Patch Notes](../CHANGELOG.md)** · **Research** · [Results](../results/README.md)
 
-Start with a question below, or use the [full patch guide](patch-guide.md) to follow the work in order. **H** and **HD** numbers identify catalogue records. A square (□) marks an open position in a transcription. Pinyin gives a modern Mandarin reading where one is available.
+Follow work in progress in the [research log](research-log.md), browse the [full patch guide](patch-guide.md) or start with a question below. **H** and **HD** numbers identify catalogue records. A square (□) marks an open position in a transcription. Pinyin gives a modern Mandarin reading where one is available.
 
 ## From a rubbing to a sentence
 

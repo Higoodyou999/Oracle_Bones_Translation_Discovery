@@ -1,29 +1,23 @@
 # Project Oracle · 甲骨文
 
-**Home** · **[Patch Notes](CHANGELOG.md)** · [Research](docs/README.md) · [Results](results/README.md)
+**Home** · [Patch Notes](CHANGELOG.md) · [Research](docs/README.md) · [Results](results/README.md)
 
-**What can we learn about a sign we still can’t read?**
+Project Oracle is an AI research project exploring how to read the inscriptions carved into animal bones and turtle shells during China’s Shang dynasty. This early form of Chinese writing is known as **甲骨文** (*jiǎgǔwén*).
 
-Project Oracle uses AI to study Shang oracle bone inscriptions (*jiǎgǔwén*). To suggest meanings for undeciphered signs, we compare their shapes, their roles in a sentence and similar passages on other bones.
+Our goal is to help decipher signs whose meanings are still unknown. We start with the parts of an inscription that scholars can already read and use them to ask what an unfamiliar sign could mean.
 
-## The ten-day question
+## Why study whole inscriptions?
 
-> **旬亡□** · *xún wú* □
->
-> “Will the next ten days pass without trouble?”
+A sign’s shape offers one clue. Its place in a sentence offers another. When a sign appears on several bones, differences in the surrounding words can help us tell whether it names a person, describes an action or identifies an object. They can also rule out a reading that seems convincing on a single bone.
 
-**旬** (*xún*) means ten days. **亡** (*wú*) means “without” here. The square stands for a visible sign with an uncertain reading. How much does the proposed meaning depend on those first two clues?
+## How it works
 
-![The models supported a meaning related to trouble in 73 of 76 passages with both signs visible, 26 with the ten-day sign hidden and none with both hidden.](results/ten-day-context.svg)
+1. **Read the surface.** Computer vision compares rubbings and drawings, locates signs and traces the reading order of separate passages.
+2. **Interpret the text.** Language models use Shang grammar and recurring expressions to suggest meanings and compare them across bones.
+3. **Test the ideas.** We hide known signs to measure what the models can recover. We then check new proposals against other inscriptions and published scholarship, keeping competing readings visible.
 
-Hiding “ten days” cut support for “trouble” from 73 passages to 26. In a separate test the models missed all nine exceptional spellings. The exact word and its pronunciation remain uncertain. [Read the evidence and exceptions](docs/V5-Patch-22.md)
+The project’s interactive reader brings the images, Traditional Chinese, Mandarin pinyin and English interpretations together. It distinguishes established readings from AI proposals.
 
-## Explore the research
+## About this repository
 
-- [How do we read a whole rubbing?](docs/V5-Patch-21.md) Follow three wind divinations that the model mistakenly joined.
-- [What changes a proposed reading?](docs/V5-Patch-16.md) See how a ritual calendar changed the interpretation of one offering.
-- [How do we recognize a known sign?](docs/V4-Patch-5.md) Find out why a blank catalogue entry can be misleading.
-
-[Sources and rights](docs/sources.md) · [Verify the results](results/README.md#verify-the-results)
-
-The studies and aggregate results are public. Images, full transcriptions, model weights and the interactive reader stay in the local archive.
+This is the public research record. Browse the [studies](docs/README.md), [results](results/README.md), [research log](docs/research-log.md) and [sources](docs/sources.md). The working reader, image collections, full transcriptions and trained models remain in the local archive.

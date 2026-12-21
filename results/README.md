@@ -6,7 +6,11 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## How much does context matter?
 
-In the [ten-day study](../docs/V5-Patch-22.md), the models saw the same 76 passages three times. We changed which preceding signs they could see and counted how often the proposed meaning met the study’s threshold.
+In the [ten-day study](../docs/V5-Patch-22.md), the sequence **旬亡□** (*xún wú* □) has a working interpretation of “Will the next ten days pass without trouble?” The last sign is visible but its exact reading remains uncertain.
+
+We hid the first clue, then both clues, in the same 76 passages. The bars count how often the models supported a sense of trouble.
+
+![Support fell from 73 of 76 passages to 26 when the ten-day sign was hidden, then to zero when both clues were hidden.](ten-day-context.svg)
 
 | Visible clues | Support for “trouble” |
 | --- | ---: |
