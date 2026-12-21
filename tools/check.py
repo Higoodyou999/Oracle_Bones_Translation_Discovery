@@ -139,6 +139,39 @@ def check_links():
             require(ROOT in path.parents and path.is_file(), f"{doc.name} links to missing file {link}")
 
 
+def check_patch_23(labels):
+    data = json.loads((RESULTS / "V5-Patch-23.json").read_text(encoding="utf8"))
+    require(data["release"] == labels["55"]["name"], "Patch 23 release")
+    r = data["reader"]
+    require(r["passages"] == 17150 and r["reviewed"] == 202 and r["positions"] == 2400, "Reading notes")
+    require(r["dictionary"] == 329 and r["open"] == data["screen"]["active"] == 3, "Reader lists")
+    require(r["confirmed_words"] == 0, "Unresolved readings")
+    for name in ("ordinary", "away"):
+        row = data["ten_day"][name]
+        require(row["harm"] + row["you"] + row["other"] == row["n"] == 76, "Ten-day comparison")
+    w = data["warning"]
+    require(w["exceptions"]["after"] == 8 and w["controls"]["after"] < w["controls"]["before"], "Warning revision")
+    require(w["close_subset"]["after"] <= w["controls"]["after"], "Lookalike subset")
+    grain = data["edition_millet"]
+    require(grain["edition"] == grain["positions"] == 5 and grain["objects"] == 3, "Edition review")
+    require(grain["known_cereal"] == grain["held_type_cereal"] == 39 and grain["held_type_correct"] == 1, "Word transfer")
+    order = data["detector_994"]
+    require(order["retained"]["hit_links"] == order["prior"]["hit_links"] + 1 == 5082, "Recovered link")
+    require(order["retained"]["exact"] == order["prior"]["exact"] + 1 == 665, "Recovered passage")
+    require(order["rejected"]["splits"] == 1108 and order["rejected"]["exact"] == 482, "Rejected detector test")
+    supplied = data["supplied_boxes"]
+    for arm, total in supplied["all"].items():
+        require(total["pages"] == 1510 and total["boxes"] - total["lines"] == total["true"] == 12103, "Page accounting")
+        require(total["whole"] <= total["eligible"] == 689 and total["exact"] <= total["lines"] == 2443, "Exact paths")
+        for metric, value in total.items():
+            require(value == supplied["held"][arm][metric] + supplied["test"][arm][metric], "Panel sum " + arm + " " + metric)
+        require(total["hit"] <= min(total["true"], total["pred"]), "Link totals")
+        require(total["fragmented"] <= total["apart"] <= total["true"] - total["hit"], "Separated neighbors")
+    require(supplied["all"]["pair"]["exact"] - supplied["all"]["rubbing"]["exact"] == 50, "Paired paths")
+    for item in data["supplied_order"].values():
+        require(item["first"] == item["images"] + item["restored"] - item["lost"] <= item["known"] == 3988, "Supplied order")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--render", action="store_true", help="Rebuild the figures from the published data")
@@ -181,7 +214,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 56 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 57 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -421,6 +454,7 @@ def main():
     guide = (ROOT / "docs/patch-guide.md").read_text(encoding="utf-8")
     listed = re.findall(r"^\| \*\*(V\d+ Patch \d+)\*\* \|", guide, re.M)
     require(sorted(listed) == sorted(entry["name"] for entry in labels.values()), "Patch guide coverage")
+    check_patch_23(labels)
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

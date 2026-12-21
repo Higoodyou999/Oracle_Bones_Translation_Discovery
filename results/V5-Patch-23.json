@@ -1,0 +1,283 @@
+{
+  "release": "V5 Patch 23",
+  "reader": {
+    "passages": 17150,
+    "reviewed": 202,
+    "object_groups": 137,
+    "positions": 2400,
+    "dictionary": 329,
+    "open": 3,
+    "confirmed_words": 0
+  },
+  "screen": {
+    "forms": 502,
+    "positions": 1816,
+    "groups": 1314,
+    "reviews": 32,
+    "active": 3,
+    "additional_marks": 813
+  },
+  "ten_day": {
+    "ordinary": {
+      "n": 76,
+      "harm": 76,
+      "you": 0,
+      "other": 0
+    },
+    "away": {
+      "n": 76,
+      "harm": 36,
+      "you": 31,
+      "other": 9
+    },
+    "objects": 35,
+    "indexed": 68,
+    "conflicts": 6
+  },
+  "warning": {
+    "exceptions": {
+      "n": 9,
+      "before": 6,
+      "after": 8
+    },
+    "controls": {
+      "n": 221,
+      "before": 17,
+      "after": 8
+    },
+    "close_subset": {
+      "n": 8,
+      "before": 8,
+      "after": 5
+    },
+    "neighbors": {
+      "n": 3,
+      "before": 2,
+      "after": 1
+    }
+  },
+  "edition_millet": {
+    "known_cereal": 39,
+    "known_correct": 21,
+    "held_type_cereal": 39,
+    "held_type_correct": 1,
+    "positions": 5,
+    "objects": 3,
+    "grammar_cereal": 0,
+    "shape_cue": 3,
+    "rubbing_base": 0,
+    "edition": 5
+  },
+  "detector_994": {
+    "retained": {
+      "hit_links": 5082,
+      "pred_links": 6620,
+      "true_links": 7045,
+      "splits": 232,
+      "cross_edges": 105,
+      "exact": 665,
+      "sequences": 1569,
+      "joint": 311
+    },
+    "rejected": {
+      "hit_links": 4356,
+      "pred_links": 5163,
+      "true_links": 7045,
+      "splits": 1108,
+      "cross_edges": 75,
+      "exact": 482,
+      "sequences": 1569,
+      "joint": 272
+    },
+    "prior": {
+      "hit_links": 5081,
+      "pred_links": 6621,
+      "true_links": 7045,
+      "splits": 232,
+      "cross_edges": 105,
+      "exact": 664,
+      "sequences": 1569
+    }
+  },
+  "reserved_1258": {
+    "lay": {
+      "hit_links": 6110,
+      "true_links": 8946,
+      "pred_links": 8831,
+      "splits": 501,
+      "cross_edges": 345,
+      "exact": 601,
+      "sequences": 1968
+    },
+    "hand": {
+      "hit_links": 6477,
+      "true_links": 8946,
+      "pred_links": 8549,
+      "splits": 440,
+      "cross_edges": 229,
+      "exact": 778,
+      "sequences": 1968
+    }
+  },
+  "supplied_boxes": {
+    "objects": 1485,
+    "held": {
+      "layout": {
+        "hit": 5399,
+        "pred": 5887,
+        "true": 6172,
+        "cross": 206,
+        "exact": 732,
+        "apart": 500,
+        "fragmented": 330,
+        "whole": 181,
+        "eligible": 377,
+        "pages": 775,
+        "lines": 1276,
+        "boxes": 7448
+      },
+      "rubbing": {
+        "hit": 5741,
+        "pred": 6072,
+        "true": 6172,
+        "cross": 117,
+        "exact": 977,
+        "apart": 242,
+        "fragmented": 161,
+        "whole": 240,
+        "eligible": 377,
+        "pages": 775,
+        "lines": 1276,
+        "boxes": 7448
+      },
+      "pair": {
+        "hit": 5779,
+        "pred": 6061,
+        "true": 6172,
+        "cross": 98,
+        "exact": 1007,
+        "apart": 230,
+        "fragmented": 152,
+        "whole": 292,
+        "eligible": 377,
+        "pages": 775,
+        "lines": 1276,
+        "boxes": 7448
+      }
+    },
+    "all": {
+      "layout": {
+        "hit": 10610,
+        "pred": 11507,
+        "true": 12103,
+        "cross": 374,
+        "exact": 1406,
+        "apart": 974,
+        "fragmented": 645,
+        "whole": 304,
+        "eligible": 689,
+        "pages": 1510,
+        "lines": 2443,
+        "boxes": 14546
+      },
+      "rubbing": {
+        "hit": 11275,
+        "pred": 11882,
+        "true": 12103,
+        "cross": 213,
+        "exact": 1870,
+        "apart": 489,
+        "fragmented": 322,
+        "whole": 417,
+        "eligible": 689,
+        "pages": 1510,
+        "lines": 2443,
+        "boxes": 14546
+      },
+      "pair": {
+        "hit": 11344,
+        "pred": 11853,
+        "true": 12103,
+        "cross": 175,
+        "exact": 1920,
+        "apart": 481,
+        "fragmented": 314,
+        "whole": 521,
+        "eligible": 689,
+        "pages": 1510,
+        "lines": 2443,
+        "boxes": 14546
+      }
+    },
+    "test": {
+      "layout": {
+        "hit": 5211,
+        "pred": 5620,
+        "true": 5931,
+        "cross": 168,
+        "exact": 674,
+        "apart": 474,
+        "fragmented": 315,
+        "whole": 123,
+        "eligible": 312,
+        "pages": 735,
+        "lines": 1167,
+        "boxes": 7098
+      },
+      "rubbing": {
+        "hit": 5534,
+        "pred": 5810,
+        "true": 5931,
+        "cross": 96,
+        "exact": 893,
+        "apart": 247,
+        "fragmented": 161,
+        "whole": 177,
+        "eligible": 312,
+        "pages": 735,
+        "lines": 1167,
+        "boxes": 7098
+      },
+      "pair": {
+        "hit": 5565,
+        "pred": 5792,
+        "true": 5931,
+        "cross": 77,
+        "exact": 913,
+        "apart": 251,
+        "fragmented": 162,
+        "whole": 229,
+        "eligible": 312,
+        "pages": 735,
+        "lines": 1167,
+        "boxes": 7098
+      }
+    },
+    "shuffle": {
+      "layout": 1509,
+      "rubbing": 1509,
+      "pair": 1510
+    }
+  },
+  "supplied_order": {
+    "rubbing": {
+      "known": 3988,
+      "lines": 679,
+      "restored": 323,
+      "lost": 29,
+      "whole": 459,
+      "first": 3676,
+      "images": 3382
+    },
+    "pair": {
+      "known": 3988,
+      "lines": 679,
+      "restored": 70,
+      "lost": 14,
+      "whole": 585,
+      "first": 3884,
+      "images": 3828
+    }
+  },
+  "interpretation": "Warnings are retrospective checks. Millet is an editorial reading. The image trials overlap and cannot be pooled. The supplied-box and supplied-order trials have different denominators."
+}

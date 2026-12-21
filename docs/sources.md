@@ -21,6 +21,10 @@ These links identify sources recorded in the archive. The table distinguishes th
 
 The archive keeps an item-level source register and a separate record of terms. This documentation repository includes no source image collection, bulk transcriptions, trained weights, private paths or credentials. No redistribution rights to external collections or models are granted here.
 
+## Published readings
+
+[Adam Schwartz’s edition of the Huayuanzhuang East inscriptions](https://doi.org/10.1515/9781501505294) supplies a comparison for the [millet passages](V5-Patch-23.md). [Zhang Weijie, example 27](https://www11.ihp.sinica.edu.tw/storage/w2_file/2818edwNiXV.pdf#page=18), gives a different reading of an ending in a ten-day question. Source checks are recorded separately from the predictions.
+
 ## Calendar evidence
 
 The project uses the sixty-day dating convention described in [Martin Kern’s chapter on early Chinese literature](https://mkern.scholar.princeton.edu/sites/g/files/toruqf2716/files/mkern/files/kern_cambridge_history_of_chinese_literature.pdf#page=15). The [Hong Kong Observatory table of stems and branches](https://www.hko.gov.hk/en/gts/time/stemsandbranches.htm) provides a check on possible pairs. Later directional and divinatory diagrams play no role in scoring.

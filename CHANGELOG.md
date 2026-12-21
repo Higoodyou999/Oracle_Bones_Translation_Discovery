@@ -4,7 +4,17 @@
 
 Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
 
-[Earlier updates](CHANGELOG.md#earlier-updates) · [All 56 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+[Earlier updates](CHANGELOG.md#earlier-updates) · [All 57 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+
+## V5 Patch 23 · When a blank already has a reading
+
+A sign on three bones resembled grain, while the grammar model predicted an action. Adam Schwartz’s edition supplies the word **黍 (*shǔ*, millet)** in all five passages. The reader now credits the edition and keeps the original catalogue blanks visible.
+
+- **Unknown signs.** H1448 and H30073 join HD280 for review. A new warning caught eight of nine unusual endings in the ten-day questions. The final word in those questions remains unresolved.
+- **Reading order.** With locations given, adding drawings to rubbings raised complete passages from 1,870 to 1,920. With automatic detection, a correction on H23284 recovered one complete passage.
+- **Reader.** Compare 202 ranked readings, 329 dictionary entries and 1,510 pages with the sign order hidden. Place candidates stay on hold.
+
+[Full study](docs/V5-Patch-23.md) · [Data](results/V5-Patch-23.json) · *Published 21 December 2026*
 
 ## V5 Patch 22 · What did the king hope to avoid?
 

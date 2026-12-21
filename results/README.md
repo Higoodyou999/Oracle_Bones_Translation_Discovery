@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5 Patch 23 | [Millet, unusual endings and shuffled signs](../docs/V5-Patch-23.md) | [JSON](V5-Patch-23.json) |
 | V5 Patch 22 | [Ten-day questions](../docs/V5-Patch-22.md) | [JSON](V5-Patch-22.json) |
 | V5 Patch 21 | [Reading order](../docs/V5-Patch-21.md) | [JSON](V5-Patch-21.json) |
 | V5 Patch 20 | [Line endings and crack notes](../docs/V5-Patch-20.md) | [JSON](V5-Patch-20.json) |

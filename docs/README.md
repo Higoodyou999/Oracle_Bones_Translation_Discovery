@@ -15,6 +15,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 | Question | Where to look |
 | --- | --- |
+| How do we tell a missing label from a possible discovery? | [Millet in requests and offerings](V5-Patch-23.md) |
 | Can we understand a sentence while one word stays open? | [The ten-day question](V5-Patch-22.md) |
 | Can the same shape mean month or evening? | [Two crescents on H12538](V5-Patch-19.md) |
 | Can we identify a person from a repeated formula? | [H9051 and H9037](V5-Patch-14.md) |
