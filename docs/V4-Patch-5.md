@@ -1,5 +1,7 @@
 # V4 Patch 5 · A missing label can hide a known sign
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V4-Patch-5.json) · [Archive IDs](releases.md)
+
 Four positions on HD170.1 had no local sign label. Using the drawings, rubbings and nearby words, the model proposed 癸 (*guǐ*) at the start and 入 (*rù*) at the end. After scoring, we checked [Schwartz, HYZ 170.1, PDF p. 202](https://www.degruyterbrill.com/de/document/doi/10.1515/9781501505294/pdf#page=202). Both match the edition. The two middle words come from the edition alone.
 
 | Position in line | Reading | Evidence |
@@ -71,4 +73,4 @@ The trial recovered four adjacent pairs and lost none on development plates. It 
 
 Both ranking tables include the new evidence. HD170.1 has a revised paraphrase. Rankings and verification levels retain their previous values because publication status earns no model points. The experimental order pass concerns outside scans, separate from the archive scoring set.
 
-[Release history](releases.md) · [Aggregate metrics](../results/V4-Patch-5.json) · [Update log](../CHANGELOG.md)
+[Full patch guide](patch-guide.md) · [All results](../results/README.md)

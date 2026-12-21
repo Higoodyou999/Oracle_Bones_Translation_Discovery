@@ -1,5 +1,7 @@
 # V5 Patch 21 · Separating wind passages and checking lost links on whole rubbings
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-21.json)
+
 **Ten complete paths recovered, one lost.** On H14294, the earlier model joined three passages about directions and winds. Removing two crossings recovered all three paths without adding a single correct internal link. On H30349 the new model wrongly separated two words about receiving help. Both cases appear in the reader.
 
 In **Ranked translations → Compare rubbing order**, select a rubbing, then use **Compare** or switch to the unmarked image, drawing or reference order. Tap a word for the catalogue entry, predicted label and contextual interpretation. The visual ranking has filters for gains, losses and the six revised readings.
@@ -38,3 +40,5 @@ We also tried learning from image strips between neighboring signs. Against a ma
 - **H32524** may concern a protective rite associated with Ancestor Yǐ. One sign is unclear. **H30349** ends with 王受佑 (*wáng shòu yòu*), the king receiving aid or protection. Compare the [Fudan discussion of receiving aid](https://www.fdgwz.org.cn/Web/Show/11131). The link to the preceding action is uncertain.
 
 The local reader adds six interpretations in English and Traditional Chinese, modern Mandarin pinyin, 60 position notes and four dictionary entries. Twenty-seven passages changed their measured visual results. This moved 1,344 positions in the separate visual ranking. All 17,150 historical translation ranks, 196 review grades and place holds are preserved. No word is newly deciphered. The public repository contains the method and aggregate checks. Images, position-level exports and weights remain local.
+
+[← V5 Patch 20](V5-Patch-20.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 22 →](V5-Patch-22.md)

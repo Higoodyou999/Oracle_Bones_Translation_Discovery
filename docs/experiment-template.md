@@ -31,3 +31,9 @@ Describe the evidence, competing explanations, relevant context and what would c
 ## Decision and provenance
 
 Explain which changes were retained, withheld or reversed. List the aggregate reports, reader behavior, ranking changes, known limitations and next independent check. Keep restricted source material in the archive.
+
+## Publishing a milestone
+
+Keep the [introduction](../README.md) focused on the project. Summarize major findings, reader changes and corrections in [Patch Notes](../CHANGELOG.md), newest first. Include what changed, what the comparison showed and what remains uncertain. Link the study and its aggregate data.
+
+Add the patch to the [guide](patch-guide.md) and [archive index](releases.md). When a study has public data, pair them in [Results](../results/README.md). Keep routine training logs local.

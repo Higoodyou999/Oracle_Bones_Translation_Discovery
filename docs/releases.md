@@ -1,8 +1,8 @@
-# Project Oracle · Release history
+# Archive run index
 
-[Full patch guide](patch-guide.md) · [Milestone log](../CHANGELOG.md)
+[← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-A version begins when the main research question changes. Each update within that phase gets the next patch number. Patch numbers restart at 1 when a new phase begins. The GitHub update log groups important changes. This table also lists routine work.
+A version begins when the main research question changes. Each update within that phase gets the next patch number. Patch numbers restart at 1 when a new phase begins. Patch Notes groups important changes. This table also lists routine work.
 
 The last column identifies the archived run. These identifiers keep old checkpoints, citations and reproducibility scripts usable. Historical measurements retain their original evaluation conditions.
 

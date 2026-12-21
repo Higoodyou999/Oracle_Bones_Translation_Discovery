@@ -1,5 +1,7 @@
 # V5 Patch 11 · A possible name and a test of the libation reading
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-11.json)
+
 **H9055 plausibly names a person. H22698 describes an ancestral rite, but the evidence for a libation weakened.** Neither case has a verified new reading. The reader now lets you compare strokes on both the drawing and the rubbing.
 
 ## H9055 · Who is the subject?
@@ -59,4 +61,4 @@ The raw model gained links on H4087, H20208 and H542 over Patch 7. It also joine
 
 Eight provisional translations changed in Traditional Chinese, Mandarin pinyin and English. H9055 remains third in the 15-lead review. H22698 moves from fourth to sixth and is listed by ritual function only. No change was made to the strict list of four unresolved forms, the original catalogue, the 17,150 passage completeness ranks or their verification levels.
 
-[Aggregate results](../results/V5-Patch-11.json) · [Patch guide](patch-guide.md#v5) · [Project overview](../README.md)
+[← V5 Patch 10](V5-Patch-10.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 12 →](V5-Patch-12.md)

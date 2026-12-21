@@ -1,4 +1,6 @@
-# Project Oracle · Patch guide
+# Full patch guide
+
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
 **56 patches across five versions** · From V1 Patch 1 through V5 Patch 22
 
@@ -11,8 +13,6 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
 - [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 22 patches
-
-[Milestone log](../CHANGELOG.md) · [Archive run numbers](releases.md) · [How we measure results](evaluation.md)
 
 ## V1
 
@@ -104,6 +104,8 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 
 ### Shang grammar and image evidence
 
+*How do the words around a sign change what we can infer from its shape?*
+
 | Patch | What changed and what we learned |
 |---|---|
 | **V5 Patch 1** | Reviewed 1,998 passages with catalogue readings but generic interpretations. The reader separates phrase-level clues from whole-clause readings. |
@@ -130,6 +132,8 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5 Patch 22** | **What does the king hope to avoid?** The repeated sign probably indicates trouble in a ten-day question. A rubbing model also recovers 1,502 labels while losing 227, with order and boxes given. [Evidence and limits](V5-Patch-22.md) |
 
 ## Further reading
+
+[Patch Notes](../CHANGELOG.md) · [Results by study](../results/README.md) · [Evaluation](evaluation.md)
 
 - [Archive sources and rights](sources.md)
 - [Reading-order results](../results/reading-order.csv)

@@ -1,0 +1,58 @@
+# Results
+
+[Home](../README.md) · **[Patch Notes](../CHANGELOG.md)** · [Research](../docs/README.md) · **Results**
+
+Each study links to the measurements behind it. We test sign recognition, reading order and interpretation separately. A model can identify every sign in a line and still misunderstand the sentence.
+
+## How much does context matter?
+
+In the [ten-day study](../docs/V5-Patch-22.md), the models saw the same 76 passages three times. We changed which preceding signs they could see and counted how often the proposed meaning met the study’s threshold.
+
+| Visible clues | Support for “trouble” |
+| --- | ---: |
+| 旬 (*xún*) and 亡 (*wú*) | 73 / 76 |
+| 亡 (*wú*) alone | 26 / 76 |
+| Neither sign | 0 / 76 |
+
+These counts measure model agreement with a proposed meaning. The true word is unknown. In the [aggregate data](V5-Patch-22.json), see `grammar.query` and compare `full`, `no_ten` and `no_pair` under `ten`.
+
+## Studies and data
+
+| Patch | Study | Data |
+| --- | --- | --- |
+| V5 Patch 22 | [Ten-day questions](../docs/V5-Patch-22.md) | [JSON](V5-Patch-22.json) |
+| V5 Patch 21 | [Reading order](../docs/V5-Patch-21.md) | [JSON](V5-Patch-21.json) |
+| V5 Patch 20 | [Line endings and crack notes](../docs/V5-Patch-20.md) | [JSON](V5-Patch-20.json) |
+| V5 Patch 19 | [Month or evening](../docs/V5-Patch-19.md) | [JSON](V5-Patch-19.json) |
+| V5 Patch 18 | [Whole rubbings](../docs/V5-Patch-18.md) | [JSON](V5-Patch-18.json) |
+| V5 Patch 17 | [Titles and dates](../docs/V5-Patch-17.md) | [JSON](V5-Patch-17.json) |
+| V5 Patch 16 | [The ritual calendar](../docs/V5-Patch-16.md) | [JSON](V5-Patch-16.json) |
+| V5 Patch 15 | [Lookalikes for 祭 (jì)](../docs/V5-Patch-15.md) | [JSON](V5-Patch-15.json) |
+| V5 Patch 14 | [Repeated names](../docs/V5-Patch-14.md) | [JSON](V5-Patch-14.json) |
+| V5 Patch 13 | [Handwriting](../docs/V5-Patch-13.md) | [JSON](V5-Patch-13.json) |
+| V5 Patch 12 | [Names and variants](../docs/V5-Patch-12.md) | [JSON](V5-Patch-12.json) |
+| V5 Patch 11 | [Parts of a sign](../docs/V5-Patch-11.md) | [JSON](V5-Patch-11.json) |
+| V5 Patch 10 | [Shape and grammar](../docs/V5-Patch-10.md) | [JSON](V5-Patch-10.json) |
+| V5 Patch 9 | [Campaign targets](../docs/V5-Patch-9.md) | [JSON](V5-Patch-9.json) |
+| V5 Patch 8 | [Ritual recipients and places](../docs/V5-Patch-8.md) | [JSON](V5-Patch-8.json) |
+| V5 Patch 7 | [Matching historical scans](../docs/V5-Patch-7.md) | [JSON](V5-Patch-7.json) |
+| V4 Patch 5 | [Catalogue gaps](../docs/V4-Patch-5.md) | [JSON](V4-Patch-5.json) |
+| V3 Patch 6 | [The white animal](../docs/animal-review.md) | [JSON](animal-review.json) |
+
+### Earlier benchmarks
+
+- [Recurring signs](../docs/V3-Patch-4.md) · [Chart](context-transfer.svg) · [Notebook](../analysis/cross-bone-V3-Patch-4.ipynb)
+- [Offerings](../docs/V3-Patch-5.md) · [Chart](offerings.svg) · [Notebook](../analysis/offerings-V3-Patch-5.ipynb)
+- [Reading order through V3 Patch 5](../docs/evaluation.md) · [Chart](reading-order.svg) · [CSV](reading-order.csv)
+
+The [early summary](summary.json) covers work through V3 Patch 5. Use the [run index](../docs/releases.md) or its [JSON mapping](releases.json) to match an archive identifier with a patch. See [Sources](../docs/sources.md) for the underlying collections.
+
+## Verify the results
+
+Run this command from the repository root with Python 3.10 or later.
+
+```sh
+python tools/check.py
+```
+
+The checker uses the Python standard library to verify published totals, charts and local links. It runs without the private archive or a GPU. Reproducing model training requires the local data.

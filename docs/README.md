@@ -1,0 +1,32 @@
+# Research guide
+
+[Home](../README.md) · **[Patch Notes](../CHANGELOG.md)** · **Research** · [Results](../results/README.md)
+
+Start with a question below, or use the [full patch guide](patch-guide.md) to follow the work in order. **H** and **HD** numbers identify catalogue records. A square (□) marks an open position in a transcription. Pinyin gives a modern Mandarin reading where one is available.
+
+## From a rubbing to a sentence
+
+- **Finding faint signs.** [Compare rubbings and drawings](V5-Patch-18.md) to see how recovering more signs can also create false links between passages.
+- **Finding the boundaries.** Three [questions about wind on H14294](V5-Patch-21.md) became readable once two mistaken links were removed. H30349 shows a split that made a reading worse.
+- **Reading the margins.** A [loose mark on HD454](V5-Patch-20.md) may complete a line. Other nearby marks may describe the divination crack itself.
+- **Comparing scans.** [Matching fragments](V5-Patch-7.md) explains how different views of the same object stay together during testing.
+
+## What can a sign mean?
+
+| Question | Where to look |
+| --- | --- |
+| Can we understand a sentence while one word stays open? | [The ten-day question](V5-Patch-22.md) |
+| Can the same shape mean month or evening? | [Two crescents on H12538](V5-Patch-19.md) |
+| Can we identify a person from a repeated formula? | [H9051 and H9037](V5-Patch-14.md) |
+| Does a shared catalogue label imply the same animal? | [The white animals on HD142 and HD267](animal-review.md) |
+| Is a missing translation evidence of an unknown sign? | [The catalogue review](V4-Patch-5.md) |
+
+### How one hypothesis changed
+
+On **H22698**, shape and grammar suggested an ancestral rite. [A comparison with similar signs](V5-Patch-15.md) showed why the first proposal, 祭 (*jì*, to sacrifice), was risky. [A sequence of ritual dates](V5-Patch-16.md) later favored a food offering. The exact word remains provisional.
+
+## Reference shelf
+
+- [Phrase dictionary](dictionary.md) · [Field notes](field-notes.md) · [Sources and usage rights](sources.md)
+- [Evaluation methods through V3 Patch 5](evaluation.md) · [Results by study](../results/README.md) · [Experiment template](experiment-template.md)
+- [Early research archive](research-archive.md) · [Historical experiment plans](next-experiment.md) · [Archive run index](releases.md)

@@ -1,5 +1,7 @@
 # V5 Patch 18 · More complete paths on whole rubbings
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-18.json)
+
 **The new model recovered 405 correct links and lost 81.** It also introduced 18 more links across passage boundaries. We kept the earlier order as the default. In the local reader, choose **Ranked translations → Compare rubbings** to switch between the original image, earlier order, trial, catalogue and two orders side by side.
 
 On H30203 the trial recovered the complete seven-sign path of the second passage. It got four labels right. For example, it read 日 (*rì*, day) as 其 (*qí*). On the much denser HD288 it increased correct links from 54 to 95 and crossings from two to three. These examples explain why the reader displays separate checks for boxes, labels, order and the interpretation.
@@ -69,3 +71,5 @@ One supplied rectangle had zero height. The input check halted before scoring. W
 All 17,150 translation scores, grades on 196 reviewed positions, the existing interpretations and 19 paused place groups are preserved. A new comparison view covers 994 rubbings with 1,569 ranked paths and sign-level checks. Each ranking export includes separate trial fields. The two active unknowns remain open. No new character reading was established.
 
 The public record contains aggregate counts. Research images, transcriptions, fitted weights and per-position results stay in the local archive.
+
+[← V5 Patch 17](V5-Patch-17.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 19 →](V5-Patch-19.md)

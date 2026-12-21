@@ -1,5 +1,7 @@
 # V5 Patch 14 · Do two questions name the same person?
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-14.json)
+
 **H9051 and H9037 may use the same grammatical role. Their surviving text does not identify a single person.** Among four forked signs, H22698 is the strongest candidate for 祭 (jì), to make a sacrificial offering. The reading remains provisional.
 
 ## The two name records
@@ -50,4 +52,4 @@ The corrections on H11885 and H35636 matched the projected reference. H5756 and 
 
 The local RTX 5070 Ti ran training. The reader now compares four name passages and four ritual passages in English, Traditional Chinese and pinyin. H22698 moved to third among 14 research entries. The 19 geographic groups remain on hold. All 17,150 passage scores, ranks and verification levels are unchanged. No new decipherment is claimed.
 
-[Aggregate results](../results/V5-Patch-14.json) · [Patch guide](patch-guide.md#v5) · [Project overview](../README.md)
+[← V5 Patch 13](V5-Patch-13.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 15 →](V5-Patch-15.md)

@@ -1,6 +1,6 @@
 # V3 Patch 4 · Does a proposed meaning fit different bones?
 
-[Overview](../README.md) · [Dictionary](dictionary.md) · [Results](../results/summary.json) · [Notebook](../analysis/cross-bone-V3-Patch-4.ipynb)
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/summary.json) · [Notebook](../analysis/cross-bone-V3-Patch-4.ipynb) · [Dictionary](dictionary.md)
 
 ## The 12 recurring forms
 
@@ -63,3 +63,5 @@ Eight of the 196 proposals lost 10% of the wording component because multiple ma
 ## Reproduction
 
 Use the [snapshot instructions](sources.md) to check the aggregate results. The notebook runs against the summary and CSV with a Python kernel and IPython. It performs no downloads or training. The training data, checkpoints and working reader remain in the local research archive.
+
+[Full patch guide](patch-guide.md) · [All results](../results/README.md)

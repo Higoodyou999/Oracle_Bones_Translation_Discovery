@@ -1,5 +1,7 @@
 # V5 Patch 13 · A name, a spelling and two sets of ritual signs
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-13.json)
+
 **H9055 may name someone. Its shape remains distinguishable from ordinary 行 (xíng) after a handwriting adjustment. The identity of the person and the spelling of the name remain open.** H22698 now has a narrower comparison set. No new word has been verified.
 
 ## H9055 · One question, two carvings
@@ -57,4 +59,4 @@ Eight GPU models learned to compare competing reading links using 36,700 directe
 
 The reader revises five drafts in English, Traditional Chinese and pinyin. The sign ranking has 14 entries, including a separate withheld entry for the stacked group. Four isolated examples remain outside the ranking. The 19 possible geographic groups remain on hold. All 17,150 passage scores, ranks and verification levels are unchanged.
 
-[Aggregate results](../results/V5-Patch-13.json) · [Patch guide](patch-guide.md#v5) · [Project overview](../README.md)
+[← V5 Patch 12](V5-Patch-12.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 14 →](V5-Patch-14.md)

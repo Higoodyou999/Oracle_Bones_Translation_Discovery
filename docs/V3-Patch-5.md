@@ -1,5 +1,7 @@
 # V3 Patch 5 · Do these signs specify the animal offered?
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/summary.json)
+
 The strongest working reading is a **sex-specific animal term**. Both signs can occupy a position where an offering is counted. Identifying a female animal depends on published readings of the same numbered inscriptions. The model cannot determine male versus female, and the catalogue remains unresolved.
 
 ## The two comparisons
@@ -73,3 +75,5 @@ The reader adds 16 provisional interpretations with source links, traditional Ch
 Across the full archive, 65 objects received a path change. Forty-nine passage scores rose and one fell. Sorting shifted 8,329 of 17,150 ranks, including many entries whose own scores stayed the same. The full archive includes training objects and cannot serve as an independent benchmark.
 
 [Recheck the role counts](../analysis/offerings-V3-Patch-5.ipynb) · [Aggregate data](../results/summary.json) · [Next experiment](next-experiment.md)
+
+[Full patch guide](patch-guide.md) · [All results](../results/README.md)

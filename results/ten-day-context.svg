@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="744" height="216" viewBox="0 0 620 180" preserveAspectRatio="xMinYMid meet" role="img" aria-labelledby="title desc">
+<title id="title">Context and the proposed meaning “trouble”</title>
+<desc id="desc">Each row tests the same 76 passages. Counts show how often the models supported a sense of trouble. Data from V5-Patch-22.json, grammar.query.</desc>
+<rect width="620" height="180" rx="12" fill="#f6f5ee"/>
+<g font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#183c35">
+<g font-weight="600" fill="#435f58" font-size="20">
+<text x="22" y="31">Clues in the text</text>
+<text x="598" y="31" text-anchor="end">Passages supporting “trouble”</text>
+</g>
+<path d="M22 45 H598" stroke="#c0cec6"/>
+<text x="22" y="77">Both signs visible</text>
+<rect x="222" y="62" width="274" height="16" fill="#d6e1da"/>
+<rect x="222" y="62" width="263.18" height="16" fill="#166458"/>
+<text x="598" y="77" text-anchor="end" font-weight="700">73 / 76</text>
+<text x="22" y="117">Hide “ten days”</text>
+<rect x="222" y="102" width="274" height="16" fill="#d6e1da"/>
+<rect x="222" y="102" width="93.74" height="16" fill="#166458"/>
+<text x="598" y="117" text-anchor="end" font-weight="700">26 / 76</text>
+<text x="22" y="157">Hide both signs</text>
+<rect x="222" y="142" width="274" height="16" fill="#d6e1da"/>
+<rect x="222" y="142" width="0.00" height="16" fill="#166458"/>
+<text x="598" y="157" text-anchor="end" font-weight="700">0 / 76</text>
+</g>
+</svg>

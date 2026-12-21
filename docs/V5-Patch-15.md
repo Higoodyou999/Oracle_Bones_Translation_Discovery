@@ -1,5 +1,7 @@
 # V5 Patch 15 · Five lookalikes and the reading of H22698
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-15.json)
+
 **H22698 likely concerns an ancestral rite. The precise word remains open.** All five runs ranked 祭 (jì, to make a sacrificial offering) first among ten familiar signs. Only one accepted the reading after both checks. H22698 moved from third to fourth in the research ranking. Its catalogue entry stays open.
 
 ## What changed?
@@ -67,4 +69,4 @@ The check retained the corrections on H11885 and H35636 while withholding unsupp
 
 **What would move this forward?** A clear example of the same form in a different grammatical setting could help distinguish jì from its closest alternatives. Independent evidence linking the form to that specific rite is still needed. No new word was verified today.
 
-[Aggregate results](../results/V5-Patch-15.json) · [Patch guide](patch-guide.md#v5) · [Project overview](../README.md)
+[← V5 Patch 14](V5-Patch-14.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 16 →](V5-Patch-16.md)

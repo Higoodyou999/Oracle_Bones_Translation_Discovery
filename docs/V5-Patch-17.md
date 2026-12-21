@@ -1,5 +1,7 @@
 # V5 Patch 17 · A lord, a day and two open signs
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-17.json)
+
 **One passage on HD239 contains two almost identical signs with different jobs.** The first completes the day name 丁巳 (*Dīngsì*). In the second position a matching charge writes 子 (*zǐ*), the title of the lord. Our working sense is “On Dīngsì day, the charge proposed that the lord refrain from making the journey. The crack was marked for use.” The destination remains outside this reading. Compare [Schwartz, Huayuanzhuang East 239.1–2](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=250) and [the discussion of 往 (*wǎng*), example 74](https://wxs.swu.edu.cn/info/1024/1362.htm).
 
 That distinction matters on **HD280**. With a plausible subject, the question concerns the lord teaching or practising something. Two signs after 學 (*xué*) remain open. A dance for two is one published possibility. The models failed an important test of that idea. **Neither sign has been deciphered here.**
@@ -70,3 +72,5 @@ The 20 comparative readings cover 12 records and 179 positions. They include Eng
 One interpretation in the 1,998-passage grammar set changed. All 17,150 archive ranks and scores, the 196 verification records, the 14 earlier lead ranks and 19 paused place groups remain intact. The two strict unknowns are unchanged. The new source comparisons do not establish a new word.
 
 Images, database transcriptions, training files, model weights and case-level exports stay in the local research archive. The public release includes aggregate results, limitations and references. The source checks used readable text in the linked editions. The illustrated comparisons use local archive images.
+
+[← V5 Patch 16](V5-Patch-16.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 18 →](V5-Patch-18.md)

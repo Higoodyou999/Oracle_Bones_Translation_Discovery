@@ -1,5 +1,7 @@
 # V5 Patch 19 · A crescent that can date a charge
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-19.json)
+
 **The best new reading is on H12538.** The source writes 夕 (*xī*) twice. The first follows 今 (*jīn*, now). The second follows 三 (*sān*, three) after the weather statement. Our working translation is **“Third month. The charge asks whether it will stay dry tonight.”** We leave both reference labels in the catalogue. In the interpretation we provisionally read the last crescent as 月 (*yuè*, month).
 
 The same distinction matters for **H33348**. One published transcription reads the disputed sign as the seventh month. The lower part does resemble a crescent. The opening of the line has three strong ritual parallels. The tests below leave a recipient as the leading explanation, a month and a location possible, and the name unknown. No newly deciphered sign is claimed.
@@ -86,3 +88,5 @@ In another test against 600 reference labels, the visual models got 624 of 946 h
 ## Reader and record
 
 The local reader has **32 ranked interpretations on 26 records**, 291 position notes and 20 additional entries in a 276-entry phrase dictionary. It retains the prior English and the original transcription. Pinyin is a modern reading aid. The main 17,150 scores, 196 verification grades and 19 paused place groups remain unchanged. Two known-sign grammar entries and three interpretations in the visual comparison changed to agree with the revised readings. No training images or model weights are included in the public results.
+
+[← V5 Patch 18](V5-Patch-18.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 20 →](V5-Patch-20.md)

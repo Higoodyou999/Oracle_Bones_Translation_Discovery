@@ -1,5 +1,7 @@
 # V5 Patch 10 · Testing fifteen readings with shape and grammar
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-10.json)
+
 **The clearest recovery is 畢 (Bì) on H31983.** The visual and combined models chose Bì. A subsequent literature check found a published title and name in the same wording. The study also caught a wrong model prediction about a violent gust on H13359. Neither result establishes a newly deciphered sign.
 
 ## Two source checks and two working hypotheses
@@ -63,4 +65,4 @@ The new comparison retained H4087 and dropped the unsupported addition on H10194
 
 **Thirteen passage drafts changed** in Traditional Chinese, Mandarin pinyin and English. The 17,150 completeness ranks and verification levels stay fixed. Glosses and pinyin describe modern readings. They do not reconstruct Shang pronunciation.
 
-[Aggregate results](../results/V5-Patch-10.json) · [Patch guide](patch-guide.md#v5) · [Project overview](../README.md)
+[← V5 Patch 9](V5-Patch-9.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 11 →](V5-Patch-11.md)

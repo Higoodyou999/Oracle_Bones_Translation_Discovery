@@ -1,5 +1,7 @@
 # V5 Patch 7 · Matching fragments and testing possible meanings
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-7.json)
+
 **On 46 held-out rubbing regions the new reading-order model found 233 correct links, up from 222.** It recovered 13 links and lost two. The sign model assigned a correct category to 11 of 34 withheld sign types. No additional character passed verification.
 
 ## Which reading should we test next?
@@ -67,4 +69,4 @@ Only 258 of the 311 reference links had both endpoints detected. H12968 recovere
 
 The reader links 795 ranked passages to the aligned scans. Five drafts were revised with English, Traditional Chinese and Mandarin pinyin. The archive’s 17,150 completeness ranks, source transcriptions and verification levels were retained. The four research priorities have a separate ranking.
 
-[Aggregate measurements](../results/V5-Patch-7.json) · [Patch guide](patch-guide.md#v5) · [Milestone log](../CHANGELOG.md)
+[Earlier work](patch-guide.md#v5) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 8 →](V5-Patch-8.md)

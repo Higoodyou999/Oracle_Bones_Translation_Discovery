@@ -1,5 +1,7 @@
 # V5 Patch 16 · A food offering and an ancestor’s name
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-16.json)
+
 **The best reading for H22698 has changed.** A working translation is “On Bǐngshēn day, Lǚ asked whether the king could take part in a food offering for the ancestor Bào Bǐng without harm.” The ritual word may be 𩛥 (*zài*). Two dated sequences and a second transcription give this reading more support than the previous guess of 祭 (*jì*). The image search alone is inconclusive.
 
 A second lead concerns 戔甲 (*Jiān Jiǎ*), a name that can be written in one compact space. Five earlier readings as 羌甲 (*Qiāng Jiǎ*) merit rechecking. Both names and the food rite have been studied before. This update identifies likely gaps in the archive’s mappings. **No new word has been verified.**
@@ -90,3 +92,5 @@ The trial changed 49 pages, gaining 21 correct links and losing eight. Across 20
 There are 18 revised interpretations on 14 records, with Traditional Chinese, modern pinyin, English and the earlier English draft. The dictionary adds seven entries and counts only known catalogue readings. The research ranking updates 14 leads. The 17,150 historical passage ranks and scores, the original readings and verification levels remain intact. All 19 possible place groups stay on hold. The strict Unknown signs list remains separate.
 
 The archive contains the source-data manifests, scripts, model files, error tables and comparisons. Public project notes contain aggregate measurements and references. They omit images, transcriptions from third-party databases and model weights.
+
+[← V5 Patch 15](V5-Patch-15.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 17 →](V5-Patch-17.md)

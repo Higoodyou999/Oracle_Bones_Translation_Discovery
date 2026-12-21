@@ -1,6 +1,6 @@
 # Sources, scope and verification
 
-[Overview](../README.md) · [Methods](evaluation.md) · [Experiment template](experiment-template.md)
+[Home](../README.md) · **[Patch Notes](../CHANGELOG.md)** · [Research](README.md) · [Results](../results/README.md)
 
 ## What is tracked
 
@@ -68,3 +68,5 @@ The [V3 Patch 4 experiment notebook](../analysis/cross-bone-V3-Patch-4.ipynb) us
 ## The white animal
 
 The [case study](animal-review.md) gives edition references, competing readings and control sources. The [aggregate snapshot](../results/animal-review.json) contains counts only. To compare it with the local milestone reports, run `python tools/animal_review.py PATH_TO_REPORTS`. This check reads a fixed set of reports for this finding. New training runs do not replace the published snapshot automatically.
+
+[Evaluation methods](evaluation.md) · [Experiment template](experiment-template.md)

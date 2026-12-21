@@ -1,5 +1,7 @@
 # V5 Patch 12 · Does the sign match 行 or 祭?
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-12.json)
+
 **H9055 may use a distinctive form to write a name. H22698 probably describes an ancestral rite.** The evidence still allows several readings for each sign. Neither has a confirmed identification.
 
 ## H9055 · A form resembling 行 (xíng)
@@ -47,4 +49,4 @@ Two conservative link checks made no changes. A third GPU model trained on bound
 
 The new list holds 19 possible place, polity or mixed site forms covering 81 occurrences. The active shape and grammar ranking has 13 entries. Two of the four independently screened unresolved forms remain active. Three passage drafts changed in English, Traditional Chinese and pinyin. All 17,150 passage completeness scores, ranks, source texts and verification levels are preserved.
 
-[Aggregate results](../results/V5-Patch-12.json) · [Patch guide](patch-guide.md#v5) · [Project overview](../README.md)
+[← V5 Patch 11](V5-Patch-11.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 13 →](V5-Patch-13.md)

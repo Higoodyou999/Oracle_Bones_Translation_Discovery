@@ -1,6 +1,6 @@
 # Archived research overview through V3 Patch 5
 
-[Complete patch history](releases.md) · [Current milestone](V4-Patch-5.md)
+[Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Catalogue review](V4-Patch-5.md)
 
 **甲骨文 · Jiǎgǔwén** &nbsp; / &nbsp; Research log through V3 Patch 5
 

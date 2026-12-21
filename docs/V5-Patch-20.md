@@ -1,5 +1,7 @@
 # V5 Patch 20 · A missing ending, a suspect negative and a separate crack note
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-20.json)
+
 **What changed.** The reader now proposes where a loose mark on HD454 belongs. It also flags one apparent extra “not” on H30528 and separates a recurrent notation from some divination questions. These are improvements to the reading of particular records. **No previously undeciphered word is claimed.**
 
 ## Where a mark belongs
@@ -66,3 +68,5 @@ The first visual and grammar tests preceded the external comparisons. After find
 In a 537-label gallery, unseen training labels had separate, labelled references. First place was correct on 1,579 of 2,198 drawings, 839 rubbings and 1,431 paired views. The strict drawing cutoff accepted 90, of which 87 were right. It accepted one of 433 labels absent from the gallery. Adding two provisional families put the royal family first on 15 household drawings including the loose mark. The short-note family matched 12 of 14 additional note drawings, 2 rubbings and 8 paired views. No studied word earned automatic acceptance.
 
 The local reader adds 52 interpretations on 39 objects, 438 position notes, 89 comparisons and 19 phrases for a total of 295. Its evidence ranking is editorial. All 17,150 historical passage ranks, 196 verification records and place holds are preserved. Modern Mandarin pinyin is a reading aid. Unassigned sounds remain blank. HD280 and H33348 remain the only active unknown-sign entries. The public release includes aggregate checks. Source images, full transcriptions and model files stay local.
+
+[← V5 Patch 19](V5-Patch-19.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 21 →](V5-Patch-21.md)

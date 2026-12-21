@@ -1,5 +1,7 @@
 # V5 Patch 22 · A ten-day safety question and a test of competing sign readings
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-22.json)
+
 **The recurring sign most likely refers to trouble or misfortune in a ten-day question.** We can offer an English interpretation in 73 passages. The modern spelling and sound remain open. The wording is already studied in the literature, so this is progress in restoring the local archive. It does not establish a new decipherment.
 
 In the local reader, open **Ranked translations → The repeated sign**. The first example, H35589, suggests “Fifth month. On Guǐhài, the king divined whether the next ten days would pass without trouble. He judged the omen favorable.” The following Jiǎzǐ entry mentions Dà Jiǎ in a ritual sequence. The king’s judgment does not show what actually happened.
@@ -85,3 +87,5 @@ The tests used the [OBIMD catalogue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13
 - The [study of divination dates](https://jdn.ucas.ac.cn/public/uploads/files/685ba9d3286d6.pdf#page=6) describes questions on Guǐ days. The [CUHK discussion of the crescent](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%A4%95) helps explain the distinction between evening and month.
 
 The reader adds 1,363 position notes and six dictionary entries, bringing the dictionary to 305. Pinyin accompanies the modern readings. The repeated sign itself has no assigned sound. All 17,150 archive ranks, 1,569 visual ranks and 196 review grades are preserved. HD280 and H33348 remain open. No new character has been verified. The public repository contains the aggregate results and this account. Images, model weights and position-level files remain local.
+
+[← V5 Patch 21](V5-Patch-21.md) · [All V5 patches](patch-guide.md#v5) · [Patch Notes →](../CHANGELOG.md)

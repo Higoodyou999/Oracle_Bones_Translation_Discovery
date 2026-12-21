@@ -1,5 +1,7 @@
 # The white animal · Two disputed offerings
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/animal-review.json)
+
 **Question.** A catalogue assigns HD142 and HD267 to the group that includes HD296. Should either sign move? The strongest case for a separate review is HD142. HD267 remains disputed. Neither original label was changed.
 
 ## HD142 · A possible boar
@@ -72,3 +74,5 @@ The first rule restored a link on H30359 but incorrectly joined passages on H237
 | Fully ordered pages | 275 | 276 |
 
 Across the archive, 12 objects gained a link. Three span an unreadable catalogue position. The reader flags those gaps and withholds direct-link credit. Nine passage scores rose and none fell. Sorting moved 614 of 17,150 ranks. Two interpretations changed. The separate 196-position review list kept its order. The original images, labels and earlier interpretations remain available locally.
+
+[Full patch guide](patch-guide.md) · [All results](../results/README.md)

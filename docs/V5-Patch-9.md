@@ -1,5 +1,7 @@
 # V5 Patch 9 · A name in two versions of a campaign question
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-9.json)
+
 **The sign on H33042 and H33043 most likely names the people or territory targeted by a campaign.** The proposed sense is 被討伐的方國 (bèi tǎo fá de fāng guó). The historical name and its pronunciation remain unknown. This is a stronger interpretation of the sign’s role. No new word has been deciphered.
 
 ## What changed the ranking
@@ -63,4 +65,4 @@ Patch 9 retained the gain on H8154 and corrected the proposed link on H4087. It 
 
 Nine provisional translations changed in Traditional Chinese, Mandarin pinyin and English. All 17,150 completeness ranks and verification levels were preserved. Pinyin describes the modern wording. No ancient pronunciation was assigned.
 
-[Aggregate results](../results/V5-Patch-9.json) · [Patch guide](patch-guide.md#v5) · [Project overview](../README.md)
+[← V5 Patch 8](V5-Patch-8.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 10 →](V5-Patch-10.md)

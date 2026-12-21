@@ -1,4 +1,4 @@
-"""Check the V3 Patch 5 research record using only Python's standard library."""
+"""Check the published research and documentation using only Python's standard library."""
 
 import argparse
 import csv
@@ -98,8 +98,38 @@ def check_data(rows, summary):
         require(item in readme, f"Check archived overview against the snapshot for {item}")
 
 
+def context_chart(query):
+    """Show support for a proposed sense in the same passages under three masking conditions."""
+    rows = [("Both signs visible", "full"), ("Hide “ten days”", "no_ten"), ("Hide both signs", "no_pair")]
+    n = query["full"]["ten"]["n"]
+    parts = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="744" height="216" viewBox="0 0 620 180" preserveAspectRatio="xMinYMid meet" role="img" aria-labelledby="title desc">',
+        '<title id="title">Context and the proposed meaning “trouble”</title>',
+        f'<desc id="desc">Each row tests the same {n} passages. Counts show how often the models supported a sense of trouble. Data from V5-Patch-22.json, grammar.query.</desc>',
+        '<rect width="620" height="180" rx="12" fill="#f6f5ee"/>',
+        '<g font-family="Segoe UI, Arial, sans-serif" font-size="22" fill="#183c35">',
+        '<g font-weight="600" fill="#435f58" font-size="20">',
+        '<text x="22" y="31">Clues in the text</text>',
+        '<text x="598" y="31" text-anchor="end">Passages supporting “trouble”</text>',
+        '</g>',
+        '<path d="M22 45 H598" stroke="#c0cec6"/>',
+    ]
+    for index, (label, key) in enumerate(rows):
+        row = query[key]["ten"]
+        value = row["passed"]
+        require(row["n"] == n and 0 <= value <= n, f"Context comparison {key}")
+        y = 70 + 40 * index
+        parts.extend([
+            f'<text x="22" y="{y+7}">{label}</text>',
+            f'<rect x="222" y="{y-8}" width="274" height="16" fill="#d6e1da"/>',
+            f'<rect x="222" y="{y-8}" width="{274*value/n:.2f}" height="16" fill="#166458"/>',
+            f'<text x="598" y="{y+7}" text-anchor="end" font-weight="700">{value} / {n}</text>',
+        ])
+    return "\n".join([*parts, '</g>', '</svg>', ''])
+
+
 def check_links():
-    for doc in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md")]:
+    for doc in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), *RESULTS.glob("*.md")]:
         for link in re.findall(r"\]\(([^)]+)\)", doc.read_text(encoding="utf-8")):
             url = urlsplit(link)
             if url.scheme:
@@ -111,7 +141,7 @@ def check_links():
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--render", action="store_true", help="Rebuild the SVG from the CSV")
+    parser.add_argument("--render", action="store_true", help="Rebuild the figures from the published data")
     args = parser.parse_args()
     with (RESULTS / "reading-order.csv").open(encoding="utf-8", newline="") as f:
         rows = [{k: v if k == "release" else int(v) for k, v in row.items()} for row in csv.DictReader(f)]
@@ -382,6 +412,15 @@ def main():
         subset = rb[segment]
         require(subset["pred"] == subset["raw"] + subset["recovered"] - subset["lost"], "Rubbing changes")
     require(rb["all"]["pred"] == rb["low"]["pred"] + rb["higher"]["pred"] == 12643, "Rubbing totals")
+    context = context_chart(g["query"])
+    chart_path = RESULTS / "ten-day-context.svg"
+    if args.render:
+        chart_path.write_text(context, encoding="utf-8", newline="\n")
+    require(chart_path.read_text(encoding="utf-8") == context, "Rebuild the context chart with --render")
+    ElementTree.parse(chart_path)
+    guide = (ROOT / "docs/patch-guide.md").read_text(encoding="utf-8")
+    listed = re.findall(r"^\| \*\*(V\d+ Patch \d+)\*\* \|", guide, re.M)
+    require(sorted(listed) == sorted(entry["name"] for entry in labels.values()), "Patch guide coverage")
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

@@ -1,5 +1,7 @@
 # V5 Patch 8 · Who received the offering on H33348?
 
+[← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-8.json)
+
 **The leading interpretation is 受祭者 (shòu jì zhě), the recipient of an offering.** A ritual location, 祭祀地點 (jì sì dì diǎn), remains plausible. The model often mistakes ritual places for recipients. The gap stays open.
 
 A cautious reading is “On Xīnsì day, should a burnt offering be made? The gap may name the recipient or indicate where the rite should take place.” The Mandarin glosses describe the hypotheses. The missing sign has no assigned pronunciation.
@@ -61,4 +63,4 @@ H32277 and H32278 now lead the four research priorities as a possible stopping p
 
 Eleven provisional passages have revised Traditional Chinese, Mandarin pinyin and English. All 17,150 passage completeness scores, ranks and verification levels remain unchanged. The next useful tests are independent ritual-place controls and unrelated contexts for the possible destination.
 
-[Aggregate results](../results/V5-Patch-8.json) · [Patch guide](patch-guide.md#v5) · [Project overview](../README.md)
+[← V5 Patch 7](V5-Patch-7.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 9 →](V5-Patch-9.md)
