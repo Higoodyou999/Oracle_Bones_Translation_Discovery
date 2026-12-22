@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 76 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 77 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.7.2 · Jade gifts and the sign beside a hand
+
+**What would they give Dīng?** A hand next to a small grid on HD198 matched another gift to Lady Hao. The model suggested 琡 (*chù*), a kind of ceremonial jade, before we checked the editions. Chén Jiàn had already linked these forms. The word remains a proposal.
+
+Try 厚 (*hòu*, thick) and 玗 (*yú*, a kind of stone) in the same sentence. The reader now compares 427 positions and includes 551 dictionary entries. [Read the study](docs/V5-Patch-43.md) · [Check the measurements](results/V5-Patch-43.json)
 
 ### V5.7.1 · Two readings for a sign in the deer hunts
 

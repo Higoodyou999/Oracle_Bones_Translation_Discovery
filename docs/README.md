@@ -19,6 +19,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 | --- | --- | --- |
 | [H1448](research-log.md#h1448) | 勿□于大甲 (*wù □ yú Dà Jiǎ*) suggests withholding an action for Dà Jiǎ. | The specific rite. A larger set of alternatives displaced the first visual match on six of seven images. |
 | [H35903](V5-Patch-27.md#one-sign-on-16-objects) | A ritual for Ancestor Jiǎ, possibly related to hunting. | The form could refer to an act before or after a hunt. |
+| [A hand beside the gift](V5-Patch-43.md) | A proposal to present jade was set aside on HD198. | Does the sign for the object write 琡 (*chù*)? |
 | [A sign reversed in two hunts](V5-Patch-42.md) | The same image parts occur in opposite order. | Does the sign write 所 (*suǒ*) or 刊 (*kān*)? |
 | [Qiāng’s two possible futures](V5-Patch-41.md) | A shoulder question supplies a match for 瘥 (*chài*, recover). | Why does the edition write 瘳 (*chōu*)? |
 | [HD264 and the king’s crossing](V5-Patch-40.md) | A foot beside a road points to 延 (*yán*) in a question about illness. | Does the same spelling have the same meaning in a travel question? |
@@ -37,6 +38,7 @@ These are research questions. The examples have no confirmed new decipherment. C
 
 | Question | Where to look |
 | --- | --- |
+| Is the disc thick or made of a particular stone? | [Compare 厚 and 玗](V5-Patch-43.md#thickness-or-material) |
 | What if the same sign faces the other way? | [Compare the two hunts](V5-Patch-42.md#the-mirror-test) |
 | How do we check the direction of a match? | [Search for the shoulder, then reverse the query](V5-Patch-41.md#search-in-both-directions) |
 | Can one mistaken prediction expose another reading? | [Compare the two performance questions](V5-Patch-40.md#when-a-model-error-is-worth-reading) |

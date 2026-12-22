@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 22:29 · A proposed word for a jade gift
+
+The images on HD198 and HD195 suggested 琡 (*chù*) before the literature check. [V5.7.2](V5-Patch-43.md) explains where this agrees with Chén Jiàn’s earlier proposal. On HD296 a later test connected the bird form to a different jade example on H32420. Both hand forms weaken if HD490 leaves the gallery. The text model missed 22 of 30 known jade positions and was too easily swayed by a number. We left the readings provisional.
+
+Compare 厚 (*hòu*, thick) with 玗 (*yú*, a kind of stone) in a second gift list. Checked all 427 positions in the comparison view. The release adds 13 passage drafts and 25 dictionary phrases. The 17,150 original ranks are intact.
+
 ### 21:41 · The same sign faces both ways in two hunts
 
 The two drawings found each other before the literature check. [V5.7.1](V5-Patch-42.md) compares 所 (*suǒ*, place) with 刊 (*kān*, cut). In another forecast the image search supports 鹿 (*lù*, deer). A competing published reconstruction supplies 擒 (*qín*, capture). The count of one is uncertain. None is a confirmed new word.

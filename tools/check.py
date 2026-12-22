@@ -751,6 +751,17 @@ def check_readings(labels):
         require(tuple(end[k] - start[k] for k in ("exact", "split", "cross")) == expected, "Passage trade-offs")
     require(next(r["exact"] for r in hunts["rerank"] if r["mode"] == "both") == 1285, "Withheld second pass")
 
+    gift = load(43)
+    require(gift["reader"]["dictionary"] - hunts["reader"]["dictionary"] == 25, "Jade phrases")
+    require((gift["reader"]["positions"], gift["reader"]["pages"]) == (65, 13), "Jade drafts")
+    require(gift["figures"]["confirmed"] == 0 and [r["before"] for r in gift["targets"]] == [1, 1, 0], "Timing of comparisons")
+    require([(r["filtered"], r["no490"], r["jade"]) for r in gift["targets"]] == [(1, 9, 1), (1, 3, 10), (1, 1, 4)], "Dependence on HD490")
+    require([r["n"] for r in gift["separation"]] == [963, 618, 963, 618], "Separation subsets")
+    gtest = next(r for r in gift["language"] if r["group"] == "all" and r["method"] == "blend")
+    require((gtest["n"], gtest["first"], gtest["jade"], gtest["true"], gtest["false"]) == (78300, 47564, 30, 8, 48), "Held-out roles")
+    birds = next(r for r in gift["bird"] if r["group"] == "all" and r["method"] == "edge")
+    require((birds["n"], birds["first"], birds["shu"], birds["false"]) == (2175, 1285, 9, 1), "Bird controls")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -795,7 +806,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 76 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 77 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

@@ -758,5 +758,15 @@
     "series_title": "Disputed readings across inscriptions",
     "patch": 1,
     "legacy_name": "V5 Patch 42"
+  },
+  "75": {
+    "name": "V5.7.2",
+    "phase": "Shang grammar and passage translation",
+    "title": "Jade gifts and the sign beside a hand",
+    "version": 5,
+    "series": 7,
+    "series_title": "Disputed readings across inscriptions",
+    "patch": 2,
+    "legacy_name": "V5 Patch 43"
   }
 }

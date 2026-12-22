@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V5.7.1** reads as phase 5, series 7, patch 1. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
+**V5.7.2** reads as phase 5, series 7, patch 2. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
@@ -12,6 +12,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 
 | Release | What changed | Original label | Run ID |
 | --- | --- | --- | --- |
+| V5.7.2 | Jade gifts and the sign beside a hand | V5 Patch 43 | 75 |
 | V5.7.1 | Two readings for a sign in the deer hunts | V5 Patch 42 | 74 |
 
 ### V5.6 · Matching signs to Chinese characters

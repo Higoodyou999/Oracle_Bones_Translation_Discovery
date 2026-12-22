@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.7.2 | [Jade gifts and the sign beside a hand](../docs/V5-Patch-43.md) | [JSON](V5-Patch-43.json) |
 | V5.7.1 | [Two readings for a sign in the deer hunts](../docs/V5-Patch-42.md) | [JSON](V5-Patch-42.json) |
 | V5.6.9 | [Two ways to write recovery on HD241 and HD467](../docs/V5-Patch-41.md) | [JSON](V5-Patch-41.json) |
 | V5.6.8 | [How a foot beside a road gives 延 on HD264](../docs/V5-Patch-40.md) | [JSON](V5-Patch-40.json) |

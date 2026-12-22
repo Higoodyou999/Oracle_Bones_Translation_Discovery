@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**76 patches across five versions** · From V1.1.1 through V5.7.1
+**77 patches across five versions** · From V1.1.1 through V5.7.2
 
 Read each label as **phase.series.patch**. The first number tracks the research question, the second groups related work and the third counts updates from 1 to 9. Find a previous label in the [release index](releases.md).
 
@@ -12,7 +12,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 42 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 43 patches
 
 ## V1
 
@@ -189,6 +189,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | Patch | What changed and why it matters |
 | --- | --- |
 | **V5.7.1** | Matched two mirrored signs. Compare 昔所 (*xī suǒ*, the earlier spot) and a proposed cutting action 刊 (*kān*). Added 10 passage drafts and 22 dictionary entries. [Evidence and tests](V5-Patch-42.md) |
+| **V5.7.2** | Recovered the proposed word 琡 (*chù*) in two archive gaps. Compared a third form with a bird and two readings for a disc. Added 13 drafts and 25 dictionary phrases. [Evidence and tests](V5-Patch-43.md) |
 
 ## Further reading
 
@@ -200,4 +201,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5.7.1. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5.7.2. The project keeps full inscriptions, images, models and the working reader in the local research archive.
