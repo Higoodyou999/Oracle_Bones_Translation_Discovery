@@ -778,5 +778,15 @@
     "series_title": "Disputed readings across inscriptions",
     "patch": 3,
     "legacy_name": "V5 Patch 44"
+  },
+  "77": {
+    "name": "V5.7.4",
+    "phase": "Shang grammar and passage translation",
+    "title": "Who would muster three thousand people?",
+    "version": 5,
+    "series": 7,
+    "series_title": "Disputed readings across inscriptions",
+    "patch": 4,
+    "legacy_name": "V5 Patch 45"
   }
 }

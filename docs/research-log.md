@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 00:32 · Compare the Chinese readings on the same bone
+
+Published [V5.7.4](V5-Patch-45.md). The H7344 reader now switches between 徵集 (*zhēng jí*, muster), 派遣 (*pài qiǎn*, dispatch) and 點選 (*diǎn xuǎn*, select). The drawing group containing 登 (*dēng*), the closest match in wording, placed 579th of 828. That gap is why the printed comparison and the proposed translation appear separately.
+
+On real carvings the new model found the expected lower component on 21 of 30 examples. Its first choice was 目 (*mù*) on H7344, H5777 and H6313. A separate check recovered only one of seven possible actors before 其翦 (*qí jiǎn*). H7025 and H7026 stay open. On H6313 a reading-order error left the sign standing alone in both earlier automatic passes.
+
+The reader adds 23 passage drafts and 34 dictionary entries. The local and served views passed all 614 position checks. The browser export matched 17,150 rows and 509 columns. All previous ranks and source labels were preserved.
+
 ### 00:07 · Three thousand people and a sign with an eye
 
 The H7344 drawing put 眉 (*méi*, eyebrow) and 湄 (*méi*) first and second among 828 groups from different Heji numbers. The lower part ranked 目 (*mù*, eye) second. We recorded the image and grammar results before checking [Wáng Ēntián’s reading](https://www.fdgwz.org.cn/Web/Show/2551). He proposes 湄 for this family and interprets some military uses as 派 (*pài*, send). His examples include H5777. The reading of H7344 is our comparison. None of this establishes a pronunciation.

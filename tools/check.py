@@ -774,6 +774,19 @@ def check_readings(labels):
     require((counts["n"], counts["first"], counts["objects"]) == (11, 9, 9), "Held counts")
     require([q["choice"] for q in fork["disputed"] if q["mode"] == "joint"] == ["三", "三", "二", "三"], "Crop sensitivity")
 
+    muster = load(45)
+    require(muster["reader"]["dictionary"] - fork["reader"]["dictionary"] == 34, "Military phrases")
+    require((muster["reader"]["positions"], muster["reader"]["pages"]) == (107, 23), "Action comparisons")
+    require(muster["figures"]["confirmed"] == 0 and len(muster["targets"]) == 7 and not any(r["solved"] or r["accepted"] for r in muster["targets"]), "Open positions")
+    main = next(r for r in muster["targets"] if r["item"] == "H7344")
+    require(main["visual"].split()[:4] == list("眉湄眔目") and main["revised"] == "登", "Separate image and meaning")
+    require([v["lower"] for v in muster["targets"]] == list("目目目弗田于丁"), "Lower parts")
+    groups = next(v for v in muster["combined"] if v["kind"] == "group4" and v["scope"] == "all")
+    require([groups[k] for k in ("n", "first", "accepted", "right", "missing")] == [1135, 933, 411, 395, 57], "Cross-bone comparison")
+    require(sum(r["same"] for r in muster["recheck"]) == 642, "Checkpoint checks")
+    require([(q["call"], q["hands"]) for q in muster["candidates"] if q["method"] == "value-clear-counter"] == [(1, 1)], "Counterexample")
+    require(sum(v["first"] for v in muster["baseTests"] if v["group"] == "named" and v["raw"] == "all") == 21, "Component recognition")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -818,7 +831,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 78 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 79 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

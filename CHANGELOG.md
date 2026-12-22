@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 78 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 79 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.7.4 · Who would muster three thousand people?
+
+**One word, three translations.** Try mustering, dispatching or selecting 3,000 people on H7344. An image comparison favours 眉 (*méi*) and 湄 (*méi*), while the closest sentence uses 登 (*dēng*). A similar sign after 多 (*duō*) may name a group. Compare 奄 (*Yǎn*) with 湄 (*Méi*).
+
+The reader now connects 614 positions in 112 cases to 615 dictionary entries. A separate test found the expected lower part in 21 of 30 known characters. The proposed readings remain open. [Read the study](docs/V5-Patch-45.md) · [Check the measurements](results/V5-Patch-45.json)
 
 ### V5.7.3 · A rite for Sī Yú and a harvest question
 

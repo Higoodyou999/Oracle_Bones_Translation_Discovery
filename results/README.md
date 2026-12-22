@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.7.4 | [Who would muster three thousand people?](../docs/V5-Patch-45.md) | [JSON](V5-Patch-45.json) |
 | V5.7.3 | [A rite for Sī Yú and a harvest question](../docs/V5-Patch-44.md) | [JSON](V5-Patch-44.json) |
 | V5.7.2 | [Jade gifts and the sign beside a hand](../docs/V5-Patch-43.md) | [JSON](V5-Patch-43.json) |
 | V5.7.1 | [Two readings for a sign in the deer hunts](../docs/V5-Patch-42.md) | [JSON](V5-Patch-42.json) |

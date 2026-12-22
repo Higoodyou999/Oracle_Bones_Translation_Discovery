@@ -19,6 +19,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 | --- | --- | --- |
 | [H1448](research-log.md#h1448) | 勿□于大甲 (*wù □ yú Dà Jiǎ*) suggests withholding an action for Dà Jiǎ. | The specific rite. A larger set of alternatives displaced the first visual match on six of seven images. |
 | [H35903](V5-Patch-27.md#one-sign-on-16-objects) | A ritual for Ancestor Jiǎ, possibly related to hunting. | The form could refer to an act before or after a hunt. |
+| [Three thousand people](V5-Patch-45.md) | The eye-shaped sign and the closest verb look different. | Was the question about mustering, dispatching or counting people? |
 | [A rite and a harvest](V5-Patch-44.md) | Four signs share a code, but one has a different top. | Is the question about two or three ancestors? |
 | [A hand beside the gift](V5-Patch-43.md) | A proposal to present jade was set aside on HD198. | Does the sign for the object write 琡 (*chù*)? |
 | [A sign reversed in two hunts](V5-Patch-42.md) | The same image parts occur in opposite order. | Does the sign write 所 (*suǒ*) or 刊 (*kān*)? |
@@ -39,6 +40,7 @@ These are research questions. The examples have no confirmed new decipherment. C
 
 | Question | Where to look |
 | --- | --- |
+| Does the most similar sentence identify the written character? | [Three readings of H7344](V5-Patch-45.md#three-readings-of-h7344) |
 | Which stroke belongs to the number? | [Compare 二示 and 三示](V5-Patch-44.md#two-or-three) |
 | Is the disc thick or made of a particular stone? | [Compare 厚 and 玗](V5-Patch-43.md#thickness-or-material) |
 | What if the same sign faces the other way? | [Compare the two hunts](V5-Patch-42.md#the-mirror-test) |
