@@ -665,6 +665,21 @@ def check_readings(labels):
     numbered = next(r for r in rites["filters"] if r["scope"] == "H22698" and r["selection"] == "numbered")
     require((numbered["zaiRank"], numbered["jiRank"]) == (39, 35), "Numbered references only")
 
+    jin = load(37)
+    require(jin["reader"]["dictionary"] - rites["reader"]["dictionary"] == 15, "Name phrases")
+    require(jin["reader"]["pages"] == 20 and jin["reader"]["positions"] == 35, "Name passages")
+    fig = jin["figures"]
+    require(fig["previous"] + fig["additional"] == sum(fig["rawTitle"].values()) == fig["positions"] == 14,
+            "Jin proposals")
+    require(fig["sources"] == 1 and fig["images"] == 8 and fig["weak"] == [2, 130], "HD419")
+    names = [r for r in jin["sparse"] if r["stage"] == "query" and r["reference"] == "original"]
+    require([r["first"] for r in names] == [13, 13, 10], "Broad name search")
+    link = next(r for r in jin["neighbor"] if r["mode"] == "joint" and r["subset"] == "jin")
+    require(link["first"] == 14 and link["threes"] == 13 and link["allFive"] == 7, "Recurring local sign")
+    check = jin["control"][0]
+    require((check["n"], check["correct"], check["jin"], check["shortlist"]) == (413, 311, 0, 2),
+            "False matches after a title")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -709,7 +724,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 70 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 71 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

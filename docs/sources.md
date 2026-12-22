@@ -23,6 +23,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Published readings
 
+[V5.6.5](V5-Patch-37.md) checks [Schwartz on the form of 金](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=89), [the two millet requests](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=232) and [Cài Yījìng on the role of the diviner](https://nccur.lib.nccu.edu.tw/retrieve/82389/102001.pdf#page=59). The eight labelled drawings all come from one series. The archive has no local positive control labelled 金.
+
 [V5.6.4](V5-Patch-36.md) compares [Peng’s edition of H35749](https://lib1.ypu.edu.tw/var/file/21/1021/img/234974522.pdf#page=7), [Su’s examples for 陽甲](https://ccjournal.ccu.edu.tw/var/file/58/1058/img/173/24_03.pdf#page=5) and [CUHK’s food offering entry](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%F0%A9%9B%A5). Two drawings connected to H32663 shared an alternate title. The study tests source exclusions and the effect of reducing the number of references.
 
 [V5.6.3](V5-Patch-35.md) compares [Schwartz on HD280](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=282), [Wang Ziyang on the figures](https://www11.ihp.sinica.edu.tw/storage/w2_file/3643WTGacxg.pdf#page=31), [Hong Yang on HD293](https://fdgwz.org.cn/Web/Show/294) and the [Ministry of Education entry for 娻](https://dict.variants.moe.edu.tw/dictView.jsp?ID=82318). One drawing restores damaged strokes. The registered image and the drawing are views of the same object.

@@ -698,5 +698,15 @@
     "series_title": "Matching signs to Chinese characters",
     "patch": 4,
     "legacy_name": "V5 Patch 36"
+  },
+  "69": {
+    "name": "V5.6.5",
+    "phase": "Shang grammar and passage translation",
+    "title": "Tracking Lord Jin across ten bones",
+    "version": 5,
+    "series": 6,
+    "series_title": "Matching signs to Chinese characters",
+    "patch": 5,
+    "legacy_name": "V5 Patch 37"
   }
 }

@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 18:03 · Tracking Lord Jin across ten bones
+
+[The V5.6.5 comparison](V5-Patch-37.md) distinguishes 金 (*Jīn*) in the name from 今 (*jīn*) in “today” on HD218. Twelve more positions join the two earlier millet requests. The broad search favors 金 on 13 of the 14 positions. HD419 remains tentative. Every labelled drawing comes from one series, and nearby titles also precede known verbs.
+
+Checked 20 drafts, 15 new phrases and 154 comparison positions across the reader. All 17,150 passage ranks stayed fixed. The next comparison concerns a crossed figure before 祝 (*zhù*, pray) and the difference between a date and a title.
+
 ### 17:12 · V5.6.4 tests the same offering against different drawings
 
 [The new study](V5-Patch-36.md) follows three ancestors on H35749. A new interactive view pairs each action with its recipient. A candidate reading for H19909 is excluded from the ancestor list because the cross might count cattle.

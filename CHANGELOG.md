@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 70 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 71 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.6 · Matching signs to Chinese characters
+
+### V5.6.5 · Tracking Lord Jin across ten bones
+
+**A request for millet contains two different signs pronounced *jīn*.** The name 子金 (*Zǐ Jīn*, Lord Jin) and 今日 (*jīn rì*, today) occur in one question. Compare the extra lower element of the name with the simpler 今.
+
+**HD419 stays open.** 金 ranks first on 13 of 14 candidates across ten objects. All eight labelled drawings come from one series. HD419 falls from second to 130th when five close drawings are removed. The reader adds 20 drafts and separates reviewed phrases from exact catalogue matches. [Read the study](docs/V5-Patch-37.md) · [Check the measurements](results/V5-Patch-37.json)
 
 ### V5.6.4 · Three ancestors and a food offering
 

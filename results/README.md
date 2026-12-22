@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.6.5 | [Tracking Lord Jin across ten bones](../docs/V5-Patch-37.md) | [JSON](V5-Patch-37.json) |
 | V5.6.4 | [Three ancestors and a food offering](../docs/V5-Patch-36.md) | [JSON](V5-Patch-36.json) |
 | V5.6.3 | [Dance titles, linked figures and two readings of 羌](../docs/V5-Patch-35.md) | [JSON](V5-Patch-35.json) |
 | V5.6.2 | [A prayer, a date and a disputed ritual](../docs/V5-Patch-34.md) | [JSON](V5-Patch-34.json) |
