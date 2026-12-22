@@ -768,5 +768,15 @@
     "series_title": "Disputed readings across inscriptions",
     "patch": 2,
     "legacy_name": "V5 Patch 43"
+  },
+  "76": {
+    "name": "V5.7.3",
+    "phase": "Shang grammar and passage translation",
+    "title": "A rite for Sī Yú and a harvest question",
+    "version": 5,
+    "series": 7,
+    "series_title": "Disputed readings across inscriptions",
+    "patch": 3,
+    "legacy_name": "V5 Patch 44"
   }
 }

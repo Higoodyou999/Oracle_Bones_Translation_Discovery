@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 23:21 · Is the count two or three?
+
+One code covered four drawings. We separated a possible 𣏮 from the three closer to 束 (*shù*). The new combined model identified 1,809 of 2,331 held signs, up from 1,729 with images alone. It also made more false matches when the right character was absent. None of the four gaps cleared the threshold. After a training process exited abnormally, all three checkpoints passed independent CPU and GPU checks.
+
+We found that H30381 has a different count in the archive and a secondary index. The earlier rubbing model already favoured 三 (*sān*, three). New models got nine of eleven comparable pairs right and favoured three, but cropping could change the answer to 二 (*èr*, two). [V5.7.3](V5-Patch-44.md) compares the stroke divisions, the proposal to perform a rite for Sī Yú, and a published harvest reading on HD371. Verified the 507 local comparisons, the 15 new passage drafts, the dictionary total of 581 and the original 17,150 ranks.
+
 ### 22:29 · A proposed word for a jade gift
 
 The images on HD198 and HD195 suggested 琡 (*chù*) before the literature check. [V5.7.2](V5-Patch-43.md) explains where this agrees with Chén Jiàn’s earlier proposal. On HD296 a later test connected the bird form to a different jade example on H32420. Both hand forms weaken if HD490 leaves the gallery. The text model missed 22 of 30 known jade positions and was too easily swayed by a number. We left the readings provisional.

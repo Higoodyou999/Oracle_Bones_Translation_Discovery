@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 77 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 78 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.7.3 · A rite for Sī Yú and a harvest question
+
+**How many ancestors?** A single stroke changes 二示 (*èr shì*, two ancestral powers) to 三示 (*sān shì*, three). The new comparison favours three on H30381 but changes with the crop. The reader lets you try both readings on the original images.
+
+The signs before the count and before 司魚 (*Sī Yú*) resemble 束 (*shù*). The name of the rite remains open. Compare a different form with a proposed harvest announcement on HD371. The reader now covers 507 positions and 581 dictionary phrases. [Read the study](docs/V5-Patch-44.md) · [Check the measurements](results/V5-Patch-44.json)
 
 ### V5.7.2 · Jade gifts and the sign beside a hand
 

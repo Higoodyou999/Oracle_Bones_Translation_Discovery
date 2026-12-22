@@ -762,6 +762,18 @@ def check_readings(labels):
     birds = next(r for r in gift["bird"] if r["group"] == "all" and r["method"] == "edge")
     require((birds["n"], birds["first"], birds["shu"], birds["false"]) == (2175, 1285, 9, 1), "Bird controls")
 
+    fork = load(44)
+    require(fork["reader"]["dictionary"] - gift["reader"]["dictionary"] == 30, "Ritual phrases")
+    require((fork["reader"]["positions"], fork["reader"]["pages"]) == (80, 15), "Ritual comparisons")
+    require(fork["figures"]["confirmed"] == 0 and sum(q["accepted"] for q in fork["targets"]) == 0, "Provisional readings")
+    require([q["shu"] for q in fork["targets"]] == [1, 6, 4, 15], "Different Heji numbers")
+    formal = [q for q in fork["context"] if q["scope"] == "all"]
+    require([(q["n"], q["first"]) for q in formal] == [(2331, 1729), (2331, 379), (2331, 1809)], "Held spellings")
+    require(formal[0]["first"] + formal[-1]["won"] - formal[-1]["lost"] == formal[-1]["first"], "Changes in matches")
+    counts = next(q for q in fork["numbers"] if q["group"] == "numbers" and q["mode"] == "joint" and q["crop"] == "whole")
+    require((counts["n"], counts["first"], counts["objects"]) == (11, 9, 9), "Held counts")
+    require([q["choice"] for q in fork["disputed"] if q["mode"] == "joint"] == ["三", "三", "二", "三"], "Crop sensitivity")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -806,7 +818,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 77 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 78 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
