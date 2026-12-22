@@ -709,6 +709,21 @@ def check_readings(labels):
     rows = [r for r in horse["order"] if r["group"] == "all"]
     require([(r["found"], r["false"]) for r in rows] == [(50, 3), (56, 13)], "Five-sign interleavings")
 
+    duration = load(40)
+    require(duration["reader"]["dictionary"] - horse["reader"]["dictionary"] == 21, "Duration phrases")
+    require(duration["reader"]["pages"] == 20 and duration["reader"]["positions"] == 49, "Duration readings")
+    require(duration["figures"]["confirmed"] == 0 and duration["figures"]["objects"] == 2, "Two objects")
+    require([r["accepted"] for r in duration["targets"]] == [1, 1, 0], "Abstain on the travel charge")
+    require([r["omit"] for r in duration["targets"]] == [1, 71, 21], "Independent medical parallels")
+    require([r["foot"] for r in duration["targets"]] == [1, 2, 36], "Foot comparisons")
+    comparisons = {(r["mode"], r["panel"]): r for r in duration["combined"]}
+    require(comparisons["image", "test"]["first"] == 2906, "Visual recognition before context")
+    combined = comparisons["both", "test"]
+    require((combined["first"], combined["wrong"], combined["n"]) == (3188, 125, 3576), "Combined trial")
+    require(comparisons["both", "延"]["first"] == 34, "Known duration")
+    lines = {r["mode"]: r for r in duration["order"] if r["stage"] == "test"}
+    require([lines[k]["exact"] for k in ("layout", "rubbing-select", "joint-all")] == [1378, 1466, 1537], "Line order")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -753,7 +768,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 73 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 74 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

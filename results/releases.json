@@ -728,5 +728,15 @@
     "series_title": "Matching signs to Chinese characters",
     "patch": 7,
     "legacy_name": "V5 Patch 39"
+  },
+  "72": {
+    "name": "V5.6.8",
+    "phase": "Shang grammar and passage translation",
+    "title": "How a foot beside a road gives 延 on HD264",
+    "version": 5,
+    "series": 6,
+    "series_title": "Matching signs to Chinese characters",
+    "patch": 8,
+    "legacy_name": "V5 Patch 40"
   }
 }

@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 73 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 74 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.6 · Matching signs to Chinese characters
+
+### V5.6.8 · How a foot beside a road gives 延 on HD264
+
+**Will the illness last?** The model matched the two parts of a sign on HD264 to 延 (*yán*, continue). Compare the surviving form, a restored parallel and the harder travel question on H32727.
+
+The reader now includes 20 more passage drafts and 484 dictionary entries. Supplying both images helped recover 1,537 complete sequences from 1,737 held-out lines with known boundaries. [Read the study](docs/V5-Patch-40.md) · [Check the measurements](results/V5-Patch-40.json)
 
 ### V5.6.7 · The dark horse and a disputed verb on HD191
 

@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 20:05 · A missing character in two illness questions
+
+[V5.6.8](V5-Patch-40.md) follows 𢓊 to 延 (*yán*, continue) on HD264. The prediction agrees with a published reading. One occurrence is restored in print. The model kept the two illness matches and withheld the travel question on H32727. It still made 125 false selections in 3,576 tests with the right option removed.
+
+Combined recognition improved from 2,906 to 3,188 correct on 3,576 held-out signs. Rubbing predictions raised whole-line order from 1,378 to 1,466 of 1,737 supplied lines. Adding drawings gave 1,537. Nine ranked cases, 20 passage drafts and 21 dictionary additions passed the reader checks. [Measurements](../results/V5-Patch-40.json).
+
 ### 19:24 · The dark horse and a disputed verb
 
 [Read the HD191 study](V5-Patch-39.md) · [Results](../results/V5-Patch-39.json)
