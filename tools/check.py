@@ -798,6 +798,17 @@ def check_readings(labels):
     require([(v["n"], v["possible"], v["joint"]) for v in recipient["combinations"] if v["group"] == "pair"] == [(64, 47, 37)], "Simulated shapes")
     require(recipient["figures"]["tests"] == 1764 and recipient["figures"]["queries"] == 918, "Replication")
 
+    dish = load(47)
+    require(dish["reader"]["dictionary"] - recipient["reader"]["dictionary"] == 35, "Offering phrases")
+    require((dish["reader"]["positions"], dish["reader"]["pages"]) == (110, 20), "Five vessels")
+    require({x["object"] for x in dish["targets"]} == {"HD39", "HD363", "HD416"}, "Three sources")
+    require(all(x["nearest"] != x["object"] and x["label"] == x["published"] == "登" for x in dish["targets"]), "Match on a different shell")
+    require([x["paired"] for x in dish["composition"]] == [7, 6], "Component transfer")
+    require(dish["figures"]["raw"] == 5 and dish["figures"]["mask"] == dish["figures"]["confirmed"] == 0, "Raw similarities and component failures")
+    require([x["removed"] for x in dish["targets"]] == [31, 14, 30, 22, 20], "Reference sensitivity")
+    require(sorted(x["grammar"] for x in dish["targets"]) == [33, 33, 35, 61, 61], "Language ranks")
+    require([(x["correct"], x["lost"]) for x in dish["recognition"] if x["view"] == "mask"] == [(502, 22), (936, 29)], "Stroke mask")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -842,7 +853,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 80 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 81 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

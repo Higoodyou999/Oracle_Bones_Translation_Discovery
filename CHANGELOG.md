@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 80 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 81 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.7.6 · A raised dish and the grain from Ding
+
+**What did Ding supply?** The proposed reading 登自丁黍 (*dēng zì Dīng shǔ*) on HD416 means “present millet from Ding.” Five drawings on three shells led the component search. The proposed character matches an existing published reading.
+
+The local reader shows what happens if you read the two boxes on H30988 as a single sign. A new comparison reveals which strokes the visual model finds on the rubbing, alongside the original. Removing just two reference drawings changed all four first-place character matches. [Read the study](docs/V5-Patch-47.md) · [Check the measurements](results/V5-Patch-47.json)
 
 ### V5.7.5 · A name recovered and four animals in dispute
 

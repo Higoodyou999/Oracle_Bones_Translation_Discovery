@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 02:01 · A match on three shells
+
+Published [V5.7.6](V5-Patch-47.md). All five grain-over-dish drawings matched the printed character 登 (*dēng*) after the proposed wording had been recorded. The complete phrase on HD416 asks about presenting millet from Ding. Two reference drawings accounted for all four visual first choices. The result restores a known word and shows where image comparisons can overstate the evidence.
+
+Checked the 835 sign comparisons locally and over the temporary server. The export preserved the order of 17,150 passages and all earlier study fields. The next comparison is testing whether the graphs in H2954 and H2955 really resemble the last sign of 旬亡□ (*xún wú …*) when frequent forms have fewer chances to win.
+
 ### 01:15 · A name confirmed in an earlier edition
 
 Published [V5.7.5](V5-Patch-46.md). The proposed 亥 (*Hài*) on H30447 matched the illustrated reading of 王亥 (*Wáng Hài*). The decorated sign on H32088 still lacks the first word. Its animal list probably includes four pigs. One test outside the neighbouring catalogue range recognized just 16 of 33 dogs and pigs, so both translations remain visible.
