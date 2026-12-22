@@ -6,9 +6,17 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 85 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 86 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.8.2 · A prayer for rain and two offerings. Does the curved sign match 求?
+
+The model matched two curves on H14358 with **求** (*qiú*). A published plate shows the same reading. Whether the sign refers to an individual, a group or an action remains open.
+
+H30391 has a clearer translation. **禱侑于帝五臣，有大雨？** (*Dǎo yòu yú Dì wǔ chén, yǒu dà yǔ?*) asks if prayers and offerings to Di’s five ministers will bring heavy rain. The broken opening stays blank.
+
+Combining both images with grammar recovered **3,593 of 3,851** known positions with 56 choices. When the true label was missing, 51 of 740 predictions still crossed the high-score threshold. There are 43 passage drafts and 45 new phrases. [Read the study](docs/V5-Patch-52.md) · [Check the measurements](results/V5-Patch-52.json)
 
 ### V5.8.1 · Who served the king, and what did they bring?
 

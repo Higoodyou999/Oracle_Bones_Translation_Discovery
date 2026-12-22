@@ -853,6 +853,15 @@ def check_readings(labels):
         require(comparison["updated"] == comparison["original"] + comparison["gain"] - comparison["lost"], "Difference in paired trials")
     require(sum(row["expected"] == row["prediction"] for row in duties["controls"]) == duty["roles"], "Repeated role controls")
 
+    prayer = load(52)
+    require(prayer["reader"]["dictionary"] - duties["reader"]["dictionary"] == 45, "Prayer phrases")
+    require((prayer["reader"]["positions"], prayer["reader"]["pages"]) == (342, 43), "Prayer review")
+    require([t["candidate"] for t in prayer["targets"][:5]] == ["求", "禱", "禱", "求", "大"], "Curved and straight comparisons")
+    figures = prayer["figures"]
+    require([figures[k] for k in ("both", "joint", "known", "absent", "wrong", "verified")] == [3503, 3593, 3851, 740, 51, 0], "Natural labels and missing word test")
+    require([figures[k] for k in ("pairs", "unseen", "retrieval", "binary", "three")] == [129, 124, 1470, 91, 124], "Pairs, references and stroke test")
+    require({t["mode"]: t["correct"] for t in prayer["models"]}["joint"] == figures["joint"], "Combined scores")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -897,7 +906,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 85 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 86 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

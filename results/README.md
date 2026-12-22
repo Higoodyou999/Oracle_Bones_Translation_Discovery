@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.8.2 | [A prayer for rain and two offerings. Does the curved sign match 求?](../docs/V5-Patch-52.md) | [JSON](V5-Patch-52.json) |
 | V5.8.1 | [Who served the king, and what did they bring?](../docs/V5-Patch-51.md) | [JSON](V5-Patch-51.json) |
 | V5.7.9 | [What comes before the offering?](../docs/V5-Patch-50.md) | [JSON](V5-Patch-50.json) |
 | V5.7.8 | [A possible word for a royal offering](../docs/V5-Patch-49.md) | [JSON](V5-Patch-49.json) |

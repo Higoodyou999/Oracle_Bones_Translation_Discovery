@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 06:14 · One sign before two animals
+
+[V5.8.2](V5-Patch-52.md) links a repeated curve on H14358 with **求** (*qiú*). The focused image models suggested the character before comparison with the published plate. Both occurrences belong to one object. Other tests favour 亦 (*yì*) or 禱 (*dǎo*). The title may refer to a specific recipient or a group.
+
+A stronger sentence on H30391 distinguishes **侑** (*yòu*, make an offering) before Di’s five ministers from **有** (*yǒu*, there will be) before heavy rain. The initial fragment remains open. H14348 now shows a local comparison of 夌 (*líng*) and 禱 (*dǎo*).
+
+The GPU tests include 3,851 natural controls and 740 examples with the right label absent. Joint scoring improved the first result and increased confident errors in the second. Eight local cases add 43 drafts and 45 dictionary phrases. Earlier readings remain available. No new word has been confirmed.
+
 ### 05:21 · Three young animals on the coming Guǐhài day
 
 [V5.8.1](V5-Patch-51.md) compares **豰** (*bó*, a young animal) with the label 南 (*nán*) in offerings. The grammar suggested a counted object on H32700. The index supplied the word 豰, which also fits H1742. The model put a pig term first in only 3 of 27 known cases. The species remains unresolved.

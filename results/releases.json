@@ -848,5 +848,15 @@
     "series_title": "Chinese readings for recurring signs",
     "patch": 1,
     "legacy_name": "V5 Patch 51"
+  },
+  "84": {
+    "name": "V5.8.2",
+    "phase": "Shang grammar and passage translation",
+    "title": "A prayer for rain and two offerings. Does the curved sign match 求?",
+    "version": 5,
+    "series": 8,
+    "series_title": "Chinese readings for recurring signs",
+    "patch": 2,
+    "legacy_name": "V5 Patch 52"
   }
 }
