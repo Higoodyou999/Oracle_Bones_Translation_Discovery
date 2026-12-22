@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V5.6.2** reads as phase 5, series 6, patch 2. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
+**V5.6.3** reads as phase 5, series 6, patch 3. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
@@ -12,6 +12,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 
 | Release | What changed | Original label | Run ID |
 | --- | --- | --- | --- |
+| V5.6.3 | Dance titles, linked figures and two readings of 羌 | V5 Patch 35 | 67 |
 | V5.6.2 | Prayers, day names and contested ritual signs | V5 Patch 34 | 66 |
 | V5.6.1 | Matching oracle forms to Chinese characters | V5 Patch 33 | 65 |
 

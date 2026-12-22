@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.6.3 | [Dance titles, linked figures and two readings of 羌](../docs/V5-Patch-35.md) | [JSON](V5-Patch-35.json) |
 | V5.6.2 | [A prayer, a date and a disputed ritual](../docs/V5-Patch-34.md) | [JSON](V5-Patch-34.json) |
 | V5.6.1 | [Which character fits?](../docs/V5-Patch-33.md) | [JSON](V5-Patch-33.json) |
 | V5.5.4 | [A day, a rite or a number?](../docs/V5-Patch-32.md) | [JSON](V5-Patch-32.json) |

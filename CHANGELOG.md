@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 68 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 69 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.6 · Matching signs to Chinese characters
+
+### V5.6.3 · Dance titles, linked figures and two readings of 羌
+
+**HD280 has two different puzzles.** The first sign resembles 娻 (*dōng* or *dòng*) with an extra foot. The second resembles 𭑈 on the drawing and 並 (*bìng*) on the rubbing. A broken line on HD293 may ask which dance should come first. The drawing reconstructs part of the sign.
+
+**Two gaps now read 羌 (*Qiāng*).** One counts five people. The other could name a student or a performance. The reader adds aligned views, 18 revised drafts and ten phrases. [Read the study](docs/V5-Patch-35.md) · [Check the measurements](results/V5-Patch-35.json)
 
 ### V5.6.2 · A prayer, a date and a disputed ritual
 

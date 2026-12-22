@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 15:58 · V5.6.3 compares two signs after 學
+
+[The dance study](V5-Patch-35.md) separates the possible character 娻 (*dōng* or *dòng*) from an extra stroke resembling a foot. The second sign favors 𭑈 on the drawing and 並 (*bìng*) on the rubbing when both have equal representation. HD293 restores part of the drawing over a damaged surface. Three positions remain open. Two other gaps have the documented reading 羌 (*Qiāng*).
+
+The release tests compared all 17,150 rows and 329 fields against the exported reader. Local files and the local server both passed the 87-position image review. All 69 release links and their 207 search aliases worked. The [measurements](../results/V5-Patch-35.json) include the two errors made by the 羌 image test and the ten false matches from counts of people.
+
 ### 15:39 · Two readings of 羌 and the linked figures on HD280
 
 All four image models chose 羌 (*Qiāng*) at HD473 and H22566. On held-out controls they recovered 67 of 72 羌 and called two other signs 羌. [HD473.1](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=381) records 學羌 (*xué Qiāng*). The lord might teach Qiang or rehearse a performance of that name. [H22566.1](https://eoracle.asia/authority_text_parts/33.js) has 羌五人 (*Qiāng wǔ rén*, five Qiang people). The rubbing alone placed 羌 seventeenth there. A grammar rule based only on counting people gave eighteen false matches in twenty-four tests. Both readings already appear in transcriptions. Two possible place names sharing the catalogue code stay on hold.

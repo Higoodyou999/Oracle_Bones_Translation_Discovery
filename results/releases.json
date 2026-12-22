@@ -678,5 +678,15 @@
     "series_title": "Matching signs to Chinese characters",
     "patch": 2,
     "legacy_name": "V5 Patch 34"
+  },
+  "67": {
+    "name": "V5.6.3",
+    "phase": "Shang grammar and passage translation",
+    "title": "Dance titles, linked figures and two readings of 羌",
+    "version": 5,
+    "series": 6,
+    "series_title": "Matching signs to Chinese characters",
+    "patch": 3,
+    "legacy_name": "V5 Patch 35"
   }
 }
