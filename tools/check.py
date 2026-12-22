@@ -646,6 +646,25 @@ def check_readings(labels):
     plain, mixed = [r for r in dance["counts"] if r["section"] == "people" and r["mode"] != "left"]
     require(plain["falseQiang"] == 18 and mixed["falseQiang"] == 10, "Qiang in a count")
 
+    rites = load(36)
+    require(rites["reader"]["dictionary"] - dance["reader"]["dictionary"] == 12, "Ritual phrases")
+    require(rites["reader"]["pages"] == 22 and rites["reader"]["positions"] == 32, "Ritual schedule")
+    mask = rites["grammar"][0]
+    require(mask["n"] == 13569 and mask["exact"] == 6304 and mask["asRite"] - mask["riteHit"] == 51,
+            "Held grammar check")
+    mixed = [r for r in rites["order"] if r["scope"] == "all"]
+    require(mixed[2]["first"] + mixed[3]["afterPrior"] - mixed[3]["lostPrior"] == mixed[3]["first"] == 211,
+            "Net result on 413 pairs")
+    raw, linked, cropped = rites["pairedFilters"][:3]
+    require(raw["forced"] == linked["forced"] == cropped["forced"] == rites["contrast"]["lines"] == 7,
+            "Two possible spellings")
+    require(raw["first"] == 2 and linked["first"] == cropped["first"] == 1, "Source overlap")
+    choices = [r for r in rites["references"] if r["scope"] == "H22698" and r["model"] == "current"]
+    require([r["median"] for r in choices] == [22, 21, 11, 1], "Gallery size")
+    require(choices[2]["zai1"] * choices[2]["draws"] == 31, "Three references per form")
+    numbered = next(r for r in rites["filters"] if r["scope"] == "H22698" and r["selection"] == "numbered")
+    require((numbered["zaiRank"], numbered["jiRank"]) == (39, 35), "Numbered references only")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -690,7 +709,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 69 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 70 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

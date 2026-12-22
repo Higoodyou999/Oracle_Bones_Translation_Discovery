@@ -23,6 +23,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Published readings
 
+[V5.6.4](V5-Patch-36.md) compares [Peng’s edition of H35749](https://lib1.ypu.edu.tw/var/file/21/1021/img/234974522.pdf#page=7), [Su’s examples for 陽甲](https://ccjournal.ccu.edu.tw/var/file/58/1058/img/173/24_03.pdf#page=5) and [CUHK’s food offering entry](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%F0%A9%9B%A5). Two drawings connected to H32663 shared an alternate title. The study tests source exclusions and the effect of reducing the number of references.
+
 [V5.6.3](V5-Patch-35.md) compares [Schwartz on HD280](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=282), [Wang Ziyang on the figures](https://www11.ihp.sinica.edu.tw/storage/w2_file/3643WTGacxg.pdf#page=31), [Hong Yang on HD293](https://fdgwz.org.cn/Web/Show/294) and the [Ministry of Education entry for 娻](https://dict.variants.moe.edu.tw/dictView.jsp?ID=82318). One drawing restores damaged strokes. The registered image and the drawing are views of the same object.
 
 [V5.6.2](V5-Patch-34.md) compares [CUHK’s normalization of the prayer graph](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E5%B1%AE), [an Academia Sinica study of ancestral groups](https://www11.ihp.sinica.edu.tw/storage/w2_file/3248gPFdjxZ.pdf#page=18), [the Palace Museum commentary on day names](https://www.dpm.org.cn/Uploads/pdf/4711/T00057_00.pdf) and [Li Fa’s study of a diviner’s name](https://wxs.swu.edu.cn/__local/4/7D/1C/2F7B2B29E56DC21F174C2E2039F_9229F6E6_1A04B4.pdf?e=.pdf#page=1). An index spelling and a scholarly discussion of the same object count as one physical witness.

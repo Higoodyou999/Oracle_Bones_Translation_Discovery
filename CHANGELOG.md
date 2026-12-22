@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 69 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 70 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.6 · Matching signs to Chinese characters
+
+### V5.6.4 · Three ancestors and a food offering
+
+**H35749 names three recipients.** A reading of the third inscription pairs 祭 (*jì*) with 陽甲 (*Yáng Jiǎ*), a food offering with 羌甲 (*Qiāng Jiǎ*) and 協 (*xié*) with 戔甲 (*Jiān Jiǎ*). The reader now shows how a cross can complete a name inside one box or in the next box.
+
+**The H22698 test depends on the reference drawings.** The large index puts the proposed 𩛥 (*zài*) first. It falls to 39th when only explicitly numbered drawings remain. The update adds 22 passage drafts, 12 phrases and a check for duplicate references. [Read the study](docs/V5-Patch-36.md) · [Check the measurements](results/V5-Patch-36.json)
 
 ### V5.6.3 · Dance titles, linked figures and two readings of 羌
 

@@ -688,5 +688,15 @@
     "series_title": "Matching signs to Chinese characters",
     "patch": 3,
     "legacy_name": "V5 Patch 35"
+  },
+  "68": {
+    "name": "V5.6.4",
+    "phase": "Shang grammar and passage translation",
+    "title": "Three ancestors and a food offering",
+    "version": 5,
+    "series": 6,
+    "series_title": "Matching signs to Chinese characters",
+    "patch": 4,
+    "legacy_name": "V5 Patch 36"
   }
 }

@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 17:12 · V5.6.4 tests the same offering against different drawings
+
+[The new study](V5-Patch-36.md) follows three ancestors on H35749. A new interactive view pairs each action with its recipient. A candidate reading for H19909 is excluded from the ancestor list because the cross might count cattle.
+
+V5.3.1 already proposed 𩛥 (*zài*) on H22698. With the earlier three drawings per label, the new model placed it 22nd. With a larger collection it placed first. Choosing three drawings per label from the larger collection put it first in only 31 of 200 comparisons on the same target. Removing other editions of the test bones reduced the number of fully correct two-rite lines from two to one of seven. The proposal remains open.
+
+All 119 character comparisons worked locally and on the test server. The reader export matched 17,150 passages across 347 columns, with 22 revised drafts and no rank changes. [Aggregate tests](../results/V5-Patch-36.json) include the controls and source exclusions.
+
 ### 16:40 · Two ancestors in a line of three rites
 
 On H35749.3, the drawing and rubbing together matched the marks before two separate 甲 (*jiǎ*) signs to 𬪹 on H35767 and 戔 (*jiān*) on H35636. Both matches held over five crop offsets. The offsets reuse one image. A blind search on known controls recovered just two of seven 戔 and none of three 𬪹. Reading each 甲 as a separate second character matters here.

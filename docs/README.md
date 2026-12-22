@@ -19,6 +19,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 | --- | --- | --- |
 | [H1448](research-log.md#h1448) | 勿□于大甲 (*wù □ yú Dà Jiǎ*) suggests withholding an action for Dà Jiǎ. | The specific rite. A larger set of alternatives displaced the first visual match on six of seven images. |
 | [H35903](V5-Patch-27.md#one-sign-on-16-objects) | A ritual for Ancestor Jiǎ, possibly related to hunting. | The form could refer to an act before or after a hunt. |
+| [H35749](V5-Patch-36.md) | Three rites and three ancestors follow a ten-day safety question. | Which cross belongs to each name, and what separates two offerings? |
 | [HD280](V5-Patch-35.md) | A dotted loop, a foot and a figure come before two people with joined hands. | Do these signs name a dancer or the work? Can the linked figures be written 𭑈? |
 | [H35462](V5-Patch-34.md) | A hand beside a divine tablet. Another copy on the same bone supplies 𫩀. | Are 𫩀 and 𠭥 ways of writing a rite called 柰 (*nài*)? |
 | [H575 and H1448](V5-Patch-33.md) | A rare written form, 𰒮, appears in paired ritual proposals for Huáng Shì. | Does it represent the same action for Dà Jiǎ? Its pronunciation is unknown. |
@@ -30,6 +31,7 @@ These are research questions. The examples have no confirmed new decipherment. C
 
 | Question | Where to look |
 | --- | --- |
+| Can an image match depend on the chosen references? | [The H22698 comparison across two collections](V5-Patch-36.md) |
 | What happens when the drawing restores lost strokes? | [The two dance questions on HD293](V5-Patch-35.md) |
 | How do we test a prayer or a day name? | [A prayer, a date and a disputed ritual](V5-Patch-34.md) |
 | How can a written form be identified before its meaning is settled? | [Which character fits?](V5-Patch-33.md) |
