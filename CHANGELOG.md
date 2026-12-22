@@ -4,11 +4,31 @@
 
 Major findings and reader improvements appear here, newest first. The [research log](docs/research-log.md) covers work in progress.
 
-**Phase · Series · Patch** &nbsp; The three numbers in **V5.5.3** place it in the fifth research phase, the fifth series and the third patch. Patches restart at 1 when the topic changes or after nine updates.
+**Phase · Series · Patch** &nbsp; The three numbers in **V5.6.1** place it in the fifth research phase, the sixth series and the first patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 65 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 67 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+
+## V5.6 · Matching signs to Chinese characters
+
+### V5.6.1 · Which character fits?
+
+**A written form for the rite on H575.** A concordance preserves 𰒮 in paired proposals for 黃奭 (*Huáng Shì*). A similar form appears before 大甲 (*Dà Jiǎ*) on H1448. The rite’s name and pronunciation remain open.
+
+**In the local reader** you can compare 41 positions on 36 objects. Each entry pairs a rubbing and drawing with the closest written form, competing readings and a translation. The ranking separates documented examples from proposals and open questions.
+
+**On known signs** the first choice improved from 346 to 360 out of 518 after adding context. The method fixed 19 readings and lost five. None of the 41 reviewed positions cleared the general automatic threshold.
+
+[Read the study](docs/V5-Patch-33.md) · [Measurements](results/V5-Patch-33.json)
 
 ## V5.5 · Similar shapes with different meanings
+
+### V5.5.4 · A date and a rite on the same line
+
+H177 has two similar signs with different roles. The first completes a day name. The second concerns a protective rite. A separate comparison on H31137 favors ten animals beside a proposal for three.
+
+The local reader adds 23 comparisons and 64 draft translations. A proposed direction change lost two readings on a separate panel, so the order stays the same.
+
+[Read the study](docs/V5-Patch-32.md) · [Measurements](results/V5-Patch-32.json)
 
 ### V5.5.3 · A feast or a group of people?
 

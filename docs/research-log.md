@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 13:53 · Written matches and a held-out prayer
+
+[Character comparisons](V5-Patch-33.md) now separate a proposed glyph from the word that might fit the sentence. A written match for 𰒮 on H575 makes H1448 worth comparing. The reader shows 41 positions, with 21 squares retained. On 518 known signs, adding context corrected 19 first choices and lost five. The same release also documents the [preceding date and count study](V5-Patch-32.md). Checked all 17,150 exported rows and 67 release links.
+
+A follow-up training run held out the four target occurrences, seven known parallels and every example of the 九示 (*jiǔ shì*) formula. All ten paired image models favored 禱 (*dǎo*, pray) on H14874, H30319 and H31969. H32154 behaves differently. The image models recovered 138 of 148 known examples and assigned the sign to 11 of 440 outside controls. [CUHK](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E5%B1%AE) uses 𠦪 with the reading 禱 on a different bone. This looks like a catalogue recovery. The character next to the proposal on H30319 needs an independent check.
+
 ### 13:17 · H575 gives us a way to write two missing signs
 
 **The paired proposals on H575 now have a written candidate, 𰒮 (U+304AE), and a likely recipient, 黃奭 (*Huáng Shì*).** In English the surviving contrast is “On the coming Wùxū day, should they perform [this rite] for Huáng Shì?” and the corresponding proposal to refrain. We still do not know how the action was pronounced or performed.

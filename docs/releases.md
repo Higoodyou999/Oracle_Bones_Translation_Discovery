@@ -2,16 +2,23 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V5.5.3** reads as phase 5, series 5, patch 3. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
+**V5.6.1** reads as phase 5, series 6, patch 1. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
 ## V5 · Shang grammar and passage translation
 
+### V5.6 · Matching signs to Chinese characters
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V5.6.1 | Matching oracle forms to Chinese characters | V5 Patch 33 | 65 |
+
 ### V5.5 · Similar shapes with different meanings
 
 | Release | What changed | Original label | Run ID |
 | --- | --- | --- | --- |
+| V5.5.4 | Distinguishing day names, rituals and animal counts | V5 Patch 32 | 64 |
 | V5.5.3 | Following one disputed sign across royal and household inscriptions | V5 Patch 31 | 63 |
 | V5.5.2 | Distinguishing evenings from numbered months on oracle bones | V5 Patch 30 | 62 |
 | V5.5.1 | Reading similar signs in counts, names and commands | V5 Patch 29 | 61 |

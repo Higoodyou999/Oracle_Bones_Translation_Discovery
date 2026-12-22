@@ -574,6 +574,40 @@ def check_patch_23(labels):
         require(item["first"] == item["images"] + item["restored"] - item["lost"] <= item["known"] == 3988, "Supplied order")
 
 
+def check_readings(labels):
+    """Verify aggregate counts without requiring private inscriptions or images."""
+    def load(patch):
+        doc = json.loads((RESULTS / f"V5-Patch-{patch}.json").read_text(encoding="utf8"))
+        require(doc["release"] == labels[str(patch + 32)]["name"], f"Release at {patch}")
+        require(doc["reader"]["archive"] == 17150, "Stable archive size")
+        require(not doc["passage_order_change"], "Existing reading order retained")
+        require(doc["reader"]["positions"] >= doc["reader"]["pages"] >= doc["reader"]["objects"],
+                "Reviewed subset sizes")
+        return doc
+    day = load(32)
+    require(day["dateChecks"]["count"] == 42 and day["dateChecks"]["strict"] == 32, "Day names")
+    for row in day["known"]:
+        require(row["image"] + row["plus"] - row["minus"] == row["mix"], "Narrow comparison")
+    for row in day["wider"]:
+        require(row["paired"] + row["learned_plus"] - row["learned_minus"] == row["learned"],
+                "Wider comparison")
+    doc = load(33)
+    reader = doc["reader"]
+    require(reader["changes"] + reader["open"] == reader["positions"] == 41, "Character comparisons")
+    require(reader["dictionary"] - day["reader"]["dictionary"] == 14, "Dictionary additions")
+    require(doc["automatic_acceptances_in_review"] == 0, "No automatic calls")
+    scores = {(r["panel"], r["scope"], r["system"]): r for r in doc["scores"]}
+    for panel, scope, n, goal in [("test", "all", 518, 360), ("test", "novel", 459, 324),
+                                  ("challenge", "all", 270, 217)]:
+        images, joint = (scores[(panel, scope, s)] for s in ["visual", "mix"])
+        require(joint["n"] == images["n"] == n, f"Size of {panel} {scope}")
+        require(images["first"] + joint["fixed"] - joint["lost"] == joint["first"] == goal,
+                f"Paired counts in {panel} {scope}")
+        require(joint["first"] <= joint["top5"] <= n, "Top five counts")
+    require(doc["uncertainty"]["objects"]["n"] == 492, "Source grouping")
+    require(doc["uncertainty"]["similarLength"]["atLeast"] == 0, "Shuffled context check")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--render", action="store_true", help="Rebuild the figures from the published data")
@@ -617,7 +651,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 65 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 67 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -866,6 +900,7 @@ def main():
     check_patch_29(labels)
     check_patch_30(labels)
     check_patch_31(labels)
+    check_readings(labels)
     check_links()
     print("Verified release numbering, milestone totals, archived benchmarks, figures and local links.")
 

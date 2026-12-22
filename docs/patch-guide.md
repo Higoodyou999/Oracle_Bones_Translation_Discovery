@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**65 patches across five versions** · From V1.1.1 through V5.5.3
+**67 patches across five versions** · From V1.1.1 through V5.6.1
 
 Read each label as **phase.series.patch**. The first number tracks the research question, the second groups related work and the third counts updates from 1 to 9. Find a previous label in the [release index](releases.md).
 
@@ -12,7 +12,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 31 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 33 patches
 
 ## V1
 
@@ -168,6 +168,13 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5.5.1** | Compared the names in two questions on H16769, checked three disputed counts and traced how shortened questions can confuse a name with an action. The reader adds 11 ranked cases. [Evidence and tests](V5-Patch-29.md) |
 | **V5.5.2** | Compared two time expressions on 11 bones, tested the preceding word separately and checked 1,519 rubbings. The mark beside seven pigs on H22356 stays open. [Evidence and tests](V5-Patch-30.md) |
 | **V5.5.3** | Followed four occurrences on HD391, compared 53 positions across 43 records and tested new readings on 2,299 rubbings. The disputed mark and the word before a break on HD181 remain open. [Evidence and tests](V5-Patch-31.md) |
+| **V5.5.4** | Distinguished a day name from a protective rite on H177. Checked 42 divination openings and the count of sacrificial animals on H31137. [Evidence and tests](V5-Patch-32.md) |
+
+#### V5.6 · Matching signs to Chinese characters
+
+| Patch | What changed and why it matters |
+| --- | --- |
+| **V5.6.1** | Put 41 signs beside proposed written forms. Found a published match for 𰒮 on H575 and tested whether the same spelling fits H1448. Added 39 draft translations and 14 dictionary phrases. [Evidence and tests](V5-Patch-33.md) |
 
 ## Further reading
 
@@ -179,4 +186,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5.5.3. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5.6.1. The project keeps full inscriptions, images, models and the working reader in the local research archive.

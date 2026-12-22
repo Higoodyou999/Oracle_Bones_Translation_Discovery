@@ -648,5 +648,25 @@
     "series_title": "Similar shapes with different meanings",
     "patch": 3,
     "legacy_name": "V5 Patch 31"
+  },
+  "64": {
+    "name": "V5.5.4",
+    "phase": "Shang grammar and passage translation",
+    "title": "Distinguishing day names, rituals and animal counts",
+    "version": 5,
+    "series": 5,
+    "series_title": "Similar shapes with different meanings",
+    "patch": 4,
+    "legacy_name": "V5 Patch 32"
+  },
+  "65": {
+    "name": "V5.6.1",
+    "phase": "Shang grammar and passage translation",
+    "title": "Matching oracle forms to Chinese characters",
+    "version": 5,
+    "series": 6,
+    "series_title": "Matching signs to Chinese characters",
+    "patch": 1,
+    "legacy_name": "V5 Patch 33"
   }
 }

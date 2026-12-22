@@ -19,6 +19,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 | --- | --- | --- |
 | [H1448](research-log.md#h1448) | 勿□于大甲 (*wù □ yú Dà Jiǎ*) suggests withholding an action for Dà Jiǎ. | The specific rite. A larger set of alternatives displaced the first visual match on six of seven images. |
 | [H35903](V5-Patch-27.md#one-sign-on-16-objects) | A ritual for Ancestor Jiǎ, possibly related to hunting. | The form could refer to an act before or after a hunt. |
+| [H575 and H1448](V5-Patch-33.md) | A rare written form, 𰒮, appears in paired ritual proposals for Huáng Shì. | Does it represent the same action for Dà Jiǎ? Its pronunciation is unknown. |
 | [HD391](V5-Patch-31.md) | Four passages repeat a mark in proposals about preparing a space. | It could name an occasion such as a banquet, or the people to be accommodated. |
 
 These are research questions. The examples have no confirmed new decipherment. Compare [a gap with a published reading](V5-Patch-23.md).
@@ -27,6 +28,8 @@ These are research questions. The examples have no confirmed new decipherment. C
 
 | Question | Where to look |
 | --- | --- |
+| How can a written form be identified before its meaning is settled? | [Which character fits?](V5-Patch-33.md) |
+| How can nearly identical signs have different roles on one line? | [A date and a rite](V5-Patch-32.md) |
 | What if the same sign names a rite or its participants? | [A feast or a group of people?](V5-Patch-31.md) |
 | How can the same crescent mean “evening” and “month”? | [Tonight or this month?](V5-Patch-30.md) |
 | Can a confident match hide an unfamiliar name? | [Reading numbers, names and commands](V5-Patch-29.md) |

@@ -1,0 +1,408 @@
+{
+  "release": "V5.6.1",
+  "scope": "Recovery of known catalogue signs with supplied locations and nearby text. Separate panels overlap. No automatic claims about decipherment.",
+  "reader": {
+    "cases": 11,
+    "positions": 41,
+    "pages": 39,
+    "archive": 17150,
+    "records": 36,
+    "objects": 36,
+    "changes": 20,
+    "open": 21,
+    "dictionary": 378,
+    "revisited": 7
+  },
+  "passage_order_change": false,
+  "scores": [
+    {
+      "panel": "test",
+      "scope": "all",
+      "system": "visual",
+      "n": 518,
+      "spellings": 160,
+      "first": 346,
+      "top5": 444,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "test",
+      "scope": "all",
+      "system": "grammar",
+      "n": 518,
+      "spellings": 160,
+      "first": 4,
+      "top5": 27,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "test",
+      "scope": "all",
+      "system": "mix",
+      "n": 518,
+      "spellings": 160,
+      "first": 360,
+      "top5": 449,
+      "fixed": 19,
+      "lost": 5
+    },
+    {
+      "panel": "test",
+      "scope": "all",
+      "system": "removedTemplates",
+      "n": 518,
+      "spellings": 160,
+      "first": 360,
+      "top5": 449,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "test",
+      "scope": "novel",
+      "system": "visual",
+      "n": 459,
+      "spellings": 149,
+      "first": 311,
+      "top5": 395,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "test",
+      "scope": "novel",
+      "system": "grammar",
+      "n": 459,
+      "spellings": 149,
+      "first": 3,
+      "top5": 24,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "test",
+      "scope": "novel",
+      "system": "mix",
+      "n": 459,
+      "spellings": 149,
+      "first": 324,
+      "top5": 400,
+      "fixed": 18,
+      "lost": 5
+    },
+    {
+      "panel": "test",
+      "scope": "novel",
+      "system": "removedTemplates",
+      "n": 459,
+      "spellings": 149,
+      "first": 324,
+      "top5": 400,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "challenge",
+      "scope": "all",
+      "system": "visual",
+      "n": 270,
+      "spellings": 57,
+      "first": 209,
+      "top5": 251,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "challenge",
+      "scope": "all",
+      "system": "grammar",
+      "n": 270,
+      "spellings": 57,
+      "first": 5,
+      "top5": 27,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "challenge",
+      "scope": "all",
+      "system": "mix",
+      "n": 270,
+      "spellings": 57,
+      "first": 217,
+      "top5": 253,
+      "fixed": 10,
+      "lost": 2
+    },
+    {
+      "panel": "challenge",
+      "scope": "all",
+      "system": "removedTemplates",
+      "n": 270,
+      "spellings": 57,
+      "first": 217,
+      "top5": 253,
+      "fixed": "",
+      "lost": ""
+    }
+  ],
+  "uncertainty": {
+    "objects": {
+      "n": 492,
+      "replications": 10000,
+      "interval": [
+        0.9579,
+        4.6332
+      ]
+    },
+    "spelling": {
+      "n": 160,
+      "replications": 10000,
+      "interval": [
+        0.6,
+        4.9213
+      ]
+    },
+    "shuffled": {
+      "n": 2000,
+      "mean": 345.568,
+      "interval": [
+        339,
+        352
+      ],
+      "atLeast": 0,
+      "observed": 360
+    },
+    "similarLength": {
+      "n": 2000,
+      "mean": 346.827,
+      "interval": [
+        341,
+        353
+      ],
+      "atLeast": 0,
+      "observed": 360
+    }
+  },
+  "challenge": {
+    "objects": {
+      "n": 264,
+      "replications": 10000,
+      "interval": [
+        0.7353,
+        5.5556
+      ]
+    },
+    "spelling": {
+      "n": 57,
+      "replications": 10000,
+      "interval": [
+        0.4098,
+        5.6226
+      ]
+    },
+    "shuffled": {
+      "n": 2000,
+      "mean": 209.331,
+      "interval": [
+        205,
+        213
+      ],
+      "atLeast": 2,
+      "observed": 217
+    },
+    "similarLength": {
+      "n": 2000,
+      "mean": 210.04,
+      "interval": [
+        206,
+        214
+      ],
+      "atLeast": 1,
+      "observed": 217
+    }
+  },
+  "seam": {
+    "n": 476,
+    "allCompounds": 476,
+    "single": 412,
+    "first": 206,
+    "top5": 334,
+    "top10": 368,
+    "mrr": 0.559053,
+    "threshold": -0.005342841148376465,
+    "split": 303,
+    "falseSplit": 18,
+    "exact": 176,
+    "listed": 246
+  },
+  "components": {
+    "pair": 321,
+    "first": 146,
+    "top5": 268,
+    "bothWithOrder": 97,
+    "singles": 667,
+    "retained": 577,
+    "whole": 586,
+    "false": 21,
+    "split": 216,
+    "splitFirst": 114,
+    "splitTop5": 192,
+    "threshold": 0.25958818197250366
+  },
+  "references": {
+    "n": 594,
+    "types": 147,
+    "first": 394,
+    "top5": 514,
+    "top20": 545,
+    "mrr": 0.776402,
+    "macro1": 0.697959,
+    "macro5": 0.868367,
+    "median": 1,
+    "accepted": 12,
+    "correct": 12,
+    "outside": 73,
+    "outsidePass": 0,
+    "removed": 2
+  },
+  "bi": {
+    "known": {
+      "n": 2670,
+      "first": 2562,
+      "called": {
+        "畢": 83,
+        "鬯": 73,
+        "擒": 87
+      }
+    },
+    "unseen": {
+      "n": 2497,
+      "first": 2398,
+      "called": {
+        "畢": 75,
+        "鬯": 68,
+        "擒": 74
+      }
+    },
+    "hard": {
+      "n": 859,
+      "first": 0,
+      "called": {
+        "畢": 8,
+        "鬯": 51,
+        "擒": 28
+      }
+    },
+    "畢": {
+      "n": 82,
+      "first": 76,
+      "called": {
+        "畢": 76,
+        "鬯": 0,
+        "擒": 3
+      }
+    },
+    "鬯": {
+      "n": 71,
+      "first": 68,
+      "called": {
+        "畢": 0,
+        "鬯": 68,
+        "擒": 3
+      }
+    },
+    "擒": {
+      "n": 90,
+      "first": 77,
+      "called": {
+        "畢": 6,
+        "鬯": 4,
+        "擒": 77
+      }
+    }
+  },
+  "duration": {
+    "matrix": [
+      [
+        7,
+        0,
+        11,
+        1,
+        21
+      ],
+      [
+        3,
+        87,
+        1,
+        4,
+        16
+      ],
+      [
+        6,
+        2,
+        47,
+        0,
+        9
+      ],
+      [
+        0,
+        2,
+        0,
+        16,
+        22
+      ],
+      [
+        27,
+        35,
+        30,
+        27,
+        803
+      ]
+    ],
+    "correct": 960,
+    "n": 1177,
+    "balanced": 0.59282,
+    "durationHits": 7,
+    "durationAll": 40,
+    "durationGuesses": 43
+  },
+  "masked": {
+    "n": 438,
+    "types": 73,
+    "first": 337,
+    "top5": 402,
+    "top20": 425,
+    "mrr": 0.832643,
+    "macro1": 0.769406,
+    "macro5": 0.917808,
+    "median": 1,
+    "accepted": 100,
+    "correct": 99,
+    "outside": 229,
+    "outsidePass": 4,
+    "removed": 6,
+    "before": 318,
+    "fixed": 33,
+    "lost": 14,
+    "newContexts": 387,
+    "correctBefore": 282,
+    "correctAfter": 299,
+    "language": {
+      "n": 438,
+      "types": 73,
+      "first": 56,
+      "top5": 109,
+      "top20": 182,
+      "mrr": 0.194443,
+      "macro1": 0.127854,
+      "macro5": 0.248858,
+      "median": 44
+    }
+  },
+  "reference_labels": 974,
+  "query_positions": 474,
+  "automatic_acceptances_in_review": 0
+}

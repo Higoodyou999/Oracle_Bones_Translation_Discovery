@@ -24,6 +24,8 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.6.1 | [Which character fits?](../docs/V5-Patch-33.md) | [JSON](V5-Patch-33.json) |
+| V5.5.4 | [A day, a rite or a number?](../docs/V5-Patch-32.md) | [JSON](V5-Patch-32.json) |
 | V5.5.3 | [A feast or a group of people?](../docs/V5-Patch-31.md) | [JSON](V5-Patch-31.json) |
 | V5.5.2 | [Tonight or this month?](../docs/V5-Patch-30.md) | [JSON](V5-Patch-30.json) |
 | V5.5.1 | [Reading numbers, names and commands](../docs/V5-Patch-29.md) | [JSON](V5-Patch-29.json) |
