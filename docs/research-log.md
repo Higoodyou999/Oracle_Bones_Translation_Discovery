@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 20:53 · A missing verb for recovery
+
+The rubbing of HD241 led to a drawing on HD467 labelled 瘥 (*chài*). The reverse search was much weaker. Both passages are already read with 瘳 (*chōu*) in a published edition. [V5.6.9](V5-Patch-41.md) explains the graphic comparison, the two alternatives for Qiāng and a failed join to an archery question. The reader and archive export passed checks on all 17,150 passage ranks. No new decipherment is claimed.
+
+A wider search has now compared 3,366 positions without a settled label. Among them, 236 pairs chose each other across object families ahead of any named match using both views. Those pairs include disputed labels and unassigned boxes. The next check is whether the shapes and phrases support the same Chinese characters.
+
 ### 20:05 · A missing character in two illness questions
 
 [V5.6.8](V5-Patch-40.md) follows 𢓊 to 延 (*yán*, continue) on HD264. The prediction agrees with a published reading. One occurrence is restored in print. The model kept the two illness matches and withheld the travel question on H32727. It still made 125 false selections in 3,576 tests with the right option removed.

@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 74 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 75 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.6 · Matching signs to Chinese characters
+
+### V5.6.9 · Two ways to write recovery on HD241 and HD467
+
+**If Qiāng recovers, it will be today.** An image search linked an empty catalogue entry on HD241 to 瘥 (*chài*) in a shoulder question. A published edition reads 瘳 (*chōu*). Both suggest recovery. The reader lets you switch spellings and see the original gap.
+
+Added 16 passage drafts and 20 dictionary entries. On 818 multi-passage records, using drawings with the rubbings recovered 81 more complete passages. The model still joined the shoulder question to archery by mistake. [Read the study](docs/V5-Patch-41.md) · [Check the measurements](results/V5-Patch-41.json)
 
 ### V5.6.8 · How a foot beside a road gives 延 on HD264
 

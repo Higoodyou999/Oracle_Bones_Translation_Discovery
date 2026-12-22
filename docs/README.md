@@ -19,6 +19,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 | --- | --- | --- |
 | [H1448](research-log.md#h1448) | 勿□于大甲 (*wù □ yú Dà Jiǎ*) suggests withholding an action for Dà Jiǎ. | The specific rite. A larger set of alternatives displaced the first visual match on six of seven images. |
 | [H35903](V5-Patch-27.md#one-sign-on-16-objects) | A ritual for Ancestor Jiǎ, possibly related to hunting. | The form could refer to an act before or after a hunt. |
+| [Qiāng’s two possible futures](V5-Patch-41.md) | A shoulder question supplies a match for 瘥 (*chài*, recover). | Why does the edition write 瘳 (*chōu*)? |
 | [HD264 and the king’s crossing](V5-Patch-40.md) | A foot beside a road points to 延 (*yán*) in a question about illness. | Does the same spelling have the same meaning in a travel question? |
 | [The dark horse on HD191](V5-Patch-39.md) | Six questions contrast the same uncertain event. Several drawings show a foot. | Does 躓 (*zhì*, stumble) fit better than the other motion words? |
 | [HD180 and HD243](V5-Patch-38.md) | The weather charge continues with 雨 (*yǔ*, rain) below the final box. | Which ritual does the hand above a stand represent? |
@@ -35,6 +36,7 @@ These are research questions. The examples have no confirmed new decipherment. C
 
 | Question | Where to look |
 | --- | --- |
+| How do we check the direction of a match? | [Search for the shoulder, then reverse the query](V5-Patch-41.md#search-in-both-directions) |
 | Can one mistaken prediction expose another reading? | [Compare the two performance questions](V5-Patch-40.md#when-a-model-error-is-worth-reading) |
 | Can a likely sentence still give the wrong word? | [Why the model suggested death](V5-Patch-39.md#why-the-model-suggested-death) |
 | What if a sign lies outside the boxes? | [Compare rain, a focus particle and a separate numeral](V5-Patch-38.md#three-marks-outside-their-boxes) |

@@ -724,6 +724,19 @@ def check_readings(labels):
     lines = {r["mode"]: r for r in duration["order"] if r["stage"] == "test"}
     require([lines[k]["exact"] for k in ("layout", "rubbing-select", "joint-all")] == [1378, 1466, 1537], "Line order")
 
+    recovery = load(41)
+    require(recovery["reader"]["dictionary"] - duration["reader"]["dictionary"] == 20, "Recovery phrases")
+    require(recovery["reader"]["pages"] == 16 and recovery["reader"]["positions"] == 39, "Recovery passages")
+    require(recovery["figures"]["confirmed"] == 0 and recovery["figures"]["missing"] == 1, "One local gap")
+    require([r["raw"] for r in recovery["targets"]] == [1, 2845], "Both directions")
+    require([r["outcome"] for r in recovery["targets"]] == [6, 4], "Masked roles")
+    require(not any(r["retained"] for r in recovery["targets"]), "Recovery below threshold")
+    paths = {r["mode"]: r for r in recovery["order"] if r["scope"] == "multi"}
+    require([paths[k]["exact"] for k in ("geometry", "rubbing", "both")] == [1064, 1302, 1383], "Multi-passage order")
+    require((paths["both"]["split"], paths["both"]["cross"]) == (497, 516), "Extra splits and crossings")
+    rare = next(r for r in recovery["archive"] if r["scope"] == "rare" and r["mode"] == "joint" and r["rule"] == "all")
+    require((rare["first"], rare["n"]) == (3, 10), "Sparse references")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -768,7 +781,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 74 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 75 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

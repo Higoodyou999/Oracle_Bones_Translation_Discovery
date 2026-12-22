@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.6.9 | [Two ways to write recovery on HD241 and HD467](../docs/V5-Patch-41.md) | [JSON](V5-Patch-41.json) |
 | V5.6.8 | [How a foot beside a road gives 延 on HD264](../docs/V5-Patch-40.md) | [JSON](V5-Patch-40.json) |
 | V5.6.7 | [The dark horse and a disputed verb on HD191](../docs/V5-Patch-39.md) | [JSON](V5-Patch-39.json) |
 | V5.6.6 | [A missing rain sign and the hand above the stand](../docs/V5-Patch-38.md) | [JSON](V5-Patch-38.json) |
