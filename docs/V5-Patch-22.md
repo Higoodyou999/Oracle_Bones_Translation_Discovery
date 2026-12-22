@@ -1,4 +1,4 @@
-# V5 Patch 22 · A ten-day safety question and a test of competing sign readings
+# V5.3.7 · A ten-day safety question and a test of competing sign readings
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-22.json)
 
@@ -88,4 +88,4 @@ The tests used the [OBIMD catalogue](https://pmc.ncbi.nlm.nih.gov/articles/PMC13
 
 The reader adds 1,363 position notes and six dictionary entries, bringing the dictionary to 305. Pinyin accompanies the modern readings. The repeated sign itself has no assigned sound. All 17,150 archive ranks, 1,569 visual ranks and 196 review grades are preserved. HD280 and H33348 remain open. No new character has been verified. The public repository contains the aggregate results and this account. Images, model weights and position-level files remain local.
 
-[← V5 Patch 21](V5-Patch-21.md) · [All V5 patches](patch-guide.md#v5) · [Patch Notes →](../CHANGELOG.md)
+[← V5.3.6](V5-Patch-21.md) · [All V5 patches](patch-guide.md#v5) · [Patch Notes →](../CHANGELOG.md)

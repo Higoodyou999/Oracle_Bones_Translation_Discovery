@@ -1,4 +1,4 @@
-# V5 Patch 9 · A name in two versions of a campaign question
+# V5.2.2 · A name in two versions of a campaign question
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-9.json)
 
@@ -53,16 +53,16 @@ The screen ranks consistent candidates first, then the share of agreeing context
 
 ## Rubbing order
 
-Six new networks used the two aligned scans, competing neighboring signs and extra training tasks for likely link starts and ends. A maximum-weight assignment selects paths with at most one predecessor and successor per sign. The rule selected on 48 calibration regions preserved the default Patch 7 links. Evaluation used projected catalogue order on the same 46 comparison regions as earlier trials. The results are exploratory.
+Six new networks used the two aligned scans, competing neighboring signs and extra training tasks for likely link starts and ends. A maximum-weight assignment selects paths with at most one predecessor and successor per sign. The rule selected on 48 calibration regions preserved the default V5.1.7 links. Evaluation used projected catalogue order on the same 46 comparison regions as earlier trials. The results are exploratory.
 
 | Path layer | Correct links | Proposed | Reference | F1 |
 | --- | ---: | ---: | ---: | ---: |
-| Patch 7 default | 233 | 290 | 311 | 77.54% |
-| Patch 8 comparison | 235 | 294 | 311 | 77.69% |
-| Patch 9 comparison | 235 | 293 | 311 | 77.81% |
+| V5.1.7 default | 233 | 290 | 311 | 77.54% |
+| V5.2.1 comparison | 235 | 294 | 311 | 77.69% |
+| V5.2.2 comparison | 235 | 293 | 311 | 77.81% |
 
-Patch 9 retained the gain on H8154 and corrected the proposed link on H4087. It missed the Patch 8 recovery on H6661. The extra link on H10194 still conflicts with the reference. Both comparisons remain available. The new layer changes 39 regions across all partitions.
+V5.2.2 retained the gain on H8154 and corrected the proposed link on H4087. It missed the V5.2.1 recovery on H6661. The extra link on H10194 still conflicts with the reference. Both comparisons remain available. The new layer changes 39 regions across all partitions.
 
 Nine provisional translations changed in Traditional Chinese, Mandarin pinyin and English. All 17,150 completeness ranks and verification levels were preserved. Pinyin describes the modern wording. No ancient pronunciation was assigned.
 
-[← V5 Patch 8](V5-Patch-8.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 10 →](V5-Patch-10.md)
+[← V5.2.1](V5-Patch-8.md) · [All V5 patches](patch-guide.md#v5) · [V5.2.3 →](V5-Patch-10.md)

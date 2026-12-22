@@ -1,5 +1,5 @@
 {
-  "release": "V5 Patch 8",
+  "release": "V5.2.1",
   "roles": {
     "groups": 416,
     "families": 21,
@@ -148,7 +148,7 @@
   },
   "order": {
     "reference": "Projected catalogue links. Comparison reused across trials.",
-    "default": "Patch 7",
+    "default": "V5.1.7",
     "paired_cutoff": 0.56,
     "paired_calibration_floor": 0.6,
     "exploratory": true,

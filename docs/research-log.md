@@ -24,9 +24,11 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ### 09:57 · Four marks on HD391 and a missing comparison on H1448
 
-**[V5 Patch 31](V5-Patch-31.md)** follows four marks on HD391 and compares them with related inscriptions. The reader now ranks 14 cases across 24 passages and brings the dictionary to 353 entries. All 17,150 rows in the browser download matched the saved table. We checked 21,739 box positions on 2,299 rubbings.
+**[V5.5.3](V5-Patch-31.md)** follows four marks on HD391 and compares them with related inscriptions. The reader now ranks 14 cases across 24 passages and brings the dictionary to 353 entries. All 17,150 rows in the browser download matched the saved table. We checked 21,739 box positions on 2,299 rubbings.
 
-**A new test on H1448.** One part of this disputed sign resembles 戌 (*xū*). The other looks like 東 (*dōng*) in six of seven paired images, but the initial list of 154 alternatives omitted 束 (*shù*). We repeated the comparison with both choices available.
+#### H1448
+
+One part of this disputed sign resembles 戌 (*xū*). The other looks like 東 (*dōng*) in six of seven paired images, but the initial list of 154 alternatives omitted 束 (*shù*). We repeated the comparison with both choices available.
 
 * The focused model separated four known examples of 束 and 23 of 東. It also picked 束 on H1450, a separate passage with the same recipient, 大甲 (*Dà Jiǎ*).
 * On the disputed sign, only three of five objects had an example that consistently favored 東 across views and small crop shifts. We required four. [CUHK describes a shared origin for the two forms](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9D%9F).
@@ -54,7 +56,7 @@ With order fixed, selectively rereading individual crops raised fully correct, g
 
 ### 07:57 · Two ways to read a crescent and a new test on HD475
 
-**[V5 Patch 30](V5-Patch-30.md)** adds 14 ranked comparisons. On H12507, a small 二 (*èr*, two) turns a likely evening into **今二月** (*jīn èr yuè*, this second month). Given a box for the preceding sign, the model read 19 of 20 difficult numbers in paired images. The reader now links 26 dictionary entries to reviewed examples.
+**[V5.5.2](V5-Patch-30.md)** adds 14 ranked comparisons. On H12507, a small 二 (*èr*, two) turns a likely evening into **今二月** (*jīn èr yuè*, this second month). Given a box for the preceding sign, the model read 19 of 20 difficult numbers in paired images. The reader now links 26 dictionary entries to reviewed examples.
 
 **Reader checks.** All 17,150 exported rows matched the saved rankings across 239 columns. We tested the reader offline and through the local server. All 3,038 images opened at the expected dimensions. Per-bone records reproduced all six sets of rubbing scores.
 
@@ -74,7 +76,7 @@ We hid the word before the crescent and asked whether it was 今 or a numeral. W
 
 **Rubbings.** On 555 objects held out of whole-page model development, changing the recognizer alone recovered 293 labels and lost 59. Exact matches to the scored sequences rose from 31 to 39 of 959. Some sequences skip gaps. Requiring every catalogue position gave 16 to 22 matches among 148 complete, orderable lines within the vocabulary. We kept the same boxes and order for this comparison.
 
-A second pass on 40 pages with at least 25 predicted boxes found 43 more signs overall and removed 51 extra boxes. It gained 16 correct links, added five splits and produced no further fully correct sequences. On 964 previously screened rubbings the new label trial gained 12 exact sequences over [Patch 27](V5-Patch-27.md). We kept the current order.
+A second pass on 40 pages with at least 25 predicted boxes found 43 more signs overall and removed 51 extra boxes. It gained 16 correct links, added five splits and produced no further fully correct sequences. On 964 previously screened rubbings the new label trial gained 12 exact sequences over [V5.4.5](V5-Patch-27.md). We kept the current order.
 
 **Follow-up.** Keeping competing boxes through the crop check and using them on dense pages gave 101 more matches and 60 fewer extra boxes than the original detector on the same 555 rubbings. On 748 reserve objects, 12 more matches cost 13 extra boxes. The change stays experimental.
 
@@ -82,7 +84,7 @@ A second pass on 40 pages with at least 25 predicted boxes found 43 more signs o
 
 ### 05:57 · How a familiar name can hide an unfamiliar mark
 
-[V5 Patch 29](V5-Patch-29.md) follows up on H2483. On H16769, a sixth-month charge and a twelfth-month charge have different marks in the same name position. The model could distinguish 46 of 48 known names. Yet it chose 古 (*Gǔ*) for 21 of the 22 open positions when restricted to its list. All 22 were closer to peers on other bones. We retained the diviner role and left the spelling open. The reader also compares disputed numerals and a command that loses its subject in shorter versions.
+[V5.5.1](V5-Patch-29.md) follows up on H2483. On H16769, a sixth-month charge and a twelfth-month charge have different marks in the same name position. The model could distinguish 46 of 48 known names. Yet it chose 古 (*Gǔ*) for 21 of the 22 open positions when restricted to its list. All 22 were closer to peers on other bones. We retained the diviner role and left the spelling open. The reader also compares disputed numerals and a command that loses its subject in shorter versions.
 
 **Rubbing order.** The new model recovered 21 correct links and lost five on 748 reserve objects. The uncertainty interval still includes no improvement. On the 964-object comparison it split 14 more passages than the reader. We kept the current order.
 
@@ -90,7 +92,7 @@ A second pass on 40 pages with at least 25 predicted boxes found 43 more signs o
 
 ### 04:57 · A missing label and five separate readings on one shell
 
-[V5 Patch 28](V5-Patch-28.md) follows 同 (*tóng*) from a possible rain rite to a meeting, a proposed name and a fragment. Both models ranked it first for H32296. [Wang Ziyang’s example 49](https://fdgwz.org.cn/Web/Show/1588) confirms the reading appeared in print. The local reader now compares ten cases and lets readers trace five sequences on HD467. The [overlap check](V5-Patch-28.md#what-changes-when-passages-repeat) revisits the earlier rubbing benchmark after we noticed the unusually similar layouts of H32277 and H32278.
+[V5.4.6](V5-Patch-28.md) follows 同 (*tóng*) from a possible rain rite to a meeting, a proposed name and a fragment. Both models ranked it first for H32296. [Wang Ziyang’s example 49](https://fdgwz.org.cn/Web/Show/1588) confirms the reading appeared in print. The local reader now compares ten cases and lets readers trace five sequences on HD467. The [overlap check](V5-Patch-28.md#what-changes-when-passages-repeat) revisits the earlier rubbing benchmark after we noticed the unusually similar layouts of H32277 and H32278.
 
 **In progress.** Words with just two or three examples got worse in the patch study. We trained a model to adjust how it combines the drawing, rubbing and neighboring words. On two new test sets it ranked 206 of 320 sparse examples correctly, compared with 166 for a fixed mix and 193 for a learned image-only score. Only 16 of those 320 cleared its confidence rule, 15 correctly. Removing both sides of every pair that shared at least three distinct three-sign sequences still left a gain of 260 over the fixed mix across 9,776 reference-supported positions.
 
@@ -98,7 +100,7 @@ A second pass on 40 pages with at least 25 predicted boxes found 43 more signs o
 
 ### 03:57 · A hunting rite and a warning about shared drawings
 
-[V5 Patch 27](V5-Patch-27.md) lets readers inspect 964 whole rubbings and compare 13 ranked cases. The word model recovered 254 catalogue labels and changed 75 that were already right. Holding the order fixed gave 35 more complete passages overall. The experimental order added 44 splits and removed 27. Of those 44, 35 involved a previously missed or ignored sign. The new order stays optional.
+[V5.4.5](V5-Patch-27.md) lets readers inspect 964 whole rubbings and compare 13 ranked cases. The word model recovered 254 catalogue labels and changed 75 that were already right. Holding the order fixed gave 35 more complete passages overall. The experimental order added 44 splits and removed 27. Of those 44, 35 involved a previously missed or ignored sign. The new order stays optional.
 
 **H35903.** Five comparable inscriptions put four different words after Ancestor Jiǎ. A rite involving game remains plausible and already has published precedents. The model’s choice between a rite and a capture beat the majority answer by only nine in 377 tests. We left the sign open.
 
@@ -108,7 +110,7 @@ A second pass on 40 pages with at least 25 predicted boxes found 43 more signs o
 
 ### 02:57 · More complete readings on whole rubbings
 
-[V5 Patch 26](V5-Patch-26.md) adds ten ranked comparisons, four interactive passage endings and 30 revised English interpretations to the local reader. The study distinguishes six published readings from open questions about a rain rite and a possible kinship title.
+[V5.4.4](V5-Patch-26.md) adds ten ranked comparisons, four interactive passage endings and 30 revised English interpretations to the local reader. The study distinguishes six published readings from open questions about a rain rite and a possible kinship title.
 
 The next experiment starts from the whole rubbing. We froze the rules on 801 calibration objects, then scored the 994-page historical benchmark. A stricter comparison retained 964 objects after checking for shared fragments and links to training material.
 
@@ -134,7 +136,7 @@ On H32033 and H32086, the same sign precedes 示 (*shì*, a ritual power). The g
 
 ### 00:57 · One missing name and a misleading negative
 
-[Patch 25](V5-Patch-25.md) compares two ways to fill a catalogue gap. On HD226, two neighboring lines supply **妣丁** (*Bǐ Dīng*, Ancestress Dīng). The published edition agrees. On H30528, the model copied a questionable negative from the next passage. We rejected it and kept the royal action open.
+[V5.4.3](V5-Patch-25.md) compares two ways to fill a catalogue gap. On HD226, two neighboring lines supply **妣丁** (*Bǐ Dīng*, Ancestress Dīng). The published edition agrees. On H30528, the model copied a questionable negative from the next passage. We rejected it and kept the royal action open.
 
 - **Known signs.** Among 7,019 hidden signs, 2,810 had a matching word in a different passage on the same bone. The model tried 2,070 and got 2,035 right. It supplied a wrong answer 33 times when no match existed.
 - **Dates.** The calendar and two runs of a separate recognition model support **庚午** (*gēngwǔ*) and **乙巳** (*yǐsì*) in two pairs of overlapping records.
@@ -148,14 +150,14 @@ On H32033 and H32086, the same sign precedes 示 (*shì*, a ritual power). The g
 Two sign matches appear to repeat fragments under different catalogue numbers. On H15829 and H5291 even the break across the fragment matches. The date is transcribed differently. H17973 and H5644 also appear to repeat one fragment. Treating related images and repeated questions conservatively leaves **55 of the original 59 catalogue groups** with a visual match in different contexts. These groups include known readings and catalogue gaps.
 
 - **Independence.** An image search across 10,077 pages followed by visual inspection flagged 30 possible overlaps. The [Tianyitang index](https://eoracle.asia/) lists 21 of those pairs together, including H13014 and H26048 in entry 30495. Those pages had been assigned to calibration and training. We excluded suspected overlaps from the new comparisons. The archive retains every original.
-- **Do images still help?** On 4,602 known positions after the broader exclusions, adding shape to grammar corrected 140 category errors and introduced 59 new ones. The net gain was 81, down from 83 in [Patch 24](V5-Patch-24.md). These are the same models rescored on fewer examples.
+- **Do images still help?** On 4,602 known positions after the broader exclusions, adding shape to grammar corrected 140 category errors and introduced 59 new ones. The net gain was 81, down from 83 in [V5.4.2](V5-Patch-24.md). These are the same models rescored on fewer examples.
 - **Lookalikes.** In sets of three known signs, the model picked out 1,280 of 2,074 randomly substituted signs. Against the closest visual substitute it made only 42 choices in 2,081 tests, with 29 errors. It also flagged 92 of 1,960 consistent sets. Those flags can guide inspection, never a reassignment.
 - **Two competing readings.** H22345 gives 舞 (*wǔ*, dance) where H9993 gives 黍 (*shǔ*, millet) in a harvest question. Training on other bones covers 243 labels, including both words. Both versions of each disputed example are excluded from fitting.
 - **Whole rubbings.** The first new detector proposed 225 extra boxes at a trial setting on 801 calibration pages. Only 66 recovered a missed sign, including 14 faint ones. We kept the current reader’s detections. The next test will check whether the neighboring signs help reject the extra boxes.
 
 ### 22:57 · Why a common ritual guess can mislead
 
-[V5 Patch 24](V5-Patch-24.md) adds eleven ranked comparisons with published readings and seven reading-order reviews. The image model linked two catalogue gaps on HD124 and HD446. Both resemble 丙 (*bǐng*), a day stem in [Schwartz’s edition](V5-Patch-24.md#two-bones-two-different-questions). The reader credits the published interpretation.
+[V5.4.2](V5-Patch-24.md) adds eleven ranked comparisons with published readings and seven reading-order reviews. The image model linked two catalogue gaps on HD124 and HD446. Both resemble 丙 (*bǐng*), a day stem in [Schwartz’s edition](V5-Patch-24.md#two-bones-two-different-questions). The reader credits the published interpretation.
 
 - **A check on H1448.** Before 于 (*yú*), the model guessed 㞢 101 times and got 29 right. With 勿 (*wù*) also preceding the gap it made that guess in all eight examples, only four correctly. A rite remains plausible. The word is open.
 - **Reader.** Sixteen revised interpretations. All 17,150 exported rows matched the local report across 141 columns.
@@ -175,7 +177,7 @@ Two sign matches appear to repeat fragments under different catalogue numbers. O
 
 The reader now separates a published interpretation from the model’s own proposals on five lines. On three bones, the visual evidence suggested grain while the grammar model favored an action. [Schwartz’s edition](V5-Patch-23.md#the-missing-grain) reads **黍 (*shǔ*, millet)**. Removing the tested words from training dropped the cereal score from 21 to 1 correct out of 39.
 
-- **Released in [V5 Patch 23](../CHANGELOG.md).** Added the millet comparison, a reconstruction of H16876 and a viewer for 1,510 shuffled pages. The 17,150 exported passages matched the local report in all 126 columns.
+- **Released in [V5.4.1](../CHANGELOG.md).** Added the millet comparison, a reconstruction of H16876 and a viewer for 1,510 shuffled pages. The 17,150 exported passages matched the local report in all 126 columns.
 - **Kept out of the reader.** A detector experiment cut crossings from 105 to 75 but increased unnecessary splits from 232 to 1,108.
 - **In progress.** With passage boundaries supplied and order hidden, a new model recovered 2,004 of 2,184 complete sequences, up from 1,986 with the same constraint. In both test sets the uncertainty interval for the gain includes zero. Seven possible changes survived screening. [HD132](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=182) already shows why each needs inspection. A second line and the edition support keeping its original order.
 

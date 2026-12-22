@@ -1,5 +1,5 @@
 {
-  "release": "V5 Patch 26",
+  "release": "V5.4.4",
   "scope": "Supplied sign boundaries. Known-sign controls with two additional stress tests. The ending test supplies both alternatives.",
   "visual_context": {
     "test": {

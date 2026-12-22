@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Measurements](../results/V5-Patch-30.json)
 
-**V5 Patch 30** · Reading time expressions on oracle bones
+**V5.5.2** · Reading time expressions on oracle bones
 
 On **H12538**, a crescent appears twice in eight signs. Our catalogue gives both the same reading, 夕 (*xī*, evening). Look at the word before each mark.
 
@@ -72,7 +72,7 @@ Changing only the recognizer kept every predicted box and link fixed. A separate
 | Correct links | 2,869 | 2,869 | 2,885 |
 | Extra splits / cross-passage links | 303 / 88 | 303 / 88 | 308 / 88 |
 
-Compared with the earlier label trial in **V5 Patch 27**, the newer one recovered 19 exact sequences and lost seven on the 964 rubbings. On the 555, it recovered nine and lost one against the first whole-page model. **Exact** here means every scored sign in the right order. The scoring can skip gaps.
+Compared with the earlier label trial in **V5.4.5**, the newer one recovered 19 exact sequences and lost seven on the 964 rubbings. On the 555, it recovered nine and lost one against the first whole-page model. **Exact** here means every scored sign in the right order. The scoring can skip gaps.
 
 We also counted only lines where every position was present, uniquely ordered and in the 500-sign vocabulary. On the screened set, 463 of 1,624 multi-sign lines qualified and correct readings rose from 157 to 179. On the held-out set, 148 of 1,032 qualified and correct readings rose from 16 to 22. Of 32 eligible HD lines, 20 still lacked a box, six had an order error and six had a wrong label.
 

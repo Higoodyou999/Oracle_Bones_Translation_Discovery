@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Measurements](../results/V5-Patch-28.json)
 
-**V5 Patch 28** · Reading a mark in its sentence
+**V5.4.6** · Reading a mark in its sentence
 
 One charge on **H32296** has an empty label after 焚 (*fén*, burn). A second charge on the same bone supplies a striking comparison.
 
@@ -98,11 +98,11 @@ A 37-box catalogue row runs from a shoulder injury to a distant part of the shel
 | Decision note, 467.7 | 0 / 2 | 0 / 2 | 2 / 2 |
 | **Correct adjacent pairs** | **5 / 21** | **17 / 21** | **19 / 21** |
 
-These are **selected excerpts on one shell**. They cover 26 boxes. Eleven remain outside the check. The two model outputs were frozen in Patch 27. Only immediate, uninterrupted links count. Extra links and word accuracy require their own tests. The original benchmark and default order remain unchanged.
+These are **selected excerpts on one shell**. They cover 26 boxes. Eleven remain outside the check. The two model outputs were frozen in V5.4.5. Only immediate, uninterrupted links count. Extra links and word accuracy require their own tests. The original benchmark and default order remain unchanged.
 
 ## What changes when passages repeat?
 
-**A follow-up to Patch 27.** H32277 and H32278 repeat three passages in similar positions. They share seven distinct sequences of three legible signs. In the earlier reading-order study H32278 was in training and H32277 in testing. We now treat the two as potentially related. The match alone cannot tell us whether they are separate copies or two views of one object.
+**A follow-up to V5.4.5.** H32277 and H32278 repeat three passages in similar positions. They share seven distinct sequences of three legible signs. In the earlier reading-order study H32278 was in training and H32277 in testing. We now treat the two as potentially related. The match alone cannot tell us whether they are separate copies or two views of one object.
 
 Neither record entered the primary retrieval test in this patch. To check the effect more broadly, we also dropped every test object whose text shares at least three distinct sequences of three adjacent signs with another object anywhere in the archive. This conservative check removes many legitimate formula parallels and favors shorter texts.
 

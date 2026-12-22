@@ -1,99 +1,132 @@
-# Archive run index
+# Release index
 
-[← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
+[← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-A version begins when the main research question changes. Each update within that phase gets the next patch number. Patch numbers restart at 1 when a new phase begins. Patch Notes groups important changes. This table also lists routine work.
+**V5.5.3** reads as phase 5, series 5, patch 3. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
 
-The last column identifies the archived run. These identifiers keep old checkpoints, citations and reproducibility scripts usable. Historical measurements retain their original evaluation conditions.
-
-## V1 · Archive and first reader
-
-| Release | Focus | Archive run |
-|---|---|---|
-| V1 Patch 1 | Acquisition and source audit | 1 |
-| V1 Patch 2 | Whole-inscription viewer | 2 |
-| V1 Patch 3 | Whole-image recognition baseline | 3 |
-| V1 Patch 4 | Automatic sign order | 4 |
-| V1 Patch 5 | Paired drawings and rubbings | 5 |
-| V1 Patch 6 | TongGu and interpretation | 6 |
-| V1 Patch 7 | Shang context model | 7 |
-| V1 Patch 8 | Joint shape and wording | 8 |
-
-## V2 · Reading order and passage boundaries
-
-| Release | Focus | Archive run |
-|---|---|---|
-| V2 Patch 1 | Rubbing detection and cross-references | 9 |
-| V2 Patch 2 | Separate nearby passages | 10 |
-| V2 Patch 3 | Divination formulas | 11 |
-| V2 Patch 4 | Selective grammar | 12 |
-| V2 Patch 5 | Boundary checks and reader redesign | 13 |
-| V2 Patch 6 | Calendar and comparison bank | J3 |
-| V2 Patch 7 | Neighboring passages and translation rankings | J4 |
-| V2 Patch 8 | Faint signs and passage order | 14 |
-| V2 Patch 9 | Surface damage and false detections | 15 |
-| V2 Patch 10 | Reconnecting fragments | 16 |
-| V2 Patch 11 | Protecting earlier links | 17 |
-
-## V3 · Predicting meanings across bones
-
-| Release | Focus | Archive run |
-|---|---|---|
-| V3 Patch 1 | Semantic categories and link recovery | 18 |
-| V3 Patch 2 | Broad contextual meanings | 19 |
-| V3 Patch 3 | Specific meaning hypotheses | 20 |
-| V3 Patch 4 | Recurring forms and phrase dictionary | 21 |
-| V3 Patch 5 | Offering terms | 22 |
-| V3 Patch 6 | White animal review | 23 |
-| V3 Patch 7 | Pig and sheep contrasts | 24 |
-
-## V4 · Verification and catalogue evidence
-
-| Release | Focus | Archive run |
-|---|---|---|
-| V4 Patch 1 | Five verification levels | 25 |
-| V4 Patch 2 | Independent source checks | 26 |
-| V4 Patch 3 | Shape and grammar tested separately | 27 |
-| V4 Patch 4 | Sow and boar test and animal index | 28 |
-| V4 Patch 5 | Catalogue gaps and open-set recognition | 29 |
-| V4 Patch 6 | Checking 66 proposed readings against other inscriptions | 30 |
-| V4 Patch 7 | Shang grammar across 28 bones and rubbing scale checks | 31 |
-| V4 Patch 8 | Recovering sign context and grouping proposed readings | 32 |
+The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
 ## V5 · Shang grammar and passage translation
 
-| Release | Focus | Archive run |
-|---|---|---|
-| V5 Patch 1 | Grammar readings for 1,998 mapped passages | 33 |
-| V5 Patch 2 | Linked phrases and stricter sign review | 34 |
-| V5 Patch 3 | Undeciphered forms and cross-bone grammar | 35 |
-| V5 Patch 4 | Testing dance readings and ranking unresolved forms | 36 |
-| V5 Patch 5 | Action and object clues from joined bones | 37 |
-| V5 Patch 6 | Adding historical rubbing plates and consolidating identical files | 38 |
-| V5 Patch 7 | Matching fragments and testing shape, grammar and reading order | 39 |
-| V5 Patch 8 | Ritual recipients, new sign leads and paired rubbing paths | 40 |
-| V5 Patch 9 | Predicting specific meanings across bones and comparing paired reading paths | 41 |
-| V5 Patch 10 | Combining sign shape and grammar to test fifteen recurring readings | 42 |
-| V5 Patch 11 | Testing sign components, names and libations on H9055 and H22698 | 43 |
-| V5 Patch 12 | Testing similarities to 行 and 祭 across bones and setting place names aside | 44 |
-| V5 Patch 13 | Matching handwriting on H9055 and separating H22698 by shape | 45 |
-| V5 Patch 14 | Testing shared names and four forked signs with rival ritual readings | 46 |
-| V5 Patch 15 | Checking five ritual lookalikes and retesting H22698 | 47 |
-| V5 Patch 16 | Distinguishing an ancestral food offering and a compact name in the ritual calendar | 48 |
-| V5 Patch 17 | Distinguishing a lord from a calendar sign and testing the two gaps on HD280 | 49 |
-| V5 Patch 18 | Recovering faint signs and checking complete passages on whole rubbings | 50 |
-| V5 Patch 19 | Telling months from nights and testing the open sign in a burning rite on H33348 | 51 |
-| V5 Patch 20 | Recovering a line ending and distinguishing crack notes from divination questions | 52 |
-| V5 Patch 21 | Separating wind passages and checking lost links on whole rubbings | 53 |
-| V5 Patch 22 | A ten-day safety question and a test of competing sign readings | 54 |
-| V5 Patch 23 | Ten-day exceptions, a possible ritual action and reading order on rubbings | 55 |
-| V5 Patch 24 | Unseen words, visual comparisons and seven order reviews | 56 |
-| V5 Patch 25 | Competing readings, shared fragments and repeated passages | 57 |
-| V5 Patch 26 | Arrival, offerings and disputed passage endings | 58 |
-| V5 Patch 27 | Reading whole rubbings and testing a possible hunting rite | 59 |
-| V5 Patch 28 | Recognizing a missing word and separating five readings on one shell | 60 |
-| V5 Patch 29 | Reading similar signs in counts, names and commands | 61 |
-| V5 Patch 30 | Distinguishing evenings from numbered months on oracle bones | 62 |
-| V5 Patch 31 | Following one disputed sign across royal and household inscriptions | 63 |
+### V5.5 · Similar shapes with different meanings
 
-The first two joint models are part of V1 Patch 8 and V2 Patch 1. The calendar and parallel-passage work have their own entries, J3 and J4. The fifth joint model is part of V3 Patch 1.
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V5.5.3 | Following one disputed sign across royal and household inscriptions | V5 Patch 31 | 63 |
+| V5.5.2 | Distinguishing evenings from numbered months on oracle bones | V5 Patch 30 | 62 |
+| V5.5.1 | Reading similar signs in counts, names and commands | V5 Patch 29 | 61 |
+
+### V5.4 · Testing readings across bones
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V5.4.6 | Recognizing a missing word and separating five readings on one shell | V5 Patch 28 | 60 |
+| V5.4.5 | Reading whole rubbings and testing a possible hunting rite | V5 Patch 27 | 59 |
+| V5.4.4 | Arrival, offerings and disputed passage endings | V5 Patch 26 | 58 |
+| V5.4.3 | Competing readings, shared fragments and repeated passages | V5 Patch 25 | 57 |
+| V5.4.2 | Unseen words, visual comparisons and seven order reviews | V5 Patch 24 | 56 |
+| V5.4.1 | Ten-day exceptions, a possible ritual action and reading order on rubbings | V5 Patch 23 | 55 |
+
+### V5.3 · Ritual language, dates and damaged passages
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V5.3.7 | A ten-day safety question and a test of competing sign readings | V5 Patch 22 | 54 |
+| V5.3.6 | Separating wind passages and checking lost links on whole rubbings | V5 Patch 21 | 53 |
+| V5.3.5 | Recovering a line ending and distinguishing crack notes from divination questions | V5 Patch 20 | 52 |
+| V5.3.4 | Telling months from nights and testing the open sign in a burning rite on H33348 | V5 Patch 19 | 51 |
+| V5.3.3 | Recovering faint signs and checking complete passages on whole rubbings | V5 Patch 18 | 50 |
+| V5.3.2 | Distinguishing a lord from a calendar sign and testing the two gaps on HD280 | V5 Patch 17 | 49 |
+| V5.3.1 | Distinguishing an ancestral food offering and a compact name in the ritual calendar | V5 Patch 16 | 48 |
+
+### V5.2 · Names, places and offerings
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V5.2.8 | Checking five ritual lookalikes and retesting H22698 | V5 Patch 15 | 47 |
+| V5.2.7 | Testing shared names and four forked signs with rival ritual readings | V5 Patch 14 | 46 |
+| V5.2.6 | Matching handwriting on H9055 and separating H22698 by shape | V5 Patch 13 | 45 |
+| V5.2.5 | Testing similarities to 行 and 祭 across bones and setting place names aside | V5 Patch 12 | 44 |
+| V5.2.4 | Testing sign components, names and libations on H9055 and H22698 | V5 Patch 11 | 43 |
+| V5.2.3 | Combining sign shape and grammar to test fifteen recurring readings | V5 Patch 10 | 42 |
+| V5.2.2 | Predicting specific meanings across bones and comparing paired reading paths | V5 Patch 9 | 41 |
+| V5.2.1 | Ritual recipients, new sign leads and paired rubbing paths | V5 Patch 8 | 40 |
+
+### V5.1 · Shang grammar and image matching
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V5.1.7 | Matching fragments and testing shape, grammar and reading order | V5 Patch 7 | 39 |
+| V5.1.6 | Adding historical rubbing plates and consolidating identical files | V5 Patch 6 | 38 |
+| V5.1.5 | Action and object clues from joined bones | V5 Patch 5 | 37 |
+| V5.1.4 | Testing dance readings and ranking unresolved forms | V5 Patch 4 | 36 |
+| V5.1.3 | Undeciphered forms and cross-bone grammar | V5 Patch 3 | 35 |
+| V5.1.2 | Linked phrases and stricter sign review | V5 Patch 2 | 34 |
+| V5.1.1 | Grammar readings for 1,998 mapped passages | V5 Patch 1 | 33 |
+
+## V4 · Verification and catalogue evidence
+
+### V4.1 · Checking evidence and catalogue gaps
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V4.1.8 | Recovering sign context and grouping proposed readings | V4 Patch 8 | 32 |
+| V4.1.7 | Shang grammar across 28 bones and rubbing scale checks | V4 Patch 7 | 31 |
+| V4.1.6 | Checking 66 proposed readings against other inscriptions | V4 Patch 6 | 30 |
+| V4.1.5 | Catalogue gaps and open-set recognition | V4 Patch 5 | 29 |
+| V4.1.4 | Sow and boar test and animal index | V4 Patch 4 | 28 |
+| V4.1.3 | Shape and grammar tested separately | V4 Patch 3 | 27 |
+| V4.1.2 | Independent source checks | V4 Patch 2 | 26 |
+| V4.1.1 | Five verification levels | V4 Patch 1 | 25 |
+
+## V3 · Predicting meanings across bones
+
+### V3.1 · Meaning across inscriptions
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V3.1.7 | Pig and sheep contrasts | V3 Patch 7 | 24 |
+| V3.1.6 | White animal review | V3 Patch 6 | 23 |
+| V3.1.5 | Offering terms | V3 Patch 5 | 22 |
+| V3.1.4 | Recurring forms and phrase dictionary | V3 Patch 4 | 21 |
+| V3.1.3 | Specific meaning hypotheses | V3 Patch 3 | 20 |
+| V3.1.2 | Broad contextual meanings | V3 Patch 2 | 19 |
+| V3.1.1 | Semantic categories and link recovery | V3 Patch 1 | 18 |
+
+## V2 · Reading order and passage boundaries
+
+### V2.2 · Calendar clues and rubbing order
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V2.2.6 | Protecting earlier links | V2 Patch 11 | 17 |
+| V2.2.5 | Reconnecting fragments | V2 Patch 10 | 16 |
+| V2.2.4 | Surface damage and false detections | V2 Patch 9 | 15 |
+| V2.2.3 | Faint signs and passage order | V2 Patch 8 | 14 |
+| V2.2.2 | Neighboring passages and translation rankings | V2 Patch 7 | J4 |
+| V2.2.1 | Calendar and comparison bank | V2 Patch 6 | J3 |
+
+### V2.1 · Separating divination passages
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V2.1.5 | Boundary checks and reader redesign | V2 Patch 5 | 13 |
+| V2.1.4 | Selective grammar | V2 Patch 4 | 12 |
+| V2.1.3 | Divination formulas | V2 Patch 3 | 11 |
+| V2.1.2 | Separate nearby passages | V2 Patch 2 | 10 |
+| V2.1.1 | Rubbing detection and cross-references | V2 Patch 1 | 9 |
+
+## V1 · Archive and first reader
+
+### V1.1 · Building the archive and the reader
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V1.1.8 | Joint shape and wording | V1 Patch 8 | 8 |
+| V1.1.7 | Shang context model | V1 Patch 7 | 7 |
+| V1.1.6 | TongGu and interpretation | V1 Patch 6 | 6 |
+| V1.1.5 | Paired drawings and rubbings | V1 Patch 5 | 5 |
+| V1.1.4 | Automatic sign order | V1 Patch 4 | 4 |
+| V1.1.3 | Whole-image recognition baseline | V1 Patch 3 | 3 |
+| V1.1.2 | Whole-inscription viewer | V1 Patch 2 | 2 |
+| V1.1.1 | Acquisition and source audit | V1 Patch 1 | 1 |

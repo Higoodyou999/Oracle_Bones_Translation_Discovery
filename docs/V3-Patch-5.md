@@ -1,4 +1,4 @@
-# V3 Patch 5 · Do these signs specify the animal offered?
+# V3.1.5 · Do these signs specify the animal offered?
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/summary.json)
 
@@ -51,9 +51,9 @@ Every target object received equal weight in the group comparison. Leaving out o
 
 ## Reading order
 
-Four CUDA networks learned to check three successive detections for an intervening mark. Training included nearby decoys among 48,890 triples. The validation set contained 4,847 real triples. The policy can place a suspected interruption on its own path and link the outer signs. Every box is retained. The paired drawing is required for V3 Patch 5. Unmatched uploads still use V3 Patch 2.
+Four CUDA networks learned to check three successive detections for an intervening mark. Training included nearby decoys among 48,890 triples. The validation set contained 4,847 real triples. The policy can place a suspected interruption on its own path and link the outer signs. Every box is retained. The paired drawing is required for V3.1.5. Unmatched uploads still use V3.1.2.
 
-| Measure on the same 994 rubbings | V3 Patch 4 | V3 Patch 5 |
+| Measure on the same 994 rubbings | V3.1.4 | V3.1.5 |
 |---|---:|---:|
 | Correct neighboring links / 7,045 | 4,741 | 4,744 |
 | Correct links on multi-passage objects / 4,428 | 2,854 | 2,855 |

@@ -1,10 +1,10 @@
-# V3 Patch 4 · Does a proposed meaning fit different bones?
+# V3.1.4 · Does a proposed meaning fit different bones?
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/summary.json) · [Notebook](../analysis/cross-bone-V3-Patch-4.ipynb) · [Dictionary](dictionary.md)
 
 ## The 12 recurring forms
 
-We revisited 246 eligible positions across 131 catalogue objects. Some of those positions had no narrower V3 Patch 3 proposal. The objective was to test whether each form’s leading hypothesis survives changes in surrounding wording.
+We revisited 246 eligible positions across 131 catalogue objects. Some of those positions had no narrower V3.1.3 proposal. The objective was to test whether each form’s leading hypothesis survives changes in surrounding wording.
 
 | Result | Forms | Interpretation |
 | --- | ---: | --- |
@@ -15,7 +15,7 @@ We revisited 246 eligible positions across 131 catalogue objects. Some of those 
 
 The form illustrated by **HD296** had a fit on 9 of 10 comparable objects in six different patterns. The form illustrated by **HD228** had a fit on both of two comparable objects. Both suggest a possible ritual offering, 祭牲 (*jì shēng*). The evidence leaves species, identity and ancient pronunciation unresolved. These are candidates for review.
 
-The form on **HD241** is a useful counterexample. V3 Patch 3 proposed an offering on all 24 objects. V3 Patch 4 found a fit on 17 objects under a stricter test, with disagreements on three objects. Counts can overlap when the same object contains multiple positions.
+The form on **HD241** is a useful counterexample. V3.1.3 proposed an offering on all 24 objects. V3.1.4 found a fit on 17 objects under a stricter test, with disagreements on three objects. Counts can overlap when the same object contains multiple positions.
 
 ## How the comparison works
 
@@ -43,9 +43,9 @@ The simpler other-object estimate leads on positions, and the arithmetic blend l
 
 ## Reading order and rankings
 
-Three additional link models trained on the RTX 5070 Ti for 14 epochs each, using 548,529 training pairs and 67,292 development pairs. The current rubbing path indicators were removed from the input. The first trial improved correct links but increased crossings to 97. The release restricted the model to one edit per object and stronger evidence for changes across paths. The selected policy moves boundaries or swaps connections. It uses a matched drawing. Standalone uploads retain V3 Patch 2.
+Three additional link models trained on the RTX 5070 Ti for 14 epochs each, using 548,529 training pairs and 67,292 development pairs. The current rubbing path indicators were removed from the input. The first trial improved correct links but increased crossings to 97. The release restricted the model to one edit per object and stronger evidence for changes across paths. The selected policy moves boundaries or swaps connections. It uses a matched drawing. Standalone uploads retain V3.1.2.
 
-| Internal benchmark, 994 rubbings | V3 Patch 3 | V3 Patch 4 |
+| Internal benchmark, 994 rubbings | V3.1.3 | V3.1.4 |
 | --- | ---: | ---: |
 | Correct consecutive links | 4,739 | 4,741 |
 | Unnecessary splits | 227 | 225 |

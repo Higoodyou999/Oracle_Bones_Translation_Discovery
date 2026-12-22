@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Measurements](../results/V5-Patch-29.json)
 
-**V5 Patch 29** · Numbers, names and commands
+**V5.5.1** · Numbers, names and commands
 
 A mark on **H2483** looked like the diviner’s name 古 (*Gǔ*). The model picked it, and [Tianyitang, entry 09572](https://eoracle.asia/), prints it. Then we compared the other bones.
 
@@ -67,7 +67,7 @@ Should Shī Bān lead people to take up station at Běi Diàn?
 
 [Example 92 in a study of 于](https://journal.kci.go.kr/ksclc/archive/articlePdf?artiId=ART002932525#page=27) reads H32277 as a series of alternatives. The first question has eight signs. The next retains four and the last just three. The designation [Shī Bān occurs in other texts](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/01B92F1426C53CF1535B3DF557180296/S0362502800002984a.pdf#page=2). We leave the unresolved destination aside.
 
-The model chose **師** (*shī*) in both long openings and **次** (*cì*, take up station) at both long endings. **It got all four shortened endings wrong.** Even with both options available it treated each short ending as the beginning of a name. Only one unrelated labelled 次 was available for the known two-choice test. We count H32277 and H32278 as potentially related throughout this review. [Patch 28](V5-Patch-28.md#what-changes-when-passages-repeat) explains the overlap.
+The model chose **師** (*shī*) in both long openings and **次** (*cì*, take up station) at both long endings. **It got all four shortened endings wrong.** Even with both options available it treated each short ending as the beginning of a name. Only one unrelated labelled 次 was available for the known two-choice test. We count H32277 and H32278 as potentially related throughout this review. [V5.4.6](V5-Patch-28.md#what-changes-when-passages-repeat) explains the overlap.
 
 Another charge on H32278 illustrates why the reader identifies the source of each suggestion. The model proposed 王 (*wáng*, king) where the archive gives 立 (*lì*, stand). [Zhou Zhongbing, group 15 and note 2](https://www.xianqin.org/xr_html/articles/jgzhh/483.html), reads the following mark as 禦 (*yù*), a protective rite. His evidence includes an earlier drawing and a different inscription. We did not import the other inscription’s recipient.
 

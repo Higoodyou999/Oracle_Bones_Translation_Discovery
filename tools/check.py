@@ -18,10 +18,45 @@ def require(ok, subject):
         raise ValueError(subject)
 
 
+def check_series(labels):
+    """A release must have one compact name and one stable archive identity."""
+    index = (ROOT / "docs/releases.md").read_text(encoding="utf8")
+    guide = (ROOT / "docs/patch-guide.md").read_text(encoding="utf8")
+    prev = (0, 0, 0)
+    old_labels = set()
+    counts = {}
+    topics = {}
+    for run, item in labels.items():
+        major, series, patch = (item[k] for k in ("version", "series", "patch"))
+        mv, sv, pv = prev
+        require((major, series, patch) in ((mv, sv, pv + 1), (mv, sv + 1, 1), (mv + 1, 1, 1)),
+                f"Release sequence at run {run}")
+        title = topics.setdefault((major, series), item["series_title"])
+        require(title and title == item["series_title"], f"Series title at run {run}")
+        require(1 <= patch <= 9 and item["name"] == f"V{major}.{series}.{patch}", f"Release label at run {run}")
+        old = item["legacy_name"]
+        require(old not in old_labels, f"Repeated archive label {old}")
+        old_labels.add(old)
+        counts[major] = counts.get(major, 0) + 1
+        require(old == f"V{major} Patch {counts[major]}", f"Archive mapping at run {run}")
+        link = f"| {item['name']} | {item['title']} | {old} | {run} |"
+        require(index.count(link) == 1, f"Release index at run {run}")
+        prev = major, series, patch
+    for major, count in counts.items():
+        require(f"#v{major}) · {count} patches" in guide, f"V{major} guide count")
+    for path in [ROOT / "CHANGELOG.md", *sorted((ROOT / "docs").glob("*.md"))]:
+        if path.name == "releases.md":
+            continue
+        content = path.read_text(encoding="utf8")
+        require(not re.search(r"\bV\d+ Patch \d+\b", content), f"Old label in {path.name}")
+        for name in re.findall(r"\bV\d+\.\d+\.\d+\b", content):
+            require(any(item["name"] == name for item in labels.values()), f"Unknown release {name}")
+
+
 def chart(rows):
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" width="940" height="624" viewBox="0 0 940 624" role="img" aria-labelledby="title desc">',
              '<title id="title">Reading order on 994 archive rubbings</title>',
-             '<desc id="desc">From V2 Patch 2 to V3 Patch 5, unnecessary splits fell from 376 to 225 and links across passages from 104 to 92. Correct links rose from 4493 to 4744.</desc>',
+             '<desc id="desc">From V2.1.2 to V3.1.5, unnecessary splits fell from 376 to 225 and links across passages from 104 to 92. Correct links rose from 4493 to 4744.</desc>',
              '<rect width="940" height="624" rx="16" fill="#f6f5ee"/>',
              '<g font-family="Segoe UI,Arial,sans-serif">']
 
@@ -29,7 +64,7 @@ def chart(rows):
         parts.append(f'<text x="{x}" y="{y}" fill="{ink}" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{escape(str(value))}</text>')
 
     label(28, 42, "Reading order on 994 archive rubbings", 24, weight=700)
-    label(912, 40, "PROJECT ORACLE   /   V3 Patch 5", 14, "#536963", 600, "end")
+    label(912, 40, "PROJECT ORACLE   /   V3.1.5", 14, "#536963", 600, "end")
     for x, title in [(24, "Release"), (141, "Unnecessary splits"), (515, "Cross-passage links"), (777, "Correct links")]:
         label(x, 83, title, 16, weight=600)
     for idx, row in enumerate(rows):
@@ -45,7 +80,7 @@ def chart(rows):
             parts.append(f'<rect x="{x}" y="{y-6}" width="{width:.2f}" height="13" rx="3" fill="{color}"/>')
             label(x+width+10, y+6, count, 16, color, 700)
         label(882, y+6, f'{row["hit_links"]:,}', 17, weight=700 if newest else 500, anchor="end")
-    label(28, 602, "Bars use the same scale. Correct links are out of 7,045. V3 Patch 5 uses matching archive drawings.", 15, "#465f58")
+    label(28, 602, "Bars use the same scale. Correct links are out of 7,045. V3.1.5 uses matching archive drawings.", 15, "#465f58")
     return "\n".join(parts + ["</g>", "</svg>", ""])
 
 
@@ -75,7 +110,7 @@ def check_data(rows, summary):
     dictionary = summary["dictionary21"]
     require(sum(dictionary["categories"].values()) == dictionary["entries"] == 236, "Phrases")
     offer = summary["offerings22"]
-    require(summary["release"] == "V3 Patch 5" and len(offer["forms"]) == 2, "Offering forms")
+    require(summary["release"] == "V3.1.5" and len(offer["forms"]) == 2, "Offering forms")
     require(sum(f["objects"] for f in offer["forms"]) == offer["target_objects"] == 12, "Objects")
     require(sum(offer["editorial"].values()) == offer["occurrences"] == 16, "Parallels")
     require([c["n"] for c in offer["grammar"]["known"]] == offer["test"], "Grammar controls")
@@ -158,7 +193,7 @@ def check_links():
 
 def check_patch_31(labels):
     report = json.loads((RESULTS / "V5-Patch-31.json").read_text(encoding="utf8"))
-    require(report["release"] == labels["63"]["name"], "Patch 31 release")
+    require(report["release"] == labels["63"]["name"], "V5.5.3 release")
     guide = report["guide"]
     require([guide[k] for k in ("cases", "positions", "passages", "records", "dictionary")]
             == [14, 29, 24, 15, 353], "Reviewed readings and dictionary")
@@ -202,7 +237,7 @@ def check_patch_31(labels):
 
 def check_patch_30(labels):
     report = json.loads((RESULTS / "V5-Patch-30.json").read_text(encoding="utf8"))
-    require(report["release"] == labels["62"]["name"], "Patch 30 release")
+    require(report["release"] == labels["62"]["name"], "V5.5.2 release")
     guide = report["guide"]
     require([guide[k] for k in ("cases", "positions", "bones", "reviewed_passages", "readings_changed")]
             == [14, 37, 24, 28, 20], "Crescent comparisons")
@@ -246,7 +281,7 @@ def check_patch_30(labels):
 
 def check_patch_29(labels):
     report = json.loads((RESULTS / "V5-Patch-29.json").read_text(encoding="utf8"))
-    require(report["release"] == labels["61"]["name"], "Patch 29 release")
+    require(report["release"] == labels["61"]["name"], "V5.5.1 release")
     b = report["retrieval"]
     require(b["reference"] == 488 and b["group_calls"] == 0, "No group transfer")
     require(b["sparse_correct"] == 15 and b["sparse_called"] == 16, "Sparse calls")
@@ -284,7 +319,7 @@ def check_patch_29(labels):
 
 def check_patch_28(labels):
     report = json.loads((RESULTS / "V5-Patch-28.json").read_text(encoding="utf8"))
-    require(report["release"] == labels["60"]["name"], "Patch 28 release")
+    require(report["release"] == labels["60"]["name"], "V5.4.6 release")
     threshold = report["protocol"]["threshold"]
     gained = lost = available = total = 0
     scarce = [0, 0, 0]
@@ -344,13 +379,13 @@ def check_patch_28(labels):
         t = overlap[k]["retrieval"]
         require(t["shape"] < t["combined"] <= t["available"], "Rechecked spellings")
     r = report["reader"]
-    require(r["total"] == 17150 and r["passages"] == 15 and r["positions"] == 22, "Patch 28 reader")
+    require(r["total"] == 17150 and r["passages"] == 15 and r["positions"] == 22, "V5.4.6 reader")
     require(not r["default_order_changed"] and not r["rank_changes"] and not r["new_decipherments"], "Preserve archive")
 
 
 def check_patch_27(labels):
     report = json.loads((RESULTS / "V5-Patch-27.json").read_text(encoding="utf8"))
-    require(report["release"] == labels["59"]["name"], "Patch 27 release")
+    require(report["release"] == labels["59"]["name"], "V5.4.5 release")
     groups = report["whole_rubbings"]
     for key, n in [("screened", 964), ("historical", 994), ("independent", 748)]:
         row = groups[key]
@@ -404,7 +439,7 @@ def check_patch_27(labels):
 
 def check_patch_26(labels):
     report = json.loads((RESULTS / "V5-Patch-26.json").read_text(encoding="utf8"))
-    require(report["release"] == labels["58"]["name"], "Patch 26 release")
+    require(report["release"] == labels["58"]["name"], "V5.4.4 release")
     for kind, n in [("broad", 116), ("family", 81)]:
         a = report["three_contexts"][kind]
         x = a["correct"]
@@ -436,7 +471,7 @@ def check_patch_26(labels):
 
 def check_patch_25(labels):
     report = json.loads((RESULTS / "V5-Patch-25.json").read_text(encoding="utf8"))
-    require(report["release"] == labels["57"]["name"], "Patch 25 release")
+    require(report["release"] == labels["57"]["name"], "V5.4.3 release")
     shared = report["overlap"]
     require(shared["groups"]["base"] - shared["groups"]["visual"] == shared["visual"] == 30, "Image screen")
     require(shared["groups"]["inclusive"] < shared["groups"]["visual"], "Further catalogue precautions")
@@ -473,7 +508,7 @@ def check_patch_25(labels):
 
 def check_patch_24(labels):
     data = json.loads((RESULTS / "V5-Patch-24.json").read_text(encoding="utf8"))
-    require(data["release"] == labels["56"]["name"], "Patch 24 release")
+    require(data["release"] == labels["56"]["name"], "V5.4.2 release")
     reader = data["reader"]
     require(reader["archive"] == 17150 and reader["columns"] == 141, "Archive coverage")
     require(reader["order_paraphrases"] + reader["edition_paraphrases"] == 16, "Reader interpretations")
@@ -508,7 +543,7 @@ def check_patch_24(labels):
 
 def check_patch_23(labels):
     data = json.loads((RESULTS / "V5-Patch-23.json").read_text(encoding="utf8"))
-    require(data["release"] == labels["55"]["name"], "Patch 23 release")
+    require(data["release"] == labels["55"]["name"], "V5.4.1 release")
     r = data["reader"]
     require(r["passages"] == 17150 and r["reviewed"] == 202 and r["positions"] == 2400, "Reading notes")
     require(r["dictionary"] == 329 and r["open"] == data["screen"]["active"] == 3, "Reader lists")
@@ -549,6 +584,7 @@ def main():
     labels = json.loads((RESULTS / "releases.json").read_text(encoding="utf8"))
     require(all(labels[str(r["archive_run"])]["name"] == r["release"] for r in rows), "Release number mismatch")
     require(len(set(r["name"] for r in labels.values())) == len(labels), "Duplicate release name")
+    check_series(labels)
     check_data(rows, summary)
     path = RESULTS / "reading-order.svg"
     image = chart(rows)
@@ -615,7 +651,7 @@ def main():
     screen = cross["screen"]
     require(screen["consistent"] <= screen["recurring"] <= screen["grouped"] <= screen["usable_positions"], "Cross-bone screen")
     for key, row in cross["order"].items():
-        require(row["old_hits"] == study["order"][key]["hits"], "Patch 7 paths")
+        require(row["old_hits"] == study["order"][key]["hits"], "V5.1.7 paths")
         require(row["old_hits"] + row["added"] == row["hits"] and row["lost"] == 0, "Link changes")
     require(cross["reader"]["total"] == 17150 and not cross["reader"]["rank_changes"], "Passage counts")
     shape = json.loads((RESULTS / "V5-Patch-10.json").read_text(encoding="utf8"))
@@ -819,7 +855,7 @@ def main():
     require(chart_path.read_text(encoding="utf-8") == context, "Rebuild the context chart with --render")
     ElementTree.parse(chart_path)
     guide = (ROOT / "docs/patch-guide.md").read_text(encoding="utf-8")
-    listed = re.findall(r"^\| \*\*(V\d+ Patch \d+)\*\* \|", guide, re.M)
+    listed = re.findall(r"^\| \*\*(V\d+\.\d+\.[1-9])\*\* \|", guide, re.M)
     require(sorted(listed) == sorted(entry["name"] for entry in labels.values()), "Patch guide coverage")
     check_patch_23(labels)
     check_patch_24(labels)
@@ -831,7 +867,7 @@ def main():
     check_patch_30(labels)
     check_patch_31(labels)
     check_links()
-    print("Verified milestone totals, archived benchmarks, figures and local links.")
+    print("Verified release numbering, milestone totals, archived benchmarks, figures and local links.")
 
 
 if __name__ == "__main__":

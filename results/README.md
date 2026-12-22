@@ -24,41 +24,41 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
-| V5 Patch 31 | [A feast or a group of people?](../docs/V5-Patch-31.md) | [JSON](V5-Patch-31.json) |
-| V5 Patch 30 | [Tonight or this month?](../docs/V5-Patch-30.md) | [JSON](V5-Patch-30.json) |
-| V5 Patch 29 | [Reading numbers, names and commands](../docs/V5-Patch-29.md) | [JSON](V5-Patch-29.json) |
-| V5 Patch 28 | [One shape, four contexts and five readings on HD467](../docs/V5-Patch-28.md) | [JSON](V5-Patch-28.json) |
-| V5 Patch 27 | [A possible hunting rite and 964 whole rubbings](../docs/V5-Patch-27.md) | [JSON](V5-Patch-27.json) |
-| V5 Patch 26 | [Arrival, offerings and disputed passage endings](../docs/V5-Patch-26.md) | [JSON](V5-Patch-26.json) |
-| V5 Patch 25 | [Shared images and competing readings](../docs/V5-Patch-25.md) | [JSON](V5-Patch-25.json) |
-| V5 Patch 24 | [Words held out of training and seven order reviews](../docs/V5-Patch-24.md) | [JSON](V5-Patch-24.json) |
-| V5 Patch 23 | [Millet, unusual endings and shuffled signs](../docs/V5-Patch-23.md) | [JSON](V5-Patch-23.json) |
-| V5 Patch 22 | [Ten-day questions](../docs/V5-Patch-22.md) | [JSON](V5-Patch-22.json) |
-| V5 Patch 21 | [Reading order](../docs/V5-Patch-21.md) | [JSON](V5-Patch-21.json) |
-| V5 Patch 20 | [Line endings and crack notes](../docs/V5-Patch-20.md) | [JSON](V5-Patch-20.json) |
-| V5 Patch 19 | [Month or evening](../docs/V5-Patch-19.md) | [JSON](V5-Patch-19.json) |
-| V5 Patch 18 | [Whole rubbings](../docs/V5-Patch-18.md) | [JSON](V5-Patch-18.json) |
-| V5 Patch 17 | [Titles and dates](../docs/V5-Patch-17.md) | [JSON](V5-Patch-17.json) |
-| V5 Patch 16 | [The ritual calendar](../docs/V5-Patch-16.md) | [JSON](V5-Patch-16.json) |
-| V5 Patch 15 | [Lookalikes for 祭 (jì)](../docs/V5-Patch-15.md) | [JSON](V5-Patch-15.json) |
-| V5 Patch 14 | [Repeated names](../docs/V5-Patch-14.md) | [JSON](V5-Patch-14.json) |
-| V5 Patch 13 | [Handwriting](../docs/V5-Patch-13.md) | [JSON](V5-Patch-13.json) |
-| V5 Patch 12 | [Names and variants](../docs/V5-Patch-12.md) | [JSON](V5-Patch-12.json) |
-| V5 Patch 11 | [Parts of a sign](../docs/V5-Patch-11.md) | [JSON](V5-Patch-11.json) |
-| V5 Patch 10 | [Shape and grammar](../docs/V5-Patch-10.md) | [JSON](V5-Patch-10.json) |
-| V5 Patch 9 | [Campaign targets](../docs/V5-Patch-9.md) | [JSON](V5-Patch-9.json) |
-| V5 Patch 8 | [Ritual recipients and places](../docs/V5-Patch-8.md) | [JSON](V5-Patch-8.json) |
-| V5 Patch 7 | [Matching historical scans](../docs/V5-Patch-7.md) | [JSON](V5-Patch-7.json) |
-| V4 Patch 5 | [Catalogue gaps](../docs/V4-Patch-5.md) | [JSON](V4-Patch-5.json) |
-| V3 Patch 6 | [The white animal](../docs/animal-review.md) | [JSON](animal-review.json) |
+| V5.5.3 | [A feast or a group of people?](../docs/V5-Patch-31.md) | [JSON](V5-Patch-31.json) |
+| V5.5.2 | [Tonight or this month?](../docs/V5-Patch-30.md) | [JSON](V5-Patch-30.json) |
+| V5.5.1 | [Reading numbers, names and commands](../docs/V5-Patch-29.md) | [JSON](V5-Patch-29.json) |
+| V5.4.6 | [One shape, four contexts and five readings on HD467](../docs/V5-Patch-28.md) | [JSON](V5-Patch-28.json) |
+| V5.4.5 | [A possible hunting rite and 964 whole rubbings](../docs/V5-Patch-27.md) | [JSON](V5-Patch-27.json) |
+| V5.4.4 | [Arrival, offerings and disputed passage endings](../docs/V5-Patch-26.md) | [JSON](V5-Patch-26.json) |
+| V5.4.3 | [Shared images and competing readings](../docs/V5-Patch-25.md) | [JSON](V5-Patch-25.json) |
+| V5.4.2 | [Words held out of training and seven order reviews](../docs/V5-Patch-24.md) | [JSON](V5-Patch-24.json) |
+| V5.4.1 | [Millet, unusual endings and shuffled signs](../docs/V5-Patch-23.md) | [JSON](V5-Patch-23.json) |
+| V5.3.7 | [Ten-day questions](../docs/V5-Patch-22.md) | [JSON](V5-Patch-22.json) |
+| V5.3.6 | [Reading order](../docs/V5-Patch-21.md) | [JSON](V5-Patch-21.json) |
+| V5.3.5 | [Line endings and crack notes](../docs/V5-Patch-20.md) | [JSON](V5-Patch-20.json) |
+| V5.3.4 | [Month or evening](../docs/V5-Patch-19.md) | [JSON](V5-Patch-19.json) |
+| V5.3.3 | [Whole rubbings](../docs/V5-Patch-18.md) | [JSON](V5-Patch-18.json) |
+| V5.3.2 | [Titles and dates](../docs/V5-Patch-17.md) | [JSON](V5-Patch-17.json) |
+| V5.3.1 | [The ritual calendar](../docs/V5-Patch-16.md) | [JSON](V5-Patch-16.json) |
+| V5.2.8 | [Lookalikes for 祭 (jì)](../docs/V5-Patch-15.md) | [JSON](V5-Patch-15.json) |
+| V5.2.7 | [Repeated names](../docs/V5-Patch-14.md) | [JSON](V5-Patch-14.json) |
+| V5.2.6 | [Handwriting](../docs/V5-Patch-13.md) | [JSON](V5-Patch-13.json) |
+| V5.2.5 | [Names and variants](../docs/V5-Patch-12.md) | [JSON](V5-Patch-12.json) |
+| V5.2.4 | [Parts of a sign](../docs/V5-Patch-11.md) | [JSON](V5-Patch-11.json) |
+| V5.2.3 | [Shape and grammar](../docs/V5-Patch-10.md) | [JSON](V5-Patch-10.json) |
+| V5.2.2 | [Campaign targets](../docs/V5-Patch-9.md) | [JSON](V5-Patch-9.json) |
+| V5.2.1 | [Ritual recipients and places](../docs/V5-Patch-8.md) | [JSON](V5-Patch-8.json) |
+| V5.1.7 | [Matching historical scans](../docs/V5-Patch-7.md) | [JSON](V5-Patch-7.json) |
+| V4.1.5 | [Catalogue gaps](../docs/V4-Patch-5.md) | [JSON](V4-Patch-5.json) |
+| V3.1.6 | [The white animal](../docs/animal-review.md) | [JSON](animal-review.json) |
 
 ### Earlier benchmarks
 
 - [Recurring signs](../docs/V3-Patch-4.md) · [Chart](context-transfer.svg) · [Notebook](../analysis/cross-bone-V3-Patch-4.ipynb)
 - [Offerings](../docs/V3-Patch-5.md) · [Chart](offerings.svg) · [Notebook](../analysis/offerings-V3-Patch-5.ipynb)
-- [Reading order through V3 Patch 5](../docs/evaluation.md) · [Chart](reading-order.svg) · [CSV](reading-order.csv)
+- [Reading order through V3.1.5](../docs/evaluation.md) · [Chart](reading-order.svg) · [CSV](reading-order.csv)
 
-The [early summary](summary.json) covers work through V3 Patch 5. Use the [run index](../docs/releases.md) or its [JSON mapping](releases.json) to match an archive identifier with a patch. See [Sources](../docs/sources.md) for the underlying collections.
+The [early summary](summary.json) covers work through V3.1.5. Use the [run index](../docs/releases.md) or its [JSON mapping](releases.json) to match an archive identifier with a patch. See [Sources](../docs/sources.md) for the underlying collections.
 
 ## Verify the results
 

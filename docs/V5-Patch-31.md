@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Measurements](../results/V5-Patch-31.json)
 
-**V5 Patch 31** · Following one disputed sign across inscriptions
+**V5.5.3** · Following one disputed sign across inscriptions
 
 On **HD391** the same mark appears in four short passages. When we read the entire rubbing, the detector found three of them. The first reader gave those three different labels. We tried a different question. Given examples from other bones, where else on this page would the same shape appear?
 

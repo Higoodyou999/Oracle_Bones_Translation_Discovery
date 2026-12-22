@@ -1,4 +1,4 @@
-# V5 Patch 17 · A lord, a day and two open signs
+# V5.3.2 · A lord, a day and two open signs
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-17.json)
 
@@ -73,4 +73,4 @@ One interpretation in the 1,998-passage grammar set changed. All 17,150 archive 
 
 Images, database transcriptions, training files, model weights and case-level exports stay in the local research archive. The public release includes aggregate results, limitations and references. The source checks used readable text in the linked editions. The illustrated comparisons use local archive images.
 
-[← V5 Patch 16](V5-Patch-16.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 18 →](V5-Patch-18.md)
+[← V5.3.1](V5-Patch-16.md) · [All V5 patches](patch-guide.md#v5) · [V5.3.3 →](V5-Patch-18.md)

@@ -1,5 +1,5 @@
 {
-  "release": "V5 Patch 27",
+  "release": "V5.4.5",
   "scope": "Full rubbing tests use whole pages. Components, sign retrieval and grammar use supplied sign positions. Spelling labels are a proxy for meaning.",
   "whole_rubbings": {
     "screened": {

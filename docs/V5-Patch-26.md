@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Measurements](../results/V5-Patch-26.json)
 
-**V5 Patch 26** · Shang grammar and passage translation
+**V5.4.4** · Shang grammar and passage translation
 
 In **HD371.2**, a diviner considers whether a visitor will arrive in time. In **HD276**, a ritual might bring an ancestress into someone’s presence. The two questions have different stakes. The same verb, **各** (*gè*, to arrive), fits both.
 

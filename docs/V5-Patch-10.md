@@ -1,4 +1,4 @@
-# V5 Patch 10 · Testing fifteen readings with shape and grammar
+# V5.2.3 · Testing fifteen readings with shape and grammar
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-10.json)
 
@@ -27,7 +27,7 @@
 | 14 | H35530 | An ancestor or date | The calendar supplies several competing terms. |
 | 15 | H23091 | A possible name in a calendar | The model’s royal name is unstable. |
 
-The rankings reflect the evidence for each focus passage. The review covers **160 positions in 157 passages**. We used the 128 contexts selected in Patch 9 to prevent one repeated formula or bone from dominating a group. We kept the original sign codes and catalogue readings. The strict list of four unresolved forms gained no new entries.
+The rankings reflect the evidence for each focus passage. The review covers **160 positions in 157 passages**. We used the 128 contexts selected in V5.2.2 to prevent one repeated formula or bone from dominating a group. We kept the original sign codes and catalogue readings. The strict list of four unresolved forms gained no new entries.
 
 ## Hidden controls first
 
@@ -54,15 +54,15 @@ A separate four-way role classifier got 4,643 of 9,287 known examples right. It 
 
 Eight new networks analyzed 34,328 candidate pairs in training, including 1,829 reference links. Each image was evaluated in its own coordinates. We matched visual detections across the two scans and selected a rule on 48 calibration regions. All counts below use projected reference order on 46 comparison regions with 311 reference links. These regions have been used in earlier trials, so results are exploratory.
 
-| Comparison | Correct links | Proposed | Extra correct links over Patch 7 | Extra errors |
+| Comparison | Correct links | Proposed | Extra correct links over V5.1.7 | Extra errors |
 | --- | ---: | ---: | ---: | ---: |
-| Patch 7 default | 233 | 290 | 0 | 0 |
-| Patch 9 | 235 | 293 | 2 | 1 |
-| Patch 10, two native scans | 234 | 291 | 1 | 0 |
+| V5.1.7 default | 233 | 290 | 0 | 0 |
+| V5.2.2 | 235 | 293 | 2 | 1 |
+| V5.2.3, two native scans | 234 | 291 | 1 | 0 |
 | Equal weights across three paired models | 235 | 293 | 2 | 1 |
 
-The new comparison retained H4087 and dropped the unsupported addition on H10194. It also missed the correct addition on H8154. The combined trial tied Patch 9. The reader keeps the earlier paths and offers the conservative comparison separately for 40 changed regions across all partitions.
+The new comparison retained H4087 and dropped the unsupported addition on H10194. It also missed the correct addition on H8154. The combined trial tied V5.2.2. The reader keeps the earlier paths and offers the conservative comparison separately for 40 changed regions across all partitions.
 
 **Thirteen passage drafts changed** in Traditional Chinese, Mandarin pinyin and English. The 17,150 completeness ranks and verification levels stay fixed. Glosses and pinyin describe modern readings. They do not reconstruct Shang pronunciation.
 
-[← V5 Patch 9](V5-Patch-9.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 11 →](V5-Patch-11.md)
+[← V5.2.2](V5-Patch-9.md) · [All V5 patches](patch-guide.md#v5) · [V5.2.4 →](V5-Patch-11.md)

@@ -1,4 +1,4 @@
-# V5 Patch 8 · Who received the offering on H33348?
+# V5.2.1 · Who received the offering on H33348?
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-8.json)
 
@@ -48,7 +48,7 @@ We compared predicted directed links with projected catalogue links. These are r
 
 | Trial | Correct | Proposed | Reference | Decision |
 | --- | ---: | ---: | ---: | --- |
-| Patch 7 | 233 | 290 | 311 | Default |
+| V5.1.7 | 233 | 290 | 311 | Default |
 | Additional training on other bones | 232 | 287 | 311 | Rejected after losing a link on H12968 |
 | Lower-score endpoints | 233 | 290 | 311 | No improvement |
 | Paired detector views | 235 | 294 | 311 | Optional comparison |
@@ -63,4 +63,4 @@ H32277 and H32278 now lead the four research priorities as a possible stopping p
 
 Eleven provisional passages have revised Traditional Chinese, Mandarin pinyin and English. All 17,150 passage completeness scores, ranks and verification levels remain unchanged. The next useful tests are independent ritual-place controls and unrelated contexts for the possible destination.
 
-[← V5 Patch 7](V5-Patch-7.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 9 →](V5-Patch-9.md)
+[← V5.1.7](V5-Patch-7.md) · [All V5 patches](patch-guide.md#v5) · [V5.2.2 →](V5-Patch-9.md)

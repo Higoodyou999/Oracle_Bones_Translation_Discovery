@@ -1,4 +1,4 @@
-# V5 Patch 11 · A possible name and a test of the libation reading
+# V5.2.4 · A possible name and a test of the libation reading
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-11.json)
 
@@ -50,15 +50,15 @@ The link models added local ink density, stroke transitions, distance and direct
 
 | Layer | Correct | Proposed | Reference |
 | --- | ---: | ---: | ---: |
-| Patch 7 default | 233 | 290 | 311 |
-| Patch 10 conservative | 234 | 291 | 311 |
-| Patch 11 raw | 236 | 294 | 311 |
-| Patch 11 with existing paths kept separate | 236 | 293 | 311 |
+| V5.1.7 default | 233 | 290 | 311 |
+| V5.2.3 conservative | 234 | 291 | 311 |
+| V5.2.4 raw | 236 | 294 | 311 |
+| V5.2.4 with existing paths kept separate | 236 | 293 | 311 |
 
-The raw model gained links on H4087, H20208 and H542 over Patch 7. It also joined two paths on H4087 incorrectly. We then preserved Patch 10 links and prohibited connections between already established paths. That removed the wrong bridge on this comparison. **The rule was introduced after inspecting the error.** It needs a fresh test and remains an optional layer. There are 73 changed overlays across all partitions.
+The raw model gained links on H4087, H20208 and H542 over V5.1.7. It also joined two paths on H4087 incorrectly. We then preserved V5.2.3 links and prohibited connections between already established paths. That removed the wrong bridge on this comparison. **The rule was introduced after inspecting the error.** It needs a fresh test and remains an optional layer. There are 73 changed overlays across all partitions.
 
 ## Reader changes
 
 Eight provisional translations changed in Traditional Chinese, Mandarin pinyin and English. H9055 remains third in the 15-lead review. H22698 moves from fourth to sixth and is listed by ritual function only. No change was made to the strict list of four unresolved forms, the original catalogue, the 17,150 passage completeness ranks or their verification levels.
 
-[← V5 Patch 10](V5-Patch-10.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 12 →](V5-Patch-12.md)
+[← V5.2.3](V5-Patch-10.md) · [All V5 patches](patch-guide.md#v5) · [V5.2.5 →](V5-Patch-12.md)

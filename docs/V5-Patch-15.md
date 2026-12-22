@@ -1,4 +1,4 @@
-# V5 Patch 15 · Five lookalikes and the reading of H22698
+# V5.2.8 · Five lookalikes and the reading of H22698
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-15.json)
 
@@ -23,7 +23,7 @@ The prior model accepted H22698 in four of five runs under a different rule. The
 
 The first test excluded the five objects from fitting and calibration while allowing examples of the same written signs on other bones. All five were rejected as jì. The harder test removed an entire competing sign type and every associated object each time.
 
-| Earlier false positive | Patch 14 votes with its type hidden | Patch 15 votes with its type hidden |
+| Earlier false positive | V5.2.7 votes with its type hidden | V5.2.8 votes with its type hidden |
 | --- | ---: | ---: |
 | H25246 | 4 | 0 |
 | H25140 | 5 | 0 |
@@ -39,8 +39,8 @@ The separate visual check alone would have reduced the original five errors to t
 
 | Test | Correct jì calls | False jì calls |
 | --- | ---: | ---: |
-| Patch 14, held objects with familiar labels | 43 / 51 | 0 / 1,016 |
-| Patch 15, held objects with familiar labels | 41 / 51 | 0 / 1,016 |
+| V5.2.7, held objects with familiar labels | 43 / 51 | 0 / 1,016 |
+| V5.2.8, held objects with familiar labels | 41 / 51 | 0 / 1,016 |
 | Additional objects outside the visual benchmark | 7 / 9 | 0 / 185 |
 
 The additional 194 positions came from 163 objects separate from the visual training, comparison, reference and target objects. Only nine carried a known jì label. In the withheld-type tests the same nine examples were checked repeatedly. Depending on which competing label was hidden, the model retained five to seven of the nine. The test with H25246’s sign type hidden retained five. The lower false-positive count comes with real missed readings.
@@ -55,8 +55,8 @@ Ten models reviewed proposed changes to the earlier paths, with one fifth of the
 
 | Optional layer on the same 46 comparison regions | Correct links | Proposed links | F1 against 311 reference links |
 | --- | ---: | ---: | ---: |
-| Patch 14 | 238 | 295 | 78.55% |
-| Patch 15 | 238 | 293 | 78.81% |
+| V5.2.7 | 238 | 295 | 78.55% |
+| V5.2.8 | 238 | 293 | 78.81% |
 
 The check retained the corrections on H11885 and H35636 while withholding unsupported links on H5756 and H10194. It also dropped three correct additions on calibration regions. The comparison regions have been examined previously, and the stricter layer remains optional.
 
@@ -69,4 +69,4 @@ The check retained the corrections on H11885 and H35636 while withholding unsupp
 
 **What would move this forward?** A clear example of the same form in a different grammatical setting could help distinguish jì from its closest alternatives. Independent evidence linking the form to that specific rite is still needed. No new word was verified today.
 
-[← V5 Patch 14](V5-Patch-14.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 16 →](V5-Patch-16.md)
+[← V5.2.7](V5-Patch-14.md) · [All V5 patches](patch-guide.md#v5) · [V5.3.1 →](V5-Patch-16.md)

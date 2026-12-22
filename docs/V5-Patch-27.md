@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Measurements](../results/V5-Patch-27.json)
 
-**V5 Patch 27** · Shang grammar and reading whole rubbings
+**V5.4.5** · Shang grammar and reading whole rubbings
 
 On **H35903**, a diviner asks about a rite for Ancestor Jiǎ. One sign stands between the ancestor’s name and the prospect of incurring fault.
 
@@ -57,7 +57,7 @@ The target spelling was excluded from role training and hidden in the surroundin
 
 ## Reading whole rubbings
 
-> **Follow-up in Patch 28.** H32277 and H32278 share three passages in a similar layout and fell on opposite sides of this training split. The [repeated-passage check](V5-Patch-28.md#what-changes-when-passages-repeat) reports results with this pair and wider parallels excluded.
+> **Follow-up in V5.4.6.** H32277 and H32278 share three passages in a similar layout and fell on opposite sides of this training split. The [repeated-passage check](V5-Patch-28.md#what-changes-when-passages-repeat) reports results with this pair and wider parallels excluded.
 
 **Changing word labels alone recovered 48 complete passages and lost 13.** The reader now lets you compare all 964 screened rubbings, including the losses. The original order remains the default.
 

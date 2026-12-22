@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Measurements](../results/V5-Patch-23.json)
 
-**V5 Patch 23** · Shang grammar and passage translation
+**V5.4.1** · Shang grammar and passage translation
 
 Five instances of the same sign were blank in our local catalogue. In three passages a lord asks for something. In two others the item accompanies a sacrifice. Could the same word fit both uses?
 

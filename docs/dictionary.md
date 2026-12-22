@@ -1,6 +1,6 @@
 # Phrase dictionary · 甲骨文
 
-[Project overview](../README.md) · [V3 Patch 4 results](V3-Patch-4.md)
+[Project overview](../README.md) · [V3.1.4 results](V3-Patch-4.md)
 
 The offline reader now has a **Dictionary** tab. Search by Traditional Chinese, pinyin with or without tone marks, English wording or a catalogue number. Counts refer to contiguous sequences of known catalogue signs. Each example opens the corresponding passage. The dictionary supplies working interpretations based on the archive and cited research. The pronunciation aids use modern Mandarin.
 

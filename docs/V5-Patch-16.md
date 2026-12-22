@@ -1,4 +1,4 @@
-# V5 Patch 16 · A food offering and an ancestor’s name
+# V5.3.1 · A food offering and an ancestor’s name
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-16.json)
 
@@ -93,4 +93,4 @@ There are 18 revised interpretations on 14 records, with Traditional Chinese, mo
 
 The archive contains the source-data manifests, scripts, model files, error tables and comparisons. Public project notes contain aggregate measurements and references. They omit images, transcriptions from third-party databases and model weights.
 
-[← V5 Patch 15](V5-Patch-15.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 17 →](V5-Patch-17.md)
+[← V5.2.8](V5-Patch-15.md) · [All V5 patches](patch-guide.md#v5) · [V5.3.2 →](V5-Patch-17.md)

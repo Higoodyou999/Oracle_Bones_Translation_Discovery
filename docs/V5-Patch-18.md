@@ -1,4 +1,4 @@
-# V5 Patch 18 · More complete paths on whole rubbings
+# V5.3.3 · More complete paths on whole rubbings
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-18.json)
 
@@ -72,4 +72,4 @@ All 17,150 translation scores, grades on 196 reviewed positions, the existing in
 
 The public record contains aggregate counts. Research images, transcriptions, fitted weights and per-position results stay in the local archive.
 
-[← V5 Patch 17](V5-Patch-17.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 19 →](V5-Patch-19.md)
+[← V5.3.2](V5-Patch-17.md) · [All V5 patches](patch-guide.md#v5) · [V5.3.4 →](V5-Patch-19.md)

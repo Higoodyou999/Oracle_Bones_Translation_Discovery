@@ -1,4 +1,4 @@
-# V5 Patch 12 · Does the sign match 行 or 祭?
+# V5.2.5 · Does the sign match 行 or 祭?
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-12.json)
 
@@ -32,7 +32,7 @@ The exact word remains a hypothesis for H22698 alone. The catalogue grouping app
 
 ## What was tested first?
 
-The GPU runs reused two frozen visual encoders trained on 22,539 image pairs across 302 other signs. Five new visual matchers learned from 5,268 example positions across 239 signs. Threshold selection used 534 examples of 36 separate signs. Twenty visual test types were absent from encoder and matcher training. The benchmark is the same one used in Patch 11. It is a held-out comparison, with labels available for reference retrieval.
+The GPU runs reused two frozen visual encoders trained on 22,539 image pairs across 302 other signs. Five new visual matchers learned from 5,268 example positions across 239 signs. Threshold selection used 534 examples of 36 separate signs. Twenty visual test types were absent from encoder and matcher training. The benchmark is the same one used in V5.2.4. It is a held-out comparison, with labels available for reference retrieval.
 
 | Test on 1,800 masked known positions | Result |
 | --- | ---: |
@@ -49,4 +49,4 @@ Two conservative link checks made no changes. A third GPU model trained on bound
 
 The new list holds 19 possible place, polity or mixed site forms covering 81 occurrences. The active shape and grammar ranking has 13 entries. Two of the four independently screened unresolved forms remain active. Three passage drafts changed in English, Traditional Chinese and pinyin. All 17,150 passage completeness scores, ranks, source texts and verification levels are preserved.
 
-[← V5 Patch 11](V5-Patch-11.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 13 →](V5-Patch-13.md)
+[← V5.2.4](V5-Patch-11.md) · [All V5 patches](patch-guide.md#v5) · [V5.2.6 →](V5-Patch-13.md)

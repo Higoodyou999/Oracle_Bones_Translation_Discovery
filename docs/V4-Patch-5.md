@@ -1,4 +1,4 @@
-# V4 Patch 5 · A missing label can hide a known sign
+# V4.1.5 · A missing label can hide a known sign
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V4-Patch-5.json) · [Archive IDs](releases.md)
 
@@ -64,7 +64,7 @@ The expanded animal comparison trained on 69 line-labelled positions from 38 obj
 
 The optional contrast pass and surface-mark filter preserve the original image. Short reversal trials lost more known pairs than they recovered in development, so that rule was disabled. The filter flags possible surface marks separately from the main paths. A location without a matching annotation is not necessarily damage.
 
-| Split | Previous default, V4 Patch 3 | V4 Patch 5 trial |
+| Split | Previous default, V4.1.3 | V4.1.5 trial |
 |---|---:|---:|
 | 265 development plates | 745 / 1,259 | 749 / 1,259 |
 | 40 held-out plates | 96 / 194 | 96 / 194 |

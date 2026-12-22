@@ -1,4 +1,4 @@
-# V5 Patch 20 · A missing ending, a suspect negative and a separate crack note
+# V5.3.5 · A missing ending, a suspect negative and a separate crack note
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-20.json)
 
@@ -69,4 +69,4 @@ In a 537-label gallery, unseen training labels had separate, labelled references
 
 The local reader adds 52 interpretations on 39 objects, 438 position notes, 89 comparisons and 19 phrases for a total of 295. Its evidence ranking is editorial. All 17,150 historical passage ranks, 196 verification records and place holds are preserved. Modern Mandarin pinyin is a reading aid. Unassigned sounds remain blank. HD280 and H33348 remain the only active unknown-sign entries. The public release includes aggregate checks. Source images, full transcriptions and model files stay local.
 
-[← V5 Patch 19](V5-Patch-19.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 21 →](V5-Patch-21.md)
+[← V5.3.4](V5-Patch-19.md) · [All V5 patches](patch-guide.md#v5) · [V5.3.6 →](V5-Patch-21.md)

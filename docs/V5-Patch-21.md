@@ -1,4 +1,4 @@
-# V5 Patch 21 · Separating wind passages and checking lost links on whole rubbings
+# V5.3.6 · Separating wind passages and checking lost links on whole rubbings
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-21.json)
 
@@ -8,13 +8,13 @@ In **Ranked translations → Compare rubbing order**, select a rubbing, then use
 
 ## How we checked the model
 
-We kept all 9,112 proposals, estimated labels and decisions about main-text signs from [Patch 18](V5-Patch-18.md). The new model compares up to four positions on each side of a potential break. We trained it on the NVIDIA GPU using nearby text from the same bone, interruptions and missing positions. One network combined sign evidence and layout. Another used layout alone. The selected setting averages the two when revising links. A third network used sign evidence without the same layout features.
+We kept all 9,112 proposals, estimated labels and decisions about main-text signs from [V5.3.3](V5-Patch-18.md). The new model compares up to four positions on each side of a potential break. We trained it on the NVIDIA GPU using nearby text from the same bone, interruptions and missing positions. One network combined sign evidence and layout. Another used layout alone. The selected setting averages the two when revising links. A third network used sign evidence without the same layout features.
 
 The fitting pool had 7,419 images. We used 135,808 training windows, 11,705 validation examples and a separate set of 992 calibration pages. We first explored 1,268 settings and then screened 1,572 for the wider comparison. Fourteen satisfied the joint calibration checks and six had a positive utility in all five folds. The selected setting reduced splits by four and crossings by three on calibration. We fixed the settings and alternatives before scoring on 994 images from 990 object groups. Earlier releases have used this benchmark. Generalization to other collections remains untested.
 
 ## Results with the same detections
 
-| Measure | Patch 18 | Patch 21 | Change |
+| Measure | V5.3.3 | V5.3.6 | Change |
 |---|---:|---:|---:|
 | Correct links out of 7,045 | 5,077 | 5,081 | +4 |
 | Proposed links | 6,628 | 6,621 | −7 |
@@ -41,4 +41,4 @@ We also tried learning from image strips between neighboring signs. Against a ma
 
 The local reader adds six interpretations in English and Traditional Chinese, modern Mandarin pinyin, 60 position notes and four dictionary entries. Twenty-seven passages changed their measured visual results. This moved 1,344 positions in the separate visual ranking. All 17,150 historical translation ranks, 196 review grades and place holds are preserved. No word is newly deciphered. The public repository contains the method and aggregate checks. Images, position-level exports and weights remain local.
 
-[← V5 Patch 20](V5-Patch-20.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 22 →](V5-Patch-22.md)
+[← V5.3.5](V5-Patch-20.md) · [All V5 patches](patch-guide.md#v5) · [V5.3.7 →](V5-Patch-22.md)

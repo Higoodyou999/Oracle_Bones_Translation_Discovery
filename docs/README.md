@@ -13,6 +13,16 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 - **Reading the margins.** A [loose mark on HD454](V5-Patch-20.md) may complete a line. Other nearby marks may describe the divination crack itself.
 - **Comparing scans.** [Matching fragments](V5-Patch-7.md) explains how different views of the same object stay together during testing.
 
+## Open readings
+
+| Inscription | What the evidence supports | What remains uncertain |
+| --- | --- | --- |
+| [H1448](research-log.md#h1448) | 勿□于大甲 (*wù □ yú Dà Jiǎ*) suggests withholding an action for Dà Jiǎ. | The specific rite. A larger set of alternatives displaced the first visual match on six of seven images. |
+| [H35903](V5-Patch-27.md#one-sign-on-16-objects) | A ritual for Ancestor Jiǎ, possibly related to hunting. | The form could refer to an act before or after a hunt. |
+| [HD391](V5-Patch-31.md) | Four passages repeat a mark in proposals about preparing a space. | It could name an occasion such as a banquet, or the people to be accommodated. |
+
+These are research questions. The examples have no confirmed new decipherment. Compare [a gap with a published reading](V5-Patch-23.md).
+
 ## What can a sign mean?
 
 | Question | Where to look |
@@ -39,5 +49,5 @@ On **H22698**, shape and grammar suggested an ancestral rite. [A comparison with
 ## Reference shelf
 
 - [Phrase dictionary](dictionary.md) · [Field notes](field-notes.md) · [Sources and usage rights](sources.md)
-- [Evaluation methods through V3 Patch 5](evaluation.md) · [Results by study](../results/README.md) · [Experiment template](experiment-template.md)
+- [Evaluation methods through V3.1.5](evaluation.md) · [Results by study](../results/README.md) · [Experiment template](experiment-template.md)
 - [Early research archive](research-archive.md) · [Historical experiment plans](next-experiment.md) · [Archive run index](releases.md)

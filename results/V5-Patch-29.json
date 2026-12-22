@@ -1,5 +1,5 @@
 {
-  "release": "V5 Patch 29",
+  "release": "V5.5.1",
   "purpose": "Compare similar forms in numbers, names and commands. Labels are unchanged. All identity probes use annotated crops and supplied local order.",
   "hardware": "NVIDIA GeForce RTX 5070 Ti",
   "retrieval": {

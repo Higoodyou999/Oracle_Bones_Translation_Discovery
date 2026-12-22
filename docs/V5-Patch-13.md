@@ -1,4 +1,4 @@
-# V5 Patch 13 · A name, a spelling and two sets of ritual signs
+# V5.2.6 · A name, a spelling and two sets of ritual signs
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-13.json)
 
@@ -47,7 +47,7 @@ The reader now separates 39 carvings on 33 bones for inspection. The two methods
 
 The learned similarity model joined 35 and isolated four. Ward clustering suggested eight and 31. Intersecting those partitions leaves the four forked examples, the 31 stacked examples and four isolated ones. The broader split scored 0.157 against a calibrated threshold of 0.185. **These are provisional viewing groups.** Leaving out one object often preserved the groupings, but the between-group separation was weak.
 
-Only H22698 among the four forked examples had 祭 (jì) as its nearest paired reference in Patch 12. Three of four examples received unanimous grammar votes for that word. In comparable known royal formulas, just 9 of 58 individual positive predictions matched the label. The updated text describes an ancestral rite and leaves its name open.
+Only H22698 among the four forked examples had 祭 (jì) as its nearest paired reference in V5.2.5. Three of four examples received unanimous grammar votes for that word. In comparable known royal formulas, just 9 of 58 individual positive predictions matched the label. The updated text describes an ancestral rite and leaves its name open.
 
 ## Controls and reading order
 
@@ -59,4 +59,4 @@ Eight GPU models learned to compare competing reading links using 36,700 directe
 
 The reader revises five drafts in English, Traditional Chinese and pinyin. The sign ranking has 14 entries, including a separate withheld entry for the stacked group. Four isolated examples remain outside the ranking. The 19 possible geographic groups remain on hold. All 17,150 passage scores, ranks and verification levels are unchanged.
 
-[← V5 Patch 12](V5-Patch-12.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 14 →](V5-Patch-14.md)
+[← V5.2.5](V5-Patch-12.md) · [All V5 patches](patch-guide.md#v5) · [V5.2.7 →](V5-Patch-14.md)

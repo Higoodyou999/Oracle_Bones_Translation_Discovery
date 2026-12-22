@@ -1,6 +1,6 @@
 {
-  "release": "V5 Patch 28",
-  "scope": "The retrieval task uses supplied sign crops and local word order. The case study of a single shell uses frozen predictions from Patch 27.",
+  "release": "V5.4.6",
+  "scope": "The retrieval task uses supplied sign crops and local word order. The case study of a single shell uses frozen predictions from V5.4.5.",
   "protocol": {
     "spelling_folds": 4,
     "seeds_per_fold": 2,

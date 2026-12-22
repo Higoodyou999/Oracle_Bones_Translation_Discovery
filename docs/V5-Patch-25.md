@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Measurements](../results/V5-Patch-25.json)
 
-**V5 Patch 25** · Shang grammar and passage translation
+**V5.4.3** · Shang grammar and passage translation
 
 On **HD226**, three short passages record an offering on the same day. Two name its recipient as **妣丁** (*Bǐ Dīng*, Ancestress Dīng). The local catalogue leaves the corresponding position blank in the third.
 
@@ -58,7 +58,7 @@ We flagged **30 image pairs** for possible overlap, including six pairs with mat
 
 Of 218 automatically aligned positions, 187 had matching labels and eight had different labels. Eighteen had a reading on one side only. Five had no conventional reading on either side. H17973 and H5644 no longer count as independent support for a recurring unknown.
 
-- **Earlier result rechecked.** On 4,602 positions retained from [Patch 24](V5-Patch-24.md), image and context scores together recovered 1,383 broad categories, compared with 1,302 for context alone. The net advantage went from 83 to 81 after screening.
+- **Earlier result rechecked.** On 4,602 positions retained from [V5.4.2](V5-Patch-24.md), image and context scores together recovered 1,383 broad categories, compared with 1,302 for context alone. The net advantage went from 83 to 81 after screening.
 - **A limit on grouping unknowns.** When two known examples were paired with a random outsider, a shape test found the outsider 1,280 times in 2,074 trials. With a close look-alike, it succeeded 13 times and chose incorrectly 29 times in 2,081 trials. It skipped the rest. We kept this as a warning for review.
 
 The local reader has **15 ranked comparisons** covering 39 signs in 37 passages. Thirty interpretations were revised. The existing 17,150 archive ranks remain available. No new decipherment is claimed.

@@ -2,7 +2,7 @@
 
 [Home](../README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Measurements](../results/V5-Patch-24.json)
 
-**V5 Patch 24** · Shang grammar and passage translation
+**V5.4.2** · Shang grammar and passage translation
 
 If an AI can restore a familiar sign, can it also tell us something about a sign it has never seen? To find out, we hid entire words from training. The images helped, especially with numbers, time expressions and negatives. The exact meanings of the open signs remain unsettled.
 

@@ -2,11 +2,15 @@
 
 [Home](README.md) · **Patch Notes** · [Research](docs/README.md) · [Results](results/README.md)
 
-Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
+Major findings and reader improvements appear here, newest first. The [research log](docs/research-log.md) covers work in progress.
 
-[Earlier updates](CHANGELOG.md#earlier-updates) · [All 65 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+**Phase · Series · Patch** &nbsp; The three numbers in **V5.5.3** place it in the fifth research phase, the fifth series and the third patch. Patches restart at 1 when the topic changes or after nine updates.
 
-## V5 Patch 31 · A feast or a group of people?
+[Earlier updates](#earlier-updates) · [All 65 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+
+## V5.5 · Similar shapes with different meanings
+
+### V5.5.3 · A feast or a group of people?
 
 On HD391 the model found three examples of one disputed sign among 85 boxes. A wider search put the missing fourth in fifth place. The sign could name an occasion or a group of people. Its meaning is still open.
 
@@ -16,7 +20,7 @@ On HD391 the model found three examples of one disputed sign among 85 boxes. A w
 
 [Read the study](docs/V5-Patch-31.md) · [Measurements](results/V5-Patch-31.json)
 
-## V5 Patch 30 · Tonight or this month?
+### V5.5.2 · Tonight or this month?
 
 On H12538, a rain question contains two crescent marks. The first means “tonight” with 今 (*jīn*). The second follows three and dates the question to the third month.
 
@@ -28,7 +32,7 @@ On H12538, a rain question contains two crescent marks. The first means “tonig
 
 [Full study](docs/V5-Patch-30.md) · [Data](results/V5-Patch-30.json) · *Published 22 December 2026*
 
-## V5 Patch 29 · A familiar name in an unfamiliar hand
+### V5.5.1 · A familiar name in an unfamiliar hand
 
 On H16769 two passages ask about the coming ten days. They use the same formula, but the marks in the name position look different. The reader now shows why we left one name open.
 
@@ -39,7 +43,16 @@ On H16769 two passages ask about the coming ten days. They use the same formula,
 
 [Full study](docs/V5-Patch-29.md) · [Data](results/V5-Patch-29.json) · *Published 22 December 2026*
 
-## V5 Patch 28 · One shape, four different questions
+## Earlier updates
+
+Expand a group to see its milestones, or jump to each patch in the detailed guide.
+
+[V5](docs/patch-guide.md#v5) · [V4](docs/patch-guide.md#v4) · [V3](docs/patch-guide.md#v3) · [V2](docs/patch-guide.md#v2) · [V1](docs/patch-guide.md#v1)
+
+<details>
+<summary><strong>V5.4 · Testing readings across bones</strong></summary>
+
+### V5.4.6 · One shape, four different questions
 
 Both models ranked 同 (*tóng*) first for the gap after “burn” on H32296. A published reading of the same bone supports the match. What the word refers to remains open.
 
@@ -50,7 +63,7 @@ Both models ranked 同 (*tóng*) first for the gap after “burn” on H32296. A
 
 [Full study](docs/V5-Patch-28.md) · [Data](results/V5-Patch-28.json) · *Published 22 December 2026*
 
-## V5 Patch 27 · A possible hunting rite and 964 whole rubbings
+### V5.4.5 · A possible hunting rite and 964 whole rubbings
 
 What could the king offer to Ancestor Jiǎ? Five parallel questions narrow the role of a recurring sign. They leave room for several different rites.
 
@@ -60,7 +73,7 @@ What could the king offer to Ancestor Jiǎ? Five parallel questions narrow the r
 
 [Full study](docs/V5-Patch-27.md) · [Data](results/V5-Patch-27.json) · *Published 22 December 2026*
 
-## V5 Patch 26 · Arrival, offerings and disputed endings
+### V5.4.4 · Arrival, offerings and disputed endings
 
 A visitor may arrive late. A ritual may bring an ancestress into someone’s presence. The same verb, 各 (*gè*, to arrive), connects those questions.
 
@@ -70,7 +83,7 @@ A visitor may arrive late. A ritual may bring an ancestress into someone’s pre
 
 [Full study](docs/V5-Patch-26.md) · [Data](results/V5-Patch-26.json) · *Published 22 December 2026*
 
-## V5 Patch 25 · What can a second passage tell us?
+### V5.4.3 · What can a second passage tell us?
 
 On HD226, the model restored a missing ancestor’s name. On H30528, the same method copied a questionable label. Putting the two results side by side shows why even a strong visual match needs another check.
 
@@ -80,7 +93,7 @@ On HD226, the model restored a missing ancestor’s name. On H30528, the same me
 
 [Full study](docs/V5-Patch-25.md) · [Data](results/V5-Patch-25.json) · *Published 22 December 2026*
 
-## V5 Patch 24 · Can images help with a word the model has never seen?
+### V5.4.2 · Can images help with a word the model has never seen?
 
 Adding drawings and rubbings to grammar improved the broad meaning category on both held-out panels. Of the 83 extra correct predictions, 74 concerned negatives, numbers or time expressions.
 
@@ -91,7 +104,7 @@ Adding drawings and rubbings to grammar improved the broad meaning category on b
 
 [Full study](docs/V5-Patch-24.md) · [Data](results/V5-Patch-24.json) · *Published 21 December 2026*
 
-## V5 Patch 23 · When a blank already has a reading
+### V5.4.1 · When a blank already has a reading
 
 A sign on three bones resembled grain, while the grammar model predicted an action. Adam Schwartz’s edition supplies the word **黍 (*shǔ*, millet)** in all five passages. The reader now credits the edition and keeps the original catalogue blanks visible.
 
@@ -101,7 +114,12 @@ A sign on three bones resembled grain, while the grammar model predicted an acti
 
 [Full study](docs/V5-Patch-23.md) · [Data](results/V5-Patch-23.json) · *Published 21 December 2026*
 
-## V5 Patch 22 · What did the king hope to avoid?
+</details>
+
+<details>
+<summary><strong>V5.3 · Ritual language, dates and damaged passages</strong></summary>
+
+### V5.3.7 · What did the king hope to avoid?
 
 On **H35589**, the king asked whether the next ten days would pass safely. He judged the omen favorable. We don’t know what actually happened.
 
@@ -112,7 +130,7 @@ On **H35589**, the king asked whether the next ten days would pass safely. He ju
 
 [Full study](docs/V5-Patch-22.md) · [Data](results/V5-Patch-22.json) · *Published 21 December 2026*
 
-## V5 Patch 21 · Separating neighboring passages
+### V5.3.6 · Separating neighboring passages
 
 On **H14294**, removing two mistaken joins restored three divinations about winds and directions. On **H30349** the model mistakenly split an expression about receiving help.
 
@@ -122,7 +140,7 @@ On **H14294**, removing two mistaken joins restored three divinations about wind
 
 [Full study](docs/V5-Patch-21.md) · [Data](results/V5-Patch-21.json) · *Published 21 December 2026*
 
-## V5 Patch 20 · Where does the question end?
+### V5.3.5 · Where does the question end?
 
 A loose mark on **HD454** probably completes the second summons. A possible negative on **H30528** remains open because the image and language models disagree about the order.
 
@@ -132,16 +150,7 @@ A loose mark on **HD454** probably completes the second summons. A possible nega
 
 [Full study](docs/V5-Patch-20.md) · [Data](results/V5-Patch-20.json) · *Published 21 December 2026*
 
-## Earlier updates
-
-Expand a group to see its milestones, or jump to each patch in the detailed guide.
-
-[V5](docs/patch-guide.md#v5) · [V4](docs/patch-guide.md#v4) · [V3](docs/patch-guide.md#v3) · [V2](docs/patch-guide.md#v2) · [V1](docs/patch-guide.md#v1)
-
-<details>
-<summary><strong>V5 · Patches 16–19 · Offerings, dates and faint signs</strong></summary>
-
-### V5 Patch 19 · Distinguishing a month from an evening
+### V5.3.4 · Distinguishing a month from an evening
 
 - Compared two likely roles of the crescent on H12538 and annotated nine proposed month readings. Preserved the original spelling in every case.
 - Tested an alternative month reading on H33348 with all 58 seventh-month examples withheld. A check for the numeral did not confirm it. Three matching ritual openings support a possible recipient without identifying the word.
@@ -150,7 +159,7 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 
 [Full study](docs/V5-Patch-19.md) · [Data](results/V5-Patch-19.json) · *Published 21 December 2026*
 
-### V5 Patch 18 · Whole rubbings and the cost of crossing passages
+### V5.3.3 · Whole rubbings and the cost of crossing passages
 
 - Improved detection F1 from 83.56% to 86.80% on 994 held archive images. The detector found 37 more faint signs and produced 347 fewer unmatched boxes overall.
 - Recovered 405 correct links and lost 81. The trial created 11 more splits and 18 more crossings, so the earlier order stays active by default.
@@ -159,7 +168,7 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 
 [Full study](docs/V5-Patch-18.md) · [Data](results/V5-Patch-18.json) · *Published 21 December 2026*
 
-### V5 Patch 17 · Two roles for a similar shape
+### V5.3.2 · Two roles for a similar shape
 
 - Compared four parallel contexts for 巳 (*sì*) and 子 (*zǐ*). On HD239 the first completes a date and the other position appears to refer to the lord.
 - Tested a proposed paired dance on HD280. The visual ranking changed with the choice of comparisons. The grammar model missed all 13 known dances in the second slot. Both positions stay open.
@@ -167,7 +176,7 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 
 [Full study](docs/V5-Patch-17.md) · [Data](results/V5-Patch-17.json) · *Published 21 December 2026*
 
-### V5 Patch 16 · A food offering and an ancestor’s name
+### V5.3.1 · A food offering and an ancestor’s name
 
 - Revisited H22698 using seven date transitions on four bones. The proposed reading 𩛥 (*zài*) remains provisional.
 - Tested compact names against 548 separated pairs. The method recovered 538 of 990 known names and made more errors on single signs. Five previous suggestions of 羌甲 (*Qiāng Jiǎ*) now merit a comparison with 戔甲 (*Jiān Jiǎ*).
@@ -179,9 +188,9 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 </details>
 
 <details>
-<summary><strong>V5 · Patches 12–15 · Handwriting, names and lookalikes</strong></summary>
+<summary><strong>V5.2 · Names, places and offerings</strong></summary>
 
-### V5 Patch 15 · Five lookalikes and an open reading
+### V5.2.8 · Five lookalikes and an open reading
 
 - Reduced strong false calls for 祭 (jì) from five to one on 1,016 examples of withheld sign types. H22818 remains a challenge.
 - Retested H22698 and moved it to fourth on the research list. Only one of five runs accepted the exact word.
@@ -189,7 +198,7 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 
 [Full study](docs/V5-Patch-15.md) · [Data](results/V5-Patch-15.json) · *Published 20 December 2026*
 
-### V5 Patch 14 · Shared names and competing ritual readings
+### V5.2.7 · Shared names and competing ritual readings
 
 - Compared H9051 and H9037 after removing their shared formula. The person’s identity remains open.
 - Tested the four forked signs separately. H22698 is the strongest candidate for 祭 (jì). The other three readings are withheld.
@@ -197,7 +206,7 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 
 [Full study](docs/V5-Patch-14.md) · [Data](results/V5-Patch-14.json) · *Published 20 December 2026*
 
-### V5 Patch 13 · Handwriting and ritual sign groups
+### V5.2.6 · Handwriting and ritual sign groups
 
 - Compared H9055 with ordinary 行 (xíng) after matching surrounding handwriting. Found paired constructions on H9051 and H9037.
 - Separated 39 ritual examples into 4 with a right fork, 31 stacked shapes and 4 unassigned examples. Kept both readings provisional.
@@ -205,7 +214,7 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 
 [Full study](docs/V5-Patch-13.md) · [Data](results/V5-Patch-13.json) · *Published 20 December 2026*
 
-### V5 Patch 12 · Comparing forms across bones
+### V5.2.5 · Comparing forms across bones
 
 - Added a visual test that can decline every candidate. It accepted 1,369 of 1,800 masked known signs, including 1,269 correct matches.
 - Compared H9055 with 行 (xíng) and H22698 with 祭 (jì). Revised three drafts while leaving both readings provisional.
@@ -213,20 +222,15 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 
 [Full study](docs/V5-Patch-12.md) · [Data](results/V5-Patch-12.json) · *Published 20 December 2026*
 
-</details>
-
-<details>
-<summary><strong>V5 · Patches 1–11 · Grammar, recurring forms and paired scans</strong></summary>
-
-### V5 Patch 11 · Comparing parts of a sign
+### V5.2.4 · Comparing parts of a sign
 
 - Compared 64 carvings against 20 withheld sign types. Regional scoring recovered 1,601 of 1,800 known labels, three more than whole-sign scoring.
 - Kept a possible name on H9055 and lowered the libation hypothesis on H22698. Eight provisional passages changed. Neither case is a new decipherment.
-- Added an optional order layer that preserved the Patch 10 links and recovered two more on H20208 and H542. We introduced the rule after seeing a mistaken connection on H4087. A fresh test is still needed.
+- Added an optional order layer that preserved the V5.2.3 links and recovered two more on H20208 and H542. We introduced the rule after seeing a mistaken connection on H4087. A fresh test is still needed.
 
 [Full study](docs/V5-Patch-11.md) · [Data](results/V5-Patch-11.json) · *Published 20 December 2026*
 
-### V5 Patch 10 · Sign shape and grammar
+### V5.2.3 · Sign shape and grammar
 
 - Compared 160 occurrences of 15 recurring forms. A published reading supports the model’s choice of Bì on H31983. A published weather reading corrects its guess on H13359.
 - Revised 13 bilingual drafts. The reader shows the original rubbing, drawing, nearest visual example and separate model choices. No new sign entered the strict list.
@@ -234,7 +238,7 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 
 [Full study](docs/V5-Patch-10.md) · [Data](results/V5-Patch-10.json) · *Published 20 December 2026*
 
-### V5 Patch 9 · Testing specific meanings across bones
+### V5.2.2 · Testing specific meanings across bones
 
 - Moved H33042 and H33043 to first in the research rankings. A focused grammar test distinguished campaign targets from sacrificial counts or victims in 57 of 59 known examples. The group’s name remains unresolved.
 - Added a comparison of 153 recurring labels, with 15 consistent leads and four detailed catalogue checks. Nine draft translations changed. No new sign was verified.
@@ -242,7 +246,7 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 
 [Full study](docs/V5-Patch-9.md) · [Data](results/V5-Patch-9.json) · *Published 20 December 2026*
 
-### V5 Patch 8 · Ritual recipients and new leads
+### V5.2.1 · Ritual recipients and new leads
 
 - Tested the role of a missing expression on 469 known examples. H33348 now favors an offering recipient, with a warning about seven misclassified ritual places. The stopping-place hypothesis on H32277 and H32278 moves to first in the research list.
 - Added a comparison of 306 occurrences and three new catalogue checks. A possible destination on H8246 and H8249 leads the checks. Eleven bilingual drafts changed. No new word was verified.
@@ -250,7 +254,12 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 
 [Full study](docs/V5-Patch-8.md) · [Data](results/V5-Patch-8.json) · *Published 20 December 2026*
 
-### V5 through Patch 7 · Grammar, image matching and reading order
+</details>
+
+<details>
+<summary><strong>V5.1 · Shang grammar and image matching</strong></summary>
+
+### V5.1.1–V5.1.7 · Grammar, image matching and reading order
 
 **Added**
 
@@ -261,7 +270,7 @@ Expand a group to see its milestones, or jump to each patch in the detailed guid
 **Changed**
 
 - The new order model recovered 13 correct links and lost two across 46 held-out rubbing regions. Link F1 increased from 71.5% to 77.5% against projected catalogue order.
-- Five passage drafts changed. Patch 7 gave priority to a possible place of offering on H33348. A recipient remains possible.
+- Five passage drafts changed. V5.1.7 gave priority to a possible place of offering on H33348. A recipient remains possible.
 - A repeated scan counts as an additional view of the same object. Shared images now use a single stored copy.
 
 **Still open**
@@ -275,7 +284,7 @@ The combined model got the category right for 11 of 34 withheld sign types, matc
 <details>
 <summary><strong>V4 · Checking the evidence</strong></summary>
 
-### V4 Patches 6 to 8 · Reading around a gap
+### V4.1.6–V4.1.8 · Reading around a gap
 
 **Added**
 
@@ -294,7 +303,7 @@ The combined model got the category right for 11 of 34 withheld sign types, matc
 
 [Read each patch and its limits](docs/patch-guide.md#v4)
 
-### V4 Patch 5 · Catalogue gaps and uncertain readings
+### V4.1.5 · Catalogue gaps and uncertain readings
 
 **Added**
 
@@ -315,7 +324,7 @@ The combined model got the category right for 11 of 34 withheld sign types, matc
 <details>
 <summary><strong>V3 · Predicting the meaning of a sign</strong></summary>
 
-### V3 Patch 6 · The white animal · 19 December 2026
+### V3.1.6 · The white animal · 19 December 2026
 
 **Working readings**
 
@@ -340,7 +349,7 @@ The combined model got the category right for 11 of 34 withheld sign types, matc
 
 [Full study](docs/animal-review.md) · [Data](results/animal-review.json)
 
-### V3 Patch 4 and V3 Patch 5 · Reading across bones
+### V3.1.4 and V3.1.5 · Reading across bones
 
 - Added a searchable dictionary of 236 phrases with pinyin and English explanations.
 - Compared 12 recurring forms across 131 objects. Two offering signs became candidates for more specific interpretations.
@@ -358,7 +367,7 @@ The combined model got the category right for 11 of 34 withheld sign types, matc
 - Used paired drawings to help read faint rubbings and distinguish neighboring divinations.
 - Added reading-order comparisons and a way to inspect disputed links.
 - Combined character shape, nearby words and repeated formulas to suggest meanings for unresolved signs.
-- Introduced separate rankings for passages and uncertain signs in V2 Patch 7.
+- Introduced separate rankings for passages and uncertain signs in V2.2.2.
 
 [How the reader is evaluated](docs/evaluation.md)
 

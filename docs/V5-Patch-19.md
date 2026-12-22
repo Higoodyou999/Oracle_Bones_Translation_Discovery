@@ -1,4 +1,4 @@
-# V5 Patch 19 · A crescent that can date a charge
+# V5.3.4 · A crescent that can date a charge
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-19.json)
 
@@ -89,4 +89,4 @@ In another test against 600 reference labels, the visual models got 624 of 946 h
 
 The local reader has **32 ranked interpretations on 26 records**, 291 position notes and 20 additional entries in a 276-entry phrase dictionary. It retains the prior English and the original transcription. Pinyin is a modern reading aid. The main 17,150 scores, 196 verification grades and 19 paused place groups remain unchanged. Two known-sign grammar entries and three interpretations in the visual comparison changed to agree with the revised readings. No training images or model weights are included in the public results.
 
-[← V5 Patch 18](V5-Patch-18.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 20 →](V5-Patch-20.md)
+[← V5.3.3](V5-Patch-18.md) · [All V5 patches](patch-guide.md#v5) · [V5.3.5 →](V5-Patch-20.md)

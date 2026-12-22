@@ -1,4 +1,4 @@
-# V5 Patch 14 · Do two questions name the same person?
+# V5.2.7 · Do two questions name the same person?
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Study data](../results/V5-Patch-14.json)
 
@@ -28,7 +28,7 @@ Each number is the count out of five overlapping fits supporting 祭 (jì). The 
 | H23038 | 0 | 0 | 0 | 6 |
 | H4104 | 0 | 0 | 0 | 5 |
 
-H22698, H22706 and H23038 share a catalogue subtype. H4104 has a different subtype and ends with two unresolved positions after a date. The shapes were grouped for review in Patch 13. None of those labels establishes the meaning.
+H22698, H22706 and H23038 share a catalogue subtype. H4104 has a different subtype and ends with two unresolved positions after a date. The shapes were grouped for review in V5.2.6. None of those labels establishes the meaning.
 
 **H22698** may ask whether the king’s rite for an ancestor would pass without harm. The direct visual comparison favored jì in all five fits using the left side and none using the right side alone. The other three remain unresolved. H22706 has a similar royal formula, H23038 mentions Ancestor Dīng, and H4104 lacks a secure event reading.
 
@@ -52,4 +52,4 @@ The corrections on H11885 and H35636 matched the projected reference. H5756 and 
 
 The local RTX 5070 Ti ran training. The reader now compares four name passages and four ritual passages in English, Traditional Chinese and pinyin. H22698 moved to third among 14 research entries. The 19 geographic groups remain on hold. All 17,150 passage scores, ranks and verification levels are unchanged. No new decipherment is claimed.
 
-[← V5 Patch 13](V5-Patch-13.md) · [All V5 patches](patch-guide.md#v5) · [V5 Patch 15 →](V5-Patch-15.md)
+[← V5.2.6](V5-Patch-13.md) · [All V5 patches](patch-guide.md#v5) · [V5.2.8 →](V5-Patch-15.md)
