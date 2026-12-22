@@ -4,6 +4,16 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 23 December 2026
+
+### 00:07 · Three thousand people and a sign with an eye
+
+The H7344 drawing put 眉 (*méi*, eyebrow) and 湄 (*méi*) first and second among 828 groups from different Heji numbers. The lower part ranked 目 (*mù*, eye) second. We recorded the image and grammar results before checking [Wáng Ēntián’s reading](https://www.fdgwz.org.cn/Web/Show/2551). He proposes 湄 for this family and interprets some military uses as 派 (*pài*, send). His examples include H5777. The reading of H7344 is our comparison. None of this establishes a pronunciation.
+
+Five local parallels with 登 (*dēng*), 人 (*rén*) and a number suggest 徵集 (*zhēngjí*, muster). The number alone cannot settle it. After excluding broken examples and the same amount, one clear parallel remained. H6409 supplies a counterexample under a different transcription. The two hands filed as 収 are better compared with 𠬞 or 廾 (*gǒng*). See [Zhāng Yǔwèi, pp. 32–34](https://www.cl.ntu.edu.tw/uploads/root/%E8%87%BA%E5%A4%A7%E4%B8%AD%E6%96%87%E5%AD%B8%E5%A0%B1/%E7%AC%AC%E5%85%AB%E5%8D%81%E5%85%AB%E6%9C%9F/01%E5%BC%B5%E5%AE%87%E8%A1%9B%E5%85%88%E7%94%9F.pdf#page=32).
+
+For 1,135 groups of four masked passages from different families, the neural model recovered 777 labels. Direct matching recovered 821. A shared scoring rule trained on development examples raised that to 933, with 57 false acceptances when the right label was removed. It missed all four small test groups for 登 and 収. We are keeping the proposed translation separate from the carved word. One text training process exited abnormally after saving its six checkpoints. All 642 comparisons on fresh CPU and GPU runs agreed on the leading label.
+
 ## 22 December 2026
 
 ### 23:21 · Is the count two or three?
