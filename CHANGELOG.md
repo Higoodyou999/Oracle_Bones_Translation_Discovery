@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 82 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 83 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.7.8 · A possible word for a royal offering
+
+A comparison between H35438 and H22622 suggests a word to test, **磔** (*zhé*, divide a sacrificial victim). The two images and the reference sources disagree about the right side of the sign. The exact action stays open.
+
+The reader now separates that proposal from the name **武乙** (*Wǔ Yǐ*) recovered on H35440 and the interpretation of **衣** (*yī*) as a collective rite. Switch the position of the disputed sign and the grammar model changes its answer. [Read the study](docs/V5-Patch-49.md) · [Check the measurements](results/V5-Patch-49.json)
 
 ### V5.7.7 · Will Zi Shang recover?
 

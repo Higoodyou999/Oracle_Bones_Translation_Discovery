@@ -19,6 +19,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 | --- | --- | --- |
 | [H1448](research-log.md#h1448) | 勿□于大甲 (*wù □ yú Dà Jiǎ*) suggests withholding an action for Dà Jiǎ. | The specific rite. A larger set of alternatives displaced the first visual match on six of seven images. |
 | [H35903](V5-Patch-27.md#one-sign-on-16-objects) | A ritual for Ancestor Jiǎ, possibly related to hunting. | The form could refer to an act before or after a hunt. |
+| [A possible word for a royal offering](V5-Patch-49.md) | A royal pair and a comparison on H22622. | Could the missing action be 磔 (*zhé*)? |
 | [Will Zi Shang recover?](V5-Patch-48.md) | Three illness parallels and one disputed pair. | Do the questions ask about recovery or harm? |
 | [Millet from Ding](V5-Patch-47.md) | Five matching grain dishes on three shells. | Where is the action and which word names the grain? |
 | [Wang Hai and the animal list](V5-Patch-46.md) | A familiar name appears below a bird. | Should the next list have four pigs or four dogs? |
@@ -43,6 +44,7 @@ These are research questions. The examples have no confirmed new decipherment. C
 
 | Question | Where to look |
 | --- | --- |
+| Does moving a sign change the word prediction? | [Grammar tests on a royal rite](V5-Patch-49.md#tests-on-known-signs) |
 | Can grammar tell us whether an outcome was feared? | [The two readings of the Zi Shang sign](V5-Patch-48.md#where-the-readings-diverge) |
 | Do the upper strokes form another word? | [One sign or two?](V5-Patch-47.md#one-sign-or-two) |
 | What happens when a familiar animal changes shape? | [Four pigs or four dogs?](V5-Patch-46.md#four-pigs-or-four-dogs) |

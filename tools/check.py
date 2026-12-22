@@ -820,6 +820,17 @@ def check_readings(labels):
     require([(p["base"], p["mixed"]) for p in illness["rubbings"] if p["view"] == "rubbing"] == [(1976, 2018)], "Rubbing comparison")
     require([illness["figures"][k] for k in ("controls", "forced", "exact")] == [139, 122, 19], "Two grammar tasks")
 
+    royal = load(49)
+    require(royal["reader"]["dictionary"] - illness["reader"]["dictionary"] == 32, "Phrases for royal rites")
+    require((royal["reader"]["positions"], royal["reader"]["pages"]) == (170, 17), "Royal passage readings")
+    require([t["bone"] for t in royal["targets"]] == ["H35436", "H35438", "H3229"], "Two royal cases and a transfer")
+    require([(t["full"], t["sensitivity"]) for t in royal["targets"][:2]] == [("彡", "祭"), ("祭", "彡")], "Word order comparison")
+    require([t["cuts"] for t in royal["targets"]] == [4, 1, 0], "Which cuts produced the compound?")
+    require([royal["figures"][k] for k in ("current", "omissions", "total", "scanned", "verified")] == [358, 110, 464, 1940, 0], "Limits on the proposal")
+    require(len(royal["line"]) == 5 and all(t["yi"] < t["zu"] for t in royal["line"]), "Comparison after recipients")
+    require([(t["first"], t["n"]) for t in royal["isolated"] if t["kind"] == "*"] == [(173, 182)], "Single components")
+    require([(t["exact"], t["n"]) for t in royal["role"] if t["kind"] == "span-rite"] == [(8, 36)], "Unseen ancestor ranges")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -864,7 +875,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 82 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 83 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

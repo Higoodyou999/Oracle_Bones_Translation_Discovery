@@ -818,5 +818,15 @@
     "series_title": "Disputed readings across inscriptions",
     "patch": 7,
     "legacy_name": "V5 Patch 48"
+  },
+  "81": {
+    "name": "V5.7.8",
+    "phase": "Shang grammar and passage translation",
+    "title": "A royal rite for the ancestors. Does the missing sign stand for 磔?",
+    "version": 5,
+    "series": 7,
+    "series_title": "Disputed readings across inscriptions",
+    "patch": 8,
+    "legacy_name": "V5 Patch 49"
   }
 }

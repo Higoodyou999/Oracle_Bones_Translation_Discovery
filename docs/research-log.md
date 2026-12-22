@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 03:40 · A word to test in a royal ceremony
+
+[V5.7.8](V5-Patch-49.md) adds the tentative word 磔 (*zhé*) to the comparisons for H35436 and H35438. The first tests gave 不 with 又 or 力. The drawings then prompted a test of 乇 after the literature and a close line on H22622 suggested it. The result was strongest on the drawing of H35436. The index contradicts a claimed alternation on H22648. The action remains open.
+
+The new models recognised 173 of 182 single signs and 358 of 464 familiar compound templates. An earlier, harder test that withheld whole template types gave 110 of 464. The grammar model changed its first word when we moved the gap. The reader now separates the proposed word, the sense of the sentence and an open position. We recovered the indexed name 武乙 (*Wǔ Yǐ*) on H35440 and the form 執 (*zhí*) on H35375.
+
+Local and hosted tests checked 1,137 sign comparisons, 17 passage drafts and 32 new dictionary entries. The 17,150-row export has 581 fields. The next comparison concerns the simpler, disputed sign before 伐 (*fá*) in a second passage on H35436. We will test whether it can safely be translated by a specific Chinese verb.
+
 ### 02:50 · A proposed word for the sign after Zi Shang
 
 Published [V5.7.7](V5-Patch-48.md). The component search isolated 求 (*qiú*) between long strokes on H2954 and H2955. The literature supplied rival readings, 瘳 (*chōu*, recover) and 咎 (*jiù*, suffer harm). Three other records connect the written form with illness. We recorded the model predictions before looking up those readings. Neither word is a new decipherment.
