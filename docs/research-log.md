@@ -6,6 +6,24 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 08:57 · Finding a repeated shape on HD391
+
+**HD391 has four examples of the same disputed shape.** The whole-rubbing detector found three. A separate image search put those three first, second and third among 85 boxes. The ordinary reader had suggested three different spellings. The fourth sits beside 不 (*bù*, no).
+
+| Test | Result |
+| --- | --- |
+| Find a named shape on a rubbing | 4,751 of 5,872 searches correct at rank one, up from 4,503 using image similarity alone |
+| Find this disputed shape using examples from other bones | First on 19 of 23 records, in the first five on 22 |
+| Infer a hidden word’s broad role from several passages | 232 of 372 groups correct across 133 known words, below our 70% target |
+
+The search counted missed detections. It failed the separate test for accepting a spelling when the right one might be absent. The grammar model even treated 亦 (*yì*, also) as an action. **We can locate useful parallels. The word remains open.**
+
+**Searching beside the boxes** put all four HD391 marks in the first five results when shifted windows had the same weight as original boxes. On known words that recovered 66 of 666 missing targets in the top five, but displaced 628 correct first choices and gained only 56. We kept these wider searches for manual review.
+
+**Reading order.** Reversing two short lines on HD39 recovered their order. [Schwartz’s HD39.8–9](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=129) distinguishes a cattle choice from a sheep offering. The same rule spoiled an ordered sequence on H10677. We kept the previous default.
+
+With order fixed, selectively rereading individual crops raised fully correct, gap-free lines from 179 to 186 of 463, 152 to 163 of 461, and 22 to 28 of 148 on three earlier panels. Only two further objects passed our screen for independent full-page tests. Their known signs improved from 24 to 43 of 77. None of their three eligible lines was fully correct.
+
 ### 07:57 · Two ways to read a crescent and a new test on HD475
 
 **[V5 Patch 30](V5-Patch-30.md)** adds 14 ranked comparisons. On H12507, a small 二 (*èr*, two) turns a likely evening into **今二月** (*jīn èr yuè*, this second month). Given a box for the preceding sign, the model read 19 of 20 difficult numbers in paired images. The reader now links 26 dictionary entries to reviewed examples.
