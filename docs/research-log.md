@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 13:17 · H575 gives us a way to write two missing signs
+
+**The paired proposals on H575 now have a written candidate, 𰒮 (U+304AE), and a likely recipient, 黃奭 (*Huáng Shì*).** In English the surviving contrast is “On the coming Wùxū day, should they perform [this rite] for Huáng Shì?” and the corresponding proposal to refrain. We still do not know how the action was pronounced or performed.
+
+1. **Images first.** A new component model separated six of the seven images in this family into a 戌-like form and an 東-like form, once in reverse. The model had no 束 among its 198 choices. On real held-out pairs it recovered both components first in 146 of 321 cases and both within five in 268, accepting either order. It incorrectly split 21 of 667 single signs.
+2. **Trace the character.** The [UK submission, entry UK-01374](https://www.babelstone.co.uk/CJK/IRGN2107R2.pdf#page=12) points to [figure 61 of the evidence file](https://www.unicode.org/irg/docs/n2107r2-UK_2015_sub_evidence.pdf#page=23). Lines 075.1 and 075.2 in the 1985 concordance have the same day and contrasting proposals as H575. The printed form is conventionally encoded with 戍 (*shù*) and 束 (*shù*). The electronic component description alone would have missed it.
+3. **Check the second gap separately.** The oracle-script reference search placed 黃 (*huáng*) first in both positions before 奭 (*shì*). The local single-character set lacks 黃. [Lin Hongming’s comparison of H2580](https://chinese.nccu.edu.tw/upload/35/doc/3602/%E5%8D%9C%E8%BE%AD%E9%BB%83%E5%B0%B9%E5%8D%B3%E4%BC%8A%E5%B0%B9%E8%A3%9C%E8%AD%89.pdf) attests 黃奭 as a recipient. This does not establish who that person was.
+
+Both proposals are on one object. The correspondence supports a written transcription on H575. Transferring it to H1448 remains a separate inference. The graph already exists in print, and the project makes no claim of a new decipherment.
+
 ### 12:53 · A name in a military divination, and a harder rain question
 
 **H33114 gives us a check on the exact character.** We tested the unlabelled position after 亞 (*yà*, a title). All ten image models chose 畢 (*Bì*) for the catalogue gap. We then checked [Zhang Yuwei, p. 181, example 141](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_003_01_05.pdf#page=15), who prints 亞畢 in that very passage. [A study of the written forms, p. 6](https://www.ritsumei.ac.jp/file.jsp?research%2Fshirakawa%2Ffile%2Fno15_01.pdf=#page=6) discusses a person figure added above a handled net to mark a name. This recovers a published reading for one position. It doesn't establish that every similar sign names one person.
