@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 12:53 · A name in a military divination, and a harder rain question
+
+**H33114 gives us a check on the exact character.** We tested the unlabelled position after 亞 (*yà*, a title). All ten image models chose 畢 (*Bì*) for the catalogue gap. We then checked [Zhang Yuwei, p. 181, example 141](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_003_01_05.pdf#page=15), who prints 亞畢 in that very passage. [A study of the written forms, p. 6](https://www.ritsumei.ac.jp/file.jsp?research%2Fshirakawa%2Ffile%2Fno15_01.pdf=#page=6) discusses a person figure added above a handled net to mark a name. This recovers a published reading for one position. It doesn't establish that every similar sign names one person.
+
+* **Known signs first.** On 438 held-out positions with the answer in an 817-entry reference set, the first choice was right 318 times from shape alone and 337 times with transcribed neighbors. Grammar fixed 33 errors and introduced 14. On the 387 positions with unseen masked wording the counts were 282 and 299.
+* **Where the models disagree.** In a separate comparison with 27 choices, the combined model favored 畢 in 32 of 36 groups of related records. That is a count of predictions. On H33115 all ten image models preferred 鬯 (*chàng*, ritual wine). Adding context reversed their answer. On known examples, the image models found 76 of 82 畢, and also called eight of 859 signs outside the shortlist 畢.
+* **A less secure match on H12665.** Five gaps before 雨 (*yǔ*, rain) resemble a vessel above a dish, written 𪾏. An [NTU account of 卣雨 (*yǒu yǔ*)](https://case.ntu.edu.tw/blog/?p=42796) gives the sense “continuing rain.” One hand-picked comparison on H15460 moved 𪾏 from 41st to first across the five images. None cleared the threshold individually. We keep the shape and the possible reading separate.
+
 ### 10:57 · One catalogue label can hide a date, a number or a rite
 
 **H177 has two signs catalogued as 御 (*yù*) in one passage.** Looking at the images alone, two GPU-trained models preferred 午 (*wǔ*) for the first and 御 for the second. The first completes the day 甲午 (*jiǎwǔ*). The second precedes a burning rite. We then checked [Lin Xiao’an, p. 38](https://upload.wikimedia.org/wikipedia/commons/e/e2/%E8%80%83%E5%8F%A4%E5%92%8C%E5%8E%86%E5%8F%B2%E8%AF%AD%E8%A8%80%E5%AD%A3%E5%88%8AVol._3.pdf#page=38), who prints 甲午 and 禦 in those positions. The person’s name remains disputed.
