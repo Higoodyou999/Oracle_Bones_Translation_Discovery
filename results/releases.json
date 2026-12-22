@@ -718,5 +718,15 @@
     "series_title": "Matching signs to Chinese characters",
     "patch": 6,
     "legacy_name": "V5 Patch 38"
+  },
+  "71": {
+    "name": "V5.6.7",
+    "phase": "Shang grammar and passage translation",
+    "title": "The dark horse and a disputed verb on HD191",
+    "version": 5,
+    "series": 6,
+    "series_title": "Matching signs to Chinese characters",
+    "patch": 7,
+    "legacy_name": "V5 Patch 39"
   }
 }

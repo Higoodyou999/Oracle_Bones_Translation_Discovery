@@ -23,6 +23,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Published readings
 
+[V5.6.7](V5-Patch-39.md) compares [the six horse questions](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=217) with [Schwartz’s interpretation of the final sign](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=218). The named image search returned 震 and [䟴](https://dict.variants.moe.edu.tw/dictView.jsp?ID=104951). The [bronze index form](https://www.unicode.org/charts/PDF/U2B820.pdf#page=32) and the [dictionary comparison 䟔](https://dict.variants.moe.edu.tw/dictView.jsp?ID=104838) supply possible comparisons. None independently verifies the word.
+
 [V5.6.6](V5-Patch-38.md) compares [the prediction on HD180](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=208), [Luó Huìjūn on ritual vocabulary](https://la.nccu.edu.tw/upload/35/doc/3602/%E5%8D%9C%E8%BE%AD%E3%80%8C%E5%8F%88%E3%80%8D%E5%AD%97%E5%8F%A5%E7%9A%84%E9%80%A3%E8%A9%9E%E7%94%A8%E6%B3%95.pdf#page=24) and [Wèi Cídé on the crossed figure](https://www.dpm.org.cn/Uploads/pdf/5004/T00034_00.pdf#page=1). The scan located 雨 (*yǔ*) before comparison with this passage. The edition prompted the search for 叀 (*huì*) on HD220.
 
 [V5.6.5](V5-Patch-37.md) checks [Schwartz on the form of 金](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=89), [the two millet requests](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=232) and [Cài Yījìng on the role of the diviner](https://nccur.lib.nccu.edu.tw/retrieve/82389/102001.pdf#page=59). The eight labelled drawings all come from one series. The archive has no local positive control labelled 金.

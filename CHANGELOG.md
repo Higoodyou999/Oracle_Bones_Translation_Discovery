@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 72 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 73 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.6 · Matching signs to Chinese characters
+
+### V5.6.7 · The dark horse and a disputed verb on HD191
+
+**Will the dark horse stumble?** Six questions on one shell share the same final sign. Three drawings clearly separate a foot, a hand and a side stroke. The comparison now shows why Schwartz proposed 躓 (*zhì*, stumble) and why the model also considered 震 and 䟴 (*zhèn*).
+
+The reader separates two rows on H4077, adds 17 passage drafts and brings the phrase dictionary to 463 entries. The ancient word remains uncertain. [Read the study](docs/V5-Patch-39.md) · [Check the measurements](results/V5-Patch-39.json)
 
 ### V5.6.6 · A missing rain sign and the hand above the stand
 

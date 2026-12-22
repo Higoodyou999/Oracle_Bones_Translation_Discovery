@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.6.7 | [The dark horse and a disputed verb on HD191](../docs/V5-Patch-39.md) | [JSON](V5-Patch-39.json) |
 | V5.6.6 | [A missing rain sign and the hand above the stand](../docs/V5-Patch-38.md) | [JSON](V5-Patch-38.json) |
 | V5.6.5 | [Tracking Lord Jin across ten bones](../docs/V5-Patch-37.md) | [JSON](V5-Patch-37.json) |
 | V5.6.4 | [Three ancestors and a food offering](../docs/V5-Patch-36.md) | [JSON](V5-Patch-36.json) |

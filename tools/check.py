@@ -695,6 +695,20 @@ def check_readings(labels):
     require(rain["figures"]["query"]["accept"] == [0] * 4 and rain["limbs"]["full"] == 0, "Crossed figure")
     require([r["right"] for r in rain["calendar"] if r["mode"] == "rubbing"] == [373, 382], "Calendar pairs")
 
+    horse = load(39)
+    require(horse["reader"]["dictionary"] - rain["reader"]["dictionary"] == 16, "Horse dictionary entries")
+    require(horse["reader"]["pages"] == 17 and horse["reader"]["positions"] == 29, "Horse cases")
+    require(horse["figures"]["appearances"] == 6 and horse["figures"]["shells"] == 1, "Horse evidence")
+    require(horse["figures"]["confirmed"] == 0 and horse["figures"]["legs"] == 4, "Separated strokes")
+    require([r["first"] for r in horse["foot"][:2]] == [95, 0], "Known foot controls")
+    first = horse["openSet"][0]
+    require(first["named"].startswith("震䟴禍") and float(first["best"]) > float(first["first"]), "Unknown group")
+    shared = [r for r in horse["grammar"] if r["mode"] == "shared" and r["panel"] == "paired"][0]
+    require((shared["exact"], shared["n"]) == (3, 12), "Opposed charges")
+    require([r["death"] for r in horse["language"] if r["condition"] == "horse"] == [1, 3], "Horse controls")
+    rows = [r for r in horse["order"] if r["group"] == "all"]
+    require([(r["found"], r["false"]) for r in rows] == [(50, 3), (56, 13)], "Five-sign interleavings")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -739,7 +753,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 72 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 73 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

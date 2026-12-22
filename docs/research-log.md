@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 19:24 · The dark horse and a disputed verb
+
+[Read the HD191 study](V5-Patch-39.md) · [Results](../results/V5-Patch-39.json)
+
+The six horse questions belong to one shell. Four drawings yielded a separate foot, three a hand and side stroke as well. The named search put 震 and 䟴 first. Schwartz’s 躓 (*zhì*, stumble) is an existing proposal. Substituting the common horse term made the language model predict 死 (*sǐ*, die), a result sensitive to two other records. Both order tests separated the rows on H4077. The archive order is preserved. Local and served checks covered 224 comparison positions and the export matched all 17,150 passage rows.
+
 ### 18:38 · Rain after the last box
 
 Published [V5.6.6](V5-Patch-38.md). The scan recovered 雨 (*yǔ*, rain) below 日 (*rì*, day) on HD180. A published reading confirms it. The hand above a stand on HD243 and HD142 suggests 祐 (*yòu*), with 侑 (*yòu*, present an offering) still under review. Three crossed figures stay open.
