@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 15:39 · Two readings of 羌 and the linked figures on HD280
+
+All four image models chose 羌 (*Qiāng*) at HD473 and H22566. On held-out controls they recovered 67 of 72 羌 and called two other signs 羌. [HD473.1](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=381) records 學羌 (*xué Qiāng*). The lord might teach Qiang or rehearse a performance of that name. [H22566.1](https://eoracle.asia/authority_text_parts/33.js) has 羌五人 (*Qiāng wǔ rén*, five Qiang people). The rubbing alone placed 羌 seventeenth there. A grammar rule based only on counting people gave eighteen false matches in twenty-four tests. Both readings already appear in transcriptions. Two possible place names sharing the catalogue code stay on hold.
+
+On HD280 the first sign has a likely 女 (*nǚ*) component and a possible 止 (*zhǐ*). Whether to compare the upper shape with 東 (*dōng*) or 橐 (*tuó*) depends on one disputed reference. HD293’s drawing extends 62 pixels above its box. Damage obscures that area in the rubbing.
+
+For the second sign, comparing each of the two 𭑈 examples with each of 23 並 (*bìng*) examples gave 46 choices. The drawing favored 𭑈 in 44. The rubbing favored 並 in 38. These comparisons reuse the same target. [Paired dance](https://www11.ihp.sinica.edu.tw/storage/w2_file/3643WTGacxg.pdf#page=31) remains an earlier proposal with no secure spelling.
+
 ### 14:45 · Prayers, dates and a ritual sign
 
 [V5.6.2](V5-Patch-34.md) adds 25 local translation drafts and 12 dictionary phrases. The candidate on H14874 has a clear written comparison, 𠦪, read 禱 (*dǎo*, pray). The charge addresses nine royal ancestors. In a separate campaign question, H6869 ends with the probable name 缶 (*Fǒu*).
