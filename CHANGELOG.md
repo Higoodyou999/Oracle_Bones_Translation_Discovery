@@ -6,7 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 75 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 76 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+
+## V5.7 · Disputed readings across inscriptions
+
+### V5.7.1 · Two readings for a sign in the deer hunts
+
+**Where did the hunt begin, or what did the hunters cut?** The drawings of two unnamed signs found each other before we consulted the published readings. Switch between 所 (*suǒ*, place) and 刊 (*kān*, cut) in the reader. In another sentence, the image suggests 鹿 (*lù*, deer) where one transcription supplies 擒 (*qín*, capture).
+
+On the same 816 multi-passage records, using the rubbing alone recovered 17 additional complete passages. The model crossed between questions 63 fewer times but introduced 85 extra splits. The reader keeps the reviewed boundaries. [Read the study](docs/V5-Patch-42.md) · [Check the measurements](results/V5-Patch-42.json)
 
 ## V5.6 · Matching signs to Chinese characters
 

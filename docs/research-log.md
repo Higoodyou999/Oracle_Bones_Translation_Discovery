@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 21:41 · The same sign faces both ways in two hunts
+
+The two drawings found each other before the literature check. [V5.7.1](V5-Patch-42.md) compares 所 (*suǒ*, place) with 刊 (*kān*, cut). In another forecast the image search supports 鹿 (*lù*, deer). A competing published reconstruction supplies 擒 (*qín*, capture). The count of one is uncertain. None is a confirmed new word.
+
+A new reading order test recovered 17 more complete passages from the rubbings but split more lines. We retained the reviewed boundaries. After the language-model process stopped abnormally, a fresh GPU run reproduced all 24,708 test rows. CPU and GPU agreed on the 124 leading query choices. Checked all 362 character positions, the browser export, links and the 17,150 archived rankings.
+
 ### 20:53 · A missing verb for recovery
 
 The rubbing of HD241 led to a drawing on HD467 labelled 瘥 (*chài*). The reverse search was much weaker. Both passages are already read with 瘳 (*chōu*) in a published edition. [V5.6.9](V5-Patch-41.md) explains the graphic comparison, the two alternatives for Qiāng and a failed join to an archery question. The reader and archive export passed checks on all 17,150 passage ranks. No new decipherment is claimed.

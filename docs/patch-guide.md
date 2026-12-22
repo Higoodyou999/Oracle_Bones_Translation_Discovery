@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**75 patches across five versions** · From V1.1.1 through V5.6.9
+**76 patches across five versions** · From V1.1.1 through V5.7.1
 
 Read each label as **phase.series.patch**. The first number tracks the research question, the second groups related work and the third counts updates from 1 to 9. Find a previous label in the [release index](releases.md).
 
@@ -12,7 +12,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 41 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 42 patches
 
 ## V1
 
@@ -184,6 +184,12 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5.6.8** | Matched 𢓊 to 延 (*yán*, continue) on HD264. Added 20 drafts and 21 dictionary entries. Tested orders with and without the drawings. [Evidence and tests](V5-Patch-40.md) |
 | **V5.6.9** | Matched the unlabelled sign on HD241 to 瘥 (*chài*) and compared the published 瘳 (*chōu*). Tested order without supplying passage boundaries. [Evidence and tests](V5-Patch-41.md) |
 
+#### V5.7 · Disputed readings across inscriptions
+
+| Patch | What changed and why it matters |
+| --- | --- |
+| **V5.7.1** | Matched two mirrored signs. Compare 昔所 (*xī suǒ*, the earlier spot) and a proposed cutting action 刊 (*kān*). Added 10 passage drafts and 22 dictionary entries. [Evidence and tests](V5-Patch-42.md) |
+
 ## Further reading
 
 [Patch Notes](../CHANGELOG.md) · [Results by study](../results/README.md) · [Evaluation](evaluation.md)
@@ -194,4 +200,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5.6.9. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5.7.1. The project keeps full inscriptions, images, models and the working reader in the local research archive.

@@ -748,5 +748,15 @@
     "series_title": "Matching signs to Chinese characters",
     "patch": 9,
     "legacy_name": "V5 Patch 41"
+  },
+  "74": {
+    "name": "V5.7.1",
+    "phase": "Shang grammar and passage translation",
+    "title": "Two readings for a sign in the deer hunts",
+    "version": 5,
+    "series": 7,
+    "series_title": "Disputed readings across inscriptions",
+    "patch": 1,
+    "legacy_name": "V5 Patch 42"
   }
 }

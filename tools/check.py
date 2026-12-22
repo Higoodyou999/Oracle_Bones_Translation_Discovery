@@ -737,6 +737,20 @@ def check_readings(labels):
     rare = next(r for r in recovery["archive"] if r["scope"] == "rare" and r["mode"] == "joint" and r["rule"] == "all")
     require((rare["first"], rare["n"]) == (3, 10), "Sparse references")
 
+    hunts = load(42)
+    require(hunts["reader"]["dictionary"] - recovery["reader"]["dictionary"] == 22, "Hunting phrases")
+    require(hunts["reader"]["pages"] == 10 and hunts["reader"]["positions"] == 50, "Hunting passages")
+    require(hunts["figures"]["confirmed"] == 0 and hunts["figures"]["pairs"] == 236, "Mutual image search")
+    require([(t["shoulder"], t["axe"]) for t in hunts["targets"]] == [(2, 1), (1, 2)], "Reversed components")
+    require([t["mask"] for t in hunts["targets"]] == [138, 128], "Rejected divination verb")
+    require(hunts["check"]["agreed"] == hunts["check"]["queries"] == 124, "Language reproduction")
+    comparison = {(r["mode"], r["model"]): r for r in hunts["aligned"]}
+    for mode, expected in (("rubbing", (17, 85, -63)), ("both", (15, 135, -54))):
+        start, end = comparison[mode, "prior"], comparison[mode, "current"]
+        require(start["objects"] == end["objects"] == 816, "Comparable pages")
+        require(tuple(end[k] - start[k] for k in ("exact", "split", "cross")) == expected, "Passage trade-offs")
+    require(next(r["exact"] for r in hunts["rerank"] if r["mode"] == "both") == 1285, "Withheld second pass")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -781,7 +795,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 75 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 76 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
