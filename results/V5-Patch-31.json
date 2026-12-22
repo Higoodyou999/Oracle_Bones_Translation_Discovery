@@ -1,0 +1,633 @@
+{
+  "release": "V5 Patch 31",
+  "guide": {
+    "cases": 14,
+    "positions": 29,
+    "passages": 24,
+    "records": 15,
+    "dictionary": 353,
+    "entries_added": 8,
+    "sign_assignments": 0,
+    "automatic_order_changes": 0
+  },
+  "repeated_shape": {
+    "positions": 53,
+    "records": 43,
+    "units": 40,
+    "isolated": 1,
+    "roles": {
+      "groups": 372,
+      "words": 133,
+      "hits": 232
+    },
+    "distinction": {
+      "H": {
+        "X": 39,
+        "Y": 37
+      },
+      "HD": {
+        "X": 14,
+        "Y": 5
+      }
+    },
+    "contexts": {
+      "after-king-broken": 4,
+      "king-X-choice-good": 12,
+      "other-H": 15,
+      "X-choice-good": 5,
+      "after-libation": 3,
+      "orders-255": 3,
+      "other-HD": 2,
+      "before-see": 4,
+      "after-qin": 4,
+      "beside-yi": 1
+    },
+    "role_scored": 51,
+    "candidates_accepted": 0,
+    "previously_recorded_matches": 3
+  },
+  "search": {
+    "panels": {
+      "test": {
+        "queries": 2687,
+        "bones": 535,
+        "detected": 2395,
+        "top": 2188,
+        "five": 2367,
+        "previous": 2063,
+        "changes": {
+          "top": 1908,
+          "top_gains": 24,
+          "top_losses": 304,
+          "five": 2162,
+          "missing": 292,
+          "recovered": 26
+        },
+        "automatic": 0
+      },
+      "reserve": {
+        "queries": 1767,
+        "bones": 391,
+        "detected": 1607,
+        "top": 1499,
+        "five": 1596,
+        "previous": 1425,
+        "changes": {
+          "top": 1333,
+          "top_gains": 15,
+          "top_losses": 181,
+          "five": 1487,
+          "missing": 160,
+          "recovered": 16
+        },
+        "automatic": 0
+      },
+      "held": {
+        "queries": 1119,
+        "bones": 247,
+        "detected": 952,
+        "top": 844,
+        "five": 936,
+        "previous": 798,
+        "changes": {
+          "top": 739,
+          "top_gains": 12,
+          "top_losses": 117,
+          "five": 864,
+          "missing": 167,
+          "recovered": 19
+        },
+        "automatic": 0
+      },
+      "novel": {
+        "queries": 299,
+        "bones": 30,
+        "detected": 252,
+        "top": 220,
+        "five": 245,
+        "previous": 217,
+        "changes": {
+          "top": 199,
+          "top_gains": 5,
+          "top_losses": 26,
+          "five": 235,
+          "missing": 47,
+          "recovered": 5
+        },
+        "automatic": 0
+      }
+    },
+    "total": {
+      "queries": 5872,
+      "bones": 1203,
+      "top": 4751,
+      "five": 5144,
+      "previous": 4503,
+      "automatic": 0,
+      "top_gains": 56,
+      "top_losses": 628,
+      "missing": 666,
+      "recovered": 66,
+      "probes": 23,
+      "first": 19,
+      "among_five": 22
+    }
+  },
+  "image_test": {
+    "threshold": [
+      0.82,
+      0.15
+    ],
+    "summary": {
+      "tune": {
+        "n": 1203,
+        "hits": 1065,
+        "top5": 1162,
+        "kept": 221,
+        "ok": 221,
+        "false": 12,
+        "passed": true
+      },
+      "test": {
+        "n": 1847,
+        "hits": 1596,
+        "top5": 1789,
+        "kept": 336,
+        "ok": 335,
+        "false": 32,
+        "passed": false
+      },
+      "reserve": {
+        "n": 1671,
+        "hits": 1443,
+        "top5": 1607,
+        "kept": 300,
+        "ok": 299,
+        "false": 28,
+        "passed": false
+      },
+      "HD": {
+        "n": 840,
+        "hits": 716,
+        "top5": 814,
+        "kept": 100,
+        "ok": 99,
+        "false": 5,
+        "passed": true
+      }
+    },
+    "eligible": false,
+    "contrast": {
+      "test": {
+        "new": {
+          "n": 7,
+          "two": 7,
+          "first": 6
+        },
+        "millet": {
+          "n": 12,
+          "two": 11,
+          "first": 7
+        }
+      },
+      "reserve": {
+        "new": {
+          "n": 4,
+          "two": 4,
+          "first": 3
+        },
+        "millet": {
+          "n": 9,
+          "two": 9,
+          "first": 7
+        }
+      },
+      "HD": {
+        "new": {
+          "n": 7,
+          "two": 7,
+          "first": 7
+        },
+        "millet": {
+          "n": 0,
+          "two": 0,
+          "first": 0
+        }
+      }
+    },
+    "contrast_correct": 38,
+    "contrast_total": 39,
+    "choice_repeats": 256,
+    "new_votes": 124
+  },
+  "comparison": {
+    "reversed": 17,
+    "pages_reversed": 15,
+    "pages_selected": 364,
+    "recrops": 1038,
+    "boxes": 21739,
+    "pages": 2299
+  },
+  "reading_tests": {
+    "test": {
+      "base": {
+        "detected": 8760,
+        "covered": 8408,
+        "correct": 6307,
+        "hit_links": 4892,
+        "cross_edges": 96,
+        "splits": 228,
+        "exact": 642,
+        "joint": 350,
+        "pages": 964,
+        "eligible": 463,
+        "strict": 179
+      },
+      "all": {
+        "detected": 8760,
+        "covered": 8408,
+        "correct": 5933,
+        "hit_links": 4892,
+        "cross_edges": 96,
+        "splits": 228,
+        "exact": 642,
+        "joint": 291,
+        "pages": 964,
+        "eligible": 463,
+        "strict": 149
+      },
+      "select": {
+        "detected": 8760,
+        "covered": 8408,
+        "correct": 6347,
+        "hit_links": 4892,
+        "cross_edges": 96,
+        "splits": 228,
+        "exact": 642,
+        "joint": 359,
+        "pages": 964,
+        "eligible": 463,
+        "strict": 186
+      },
+      "turn": {
+        "detected": 8760,
+        "covered": 8408,
+        "correct": 6307,
+        "hit_links": 4892,
+        "cross_edges": 96,
+        "splits": 228,
+        "exact": 641,
+        "joint": 350,
+        "pages": 964,
+        "eligible": 463,
+        "strict": 179
+      },
+      "joint": {
+        "detected": 8760,
+        "covered": 8408,
+        "correct": 6347,
+        "hit_links": 4892,
+        "cross_edges": 96,
+        "splits": 228,
+        "exact": 641,
+        "joint": 359,
+        "pages": 964,
+        "eligible": 463,
+        "strict": 186
+      },
+      "all_turn": {
+        "detected": 8760,
+        "covered": 8408,
+        "correct": 5933,
+        "hit_links": 4892,
+        "cross_edges": 96,
+        "splits": 228,
+        "exact": 641,
+        "joint": 291,
+        "pages": 964,
+        "eligible": 463,
+        "strict": 149
+      }
+    },
+    "reserve": {
+      "base": {
+        "detected": 5975,
+        "covered": 5762,
+        "correct": 4170,
+        "hit_links": 3383,
+        "cross_edges": 111,
+        "splits": 158,
+        "exact": 506,
+        "joint": 242,
+        "pages": 748,
+        "eligible": 461,
+        "strict": 152
+      },
+      "all": {
+        "detected": 5975,
+        "covered": 5762,
+        "correct": 4336,
+        "hit_links": 3383,
+        "cross_edges": 111,
+        "splits": 158,
+        "exact": 506,
+        "joint": 260,
+        "pages": 748,
+        "eligible": 461,
+        "strict": 158
+      },
+      "select": {
+        "detected": 5975,
+        "covered": 5762,
+        "correct": 4270,
+        "hit_links": 3383,
+        "cross_edges": 111,
+        "splits": 158,
+        "exact": 506,
+        "joint": 263,
+        "pages": 748,
+        "eligible": 461,
+        "strict": 163
+      },
+      "turn": {
+        "detected": 5975,
+        "covered": 5762,
+        "correct": 4170,
+        "hit_links": 3385,
+        "cross_edges": 111,
+        "splits": 158,
+        "exact": 508,
+        "joint": 243,
+        "pages": 748,
+        "eligible": 461,
+        "strict": 152
+      },
+      "joint": {
+        "detected": 5975,
+        "covered": 5762,
+        "correct": 4270,
+        "hit_links": 3385,
+        "cross_edges": 111,
+        "splits": 158,
+        "exact": 508,
+        "joint": 264,
+        "pages": 748,
+        "eligible": 461,
+        "strict": 163
+      },
+      "all_turn": {
+        "detected": 5975,
+        "covered": 5762,
+        "correct": 4336,
+        "hit_links": 3385,
+        "cross_edges": 111,
+        "splits": 158,
+        "exact": 508,
+        "joint": 261,
+        "pages": 748,
+        "eligible": 461,
+        "strict": 158
+      }
+    },
+    "held": {
+      "base": {
+        "detected": 5969,
+        "covered": 4881,
+        "correct": 2835,
+        "hit_links": 2885,
+        "cross_edges": 88,
+        "splits": 308,
+        "exact": 305,
+        "joint": 39,
+        "pages": 555,
+        "eligible": 148,
+        "strict": 22
+      },
+      "all": {
+        "detected": 5969,
+        "covered": 4881,
+        "correct": 3245,
+        "hit_links": 2885,
+        "cross_edges": 88,
+        "splits": 308,
+        "exact": 305,
+        "joint": 56,
+        "pages": 555,
+        "eligible": 148,
+        "strict": 33
+      },
+      "select": {
+        "detected": 5969,
+        "covered": 4881,
+        "correct": 3073,
+        "hit_links": 2885,
+        "cross_edges": 88,
+        "splits": 308,
+        "exact": 305,
+        "joint": 46,
+        "pages": 555,
+        "eligible": 148,
+        "strict": 28
+      },
+      "turn": {
+        "detected": 5969,
+        "covered": 4881,
+        "correct": 2835,
+        "hit_links": 2888,
+        "cross_edges": 88,
+        "splits": 308,
+        "exact": 307,
+        "joint": 39,
+        "pages": 555,
+        "eligible": 148,
+        "strict": 22
+      },
+      "joint": {
+        "detected": 5969,
+        "covered": 4881,
+        "correct": 3073,
+        "hit_links": 2888,
+        "cross_edges": 88,
+        "splits": 308,
+        "exact": 307,
+        "joint": 47,
+        "pages": 555,
+        "eligible": 148,
+        "strict": 29
+      },
+      "all_turn": {
+        "detected": 5969,
+        "covered": 4881,
+        "correct": 3245,
+        "hit_links": 2888,
+        "cross_edges": 88,
+        "splits": 308,
+        "exact": 307,
+        "joint": 58,
+        "pages": 555,
+        "eligible": 148,
+        "strict": 35
+      }
+    },
+    "separate": {
+      "base": {
+        "detected": 91,
+        "covered": 77,
+        "correct": 24,
+        "hit_links": 38,
+        "cross_edges": 1,
+        "splits": 6,
+        "exact": 1,
+        "joint": 0,
+        "pages": 2,
+        "eligible": 3,
+        "strict": 0
+      },
+      "select": {
+        "detected": 91,
+        "covered": 77,
+        "correct": 43,
+        "hit_links": 38,
+        "cross_edges": 1,
+        "splits": 6,
+        "exact": 1,
+        "joint": 0,
+        "pages": 2,
+        "eligible": 3,
+        "strict": 0
+      },
+      "joint": {
+        "detected": 91,
+        "covered": 77,
+        "correct": 43,
+        "hit_links": 38,
+        "cross_edges": 1,
+        "splits": 6,
+        "exact": 1,
+        "joint": 0,
+        "pages": 2,
+        "eligible": 3,
+        "strict": 0
+      },
+      "turn": {
+        "detected": 91,
+        "covered": 77,
+        "correct": 24,
+        "hit_links": 38,
+        "cross_edges": 1,
+        "splits": 6,
+        "exact": 1,
+        "joint": 0,
+        "pages": 2,
+        "eligible": 3,
+        "strict": 0
+      },
+      "all": {
+        "detected": 91,
+        "covered": 77,
+        "correct": 46,
+        "hit_links": 38,
+        "cross_edges": 1,
+        "splits": 6,
+        "exact": 1,
+        "joint": 0,
+        "pages": 2,
+        "eligible": 3,
+        "strict": 0
+      },
+      "all_turn": {
+        "detected": 91,
+        "covered": 77,
+        "correct": 46,
+        "hit_links": 38,
+        "cross_edges": 1,
+        "splits": 6,
+        "exact": 1,
+        "joint": 0,
+        "pages": 2,
+        "eligible": 3,
+        "strict": 0
+      }
+    },
+    "shared": {
+      "base": {
+        "detected": 944,
+        "covered": 929,
+        "correct": 357,
+        "hit_links": 387,
+        "cross_edges": 16,
+        "splits": 42,
+        "exact": 19,
+        "joint": 3,
+        "pages": 30,
+        "eligible": 43,
+        "strict": 1
+      },
+      "select": {
+        "detected": 944,
+        "covered": 929,
+        "correct": 445,
+        "hit_links": 387,
+        "cross_edges": 16,
+        "splits": 42,
+        "exact": 19,
+        "joint": 4,
+        "pages": 30,
+        "eligible": 43,
+        "strict": 2
+      },
+      "joint": {
+        "detected": 944,
+        "covered": 929,
+        "correct": 445,
+        "hit_links": 385,
+        "cross_edges": 16,
+        "splits": 42,
+        "exact": 19,
+        "joint": 4,
+        "pages": 30,
+        "eligible": 43,
+        "strict": 2
+      },
+      "turn": {
+        "detected": 944,
+        "covered": 929,
+        "correct": 357,
+        "hit_links": 385,
+        "cross_edges": 16,
+        "splits": 42,
+        "exact": 19,
+        "joint": 3,
+        "pages": 30,
+        "eligible": 43,
+        "strict": 1
+      },
+      "all": {
+        "detected": 944,
+        "covered": 929,
+        "correct": 477,
+        "hit_links": 387,
+        "cross_edges": 16,
+        "splits": 42,
+        "exact": 19,
+        "joint": 5,
+        "pages": 30,
+        "eligible": 43,
+        "strict": 2
+      },
+      "all_turn": {
+        "detected": 944,
+        "covered": 929,
+        "correct": 477,
+        "hit_links": 385,
+        "cross_edges": 16,
+        "splits": 42,
+        "exact": 19,
+        "joint": 5,
+        "pages": 30,
+        "eligible": 43,
+        "strict": 2
+      }
+    }
+  }
+}

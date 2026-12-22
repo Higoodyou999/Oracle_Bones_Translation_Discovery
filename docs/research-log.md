@@ -6,6 +6,18 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 09:57 · Four marks on HD391 and a missing comparison on H1448
+
+**[V5 Patch 31](V5-Patch-31.md)** follows four marks on HD391 and compares them with related inscriptions. The reader now ranks 14 cases across 24 passages and brings the dictionary to 353 entries. All 17,150 rows in the browser download matched the saved table. We checked 21,739 box positions on 2,299 rubbings.
+
+**A new test on H1448.** One part of this disputed sign resembles 戌 (*xū*). The other looks like 東 (*dōng*) in six of seven paired images, but the initial list of 154 alternatives omitted 束 (*shù*). We repeated the comparison with both choices available.
+
+* The focused model separated four known examples of 束 and 23 of 東. It also picked 束 on H1450, a separate passage with the same recipient, 大甲 (*Dà Jiǎ*).
+* On the disputed sign, only three of five objects had an example that consistently favored 東 across views and small crop shifts. We required four. [CUHK describes a shared origin for the two forms](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E6%9D%9F).
+* On real two-word regions, training with neighboring strokes improved recovery of both labels from 124 to 134 of 455. That leaves too many errors to infer a compound reading.
+
+**What does the grammar add?** On H1448 and H575, the closest comparison was 㞢, which can mark an offering. Adding a damaged cattle passage changed the leading comparison to [尞 (*liào*), a burning rite](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E5%B0%9E). The [Ministry of Education dictionary](https://dict.variants.moe.edu.tw/dictView.jsp?ID=26373&la=0) gives the fourth tone for the ritual name. The model recovered the correct word in 186 of 274 groups with varied contexts, but only eight of 28 in the specific pattern 勿□于 (*wù □ yú*). We can defend a proposed ritual action more readily than a specific procedure. **No new word was assigned.**
+
 ### 08:57 · Finding a repeated shape on HD391
 
 **HD391 has four examples of the same disputed shape.** The whole-rubbing detector found three. A separate image search put those three first, second and third among 85 boxes. The ordinary reader had suggested three different spellings. The fourth sits beside 不 (*bù*, no).

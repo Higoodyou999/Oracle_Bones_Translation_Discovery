@@ -94,5 +94,6 @@ The last column identifies the archived run. These identifiers keep old checkpoi
 | V5 Patch 28 | Recognizing a missing word and separating five readings on one shell | 60 |
 | V5 Patch 29 | Reading similar signs in counts, names and commands | 61 |
 | V5 Patch 30 | Distinguishing evenings from numbered months on oracle bones | 62 |
+| V5 Patch 31 | Following one disputed sign across royal and household inscriptions | 63 |
 
 The first two joint models are part of V1 Patch 8 and V2 Patch 1. The calendar and parallel-passage work have their own entries, J3 and J4. The fifth joint model is part of V3 Patch 1.

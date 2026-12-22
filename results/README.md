@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5 Patch 31 | [A feast or a group of people?](../docs/V5-Patch-31.md) | [JSON](V5-Patch-31.json) |
 | V5 Patch 30 | [Tonight or this month?](../docs/V5-Patch-30.md) | [JSON](V5-Patch-30.json) |
 | V5 Patch 29 | [Reading numbers, names and commands](../docs/V5-Patch-29.md) | [JSON](V5-Patch-29.json) |
 | V5 Patch 28 | [One shape, four contexts and five readings on HD467](../docs/V5-Patch-28.md) | [JSON](V5-Patch-28.json) |

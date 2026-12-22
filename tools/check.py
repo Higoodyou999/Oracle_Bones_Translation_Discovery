@@ -156,6 +156,50 @@ def check_links():
                 require(unquote(url.fragment) in section_ids(path), f"{doc.name} links to missing section {link}")
 
 
+def check_patch_31(labels):
+    report = json.loads((RESULTS / "V5-Patch-31.json").read_text(encoding="utf8"))
+    require(report["release"] == labels["63"]["name"], "Patch 31 release")
+    guide = report["guide"]
+    require([guide[k] for k in ("cases", "positions", "passages", "records", "dictionary")]
+            == [14, 29, 24, 15, 353], "Reviewed readings and dictionary")
+    require(not guide["sign_assignments"] and not guide["automatic_order_changes"], "Review only")
+    body = report["repeated_shape"]
+    require(sum(body["contexts"].values()) == body["positions"] == 53, "Passage positions")
+    require(body["role_scored"] == 51 and body["isolated"] == 1, "Role coverage")
+    require((body["records"], body["units"]) == (43, 40), "Source grouping")
+    require(sum(z["X"] + z["Y"] for z in body["distinction"].values()) == 95, "Two-way test")
+    require(body["roles"] == dict(groups=372, hits=232, words=133), "Known roles")
+    search = report["search"]
+    s = search["total"]
+    for key in ("top", "five", "queries", "bones", "previous", "automatic"):
+        require(sum(t[key] for t in search["panels"].values()) == s[key], "Shape totals")
+    for key in ("top_gains", "top_losses", "missing", "recovered"):
+        require(sum(t["changes"][key] for t in search["panels"].values()) == s[key], "Window totals")
+    for r in search["panels"].values():
+        extra = r["changes"]
+        require(r["top"] + extra["top_gains"] - extra["top_losses"] == extra["top"], "Changed ranks")
+        require(r["queries"] - r["detected"] == extra["missing"], "Missed detections")
+    require((s["top"], s["queries"], s["automatic"]) == (4751, 5872, 0), "Search decisions")
+    require((s["first"], s["among_five"], s["probes"]) == (19, 22, 23), "Disputed form")
+    a = report["image_test"]
+    require(not a["eligible"] and a["contrast"]["HD"]["millet"]["n"] == 0, "Missing comparison")
+    v = [z for y in a["contrast"].values() for z in y.values()]
+    require(sum(r["n"] for r in v) == 39 and sum(r["two"] for r in v) == 38, "Known contrast")
+    plates = report["reading_tests"]
+    require(sum(r["base"]["pages"] for r in plates.values()) == report["comparison"]["pages"] == 2299,
+            "All rubbings")
+    require(sum(r["base"]["detected"] for r in plates.values()) == 21739, "All boxes")
+    for k, values in plates.items():
+        first = values["base"]
+        require(len(values) == 6, "Six comparisons")
+        for r in values.values():
+            for key in ("pages", "detected", "covered", "eligible", "splits", "cross_edges"):
+                require(first[key] == r[key], "Fixed detections and passage membership")
+            require(r["strict"] <= r["eligible"] and r["correct"] <= r["covered"], "Reading bounds")
+        require(first["exact"] == values["select"]["exact"], "Revised words preserve paths")
+    require(plates["test"]["base"]["exact"] - plates["test"]["joint"]["exact"] == 1, "Lost order")
+
+
 def check_patch_30(labels):
     report = json.loads((RESULTS / "V5-Patch-30.json").read_text(encoding="utf8"))
     require(report["release"] == labels["62"]["name"], "Patch 30 release")
@@ -537,7 +581,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 64 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 65 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -785,6 +829,7 @@ def main():
     check_patch_28(labels)
     check_patch_29(labels)
     check_patch_30(labels)
+    check_patch_31(labels)
     check_links()
     print("Verified milestone totals, archived benchmarks, figures and local links.")
 

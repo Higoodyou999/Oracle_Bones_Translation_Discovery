@@ -17,6 +17,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 | Question | Where to look |
 | --- | --- |
+| What if the same sign names a rite or its participants? | [A feast or a group of people?](V5-Patch-31.md) |
 | How can the same crescent mean “evening” and “month”? | [Tonight or this month?](V5-Patch-30.md) |
 | Can a confident match hide an unfamiliar name? | [Reading numbers, names and commands](V5-Patch-29.md) |
 | What follows the word for burning? | [One shape, four contexts and five readings on HD467](V5-Patch-28.md) |

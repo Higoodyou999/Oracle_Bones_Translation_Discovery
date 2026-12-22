@@ -4,7 +4,17 @@
 
 Major findings, reader improvements and corrections appear here, newest first. See the [research log](docs/research-log.md) for work in progress. A new version marks a change in research focus. Patches track the work within it.
 
-[Earlier updates](CHANGELOG.md#earlier-updates) · [All 64 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+[Earlier updates](CHANGELOG.md#earlier-updates) · [All 65 patches](docs/patch-guide.md) · [Run IDs](docs/releases.md)
+
+## V5 Patch 31 · A feast or a group of people?
+
+On HD391 the model found three examples of one disputed sign among 85 boxes. A wider search put the missing fourth in fifth place. The sign could name an occasion or a group of people. Its meaning is still open.
+
+- **Follow the mark across bones.** Compare 53 positions on 43 records and inspect the words on either side. The reader groups related records and sets aside one isolated mark.
+- **Check a close call on HD181.** The model distinguished “new” from “millet” in 38 of 39 known examples. On the disputed image, changing the reference set could reverse the result.
+- **Inspect reading order on 2,299 rubbings.** A reversal helped on HD39 and spoiled a sequence on H10677. The original order stays available. The dictionary reaches 353 entries.
+
+[Read the study](docs/V5-Patch-31.md) · [Measurements](results/V5-Patch-31.json)
 
 ## V5 Patch 30 · Tonight or this month?
 

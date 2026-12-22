@@ -446,5 +446,12 @@
     "title": "Distinguishing evenings from numbered months on oracle bones",
     "version": 5,
     "patch": 30
+  },
+  "63": {
+    "name": "V5 Patch 31",
+    "phase": "Shang grammar and passage translation",
+    "title": "Following one disputed sign across royal and household inscriptions",
+    "version": 5,
+    "patch": 31
   }
 }
