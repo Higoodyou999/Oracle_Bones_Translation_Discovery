@@ -842,6 +842,17 @@ def check_readings(labels):
     require(len(offering["frames"]) == 20 and all(v["joint"] == v["reference"] == "T1" for v in offering["frames"]), "Unlabelled hits")
     require(offering["targets"][3]["ritual"] == 217 and offering["targets"][-1]["calendar"] == 189, "Two disputed image votes")
 
+    duties = load(51)
+    require(duties["reader"]["dictionary"] - offering["reader"]["dictionary"] == 40, "Phrases on service and offerings")
+    require((duties["reader"]["positions"], duties["reader"]["pages"]) == (369, 51), "Royal service cases")
+    require([t["candidate"] for t in duties["targets"][:4]] == ["豰", "豰", "吳？", "奠"], "Keep name tentative")
+    duty = duties["figures"]
+    require([duty[k] for k in ("roles", "tested", "families", "cross", "falseMatches", "missing", "verified")] == [17, 20, 61, 51, 12, 46, 0], "Role and false match tests")
+    require([duty[k] for k in ("pigs", "pigTerms", "image", "first", "positions")] == [3, 27, 2199, 2348, 2608], "Check species and pair scores")
+    for comparison in duties["difference"]:
+        require(comparison["updated"] == comparison["original"] + comparison["gain"] - comparison["lost"], "Difference in paired trials")
+    require(sum(row["expected"] == row["prediction"] for row in duties["controls"]) == duty["roles"], "Repeated role controls")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -886,7 +897,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 84 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 85 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

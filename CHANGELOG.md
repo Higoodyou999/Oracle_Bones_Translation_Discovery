@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 84 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 85 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.8.1 · Who served the king, and what did they bring?
+
+H1742 may ask about burning three young animals on the coming Guǐhài day. Compare **豰** (*bó*) with 南 (*nán*), and **吳** (*Wú*) with the named shapes closest to a recurring participant. The reader also shows three verbs for the king’s business.
+
+On two specific pairs of characters, adding language to the images raised the score from 2,199 to **2,348 of 2,608**. The reader adds 51 passage drafts and 40 phrases. The species and the name remain open. [Read the study](docs/V5-Patch-51.md) · [Check the measurements](results/V5-Patch-51.json)
 
 ### V5.7.9 · What comes before the offering?
 

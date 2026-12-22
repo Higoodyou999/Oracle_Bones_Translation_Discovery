@@ -838,5 +838,15 @@
     "series_title": "Disputed readings across inscriptions",
     "patch": 9,
     "legacy_name": "V5 Patch 50"
+  },
+  "83": {
+    "name": "V5.8.1",
+    "phase": "Shang grammar and passage translation",
+    "title": "Who served the king, and what did they bring?",
+    "version": 5,
+    "series": 8,
+    "series_title": "Chinese readings for recurring signs",
+    "patch": 1,
+    "legacy_name": "V5 Patch 51"
   }
 }

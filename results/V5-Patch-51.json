@@ -1,0 +1,1621 @@
+{
+  "release": "V5.8.1",
+  "scope": "Known controls use archive labels. Image and language tests can share cases. Accuracy on a reference task cannot be used as a probability for an unlabelled word.",
+  "reader": {
+    "cases": 8,
+    "positions": 369,
+    "pages": 51,
+    "archive": 17150,
+    "records": 44,
+    "objects": 44,
+    "changes": 85,
+    "open": 0,
+    "dictionary": 827,
+    "revisited": 0
+  },
+  "passage_order_change": false,
+  "targets": [
+    {
+      "bone": "H1742",
+      "part": "burn",
+      "candidate": "豰",
+      "reading": "bó"
+    },
+    {
+      "bone": "H32700",
+      "part": "bring",
+      "candidate": "豰",
+      "reading": "bó"
+    },
+    {
+      "bone": "H33237",
+      "part": "order",
+      "candidate": "吳？",
+      "reading": "Wú?"
+    },
+    {
+      "bone": "H32107",
+      "part": "lead",
+      "candidate": "奠",
+      "reading": "diàn"
+    },
+    {
+      "bone": "H24116",
+      "part": "duty",
+      "candidate": "吳？",
+      "reading": "Wú?"
+    },
+    {
+      "bone": "H177",
+      "part": "poles",
+      "candidate": "吳？",
+      "reading": "Wú?"
+    },
+    {
+      "bone": "H32829",
+      "part": "burial",
+      "candidate": "吳？",
+      "reading": "Wú?"
+    },
+    {
+      "bone": "H32036",
+      "part": "south",
+      "candidate": "南",
+      "reading": "nán"
+    }
+  ],
+  "figures": {
+    "roles": 17,
+    "tested": 20,
+    "families": 61,
+    "whole": 587,
+    "mixed": 613,
+    "covered": 896,
+    "cross": 51,
+    "rub": 36,
+    "falseMatches": 12,
+    "missing": 46,
+    "drawings": 233,
+    "rubbings": 157,
+    "controls": 246,
+    "masked": 18657,
+    "windows": 47376,
+    "pigs": 3,
+    "pigTerms": 27,
+    "first": 2348,
+    "image": 2199,
+    "positions": 2608,
+    "verified": 0
+  },
+  "orders": [
+    {
+      "mode": "drawing",
+      "group": "all",
+      "kind": "all",
+      "n": 2608,
+      "families": 1754,
+      "right": 2168
+    },
+    {
+      "mode": "drawing",
+      "group": "all",
+      "kind": "other",
+      "n": 1023,
+      "families": 686,
+      "right": 683
+    },
+    {
+      "mode": "drawing",
+      "group": "奠",
+      "kind": "all",
+      "n": 37,
+      "families": 31,
+      "right": 32
+    },
+    {
+      "mode": "drawing",
+      "group": "奠",
+      "kind": "other",
+      "n": 37,
+      "families": 31,
+      "right": 32
+    },
+    {
+      "mode": "drawing",
+      "group": "酉奠",
+      "kind": "all",
+      "n": 719,
+      "families": 562,
+      "right": 709
+    },
+    {
+      "mode": "drawing",
+      "group": "酉奠",
+      "kind": "other",
+      "n": 150,
+      "families": 141,
+      "right": 145
+    },
+    {
+      "mode": "drawing",
+      "group": "巳",
+      "kind": "all",
+      "n": 997,
+      "families": 636,
+      "right": 890
+    },
+    {
+      "mode": "drawing",
+      "group": "巳",
+      "kind": "other",
+      "n": 404,
+      "families": 208,
+      "right": 371
+    },
+    {
+      "mode": "drawing",
+      "group": "巳子",
+      "kind": "all",
+      "n": 1889,
+      "families": 1270,
+      "right": 1459
+    },
+    {
+      "mode": "drawing",
+      "group": "巳子",
+      "kind": "other",
+      "n": 873,
+      "families": 553,
+      "right": 538
+    },
+    {
+      "mode": "drawing",
+      "group": "子",
+      "kind": "all",
+      "n": 892,
+      "families": 721,
+      "right": 569
+    },
+    {
+      "mode": "drawing",
+      "group": "子",
+      "kind": "other",
+      "n": 469,
+      "families": 392,
+      "right": 167
+    },
+    {
+      "mode": "drawing",
+      "group": "all",
+      "kind": "date",
+      "n": 1585,
+      "families": 1192,
+      "right": 1485
+    },
+    {
+      "mode": "drawing",
+      "group": "酉",
+      "kind": "all",
+      "n": 682,
+      "families": 535,
+      "right": 677
+    },
+    {
+      "mode": "drawing",
+      "group": "酉",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 564
+    },
+    {
+      "mode": "drawing",
+      "group": "酉奠",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 564
+    },
+    {
+      "mode": "drawing",
+      "group": "子",
+      "kind": "date",
+      "n": 423,
+      "families": 359,
+      "right": 402
+    },
+    {
+      "mode": "drawing",
+      "group": "巳子",
+      "kind": "date",
+      "n": 1016,
+      "families": 792,
+      "right": 921
+    },
+    {
+      "mode": "drawing",
+      "group": "巳",
+      "kind": "date",
+      "n": 593,
+      "families": 464,
+      "right": 519
+    },
+    {
+      "mode": "drawing",
+      "group": "酉",
+      "kind": "other",
+      "n": 113,
+      "families": 110,
+      "right": 113
+    },
+    {
+      "mode": "rubbing",
+      "group": "all",
+      "kind": "all",
+      "n": 2608,
+      "families": 1754,
+      "right": 2138
+    },
+    {
+      "mode": "rubbing",
+      "group": "all",
+      "kind": "other",
+      "n": 1023,
+      "families": 686,
+      "right": 665
+    },
+    {
+      "mode": "rubbing",
+      "group": "奠",
+      "kind": "all",
+      "n": 37,
+      "families": 31,
+      "right": 25
+    },
+    {
+      "mode": "rubbing",
+      "group": "奠",
+      "kind": "other",
+      "n": 37,
+      "families": 31,
+      "right": 25
+    },
+    {
+      "mode": "rubbing",
+      "group": "酉奠",
+      "kind": "all",
+      "n": 719,
+      "families": 562,
+      "right": 698
+    },
+    {
+      "mode": "rubbing",
+      "group": "酉奠",
+      "kind": "other",
+      "n": 150,
+      "families": 141,
+      "right": 135
+    },
+    {
+      "mode": "rubbing",
+      "group": "巳",
+      "kind": "all",
+      "n": 997,
+      "families": 636,
+      "right": 856
+    },
+    {
+      "mode": "rubbing",
+      "group": "巳",
+      "kind": "other",
+      "n": 404,
+      "families": 208,
+      "right": 347
+    },
+    {
+      "mode": "rubbing",
+      "group": "巳子",
+      "kind": "all",
+      "n": 1889,
+      "families": 1270,
+      "right": 1440
+    },
+    {
+      "mode": "rubbing",
+      "group": "巳子",
+      "kind": "other",
+      "n": 873,
+      "families": 553,
+      "right": 530
+    },
+    {
+      "mode": "rubbing",
+      "group": "子",
+      "kind": "all",
+      "n": 892,
+      "families": 721,
+      "right": 584
+    },
+    {
+      "mode": "rubbing",
+      "group": "子",
+      "kind": "other",
+      "n": 469,
+      "families": 392,
+      "right": 183
+    },
+    {
+      "mode": "rubbing",
+      "group": "all",
+      "kind": "date",
+      "n": 1585,
+      "families": 1192,
+      "right": 1473
+    },
+    {
+      "mode": "rubbing",
+      "group": "酉",
+      "kind": "all",
+      "n": 682,
+      "families": 535,
+      "right": 673
+    },
+    {
+      "mode": "rubbing",
+      "group": "酉",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 563
+    },
+    {
+      "mode": "rubbing",
+      "group": "酉奠",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 563
+    },
+    {
+      "mode": "rubbing",
+      "group": "子",
+      "kind": "date",
+      "n": 423,
+      "families": 359,
+      "right": 401
+    },
+    {
+      "mode": "rubbing",
+      "group": "巳子",
+      "kind": "date",
+      "n": 1016,
+      "families": 792,
+      "right": 910
+    },
+    {
+      "mode": "rubbing",
+      "group": "巳",
+      "kind": "date",
+      "n": 593,
+      "families": 464,
+      "right": 509
+    },
+    {
+      "mode": "rubbing",
+      "group": "酉",
+      "kind": "other",
+      "n": 113,
+      "families": 110,
+      "right": 110
+    },
+    {
+      "mode": "image",
+      "group": "all",
+      "kind": "all",
+      "n": 2608,
+      "families": 1754,
+      "right": 2199
+    },
+    {
+      "mode": "image",
+      "group": "all",
+      "kind": "other",
+      "n": 1023,
+      "families": 686,
+      "right": 691
+    },
+    {
+      "mode": "image",
+      "group": "奠",
+      "kind": "all",
+      "n": 37,
+      "families": 31,
+      "right": 28
+    },
+    {
+      "mode": "image",
+      "group": "奠",
+      "kind": "other",
+      "n": 37,
+      "families": 31,
+      "right": 28
+    },
+    {
+      "mode": "image",
+      "group": "酉奠",
+      "kind": "all",
+      "n": 719,
+      "families": 562,
+      "right": 709
+    },
+    {
+      "mode": "image",
+      "group": "酉奠",
+      "kind": "other",
+      "n": 150,
+      "families": 141,
+      "right": 141
+    },
+    {
+      "mode": "image",
+      "group": "巳",
+      "kind": "all",
+      "n": 997,
+      "families": 636,
+      "right": 902
+    },
+    {
+      "mode": "image",
+      "group": "巳",
+      "kind": "other",
+      "n": 404,
+      "families": 208,
+      "right": 369
+    },
+    {
+      "mode": "image",
+      "group": "巳子",
+      "kind": "all",
+      "n": 1889,
+      "families": 1270,
+      "right": 1490
+    },
+    {
+      "mode": "image",
+      "group": "巳子",
+      "kind": "other",
+      "n": 873,
+      "families": 553,
+      "right": 550
+    },
+    {
+      "mode": "image",
+      "group": "子",
+      "kind": "all",
+      "n": 892,
+      "families": 721,
+      "right": 588
+    },
+    {
+      "mode": "image",
+      "group": "子",
+      "kind": "other",
+      "n": 469,
+      "families": 392,
+      "right": 181
+    },
+    {
+      "mode": "image",
+      "group": "all",
+      "kind": "date",
+      "n": 1585,
+      "families": 1192,
+      "right": 1508
+    },
+    {
+      "mode": "image",
+      "group": "酉",
+      "kind": "all",
+      "n": 682,
+      "families": 535,
+      "right": 681
+    },
+    {
+      "mode": "image",
+      "group": "酉",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 568
+    },
+    {
+      "mode": "image",
+      "group": "酉奠",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 568
+    },
+    {
+      "mode": "image",
+      "group": "子",
+      "kind": "date",
+      "n": 423,
+      "families": 359,
+      "right": 407
+    },
+    {
+      "mode": "image",
+      "group": "巳子",
+      "kind": "date",
+      "n": 1016,
+      "families": 792,
+      "right": 940
+    },
+    {
+      "mode": "image",
+      "group": "巳",
+      "kind": "date",
+      "n": 593,
+      "families": 464,
+      "right": 533
+    },
+    {
+      "mode": "image",
+      "group": "酉",
+      "kind": "other",
+      "n": 113,
+      "families": 110,
+      "right": 113
+    },
+    {
+      "mode": "context",
+      "group": "all",
+      "kind": "all",
+      "n": 2608,
+      "families": 1754,
+      "right": 2226
+    },
+    {
+      "mode": "context",
+      "group": "all",
+      "kind": "other",
+      "n": 1023,
+      "families": 686,
+      "right": 663
+    },
+    {
+      "mode": "context",
+      "group": "奠",
+      "kind": "all",
+      "n": 37,
+      "families": 31,
+      "right": 29
+    },
+    {
+      "mode": "context",
+      "group": "奠",
+      "kind": "other",
+      "n": 37,
+      "families": 31,
+      "right": 29
+    },
+    {
+      "mode": "context",
+      "group": "酉奠",
+      "kind": "all",
+      "n": 719,
+      "families": 562,
+      "right": 703
+    },
+    {
+      "mode": "context",
+      "group": "酉奠",
+      "kind": "other",
+      "n": 150,
+      "families": 141,
+      "right": 134
+    },
+    {
+      "mode": "context",
+      "group": "巳",
+      "kind": "all",
+      "n": 997,
+      "families": 636,
+      "right": 753
+    },
+    {
+      "mode": "context",
+      "group": "巳",
+      "kind": "other",
+      "n": 404,
+      "families": 208,
+      "right": 164
+    },
+    {
+      "mode": "context",
+      "group": "巳子",
+      "kind": "all",
+      "n": 1889,
+      "families": 1270,
+      "right": 1523
+    },
+    {
+      "mode": "context",
+      "group": "巳子",
+      "kind": "other",
+      "n": 873,
+      "families": 553,
+      "right": 529
+    },
+    {
+      "mode": "context",
+      "group": "子",
+      "kind": "all",
+      "n": 892,
+      "families": 721,
+      "right": 770
+    },
+    {
+      "mode": "context",
+      "group": "子",
+      "kind": "other",
+      "n": 469,
+      "families": 392,
+      "right": 365
+    },
+    {
+      "mode": "context",
+      "group": "all",
+      "kind": "date",
+      "n": 1585,
+      "families": 1192,
+      "right": 1563
+    },
+    {
+      "mode": "context",
+      "group": "酉",
+      "kind": "all",
+      "n": 682,
+      "families": 535,
+      "right": 674
+    },
+    {
+      "mode": "context",
+      "group": "酉",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 569
+    },
+    {
+      "mode": "context",
+      "group": "酉奠",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 569
+    },
+    {
+      "mode": "context",
+      "group": "子",
+      "kind": "date",
+      "n": 423,
+      "families": 359,
+      "right": 405
+    },
+    {
+      "mode": "context",
+      "group": "巳子",
+      "kind": "date",
+      "n": 1016,
+      "families": 792,
+      "right": 994
+    },
+    {
+      "mode": "context",
+      "group": "巳",
+      "kind": "date",
+      "n": 593,
+      "families": 464,
+      "right": 589
+    },
+    {
+      "mode": "context",
+      "group": "酉",
+      "kind": "other",
+      "n": 113,
+      "families": 110,
+      "right": 105
+    },
+    {
+      "mode": "joint",
+      "group": "all",
+      "kind": "all",
+      "n": 2608,
+      "families": 1754,
+      "right": 2348
+    },
+    {
+      "mode": "joint",
+      "group": "all",
+      "kind": "other",
+      "n": 1023,
+      "families": 686,
+      "right": 787
+    },
+    {
+      "mode": "joint",
+      "group": "奠",
+      "kind": "all",
+      "n": 37,
+      "families": 31,
+      "right": 30
+    },
+    {
+      "mode": "joint",
+      "group": "奠",
+      "kind": "other",
+      "n": 37,
+      "families": 31,
+      "right": 30
+    },
+    {
+      "mode": "joint",
+      "group": "酉奠",
+      "kind": "all",
+      "n": 719,
+      "families": 562,
+      "right": 712
+    },
+    {
+      "mode": "joint",
+      "group": "酉奠",
+      "kind": "other",
+      "n": 150,
+      "families": 141,
+      "right": 143
+    },
+    {
+      "mode": "joint",
+      "group": "巳",
+      "kind": "all",
+      "n": 997,
+      "families": 636,
+      "right": 909
+    },
+    {
+      "mode": "joint",
+      "group": "巳",
+      "kind": "other",
+      "n": 404,
+      "families": 208,
+      "right": 322
+    },
+    {
+      "mode": "joint",
+      "group": "巳子",
+      "kind": "all",
+      "n": 1889,
+      "families": 1270,
+      "right": 1636
+    },
+    {
+      "mode": "joint",
+      "group": "巳子",
+      "kind": "other",
+      "n": 873,
+      "families": 553,
+      "right": 644
+    },
+    {
+      "mode": "joint",
+      "group": "子",
+      "kind": "all",
+      "n": 892,
+      "families": 721,
+      "right": 727
+    },
+    {
+      "mode": "joint",
+      "group": "子",
+      "kind": "other",
+      "n": 469,
+      "families": 392,
+      "right": 322
+    },
+    {
+      "mode": "joint",
+      "group": "all",
+      "kind": "date",
+      "n": 1585,
+      "families": 1192,
+      "right": 1561
+    },
+    {
+      "mode": "joint",
+      "group": "酉",
+      "kind": "all",
+      "n": 682,
+      "families": 535,
+      "right": 682
+    },
+    {
+      "mode": "joint",
+      "group": "酉",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 569
+    },
+    {
+      "mode": "joint",
+      "group": "酉奠",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 569
+    },
+    {
+      "mode": "joint",
+      "group": "子",
+      "kind": "date",
+      "n": 423,
+      "families": 359,
+      "right": 405
+    },
+    {
+      "mode": "joint",
+      "group": "巳子",
+      "kind": "date",
+      "n": 1016,
+      "families": 792,
+      "right": 992
+    },
+    {
+      "mode": "joint",
+      "group": "巳",
+      "kind": "date",
+      "n": 593,
+      "families": 464,
+      "right": 587
+    },
+    {
+      "mode": "joint",
+      "group": "酉",
+      "kind": "other",
+      "n": 113,
+      "families": 110,
+      "right": 113
+    },
+    {
+      "mode": "rubContext",
+      "group": "all",
+      "kind": "all",
+      "n": 2608,
+      "families": 1754,
+      "right": 2319
+    },
+    {
+      "mode": "rubContext",
+      "group": "all",
+      "kind": "other",
+      "n": 1023,
+      "families": 686,
+      "right": 760
+    },
+    {
+      "mode": "rubContext",
+      "group": "奠",
+      "kind": "all",
+      "n": 37,
+      "families": 31,
+      "right": 25
+    },
+    {
+      "mode": "rubContext",
+      "group": "奠",
+      "kind": "other",
+      "n": 37,
+      "families": 31,
+      "right": 25
+    },
+    {
+      "mode": "rubContext",
+      "group": "酉奠",
+      "kind": "all",
+      "n": 719,
+      "families": 562,
+      "right": 707
+    },
+    {
+      "mode": "rubContext",
+      "group": "酉奠",
+      "kind": "other",
+      "n": 150,
+      "families": 141,
+      "right": 138
+    },
+    {
+      "mode": "rubContext",
+      "group": "巳",
+      "kind": "all",
+      "n": 997,
+      "families": 636,
+      "right": 891
+    },
+    {
+      "mode": "rubContext",
+      "group": "巳",
+      "kind": "other",
+      "n": 404,
+      "families": 208,
+      "right": 306
+    },
+    {
+      "mode": "rubContext",
+      "group": "巳子",
+      "kind": "all",
+      "n": 1889,
+      "families": 1270,
+      "right": 1612
+    },
+    {
+      "mode": "rubContext",
+      "group": "巳子",
+      "kind": "other",
+      "n": 873,
+      "families": 553,
+      "right": 622
+    },
+    {
+      "mode": "rubContext",
+      "group": "子",
+      "kind": "all",
+      "n": 892,
+      "families": 721,
+      "right": 721
+    },
+    {
+      "mode": "rubContext",
+      "group": "子",
+      "kind": "other",
+      "n": 469,
+      "families": 392,
+      "right": 316
+    },
+    {
+      "mode": "rubContext",
+      "group": "all",
+      "kind": "date",
+      "n": 1585,
+      "families": 1192,
+      "right": 1559
+    },
+    {
+      "mode": "rubContext",
+      "group": "酉",
+      "kind": "all",
+      "n": 682,
+      "families": 535,
+      "right": 682
+    },
+    {
+      "mode": "rubContext",
+      "group": "酉",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 569
+    },
+    {
+      "mode": "rubContext",
+      "group": "酉奠",
+      "kind": "date",
+      "n": 569,
+      "families": 445,
+      "right": 569
+    },
+    {
+      "mode": "rubContext",
+      "group": "子",
+      "kind": "date",
+      "n": 423,
+      "families": 359,
+      "right": 405
+    },
+    {
+      "mode": "rubContext",
+      "group": "巳子",
+      "kind": "date",
+      "n": 1016,
+      "families": 792,
+      "right": 990
+    },
+    {
+      "mode": "rubContext",
+      "group": "巳",
+      "kind": "date",
+      "n": 593,
+      "families": 464,
+      "right": 585
+    },
+    {
+      "mode": "rubContext",
+      "group": "酉",
+      "kind": "other",
+      "n": 113,
+      "families": 110,
+      "right": 113
+    }
+  ],
+  "difference": [
+    {
+      "before": "image",
+      "after": "joint",
+      "n": 2608,
+      "original": 2199,
+      "updated": 2348,
+      "gain": 212,
+      "lost": 63
+    },
+    {
+      "before": "rubbing",
+      "after": "rubContext",
+      "n": 2608,
+      "original": 2138,
+      "updated": 2319,
+      "gain": 241,
+      "lost": 60
+    }
+  ],
+  "controls": [
+    {
+      "word": "取",
+      "expected": "action",
+      "prediction": "action",
+      "families": 64
+    },
+    {
+      "word": "庚",
+      "expected": "time",
+      "prediction": "time",
+      "families": 110
+    },
+    {
+      "word": "旬",
+      "expected": "time",
+      "prediction": "actor",
+      "families": 110
+    },
+    {
+      "word": "牛",
+      "expected": "things",
+      "prediction": "things",
+      "families": 110
+    },
+    {
+      "word": "畢",
+      "expected": "actor",
+      "prediction": "actor",
+      "families": 74
+    },
+    {
+      "word": "从",
+      "expected": "operator",
+      "prediction": "operator",
+      "families": 50
+    },
+    {
+      "word": "弗",
+      "expected": "operator",
+      "prediction": "operator",
+      "families": 110
+    },
+    {
+      "word": "午",
+      "expected": "time",
+      "prediction": "time",
+      "families": 110
+    },
+    {
+      "word": "禾",
+      "expected": "things",
+      "prediction": "time",
+      "families": 59
+    },
+    {
+      "word": "戉",
+      "expected": "actor",
+      "prediction": "actor",
+      "families": 48
+    },
+    {
+      "word": "夕",
+      "expected": "time",
+      "prediction": "time",
+      "families": 110
+    },
+    {
+      "word": "豕",
+      "expected": "things",
+      "prediction": "things",
+      "families": 68
+    },
+    {
+      "word": "翦",
+      "expected": "action",
+      "prediction": "action",
+      "families": 85
+    },
+    {
+      "word": "叀",
+      "expected": "operator",
+      "prediction": "operator",
+      "families": 110
+    },
+    {
+      "word": "以",
+      "expected": "action",
+      "prediction": "action",
+      "families": 110
+    },
+    {
+      "word": "侯",
+      "expected": "actor",
+      "prediction": "actor",
+      "families": 28
+    },
+    {
+      "word": "眔",
+      "expected": "operator",
+      "prediction": "operator",
+      "families": 47
+    },
+    {
+      "word": "雀",
+      "expected": "actor",
+      "prediction": "actor",
+      "families": 78
+    },
+    {
+      "word": "求",
+      "expected": "action",
+      "prediction": "action",
+      "families": 79
+    },
+    {
+      "word": "馬",
+      "expected": "things",
+      "prediction": "actor",
+      "families": 22
+    }
+  ],
+  "remaining": [
+    {
+      "group": "all",
+      "mode": "full",
+      "n": 65,
+      "first": "actor",
+      "all": "action actor actor action"
+    },
+    {
+      "group": "all",
+      "mode": "strict",
+      "n": 65,
+      "first": "actor",
+      "all": "actor"
+    },
+    {
+      "group": "all",
+      "mode": "orders",
+      "n": 65,
+      "first": "actor",
+      "all": "actor actor action action"
+    },
+    {
+      "group": "all",
+      "mode": "neg",
+      "n": 65,
+      "first": "action",
+      "all": "action actor action action"
+    },
+    {
+      "group": "all",
+      "mode": "assist",
+      "n": 65,
+      "first": "actor",
+      "all": "action actor actor action"
+    },
+    {
+      "group": "retained",
+      "mode": "full",
+      "n": 61,
+      "first": "actor",
+      "all": "actor actor actor actor"
+    },
+    {
+      "group": "retained",
+      "mode": "strict",
+      "n": 61,
+      "first": "action",
+      "all": "action"
+    },
+    {
+      "group": "retained",
+      "mode": "orders",
+      "n": 61,
+      "first": "actor",
+      "all": "action actor action action"
+    },
+    {
+      "group": "retained",
+      "mode": "neg",
+      "n": 61,
+      "first": "actor",
+      "all": "action actor action action"
+    },
+    {
+      "group": "retained",
+      "mode": "assist",
+      "n": 61,
+      "first": "actor",
+      "all": "actor actor actor actor"
+    },
+    {
+      "group": "early",
+      "mode": "full",
+      "n": 48,
+      "first": "actor",
+      "all": "actor actor actor actor"
+    },
+    {
+      "group": "late",
+      "mode": "full",
+      "n": 13,
+      "first": "action",
+      "all": "action actor action action"
+    },
+    {
+      "group": "nojoin",
+      "mode": "full",
+      "n": 56,
+      "first": "actor",
+      "all": "actor actor actor actor"
+    },
+    {
+      "group": "independent",
+      "mode": "full",
+      "n": 39,
+      "first": "actor",
+      "all": "operator actor actor action"
+    },
+    {
+      "group": "active",
+      "mode": "full",
+      "n": 36,
+      "first": "actor",
+      "all": "actor actor actor actor"
+    },
+    {
+      "group": "active",
+      "mode": "strict",
+      "n": 36,
+      "first": "action",
+      "all": "action"
+    },
+    {
+      "group": "active",
+      "mode": "orders",
+      "n": 36,
+      "first": "actor",
+      "all": "action actor action action"
+    },
+    {
+      "group": "active",
+      "mode": "neg",
+      "n": 36,
+      "first": "actor",
+      "all": "actor actor action action"
+    },
+    {
+      "group": "active",
+      "mode": "assist",
+      "n": 36,
+      "first": "actor",
+      "all": "actor actor actor actor"
+    },
+    {
+      "group": "assist",
+      "mode": "full",
+      "n": 5,
+      "first": "actor",
+      "all": "time actor operator actor"
+    },
+    {
+      "group": "order",
+      "mode": "full",
+      "n": 17,
+      "first": "actor",
+      "all": "actor action actor actor"
+    },
+    {
+      "group": "lead",
+      "mode": "full",
+      "n": 14,
+      "first": "actor",
+      "all": "operator actor actor action"
+    }
+  ],
+  "counts": [
+    {
+      "group": "new-all",
+      "mode": "full",
+      "n": 47376,
+      "families": 6682,
+      "exact": 18657,
+      "five": 31832,
+      "animal": 1087,
+      "topPigs": 73,
+      "contrastPigs": 14797,
+      "adjustPigs": 18589,
+      "mean": "0.02317",
+      "common": "貞=4110 卜=3447 王=1644 于=1598"
+    },
+    {
+      "group": "count-stock",
+      "mode": "full",
+      "n": 236,
+      "families": 209,
+      "exact": 134,
+      "five": 216,
+      "animal": 197,
+      "topPigs": 2,
+      "contrastPigs": 5,
+      "adjustPigs": 17,
+      "mean": "0.64779",
+      "common": "牛=146 牢=44 夕=15 羌=7"
+    },
+    {
+      "group": "new-count-stock",
+      "mode": "full",
+      "n": 199,
+      "families": 181,
+      "exact": 114,
+      "five": 181,
+      "animal": 160,
+      "topPigs": 2,
+      "contrastPigs": 5,
+      "adjustPigs": 16,
+      "mean": "0.63605",
+      "common": "牛=124 牢=29 夕=15 羌=7"
+    },
+    {
+      "group": "count-pig",
+      "mode": "full",
+      "n": 29,
+      "families": 28,
+      "exact": 2,
+      "five": 4,
+      "animal": 19,
+      "topPigs": 3,
+      "contrastPigs": 5,
+      "adjustPigs": 9,
+      "mean": "0.49449",
+      "common": "牛=12 夕=4 牢=3 羌=3"
+    },
+    {
+      "group": "new-count-pig",
+      "mode": "full",
+      "n": 27,
+      "families": 26,
+      "exact": 2,
+      "five": 4,
+      "animal": 17,
+      "topPigs": 3,
+      "contrastPigs": 5,
+      "adjustPigs": 9,
+      "mean": "0.48227",
+      "common": "牛=11 夕=4 羌=3 小𫳅=2"
+    }
+  ],
+  "visual": [
+    {
+      "mode": "whole",
+      "subset": "all",
+      "n": 944,
+      "available": 896,
+      "top": 587,
+      "five": 796,
+      "common": "王54 亡45 丁41 貞39 卜39 箕36"
+    },
+    {
+      "mode": "whole",
+      "subset": "unseen",
+      "n": 350,
+      "available": 302,
+      "top": 183,
+      "five": 252,
+      "common": "酉22 乙20 勿19 又12 㠯12 午11"
+    },
+    {
+      "mode": "upper",
+      "subset": "all",
+      "n": 944,
+      "available": 896,
+      "top": 292,
+      "five": 573,
+      "common": "日38 卜37 王30 箕26 丁24 貞23"
+    },
+    {
+      "mode": "upper",
+      "subset": "unseen",
+      "n": 350,
+      "available": 302,
+      "top": 83,
+      "five": 165,
+      "common": "勿11 乙10 月8 來8 㠯7 奠6"
+    },
+    {
+      "mode": "lower",
+      "subset": "all",
+      "n": 944,
+      "available": 896,
+      "top": 303,
+      "five": 597,
+      "common": "王29 卯26 日25 亡24 丁21 貞20"
+    },
+    {
+      "mode": "lower",
+      "subset": "unseen",
+      "n": 350,
+      "available": 302,
+      "top": 100,
+      "five": 184,
+      "common": "勿15 夕10 乙9 酉8 自8 來7"
+    },
+    {
+      "mode": "mix",
+      "subset": "all",
+      "n": 944,
+      "available": 896,
+      "top": 613,
+      "five": 811,
+      "common": "王54 亡45 丁44 貞42 卜42 日40"
+    },
+    {
+      "mode": "mix",
+      "subset": "unseen",
+      "n": 350,
+      "available": 302,
+      "top": 195,
+      "five": 257,
+      "common": "乙21 酉20 勿20 又14 㠯13 午12"
+    },
+    {
+      "mode": "weakest",
+      "subset": "all",
+      "n": 944,
+      "available": 896,
+      "top": 565,
+      "five": 762,
+      "common": "王56 亡46 貞44 丁41 日36 卜35"
+    },
+    {
+      "mode": "weakest",
+      "subset": "unseen",
+      "n": 350,
+      "available": 302,
+      "top": 165,
+      "five": 237,
+      "common": "酉18 勿18 乙16 㠯12 來11 又10"
+    }
+  ],
+  "stroke": [
+    {
+      "group": "all",
+      "view": "drawing",
+      "bank": "ensemble",
+      "n": 246,
+      "correct": 233,
+      "south": 41,
+      "hou": 6,
+      "pairHou": 116,
+      "mark": 12,
+      "empty": 63,
+      "change": 5
+    },
+    {
+      "group": "all",
+      "view": "rubbing",
+      "bank": "ensemble",
+      "n": 246,
+      "correct": 157,
+      "south": 23,
+      "hou": 25,
+      "pairHou": 193,
+      "mark": 12,
+      "empty": 39,
+      "change": 2
+    },
+    {
+      "group": "ancestor",
+      "view": "drawing",
+      "bank": "ensemble",
+      "n": 32,
+      "correct": 30,
+      "south": 30,
+      "hou": 1,
+      "pairHou": 2,
+      "mark": 4,
+      "empty": 22,
+      "change": 0
+    },
+    {
+      "group": "ancestor",
+      "view": "rubbing",
+      "bank": "ensemble",
+      "n": 32,
+      "correct": 14,
+      "south": 14,
+      "hou": 11,
+      "pairHou": 16,
+      "mark": 1,
+      "empty": 16,
+      "change": 1
+    },
+    {
+      "group": "marked",
+      "view": "drawing",
+      "bank": "ensemble",
+      "n": 5,
+      "correct": 3,
+      "south": 1,
+      "hou": 3,
+      "pairHou": 3,
+      "mark": 3,
+      "empty": 2,
+      "change": 1
+    },
+    {
+      "group": "marked",
+      "view": "rubbing",
+      "bank": "ensemble",
+      "n": 5,
+      "correct": 0,
+      "south": 3,
+      "hou": 0,
+      "pairHou": 2,
+      "mark": 0,
+      "empty": 1,
+      "change": 0
+    },
+    {
+      "group": "orientation",
+      "view": "drawing",
+      "bank": "ensemble",
+      "n": 12,
+      "correct": 10,
+      "south": 10,
+      "hou": 2,
+      "pairHou": 2,
+      "mark": 4,
+      "empty": 5,
+      "change": 2
+    },
+    {
+      "group": "orientation",
+      "view": "rubbing",
+      "bank": "ensemble",
+      "n": 12,
+      "correct": 6,
+      "south": 6,
+      "hou": 4,
+      "pairHou": 5,
+      "mark": 5,
+      "empty": 2,
+      "change": 0
+    }
+  ],
+  "note": "The term for a young animal was suggested by an index before the specialist tests. H1742 was checked afterwards. Wu is a published name proposal. The pooled models address a role across contexts, not a spelling. H32107 is a targeted comparison after seeing the other edition. Known labels are unchanged."
+}

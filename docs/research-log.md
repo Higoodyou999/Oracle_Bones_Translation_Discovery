@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 05:21 · Three young animals on the coming Guǐhài day
+
+[V5.8.1](V5-Patch-51.md) compares **豰** (*bó*, a young animal) with the label 南 (*nán*) in offerings. The grammar suggested a counted object on H32700. The index supplied the word 豰, which also fits H1742. The model put a pig term first in only 3 of 27 known cases. The species remains unresolved.
+
+A second test followed a possible participant across 61 source families. Try **吳** (*Wú*) in the order to inspect the granary on H33237. The name comes from a published reading of another order. Three verbs remain possible for royal service.
+
+The GPU tests with two choices improved from 2,199 to 2,348 correct in 2,608 trials when we added language to the images. Twelve confident lookalikes were wrong when we hid the correct label in 46 separate trials. The reader shows the alternative words, pinyin and translations for 51 draft passages, with 40 new phrases. File, server, phone, export, history and archive checks passed. The 17,150 source ranks are intact. No new decipherment is claimed.
+
 ### 04:30 · Three prayers and one disputed sign
 
 [V5.7.9](V5-Patch-50.md) compares **升** read as **陞** (*shēng*, ascend) with **勺** read as **礿** (*yuè*, a rite). The model grouped three signs on HD142 that the archive marked 介, blank and 介. The extra sign on H32113 comes and goes before 歲. H32397 keeps it while the preparation changes. H22930 remains a disagreement about a possible date.
