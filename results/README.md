@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.7.7 | [Will Zi Shang recover?](../docs/V5-Patch-48.md) | [JSON](V5-Patch-48.json) |
 | V5.7.6 | [A raised dish and the grain from Ding](../docs/V5-Patch-47.md) | [JSON](V5-Patch-47.json) |
 | V5.7.5 | [A name recovered and four animals in dispute](../docs/V5-Patch-46.md) | [JSON](V5-Patch-46.json) |
 | V5.7.4 | [Who would muster three thousand people?](../docs/V5-Patch-45.md) | [JSON](V5-Patch-45.json) |

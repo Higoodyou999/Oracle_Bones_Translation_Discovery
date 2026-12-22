@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**81 patches across five versions** · From V1.1.1 through V5.7.6
+**82 patches across five versions** · From V1.1.1 through V5.7.7
 
 Read each label as **phase.series.patch**. The first number tracks the research question, the second groups related work and the third counts updates from 1 to 9. Find a previous label in the [release index](releases.md).
 
@@ -12,7 +12,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 47 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 48 patches
 
 ## V1
 
@@ -194,6 +194,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5.7.4** | Tested whether the eye-shaped sign on H7344 could describe mustering people. Kept 湄 (*méi*) as a written comparison. Added 23 translations and 34 phrases. [Evidence and tests](V5-Patch-45.md) |
 | **V5.7.5** | Recovered 王亥 (*Wáng Hài*) on H30447 and checked whether four animals on H32088 are pigs or dogs. Added 19 translations and 35 phrases. [Evidence and tests](V5-Patch-46.md) |
 | **V5.7.6** | The five missing forms of 登 (*dēng*) match published readings. Compare three shells, two word divisions and a simpler vessel shape. Added 20 translations and 35 phrases. [Evidence and tests](V5-Patch-47.md) |
+| **V5.7.7** | The centre of the sign in H2954 and H2955 resembles 求 (*qiú*). The words 瘳 (*chōu*, recover) and 咎 (*jiù*, suffer harm) have published support. Compare the questions about illness, 21 passage drafts and 31 phrases. [Evidence and tests](V5-Patch-48.md) |
 
 ## Further reading
 
@@ -205,4 +206,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5.7.6. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5.7.7. The project keeps full inscriptions, images, models and the working reader in the local research archive.

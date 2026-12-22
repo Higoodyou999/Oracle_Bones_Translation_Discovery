@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 02:50 · A proposed word for the sign after Zi Shang
+
+Published [V5.7.7](V5-Patch-48.md). The component search isolated 求 (*qiú*) between long strokes on H2954 and H2955. The literature supplied rival readings, 瘳 (*chōu*, recover) and 咎 (*jiù*, suffer harm). Three other records connect the written form with illness. We recorded the model predictions before looking up those readings. Neither word is a new decipherment.
+
+Of 18 closely matching pairs, one ran against the assumed direction of the question. The key outside comparison, H6016, has a competing transcription. The reader can now switch between both interpretations and the blank. The mobile view has a shorter sign selector. Tests checked 967 sign comparisons and the export of 17,150 passages across 563 fields. The next test separates the shape and ritual role of a sign on H35436 and H35438.
+
 ### 02:01 · A match on three shells
 
 Published [V5.7.6](V5-Patch-47.md). All five grain-over-dish drawings matched the printed character 登 (*dēng*) after the proposed wording had been recorded. The complete phrase on HD416 asks about presenting millet from Ding. Two reference drawings accounted for all four visual first choices. The result restores a known word and shows where image comparisons can overstate the evidence.

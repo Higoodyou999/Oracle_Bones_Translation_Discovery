@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 81 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 82 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.7.7 · Will Zi Shang recover?
+
+The drawing model found a shape like 求 (*qiú*) inside a sign in two closely related questions about Zi Shang. Three more records place that form beside the word for illness. The reader lets you compare **瘳** (*chōu*, recover) with **咎** (*jiù*, suffer harm) or leave the sign blank.
+
+A test of paired questions found one exception in 18 close comparisons. A competing transcription affects the key example on H6016. The 21 new passage readings keep the disagreement visible. [Read the study](docs/V5-Patch-48.md) · [Check the measurements](results/V5-Patch-48.json)
 
 ### V5.7.6 · A raised dish and the grain from Ding
 

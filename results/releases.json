@@ -808,5 +808,15 @@
     "series_title": "Disputed readings across inscriptions",
     "patch": 6,
     "legacy_name": "V5 Patch 47"
+  },
+  "80": {
+    "name": "V5.7.7",
+    "phase": "Shang grammar and passage translation",
+    "title": "Will Zi Shang recover? Two readings for a sign enclosing 求",
+    "version": 5,
+    "series": 7,
+    "series_title": "Disputed readings across inscriptions",
+    "patch": 7,
+    "legacy_name": "V5 Patch 48"
   }
 }
