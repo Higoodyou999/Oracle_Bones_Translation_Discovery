@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.8.4 | [A drum beside a sickness sign. What happened to Fu Hao?](../docs/V5-Patch-54.md) | [JSON](V5-Patch-54.json) |
 | V5.8.3 | [One name in three forms. Who comes before 羌甲?](../docs/V5-Patch-53.md) | [JSON](V5-Patch-53.json) |
 | V5.8.2 | [A prayer for rain and two offerings. Does the curved sign match 求?](../docs/V5-Patch-52.md) | [JSON](V5-Patch-52.json) |
 | V5.8.1 | [Who served the king, and what did they bring?](../docs/V5-Patch-51.md) | [JSON](V5-Patch-51.json) |

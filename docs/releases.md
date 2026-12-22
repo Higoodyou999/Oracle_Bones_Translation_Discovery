@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V5.8.3** reads as phase 5, series 8, patch 3. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
+**V5.8.4** reads as phase 5, series 8, patch 4. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
@@ -12,6 +12,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 
 | Release | What changed | Original label | Run ID |
 | --- | --- | --- | --- |
+| V5.8.4 | A drum beside a sickness sign. What happened to Fu Hao? | V5 Patch 54 | 86 |
 | V5.8.3 | One name in three forms. Who comes before 羌甲? | V5 Patch 53 | 85 |
 | V5.8.2 | A prayer for rain and two offerings. Does the curved sign match 求? | V5 Patch 52 | 84 |
 | V5.8.1 | Who served the king, and what did they bring? | V5 Patch 51 | 83 |

@@ -868,5 +868,15 @@
     "series_title": "Chinese readings for recurring signs",
     "patch": 3,
     "legacy_name": "V5 Patch 53"
+  },
+  "86": {
+    "name": "V5.8.4",
+    "phase": "Shang grammar and passage translation",
+    "title": "A drum beside a sickness sign. What happened to Fu Hao?",
+    "version": 5,
+    "series": 8,
+    "series_title": "Chinese readings for recurring signs",
+    "patch": 4,
+    "legacy_name": "V5 Patch 54"
   }
 }

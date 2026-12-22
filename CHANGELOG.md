@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 87 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 88 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.8.4 · A drum beside a sickness sign. What happened to Fu Hao?
+
+A wide mark above 延 (*yán*) may refer to **疾** (*jí*, illness) on H17391. The picture has two recognizable parts. The exact word is unresolved. Compare an earlier scholarly proposal with the model’s first guess of 艱 (*jiān*, hardship) and try all seven ways of dividing the image.
+
+The reader adds 43 passages and 28 phrases. Checking how each candidate explains its neighbors improved first choices from 149 to 158 of 341 recurring known signs. An attempted reading of 三 (*sān*, three) before dogs failed a separate check. [Read the study](docs/V5-Patch-54.md) · [Check the measurements](results/V5-Patch-54.json)
 
 ### V5.8.3 · One name in three forms. Who comes before 羌甲?
 

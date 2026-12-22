@@ -1,0 +1,1083 @@
+{
+  "release": "V5.8.4",
+  "scope": "Known controls use archive labels. Image and language tests can share cases. Accuracy on a reference task cannot be used as a probability for an unlabelled word.",
+  "reader": {
+    "cases": 8,
+    "positions": 223,
+    "pages": 43,
+    "archive": 17150,
+    "records": 38,
+    "objects": 38,
+    "changes": 68,
+    "open": 11,
+    "dictionary": 938,
+    "revisited": 0
+  },
+  "passage_order_change": false,
+  "targets": [
+    {
+      "bone": "H17391",
+      "part": "parts",
+      "candidate": "⿰壴疒",
+      "reading": "zhù + nè"
+    },
+    {
+      "bone": "H17237",
+      "part": "recover",
+      "candidate": "苦？",
+      "reading": "kǔ?"
+    },
+    {
+      "bone": "H2585",
+      "part": "dogs",
+      "candidate": "辜？",
+      "reading": "gū?"
+    },
+    {
+      "bone": "H11711",
+      "part": "date",
+      "candidate": "□",
+      "reading": "—"
+    },
+    {
+      "bone": "H17238",
+      "part": "duration",
+      "candidate": "苦？",
+      "reading": "kǔ?"
+    },
+    {
+      "bone": "H14343",
+      "part": "mother",
+      "candidate": "母",
+      "reading": "mǔ"
+    },
+    {
+      "bone": "H17225",
+      "part": "report",
+      "candidate": "苦？",
+      "reading": "kǔ?"
+    },
+    {
+      "bone": "H17007",
+      "part": "boundary",
+      "candidate": "□",
+      "reading": "—"
+    }
+  ],
+  "figures": {
+    "known": 24756,
+    "families": 1598,
+    "image": 21366,
+    "draw": 21608,
+    "rub": 17190,
+    "rare": 600,
+    "rareN": 1292,
+    "groups": 341,
+    "base": 105,
+    "prior": 149,
+    "joint": 158,
+    "five": 231,
+    "four": 128,
+    "pairs": 3835,
+    "closer": 3304,
+    "extreme": 1261,
+    "draws": 1820,
+    "wrongNumbers": 89,
+    "nonNumbers": 346,
+    "cuts": 14,
+    "drop": 5,
+    "external": 6,
+    "one": 2515,
+    "oneN": 2687,
+    "two": 293,
+    "twoN": 302,
+    "single": 1,
+    "roles": 12,
+    "roleN": 14,
+    "roleFamilies": 3,
+    "outcomes": 13,
+    "recovery": 2,
+    "dates": 76,
+    "datesN": 77,
+    "vertical": 3517,
+    "starts": 3518,
+    "verified": 0
+  },
+  "models": [
+    {
+      "method": "raw",
+      "group": "all",
+      "n": 341,
+      "first": 105,
+      "five": 185,
+      "median": "5.0"
+    },
+    {
+      "method": "raw",
+      "group": "four",
+      "n": 341,
+      "first": 95,
+      "five": 162,
+      "median": "7.0"
+    },
+    {
+      "method": "corrected",
+      "group": "all",
+      "n": 341,
+      "first": 149,
+      "five": 232,
+      "median": "2.0"
+    },
+    {
+      "method": "corrected",
+      "group": "four",
+      "n": 341,
+      "first": 122,
+      "five": 204,
+      "median": "3.0"
+    },
+    {
+      "method": "reciprocal",
+      "group": "all",
+      "n": 341,
+      "first": 158,
+      "five": 231,
+      "median": "2.0"
+    },
+    {
+      "method": "reciprocal",
+      "group": "four",
+      "n": 341,
+      "first": 128,
+      "five": 205,
+      "median": "3.0"
+    },
+    {
+      "method": "reverse",
+      "group": "all",
+      "n": 341,
+      "first": 108,
+      "five": 170,
+      "median": "6.0"
+    },
+    {
+      "method": "reverse",
+      "group": "four",
+      "n": 341,
+      "first": 70,
+      "five": 136,
+      "median": "13.0"
+    },
+    {
+      "method": "omit",
+      "group": "all",
+      "n": 341,
+      "first": 81,
+      "five": 144,
+      "median": "9.0"
+    },
+    {
+      "method": "omit",
+      "group": "four",
+      "n": 341,
+      "first": 57,
+      "five": 119,
+      "median": "15.0"
+    }
+  ],
+  "vision": [
+    {
+      "group": "all",
+      "n": 24756,
+      "families": 1598,
+      "labels": 816,
+      "five": 23453,
+      "strong": 13716,
+      "strongOK": 13559,
+      "first": 21366,
+      "draw": 21608,
+      "cross": 17386,
+      "rub": 17190,
+      "pair": 21112,
+      "linear": 17912
+    },
+    {
+      "group": "covered",
+      "n": 24578,
+      "families": 1597,
+      "labels": 721,
+      "five": 23453,
+      "strong": 13706,
+      "strongOK": 13559,
+      "first": 21366,
+      "draw": 21608,
+      "cross": 17386,
+      "rub": 17190,
+      "pair": 21112,
+      "linear": 17912
+    },
+    {
+      "group": "rare",
+      "n": 1292,
+      "families": 552,
+      "labels": 402,
+      "five": 916,
+      "strong": 190,
+      "strongOK": 159,
+      "first": 600,
+      "draw": 598,
+      "cross": 350,
+      "rub": 277,
+      "pair": 533,
+      "linear": 0
+    },
+    {
+      "group": "animals",
+      "n": 242,
+      "families": 141,
+      "labels": 6,
+      "five": 226,
+      "strong": 100,
+      "strongOK": 98,
+      "first": 192,
+      "draw": 200,
+      "cross": 139,
+      "rub": 149,
+      "pair": 188,
+      "linear": 146
+    },
+    {
+      "group": "new",
+      "n": 178,
+      "families": 101,
+      "labels": 95,
+      "five": 0,
+      "strong": 10,
+      "strongOK": 0,
+      "first": 0,
+      "draw": 0,
+      "cross": 0,
+      "rub": 0,
+      "pair": 0,
+      "linear": 0
+    },
+    {
+      "group": "strong",
+      "n": 13716,
+      "families": 1528,
+      "labels": 401,
+      "five": 13670,
+      "strong": 13716,
+      "strongOK": 13559,
+      "first": 13559,
+      "draw": 13559,
+      "cross": 13559,
+      "rub": 13559,
+      "pair": 13547,
+      "linear": 12397
+    },
+    {
+      "group": "犬",
+      "n": 11,
+      "families": 9,
+      "labels": 1,
+      "five": 9,
+      "strong": 1,
+      "strongOK": 0,
+      "first": 6,
+      "draw": 8,
+      "cross": 4,
+      "rub": 2,
+      "pair": 5,
+      "linear": 0
+    },
+    {
+      "group": "大",
+      "n": 137,
+      "families": 89,
+      "labels": 1,
+      "five": 133,
+      "strong": 82,
+      "strongOK": 82,
+      "first": 128,
+      "draw": 128,
+      "cross": 97,
+      "rub": 107,
+      "pair": 127,
+      "linear": 129
+    },
+    {
+      "group": "豕",
+      "n": 36,
+      "families": 26,
+      "labels": 1,
+      "five": 32,
+      "strong": 0,
+      "strongOK": 0,
+      "first": 22,
+      "draw": 26,
+      "cross": 13,
+      "rub": 15,
+      "pair": 22,
+      "linear": 6
+    },
+    {
+      "group": "豭",
+      "n": 23,
+      "families": 10,
+      "labels": 1,
+      "five": 21,
+      "strong": 0,
+      "strongOK": 0,
+      "first": 7,
+      "draw": 7,
+      "cross": 4,
+      "rub": 4,
+      "pair": 6,
+      "linear": 0
+    },
+    {
+      "group": "豖",
+      "n": 4,
+      "families": 3,
+      "labels": 1,
+      "five": 2,
+      "strong": 1,
+      "strongOK": 0,
+      "first": 0,
+      "draw": 2,
+      "cross": 0,
+      "rub": 0,
+      "pair": 0,
+      "linear": 0
+    },
+    {
+      "group": "貞",
+      "n": 1510,
+      "families": 762,
+      "labels": 1,
+      "five": 1497,
+      "strong": 1362,
+      "strongOK": 1359,
+      "first": 1461,
+      "draw": 1478,
+      "cross": 1401,
+      "rub": 1419,
+      "pair": 1472,
+      "linear": 1470
+    },
+    {
+      "group": "辰",
+      "n": 144,
+      "families": 92,
+      "labels": 1,
+      "five": 138,
+      "strong": 83,
+      "strongOK": 83,
+      "first": 128,
+      "draw": 130,
+      "cross": 106,
+      "rub": 105,
+      "pair": 127,
+      "linear": 90
+    },
+    {
+      "group": "好",
+      "n": 18,
+      "families": 14,
+      "labels": 1,
+      "five": 18,
+      "strong": 1,
+      "strongOK": 1,
+      "first": 15,
+      "draw": 17,
+      "cross": 10,
+      "rub": 6,
+      "pair": 13,
+      "linear": 5
+    },
+    {
+      "group": "子",
+      "n": 291,
+      "families": 183,
+      "labels": 1,
+      "five": 280,
+      "strong": 100,
+      "strongOK": 79,
+      "first": 125,
+      "draw": 182,
+      "cross": 135,
+      "rub": 143,
+      "pair": 165,
+      "linear": 86
+    },
+    {
+      "group": "疒",
+      "n": 14,
+      "families": 7,
+      "labels": 1,
+      "five": 12,
+      "strong": 0,
+      "strongOK": 0,
+      "first": 9,
+      "draw": 9,
+      "cross": 6,
+      "rub": 4,
+      "pair": 9,
+      "linear": 0
+    },
+    {
+      "group": "𣎆",
+      "n": 3,
+      "families": 3,
+      "labels": 1,
+      "five": 3,
+      "strong": 1,
+      "strongOK": 1,
+      "first": 2,
+      "draw": 2,
+      "cross": 1,
+      "rub": 1,
+      "pair": 2,
+      "linear": 0
+    },
+    {
+      "group": "晦",
+      "n": 26,
+      "families": 24,
+      "labels": 1,
+      "five": 24,
+      "strong": 2,
+      "strongOK": 2,
+      "first": 16,
+      "draw": 20,
+      "cross": 15,
+      "rub": 10,
+      "pair": 18,
+      "linear": 12
+    },
+    {
+      "group": "延",
+      "n": 30,
+      "families": 20,
+      "labels": 1,
+      "five": 29,
+      "strong": 11,
+      "strongOK": 11,
+      "first": 25,
+      "draw": 29,
+      "cross": 21,
+      "rub": 21,
+      "pair": 28,
+      "linear": 25
+    }
+  ],
+  "animal": [
+    {
+      "method": "full",
+      "key": "all",
+      "n": 532,
+      "families": 230,
+      "quantity": 238,
+      "three": 78,
+      "exact": 146,
+      "five": 270
+    },
+    {
+      "method": "full",
+      "key": "count",
+      "n": 186,
+      "families": 113,
+      "quantity": 149,
+      "three": 45,
+      "exact": 49,
+      "five": 128
+    },
+    {
+      "method": "full",
+      "key": "other",
+      "n": 346,
+      "families": 150,
+      "quantity": 89,
+      "three": 33,
+      "exact": 97,
+      "five": 142
+    },
+    {
+      "method": "full",
+      "key": "verb",
+      "n": 68,
+      "families": 43,
+      "quantity": 19,
+      "three": 6,
+      "exact": 11,
+      "five": 18
+    },
+    {
+      "method": "full",
+      "key": "dog",
+      "n": 12,
+      "families": 10,
+      "quantity": 6,
+      "three": 1,
+      "exact": 2,
+      "five": 10
+    },
+    {
+      "method": "full",
+      "key": "dog-qty",
+      "n": 8,
+      "families": 6,
+      "quantity": 5,
+      "three": 0,
+      "exact": 0,
+      "five": 7
+    },
+    {
+      "method": "full",
+      "key": "dog-other",
+      "n": 4,
+      "families": 4,
+      "quantity": 1,
+      "three": 1,
+      "exact": 2,
+      "five": 3
+    },
+    {
+      "method": "full",
+      "key": "post",
+      "n": 72,
+      "families": 47,
+      "quantity": 22,
+      "three": 5,
+      "exact": 20,
+      "five": 34
+    },
+    {
+      "method": "full",
+      "key": "post-other",
+      "n": 50,
+      "families": 32,
+      "quantity": 6,
+      "three": 1,
+      "exact": 14,
+      "five": 21
+    },
+    {
+      "method": "direct",
+      "key": "all",
+      "n": 532,
+      "families": 230,
+      "quantity": 234,
+      "three": 76,
+      "exact": 137,
+      "five": 274
+    },
+    {
+      "method": "direct",
+      "key": "count",
+      "n": 186,
+      "families": 113,
+      "quantity": 146,
+      "three": 45,
+      "exact": 49,
+      "five": 132
+    },
+    {
+      "method": "direct",
+      "key": "other",
+      "n": 346,
+      "families": 150,
+      "quantity": 88,
+      "three": 31,
+      "exact": 88,
+      "five": 142
+    },
+    {
+      "method": "direct",
+      "key": "verb",
+      "n": 68,
+      "families": 43,
+      "quantity": 20,
+      "three": 5,
+      "exact": 10,
+      "five": 20
+    },
+    {
+      "method": "direct",
+      "key": "dog",
+      "n": 12,
+      "families": 10,
+      "quantity": 6,
+      "three": 0,
+      "exact": 2,
+      "five": 10
+    },
+    {
+      "method": "direct",
+      "key": "dog-qty",
+      "n": 8,
+      "families": 6,
+      "quantity": 5,
+      "three": 0,
+      "exact": 0,
+      "five": 7
+    },
+    {
+      "method": "direct",
+      "key": "dog-other",
+      "n": 4,
+      "families": 4,
+      "quantity": 1,
+      "three": 0,
+      "exact": 2,
+      "five": 3
+    },
+    {
+      "method": "direct",
+      "key": "post",
+      "n": 72,
+      "families": 47,
+      "quantity": 21,
+      "three": 3,
+      "exact": 18,
+      "five": 32
+    },
+    {
+      "method": "direct",
+      "key": "post-other",
+      "n": 50,
+      "families": 32,
+      "quantity": 5,
+      "three": 0,
+      "exact": 13,
+      "five": 20
+    },
+    {
+      "method": "noAnimal",
+      "key": "all",
+      "n": 532,
+      "families": 230,
+      "quantity": 81,
+      "three": 10,
+      "exact": 63,
+      "five": 163
+    },
+    {
+      "method": "noAnimal",
+      "key": "count",
+      "n": 186,
+      "families": 113,
+      "quantity": 66,
+      "three": 9,
+      "exact": 10,
+      "five": 53
+    },
+    {
+      "method": "noAnimal",
+      "key": "other",
+      "n": 346,
+      "families": 150,
+      "quantity": 15,
+      "three": 1,
+      "exact": 53,
+      "five": 110
+    },
+    {
+      "method": "noAnimal",
+      "key": "verb",
+      "n": 68,
+      "families": 43,
+      "quantity": 4,
+      "three": 0,
+      "exact": 3,
+      "five": 12
+    },
+    {
+      "method": "noAnimal",
+      "key": "dog",
+      "n": 12,
+      "families": 10,
+      "quantity": 5,
+      "three": 0,
+      "exact": 1,
+      "five": 6
+    },
+    {
+      "method": "noAnimal",
+      "key": "dog-qty",
+      "n": 8,
+      "families": 6,
+      "quantity": 4,
+      "three": 0,
+      "exact": 1,
+      "five": 4
+    },
+    {
+      "method": "noAnimal",
+      "key": "dog-other",
+      "n": 4,
+      "families": 4,
+      "quantity": 1,
+      "three": 0,
+      "exact": 0,
+      "five": 2
+    },
+    {
+      "method": "noAnimal",
+      "key": "post",
+      "n": 72,
+      "families": 47,
+      "quantity": 15,
+      "three": 1,
+      "exact": 12,
+      "five": 28
+    },
+    {
+      "method": "noAnimal",
+      "key": "post-other",
+      "n": 50,
+      "families": 32,
+      "quantity": 5,
+      "three": 0,
+      "exact": 10,
+      "five": 19
+    }
+  ],
+  "layout": [
+    {
+      "name": "one",
+      "n": 2687,
+      "families": 706,
+      "one": 2515,
+      "firm": 1
+    },
+    {
+      "name": "two",
+      "n": 302,
+      "families": 100,
+      "one": 9,
+      "firm": 0
+    },
+    {
+      "name": "oneClose",
+      "n": 1517,
+      "families": 540,
+      "one": 1408,
+      "firm": 0
+    },
+    {
+      "name": "twoClose",
+      "n": 191,
+      "families": 79,
+      "one": 7,
+      "firm": 0
+    },
+    {
+      "name": "shape",
+      "n": 1,
+      "families": 1,
+      "one": 0,
+      "firm": 0
+    }
+  ],
+  "components": [
+    {
+      "z": "壴",
+      "mode": "intact",
+      "cut": 1,
+      "n": 9,
+      "pairs": 9,
+      "first": 6,
+      "five": 8,
+      "fivePairs": 8
+    },
+    {
+      "z": "壴",
+      "mode": "join",
+      "cut": "0.45",
+      "n": 23,
+      "pairs": 23,
+      "first": 17,
+      "five": 22,
+      "fivePairs": 22
+    },
+    {
+      "z": "壴",
+      "mode": "join",
+      "cut": "0.5",
+      "n": 23,
+      "pairs": 23,
+      "first": 19,
+      "five": 22,
+      "fivePairs": 22
+    },
+    {
+      "z": "壴",
+      "mode": "join",
+      "cut": "0.55",
+      "n": 23,
+      "pairs": 23,
+      "first": 17,
+      "five": 22,
+      "fivePairs": 22
+    },
+    {
+      "z": "壴",
+      "mode": "near",
+      "cut": "0.38",
+      "n": 86,
+      "pairs": 43,
+      "first": 5,
+      "five": 7,
+      "fivePairs": 7
+    },
+    {
+      "z": "壴",
+      "mode": "near",
+      "cut": "0.42",
+      "n": 86,
+      "pairs": 43,
+      "first": 7,
+      "five": 10,
+      "fivePairs": 10
+    },
+    {
+      "z": "壴",
+      "mode": "near",
+      "cut": "0.45",
+      "n": 86,
+      "pairs": 43,
+      "first": 9,
+      "five": 9,
+      "fivePairs": 9
+    },
+    {
+      "z": "壴",
+      "mode": "near",
+      "cut": "0.48",
+      "n": 86,
+      "pairs": 43,
+      "first": 9,
+      "five": 9,
+      "fivePairs": 9
+    },
+    {
+      "z": "壴",
+      "mode": "near",
+      "cut": "0.5",
+      "n": 86,
+      "pairs": 43,
+      "first": 9,
+      "five": 9,
+      "fivePairs": 9
+    },
+    {
+      "z": "壴",
+      "mode": "near",
+      "cut": "0.54",
+      "n": 86,
+      "pairs": 43,
+      "first": 9,
+      "five": 9,
+      "fivePairs": 9
+    },
+    {
+      "z": "壴",
+      "mode": "near",
+      "cut": "0.58",
+      "n": 86,
+      "pairs": 43,
+      "first": 7,
+      "five": 9,
+      "fivePairs": 9
+    },
+    {
+      "z": "疒",
+      "mode": "intact",
+      "cut": 1,
+      "n": 14,
+      "pairs": 14,
+      "first": 9,
+      "five": 12,
+      "fivePairs": 12
+    },
+    {
+      "z": "疒",
+      "mode": "join",
+      "cut": "0.45",
+      "n": 23,
+      "pairs": 23,
+      "first": 17,
+      "five": 20,
+      "fivePairs": 20
+    },
+    {
+      "z": "疒",
+      "mode": "join",
+      "cut": "0.5",
+      "n": 23,
+      "pairs": 23,
+      "first": 17,
+      "five": 20,
+      "fivePairs": 20
+    },
+    {
+      "z": "疒",
+      "mode": "join",
+      "cut": "0.55",
+      "n": 23,
+      "pairs": 23,
+      "first": 14,
+      "five": 20,
+      "fivePairs": 20
+    },
+    {
+      "z": "疒",
+      "mode": "near",
+      "cut": "0.38",
+      "n": 86,
+      "pairs": 43,
+      "first": 0,
+      "five": 0,
+      "fivePairs": 0
+    },
+    {
+      "z": "疒",
+      "mode": "near",
+      "cut": "0.42",
+      "n": 86,
+      "pairs": 43,
+      "first": 0,
+      "five": 0,
+      "fivePairs": 0
+    },
+    {
+      "z": "疒",
+      "mode": "near",
+      "cut": "0.45",
+      "n": 86,
+      "pairs": 43,
+      "first": 0,
+      "five": 0,
+      "fivePairs": 0
+    },
+    {
+      "z": "疒",
+      "mode": "near",
+      "cut": "0.48",
+      "n": 86,
+      "pairs": 43,
+      "first": 0,
+      "five": 0,
+      "fivePairs": 0
+    },
+    {
+      "z": "疒",
+      "mode": "near",
+      "cut": "0.5",
+      "n": 86,
+      "pairs": 43,
+      "first": 0,
+      "five": 0,
+      "fivePairs": 0
+    },
+    {
+      "z": "疒",
+      "mode": "near",
+      "cut": "0.54",
+      "n": 86,
+      "pairs": 43,
+      "first": 0,
+      "five": 0,
+      "fivePairs": 0
+    },
+    {
+      "z": "疒",
+      "mode": "near",
+      "cut": "0.58",
+      "n": 86,
+      "pairs": 43,
+      "first": 0,
+      "five": 0,
+      "fivePairs": 0
+    }
+  ],
+  "slots": [
+    {
+      "mask": 0,
+      "role": "paired",
+      "n": 14,
+      "families": 3,
+      "body": 8,
+      "condition": 6,
+      "correct": 13,
+      "exactpairs": 6
+    },
+    {
+      "mask": 0,
+      "role": "extra",
+      "n": 9,
+      "families": 6,
+      "body": 3,
+      "condition": 6,
+      "correct": 7,
+      "exactpairs": ""
+    },
+    {
+      "mask": 1,
+      "role": "paired",
+      "n": 14,
+      "families": 3,
+      "body": 9,
+      "condition": 5,
+      "correct": 12,
+      "exactpairs": 5
+    },
+    {
+      "mask": 1,
+      "role": "extra",
+      "n": 9,
+      "families": 6,
+      "body": 2,
+      "condition": 7,
+      "correct": 8,
+      "exactpairs": ""
+    }
+  ],
+  "ordering": [
+    {
+      "group": "all",
+      "n": 4128,
+      "families": 3242,
+      "forward": 4120,
+      "down": 4122,
+      "both": 4119
+    },
+    {
+      "group": "start",
+      "n": 3518,
+      "families": 2962,
+      "forward": 3515,
+      "down": 3517,
+      "both": 3514
+    },
+    {
+      "group": "opening",
+      "n": 2277,
+      "families": 1993,
+      "forward": 2276,
+      "down": 2277,
+      "both": 2276
+    },
+    {
+      "group": "jǐmǎo",
+      "n": 77,
+      "families": 77,
+      "forward": 76,
+      "down": 76,
+      "both": 76
+    }
+  ],
+  "note": "Tests of existing proposals. Visual comparison, role and proposed wording remain separate. The query is absent from local training. Related examples can share a source family. No new decipherment is claimed."
+}

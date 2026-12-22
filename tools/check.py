@@ -872,6 +872,17 @@ def check_readings(labels):
     require([figures[k] for k in ("anchors", "error", "rank", "beforeQiang", "families")] == [7, 3.977, 4, 5, 2], "Witness and chronology")
     require({t["view"]: t["hit"] for t in names_jia["models"]}["main"] == figures["joint"], "Combined image and grammar")
 
+    health = load(54)
+    require(health["reader"]["dictionary"] - names_jia["reader"]["dictionary"] == 28, "Illness and offerings")
+    require([health["reader"][k] for k in ("pages", "positions", "cases")] == [43, 223, 8], "Health passages")
+    require(health["targets"][0]["candidate"] == "⿰壴疒", "Component description")
+    figures = health["figures"]
+    require([figures[k] for k in ("known", "image", "draw", "rub", "rare", "verified")] == [24756, 21366, 21608, 17190, 600, 0], "Image controls")
+    require([figures[k] for k in ("groups", "base", "prior", "joint", "five")] == [341, 105, 149, 158, 231], "Context controls")
+    require([figures[k] for k in ("draws", "extreme", "wrongNumbers", "cuts", "drop", "external")] == [1820, 1261, 89, 14, 5, 6], "Uncertainty checks")
+    require(sum(a["five"] for a in health["components"] if a["z"] == "疒" and a["mode"] == "near") == 0, "Whole-form rival")
+    require([figures[k] for k in ("dates", "datesN", "vertical", "starts")] == [76, 77, 3517, 3518], "Order checks")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -916,7 +927,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 87 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 88 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

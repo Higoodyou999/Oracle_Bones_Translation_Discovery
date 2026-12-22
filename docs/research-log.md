@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 07:57 · Two disputed signs in one passage
+
+[V5.8.4](V5-Patch-54.md) compares the wide mark above 延 (*yán*) on H17391 with 壴 (*zhù*) beside 疒 (*nè*). The model identified both regions at seven cuts. Removing the closest four source groups pushed the right component to third at the main cut. A cautious gloss is 疾 (*jí*, illness). Liu Ying had proposed a compound here. The word and the middle strokes remain unresolved.
+
+A separate sign occurs before dogs and in recovery questions. The image test found no clear division between these uses. Pairing charges supports 瘳 (*chōu*, recover) for the **ending** of H17237. Its subject is harder to identify. The new visual models scored 21,366 of 24,756 known signs. Checking the fit of neighboring words gave 158 first choices in 341 recurring known labels, up from 149 after frequency adjustment. The reader includes 43 drafts, 28 more phrases, a movable comparison of the components and a local date correction on H15216.
+
 ### 07:07 · A name across three graphic forms
 
 [V5.8.3](V5-Patch-53.md) compares **戔甲** (*Jiān Jiǎ*) before **羌甲** (*Qiāng Jiǎ*) in five successive pairs of ritual entries. The five belong to two conservative source groups. The printed calendar supports reading the disputed name on H35589, H35656 and H35657. This recovers a known ancestor. The name on H35574 stays tentative.
