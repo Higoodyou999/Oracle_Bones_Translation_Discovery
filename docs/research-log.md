@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 16:40 · Two ancestors in a line of three rites
+
+On H35749.3, the drawing and rubbing together matched the marks before two separate 甲 (*jiǎ*) signs to 𬪹 on H35767 and 戔 (*jiān*) on H35636. Both matches held over five crop offsets. The offsets reuse one image. A blind search on known controls recovered just two of seven 戔 and none of three 𬪹. Reading each 甲 as a separate second character matters here.
+
+[Peng’s transcription of H35749](https://lib1.ypu.edu.tw/var/file/21/1021/img/234974522.pdf#page=7) and [Su’s comparison of the rabbit over a mouth](https://ccjournal.ccu.edu.tw/var/file/58/1058/img/173/24_03.pdf#page=5) support 陽甲 (*Yáng Jiǎ*) and 戔甲 (*Jiān Jiǎ*). These recover names from the literature. The catalogue character 𬪹 is a visual comparison. The reading 陽 applies to this ancestor.
+
+The same line also distinguishes 祭 (*jì*) from another sign before 羌甲 (*Qiāng Jiǎ*). That second sign occurs at H22698. [CUHK’s dictionary](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%F0%A9%9B%A5) gives 𩛥 (*zài*) for setting out food in an offering. The next test checks how often the two rites appear together.
+
 ### 15:58 · V5.6.3 compares two signs after 學
 
 [The dance study](V5-Patch-35.md) separates the possible character 娻 (*dōng* or *dòng*) from an extra stroke resembling a foot. The second sign favors 𭑈 on the drawing and 並 (*bìng*) on the rubbing when both have equal representation. HD293 restores part of the drawing over a damaged surface. Three positions remain open. Two other gaps have the documented reading 羌 (*Qiāng*).
