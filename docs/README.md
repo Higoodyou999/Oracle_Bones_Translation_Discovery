@@ -19,6 +19,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 | --- | --- | --- |
 | [H1448](research-log.md#h1448) | 勿□于大甲 (*wù □ yú Dà Jiǎ*) suggests withholding an action for Dà Jiǎ. | The specific rite. A larger set of alternatives displaced the first visual match on six of seven images. |
 | [H35903](V5-Patch-27.md#one-sign-on-16-objects) | A ritual for Ancestor Jiǎ, possibly related to hunting. | The form could refer to an act before or after a hunt. |
+| [HD180 and HD243](V5-Patch-38.md) | The weather charge continues with 雨 (*yǔ*, rain) below the final box. | Which ritual does the hand above a stand represent? |
 | [HD218 and HD419](V5-Patch-37.md) | The name 子金 (*Zǐ Jīn*) appears next to 今日 (*jīn rì*, today) in a millet request. | Does the last sign on HD419 belong to the same name? |
 | [H35749](V5-Patch-36.md) | Three rites and three ancestors follow a ten-day safety question. | Which cross belongs to each name, and what separates two offerings? |
 | [HD280](V5-Patch-35.md) | A dotted loop, a foot and a figure come before two people with joined hands. | Do these signs name a dancer or the work? Can the linked figures be written 𭑈? |
@@ -32,6 +33,7 @@ These are research questions. The examples have no confirmed new decipherment. C
 
 | Question | Where to look |
 | --- | --- |
+| What if a sign lies outside the boxes? | [Compare rain, a focus particle and a separate numeral](V5-Patch-38.md#three-marks-outside-their-boxes) |
 | Can a name be confused with an action? | [Compare Jin with verbs that follow a title](V5-Patch-37.md) |
 | Can an image match depend on the chosen references? | [The H22698 comparison across two collections](V5-Patch-36.md) |
 | What happens when the drawing restores lost strokes? | [The two dance questions on HD293](V5-Patch-35.md) |

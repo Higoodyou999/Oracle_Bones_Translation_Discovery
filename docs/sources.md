@@ -23,6 +23,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Published readings
 
+[V5.6.6](V5-Patch-38.md) compares [the prediction on HD180](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=208), [Luó Huìjūn on ritual vocabulary](https://la.nccu.edu.tw/upload/35/doc/3602/%E5%8D%9C%E8%BE%AD%E3%80%8C%E5%8F%88%E3%80%8D%E5%AD%97%E5%8F%A5%E7%9A%84%E9%80%A3%E8%A9%9E%E7%94%A8%E6%B3%95.pdf#page=24) and [Wèi Cídé on the crossed figure](https://www.dpm.org.cn/Uploads/pdf/5004/T00034_00.pdf#page=1). The scan located 雨 (*yǔ*) before comparison with this passage. The edition prompted the search for 叀 (*huì*) on HD220.
+
 [V5.6.5](V5-Patch-37.md) checks [Schwartz on the form of 金](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=89), [the two millet requests](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=232) and [Cài Yījìng on the role of the diviner](https://nccur.lib.nccu.edu.tw/retrieve/82389/102001.pdf#page=59). The eight labelled drawings all come from one series. The archive has no local positive control labelled 金.
 
 [V5.6.4](V5-Patch-36.md) compares [Peng’s edition of H35749](https://lib1.ypu.edu.tw/var/file/21/1021/img/234974522.pdf#page=7), [Su’s examples for 陽甲](https://ccjournal.ccu.edu.tw/var/file/58/1058/img/173/24_03.pdf#page=5) and [CUHK’s food offering entry](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%F0%A9%9B%A5). Two drawings connected to H32663 shared an alternate title. The study tests source exclusions and the effect of reducing the number of references.

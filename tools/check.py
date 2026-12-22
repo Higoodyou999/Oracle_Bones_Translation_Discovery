@@ -680,6 +680,21 @@ def check_readings(labels):
     require((check["n"], check["correct"], check["jin"], check["shortlist"]) == (413, 311, 0, 2),
             "False matches after a title")
 
+    rain = load(38)
+    require(rain["reader"]["dictionary"] - jin["reader"]["dictionary"] == 20, "Weather and prayer entries")
+    require(rain["reader"]["pages"] == 27 and rain["reader"]["positions"] == 41, "Prayer passages")
+    scan = rain["scan"]
+    require(scan["known"] == 6678 and scan["hit"] == rain["local"][0]["n"] == 3827, "Known sign coverage")
+    require(scan["uncovered"] == 3039 and scan["agreement"]["雨"]["unassigned"] == 3, "Unassigned ink")
+    agree = next(r for r in rain["broad"] if r["scope"] == "both")
+    require((agree["joint"], agree["n"]) == (2433, 2535), "Recognition agreement")
+    targets = [r for r in rain["exceptions"] if r["mode"] == "joint" and r["threshold"] == 6]
+    require([r[r["word"]] for r in targets] == [134, 83] and all(r["first"] == "祐" for r in targets),
+            "Hands over stands")
+    require(rain["freq"]["祝"] == [34, 1] and rain["freq"]["祐"] == [32, 26], "Ale formula")
+    require(rain["figures"]["query"]["accept"] == [0] * 4 and rain["limbs"]["full"] == 0, "Crossed figure")
+    require([r["right"] for r in rain["calendar"] if r["mode"] == "rubbing"] == [373, 382], "Calendar pairs")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -724,7 +739,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 71 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 72 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 71 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 72 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.6 · Matching signs to Chinese characters
+
+### V5.6.6 · A missing rain sign and the hand above the stand
+
+**What comes after “day”?** The image search found 雨 (*yǔ*, rain) below 日 (*rì*) on HD180. A published reading confirms the weather question. The other two rain suggestions outside the catalogue boxes look like surface damage.
+
+**Two catalogue labels are under review.** The signs before aromatic ale on HD243 and HD142 both resemble 祐 (*yòu*). The verb 侑 (*yòu*, present an offering) is one possibility. The reader adds 27 drafts and keeps three uncertain prayer subjects open. [Read the study](docs/V5-Patch-38.md) · [Check the measurements](results/V5-Patch-38.json)
 
 ### V5.6.5 · Tracking Lord Jin across ten bones
 

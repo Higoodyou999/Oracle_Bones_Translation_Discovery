@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 18:38 · Rain after the last box
+
+Published [V5.6.6](V5-Patch-38.md). The scan recovered 雨 (*yǔ*, rain) below 日 (*rì*, day) on HD180. A published reading confirms it. The hand above a stand on HD243 and HD142 suggests 祐 (*yòu*), with 侑 (*yòu*, present an offering) still under review. Three crossed figures stay open.
+
+The local reader adds 27 passage drafts and 20 dictionary entries. Checked 195 comparison positions across six studies and preserved all 17,150 passage ranks. [Measurements](../results/V5-Patch-38.json)
+
 ### 18:03 · Tracking Lord Jin across ten bones
 
 [The V5.6.5 comparison](V5-Patch-37.md) distinguishes 金 (*Jīn*) in the name from 今 (*jīn*) in “today” on HD218. Twelve more positions join the two earlier millet requests. The broad search favors 金 on 13 of the 14 positions. HD419 remains tentative. Every labelled drawing comes from one series, and nearby titles also precede known verbs.
