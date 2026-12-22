@@ -23,6 +23,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Published readings
 
+[V5.6.2](V5-Patch-34.md) compares [CUHK’s normalization of the prayer graph](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E5%B1%AE), [an Academia Sinica study of ancestral groups](https://www11.ihp.sinica.edu.tw/storage/w2_file/3248gPFdjxZ.pdf#page=18), [the Palace Museum commentary on day names](https://www.dpm.org.cn/Uploads/pdf/4711/T00057_00.pdf) and [Li Fa’s study of a diviner’s name](https://wxs.swu.edu.cn/__local/4/7D/1C/2F7B2B29E56DC21F174C2E2039F_9229F6E6_1A04B4.pdf?e=.pdf#page=1). An index spelling and a scholarly discussion of the same object count as one physical witness.
+
 [V5.6.1](V5-Patch-33.md) compares the [Yin Ruins concordance, figure 61](https://www.unicode.org/irg/docs/n2107r2-UK_2015_sub_evidence.pdf#page=23) with H575, [Zhang Yuwei’s example 141](https://ccsndb.ncl.edu.tw/nclccs/pdf/01_040_003_01_05.pdf#page=15) with H33114, and the [HKBU study, pp. 87–89](https://scholars.hkbu.edu.hk/ws/portalfiles/portal/55053724/OA-0565.pdf#page=97) with H15816. [EvoBC](https://arxiv.org/abs/2401.12467) supplies additional comparison drawings. An encoded form, a normalized transcription and a translation are separate claims.
 
 [V5.5.4](V5-Patch-32.md) compares [H177 in Lin Xiao’an’s study](https://upload.wikimedia.org/wikipedia/commons/e/e2/%E8%80%83%E5%8F%A4%E5%92%8C%E5%8E%86%E5%8F%B2%E8%AF%AD%E8%A8%80%E5%AD%A3%E5%88%8AVol._3.pdf#page=38) with the archive. The [calendar](https://www.hko.gov.hk/tc/gts/time/stemsandbranches.htm) constrains possible pairs. It cannot identify a damaged mark on its own.

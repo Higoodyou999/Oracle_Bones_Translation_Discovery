@@ -1,0 +1,407 @@
+{
+  "release": "V5.6.2",
+  "scope": "Local reference labels with supplied boxes and neighboring text. Trials may share targets. Correctness on known signs is not a probability that a new reading is true.",
+  "reader": {
+    "cases": 10,
+    "positions": 26,
+    "pages": 25,
+    "archive": 17150,
+    "records": 22,
+    "objects": 21,
+    "changes": 16,
+    "open": 6,
+    "dictionary": 390,
+    "revisited": 0
+  },
+  "passage_order_change": false,
+  "scores": [
+    {
+      "panel": "test",
+      "scope": "all",
+      "system": "visual",
+      "n": 349,
+      "spellings": 111,
+      "first": 250,
+      "top5": 300,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "test",
+      "scope": "all",
+      "system": "grammar",
+      "n": 349,
+      "spellings": 111,
+      "first": 32,
+      "top5": 77,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "test",
+      "scope": "all",
+      "system": "mix",
+      "n": 349,
+      "spellings": 111,
+      "first": 252,
+      "top5": 301,
+      "fixed": 13,
+      "lost": 11
+    },
+    {
+      "panel": "test",
+      "scope": "all",
+      "system": "removedTemplates",
+      "n": 349,
+      "spellings": 111,
+      "first": 250,
+      "top5": 301,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "test",
+      "scope": "novel",
+      "system": "visual",
+      "n": 310,
+      "spellings": 106,
+      "first": 221,
+      "top5": 265,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "test",
+      "scope": "novel",
+      "system": "grammar",
+      "n": 310,
+      "spellings": 106,
+      "first": 23,
+      "top5": 64,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "test",
+      "scope": "novel",
+      "system": "mix",
+      "n": 310,
+      "spellings": 106,
+      "first": 221,
+      "top5": 266,
+      "fixed": 11,
+      "lost": 11
+    },
+    {
+      "panel": "test",
+      "scope": "novel",
+      "system": "removedTemplates",
+      "n": 310,
+      "spellings": 106,
+      "first": 221,
+      "top5": 266,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "challenge",
+      "scope": "all",
+      "system": "visual",
+      "n": 295,
+      "spellings": 61,
+      "first": 225,
+      "top5": 273,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "challenge",
+      "scope": "all",
+      "system": "grammar",
+      "n": 295,
+      "spellings": 61,
+      "first": 21,
+      "top5": 72,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "challenge",
+      "scope": "all",
+      "system": "mix",
+      "n": 295,
+      "spellings": 61,
+      "first": 236,
+      "top5": 278,
+      "fixed": 16,
+      "lost": 5
+    },
+    {
+      "panel": "challenge",
+      "scope": "all",
+      "system": "removedTemplates",
+      "n": 295,
+      "spellings": 61,
+      "first": 236,
+      "top5": 278,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "challenge",
+      "scope": "novel",
+      "system": "visual",
+      "n": 267,
+      "spellings": 61,
+      "first": 205,
+      "top5": 249,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "challenge",
+      "scope": "novel",
+      "system": "grammar",
+      "n": 267,
+      "spellings": 61,
+      "first": 18,
+      "top5": 63,
+      "fixed": "",
+      "lost": ""
+    },
+    {
+      "panel": "challenge",
+      "scope": "novel",
+      "system": "mix",
+      "n": 267,
+      "spellings": 61,
+      "first": 214,
+      "top5": 254,
+      "fixed": 14,
+      "lost": 5
+    },
+    {
+      "panel": "challenge",
+      "scope": "novel",
+      "system": "removedTemplates",
+      "n": 267,
+      "spellings": 61,
+      "first": 214,
+      "top5": 254,
+      "fixed": "",
+      "lost": ""
+    }
+  ],
+  "specialists": [
+    {
+      "trial": 109,
+      "label": "禱",
+      "n": 148,
+      "first": 138,
+      "joint": 140,
+      "rubbing": 128,
+      "reserved": 7,
+      "correct": 7,
+      "additional": 440,
+      "outside": 11
+    },
+    {
+      "trial": 109,
+      "label": "求",
+      "n": 97,
+      "first": 89,
+      "joint": 93,
+      "rubbing": 70,
+      "reserved": 0,
+      "correct": 0,
+      "additional": 440,
+      "outside": 13
+    },
+    {
+      "trial": 109,
+      "label": "大",
+      "n": 148,
+      "first": 143,
+      "joint": 145,
+      "rubbing": 125,
+      "reserved": 0,
+      "correct": 0,
+      "additional": 440,
+      "outside": 13
+    },
+    {
+      "trial": 114,
+      "label": "古",
+      "n": 80,
+      "first": 76,
+      "joint": 76,
+      "rubbing": 58,
+      "reserved": 2,
+      "correct": 2,
+      "additional": 4172,
+      "outside": 69
+    },
+    {
+      "trial": 114,
+      "label": "𰇑",
+      "n": 85,
+      "first": 79,
+      "joint": 80,
+      "rubbing": 70,
+      "reserved": 3,
+      "correct": 2,
+      "additional": 4172,
+      "outside": 17
+    },
+    {
+      "trial": 114,
+      "label": "丙",
+      "n": 110,
+      "first": 109,
+      "joint": 108,
+      "rubbing": 95,
+      "reserved": 2,
+      "correct": 2,
+      "additional": 4172,
+      "outside": 103
+    },
+    {
+      "trial": 114,
+      "label": "竹",
+      "n": 10,
+      "first": 9,
+      "joint": 10,
+      "rubbing": 7,
+      "reserved": 1,
+      "correct": 1,
+      "additional": 4172,
+      "outside": 2
+    },
+    {
+      "trial": 114,
+      "label": "缶",
+      "n": 17,
+      "first": 15,
+      "joint": 15,
+      "rubbing": 13,
+      "reserved": 3,
+      "correct": 3,
+      "additional": 4172,
+      "outside": 19
+    },
+    {
+      "trial": 114,
+      "label": "狩",
+      "n": 43,
+      "first": 39,
+      "joint": 41,
+      "rubbing": 31,
+      "reserved": 3,
+      "correct": 3,
+      "additional": 4172,
+      "outside": 145
+    },
+    {
+      "trial": 114,
+      "label": "並",
+      "n": 21,
+      "first": 21,
+      "joint": 21,
+      "rubbing": 19,
+      "reserved": 2,
+      "correct": 1,
+      "additional": 4172,
+      "outside": 2
+    },
+    {
+      "trial": 117,
+      "label": "𫩀",
+      "n": 88,
+      "first": 81,
+      "joint": 81,
+      "rubbing": 68,
+      "reserved": 7,
+      "correct": 7,
+      "additional": 5685,
+      "outside": 18
+    },
+    {
+      "trial": 117,
+      "label": "祭",
+      "n": 51,
+      "first": 46,
+      "joint": 45,
+      "rubbing": 36,
+      "reserved": 8,
+      "correct": 8,
+      "additional": 5685,
+      "outside": 26
+    },
+    {
+      "trial": 117,
+      "label": "鼓",
+      "n": 11,
+      "first": 7,
+      "joint": 10,
+      "rubbing": 5,
+      "reserved": 0,
+      "correct": 0,
+      "additional": 5685,
+      "outside": 4
+    }
+  ],
+  "families": [
+    {
+      "category": "all",
+      "n": 2767,
+      "first": 2294,
+      "topFive": 2594,
+      "noMate": 14,
+      "stable": 2047
+    },
+    {
+      "category": "figure",
+      "n": 745,
+      "first": 606,
+      "topFive": 697,
+      "noMate": 3,
+      "stable": 541
+    },
+    {
+      "category": "gift",
+      "n": 199,
+      "first": 170,
+      "topFive": 186,
+      "noMate": 0,
+      "stable": 157
+    },
+    {
+      "category": "office",
+      "n": 747,
+      "first": 666,
+      "topFive": 713,
+      "noMate": 0,
+      "stable": 609
+    },
+    {
+      "category": "rite",
+      "n": 838,
+      "first": 679,
+      "topFive": 792,
+      "noMate": 1,
+      "stable": 601
+    },
+    {
+      "category": "woman",
+      "n": 238,
+      "first": 173,
+      "topFive": 206,
+      "noMate": 10,
+      "stable": 139
+    }
+  ],
+  "transfer": {
+    "n": 366,
+    "first": 184
+  }
+}

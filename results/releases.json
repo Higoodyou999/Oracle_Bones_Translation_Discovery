@@ -668,5 +668,15 @@
     "series_title": "Matching signs to Chinese characters",
     "patch": 1,
     "legacy_name": "V5 Patch 33"
+  },
+  "66": {
+    "name": "V5.6.2",
+    "phase": "Shang grammar and passage translation",
+    "title": "Prayers, day names and contested ritual signs",
+    "version": 5,
+    "series": 6,
+    "series_title": "Matching signs to Chinese characters",
+    "patch": 2,
+    "legacy_name": "V5 Patch 34"
   }
 }

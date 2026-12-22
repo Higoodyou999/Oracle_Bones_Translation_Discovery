@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**67 patches across five versions** · From V1.1.1 through V5.6.1
+**68 patches across five versions** · From V1.1.1 through V5.6.2
 
 Read each label as **phase.series.patch**. The first number tracks the research question, the second groups related work and the third counts updates from 1 to 9. Find a previous label in the [release index](releases.md).
 
@@ -12,7 +12,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 33 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 34 patches
 
 ## V1
 
@@ -175,6 +175,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | Patch | What changed and why it matters |
 | --- | --- |
 | **V5.6.1** | Put 41 signs beside proposed written forms. Found a published match for 𰒮 on H575 and tested whether the same spelling fits H1448. Added 39 draft translations and 14 dictionary phrases. [Evidence and tests](V5-Patch-33.md) |
+| **V5.6.2** | Recovered the prayer 禱 (*dǎo*) and the date 丙 (*bǐng*) in context. Compared 𫩀 and 𠭥 on five linked sources. Added 25 drafts and 12 dictionary phrases. [Evidence and tests](V5-Patch-34.md) |
 
 ## Further reading
 
@@ -186,4 +187,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5.6.1. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5.6.2. The project keeps full inscriptions, images, models and the working reader in the local research archive.

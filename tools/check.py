@@ -607,6 +607,26 @@ def check_readings(labels):
     require(doc["uncertainty"]["objects"]["n"] == 492, "Source grouping")
     require(doc["uncertainty"]["similarLength"]["atLeast"] == 0, "Shuffled context check")
 
+    ceremony = load(34)
+    require(ceremony["reader"]["dictionary"] - reader["dictionary"] == 12, "Ceremony phrases")
+    require(ceremony["reader"]["positions"] == 20 + 1 + 5, "Gaps, disputed neighbour and controls")
+    require(ceremony["reader"]["changes"] == 15 + 1, "Proposals and disputed neighbour")
+    for row in ceremony["scores"]:
+        if row["system"] != "mix":
+            continue
+        image = next(r for r in ceremony["scores"] if r["panel"] == row["panel"]
+                     and r["scope"] == row["scope"] and r["system"] == "visual")
+        require(image["first"] + row["fixed"] - row["lost"] == row["first"], "Changes from context")
+        require(row["first"] <= row["top5"] <= row["n"], "Ritual tests")
+    for row in ceremony["specialists"]:
+        require(0 <= row["correct"] <= row["reserved"] and row["outside"] <= row["additional"],
+                "Held comparisons and outside cases")
+    whole, *parts = ceremony["families"]
+    for field in ("n", "first", "topFive", "stable", "noMate"):
+        require(whole[field] == sum(p[field] for p in parts), f"Family totals in {field}")
+    require(whole["first"] == 2294 and whole["n"] == 2767, "Known family recovery")
+    require(ceremony["transfer"] == {"n": 366, "first": 184}, "Component transfer limit")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -651,7 +671,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 67 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 68 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

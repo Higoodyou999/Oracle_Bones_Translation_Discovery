@@ -4,11 +4,19 @@
 
 Major findings and reader improvements appear here, newest first. The [research log](docs/research-log.md) covers work in progress.
 
-**Phase · Series · Patch** &nbsp; The three numbers in **V5.6.1** place it in the fifth research phase, the sixth series and the first patch. Patches restart at 1 when the topic changes or after nine updates.
+**Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 67 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 68 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.6 · Matching signs to Chinese characters
+
+### V5.6.2 · A prayer, a date and a disputed ritual
+
+**H14874 now has a readable question.** 禱于九示 (*dǎo yú jiǔ shì*) asks about praying to nine royal ancestors. On HD446, 丙 (*bǐng*) dates an invitation. These are recoveries of known words.
+
+**A test of the ritual name.** With the repeated formula removed from training, the image specialists still chose 𫩀 at six gaps on five linked sources. Another reference collection favors 𠭥. The sound and the procedure remain open.
+
+**In the reader** compare the new drafts with 25 earlier passages, look up 12 additional phrases and inspect 67 sign positions. [Read the study](docs/V5-Patch-34.md) · [Check the measurements](results/V5-Patch-34.json)
 
 ### V5.6.1 · Which character fits?
 

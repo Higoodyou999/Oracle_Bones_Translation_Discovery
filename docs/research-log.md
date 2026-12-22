@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 14:45 · Prayers, dates and a ritual sign
+
+[V5.6.2](V5-Patch-34.md) adds 25 local translation drafts and 12 dictionary phrases. The candidate on H14874 has a clear written comparison, 𠦪, read 禱 (*dǎo*, pray). The charge addresses nine royal ancestors. In a separate campaign question, H6869 ends with the probable name 缶 (*Fǒu*).
+
+Removing every 王賓□亡尤 frame from training left six matches to 𫩀 across five linked sources. Seven known examples of this form and eight of 祭 (*jì*) were reserved. All fifteen were separated. The spelling 𠭥 and the possible ritual name 柰 (*nài*) remain under review. On H22698 a model missing a plausible answer from its vocabulary voted six to four for 祭 over 鼓 (*gǔ*). That is insufficient to revise its reading.
+
+The next question is how to write the two marks after 學 (*xué*) on HD280. The final mark kept 並 (*bìng*) first when the nearest example was removed. For the first, the two known 娕 comparisons missed each other. We will test the strokes separately before giving a name or a dance title.
+
 ### 13:53 · Written matches and a held-out prayer
 
 [Character comparisons](V5-Patch-33.md) now separate a proposed glyph from the word that might fit the sentence. A written match for 𰒮 on H575 makes H1448 worth comparing. The reader shows 41 positions, with 21 squares retained. On 518 known signs, adding context corrected 19 first choices and lost five. The same release also documents the [preceding date and count study](V5-Patch-32.md). Checked all 17,150 exported rows and 67 release links.
