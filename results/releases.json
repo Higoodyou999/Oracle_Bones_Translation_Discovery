@@ -788,5 +788,15 @@
     "series_title": "Disputed readings across inscriptions",
     "patch": 4,
     "legacy_name": "V5 Patch 45"
+  },
+  "78": {
+    "name": "V5.7.5",
+    "phase": "Shang grammar and passage translation",
+    "title": "A name recovered and four animals in dispute",
+    "version": 5,
+    "series": 7,
+    "series_title": "Disputed readings across inscriptions",
+    "patch": 5,
+    "legacy_name": "V5 Patch 46"
   }
 }

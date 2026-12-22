@@ -787,6 +787,17 @@ def check_readings(labels):
     require([(q["call"], q["hands"]) for q in muster["candidates"] if q["method"] == "value-clear-counter"] == [(1, 1)], "Counterexample")
     require(sum(v["first"] for v in muster["baseTests"] if v["group"] == "named" and v["raw"] == "all") == 21, "Component recognition")
 
+    recipient = load(46)
+    require(recipient["reader"]["dictionary"] - muster["reader"]["dictionary"] == 35, "Names and animals")
+    require((recipient["reader"]["positions"], recipient["reader"]["pages"]) == (111, 19), "Comparisons of names")
+    require([v["reading"] for v in recipient["targets"]] == ["王亥", "□亥"], "Only one title survives")
+    require([v["both"] for v in recipient["targets"]] == [0, 0] and recipient["figures"]["confirmed"] == 0, "Upper part missed")
+    require(recipient["targets"][0]["grammar"] == [7, 6, 13], "Weak language result")
+    require(recipient["correction"]["duplicate"] == "H30448" and recipient["correction"]["archive"] == "犬", "Editions kept separate")
+    require([(v["n"], v["pair"]) for v in recipient["animals"] if v["label"] == "犬豕"] == [(193, 172), (33, 16), (54, 40)], "Dog and pig tests")
+    require([(v["n"], v["possible"], v["joint"]) for v in recipient["combinations"] if v["group"] == "pair"] == [(64, 47, 37)], "Simulated shapes")
+    require(recipient["figures"]["tests"] == 1764 and recipient["figures"]["queries"] == 918, "Replication")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -831,7 +842,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 79 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 80 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

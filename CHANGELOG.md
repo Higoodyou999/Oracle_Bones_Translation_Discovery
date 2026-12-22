@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 79 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 80 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.7.5 · A name recovered and four animals in dispute
+
+**A name under a bird.** The reading 王亥 (*Wáng Hài*) for H30447 matched a published transcription. Try the three-cattle proposal beside a separate five-cattle line. Compare the full name with a damaged example on H32088.
+
+The reader now lets you switch between four pigs and four dogs on that fragment. All six models chose 豕 (*shǐ*, pig), but a harder test confused many dogs with pigs. The original 犬 (*quǎn*, dog) remains available. [Read the study](docs/V5-Patch-46.md) · [Check the measurements](results/V5-Patch-46.json)
 
 ### V5.7.4 · Who would muster three thousand people?
 

@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 01:15 · A name confirmed in an earlier edition
+
+Published [V5.7.5](V5-Patch-46.md). The proposed 亥 (*Hài*) on H30447 matched the illustrated reading of 王亥 (*Wáng Hài*). The decorated sign on H32088 still lacks the first word. Its animal list probably includes four pigs. One test outside the neighbouring catalogue range recognized just 16 of 33 dogs and pigs, so both translations remain visible.
+
+The local checks covered 725 linked positions and all 17,150 exported passages. The next comparison isolates six marks above a vessel that recurs on HD39, HD363 and HD416.
+
 ### 00:32 · Compare the Chinese readings on the same bone
 
 Published [V5.7.4](V5-Patch-45.md). The H7344 reader now switches between 徵集 (*zhēng jí*, muster), 派遣 (*pài qiǎn*, dispatch) and 點選 (*diǎn xuǎn*, select). The drawing group containing 登 (*dēng*), the closest match in wording, placed 579th of 828. That gap is why the printed comparison and the proposed translation appear separately.

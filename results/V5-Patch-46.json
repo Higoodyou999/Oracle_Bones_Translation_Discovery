@@ -1,0 +1,958 @@
+{
+  "release": "V5.7.5",
+  "scope": "Known controls use archive labels. Image and language tests can share cases. Accuracy on a reference task cannot be used as a probability for an unlabelled word.",
+  "reader": {
+    "cases": 8,
+    "positions": 111,
+    "pages": 19,
+    "archive": 17150,
+    "records": 17,
+    "objects": 17,
+    "changes": 13,
+    "open": 1,
+    "dictionary": 650,
+    "revisited": 0
+  },
+  "passage_order_change": false,
+  "targets": [
+    {
+      "item": "H30447",
+      "graph": "亥",
+      "reading": "王亥",
+      "pinyin": "Hài",
+      "lower": "亥",
+      "upper": "鹿",
+      "birdRank": 3,
+      "both": 0,
+      "wholeRank": 3,
+      "hasTitle": 1,
+      "confirmedNew": 0,
+      "grammar": [
+        7,
+        6,
+        13
+      ],
+      "point": "published identification"
+    },
+    {
+      "item": "H32088",
+      "graph": "亥",
+      "reading": "□亥",
+      "pinyin": "Hài",
+      "lower": "亥",
+      "upper": "犬",
+      "birdRank": 4,
+      "both": 0,
+      "wholeRank": 1,
+      "hasTitle": 0,
+      "confirmedNew": 0,
+      "grammar": [
+        42,
+        22,
+        38
+      ],
+      "point": "possible name after break"
+    }
+  ],
+  "language": [
+    {
+      "section": "all",
+      "system": "literal",
+      "variant": "normal",
+      "n": 21316,
+      "objects": 2598,
+      "first": 8720,
+      "five": 14629,
+      "ten": 16462,
+      "won": 0,
+      "lost": 0
+    },
+    {
+      "section": "all",
+      "system": "roles",
+      "variant": "normal",
+      "n": 21316,
+      "objects": 2598,
+      "first": 8721,
+      "five": 14675,
+      "ten": 16450,
+      "won": 0,
+      "lost": 0
+    },
+    {
+      "section": "all",
+      "system": "calendar",
+      "variant": "normal",
+      "n": 21316,
+      "objects": 2598,
+      "first": 8737,
+      "five": 14691,
+      "ten": 16489,
+      "won": 513,
+      "lost": 497
+    },
+    {
+      "section": "offering",
+      "system": "literal",
+      "variant": "normal",
+      "n": 1425,
+      "objects": 844,
+      "first": 471,
+      "five": 838,
+      "ten": 1008,
+      "won": 0,
+      "lost": 0
+    },
+    {
+      "section": "offering",
+      "system": "roles",
+      "variant": "normal",
+      "n": 1425,
+      "objects": 844,
+      "first": 474,
+      "five": 834,
+      "ten": 995,
+      "won": 0,
+      "lost": 0
+    },
+    {
+      "section": "offering",
+      "system": "calendar",
+      "variant": "normal",
+      "n": 1425,
+      "objects": 844,
+      "first": 487,
+      "five": 845,
+      "ten": 994,
+      "won": 45,
+      "lost": 32
+    },
+    {
+      "section": "king-offset",
+      "system": "literal",
+      "variant": "normal",
+      "n": 29,
+      "objects": 20,
+      "first": 9,
+      "five": 26,
+      "ten": 28,
+      "won": 0,
+      "lost": 0
+    },
+    {
+      "section": "king-offset",
+      "system": "roles",
+      "variant": "normal",
+      "n": 29,
+      "objects": 20,
+      "first": 9,
+      "five": 27,
+      "ten": 28,
+      "won": 0,
+      "lost": 0
+    },
+    {
+      "section": "king-offset",
+      "system": "calendar",
+      "variant": "normal",
+      "n": 29,
+      "objects": 20,
+      "first": 8,
+      "five": 27,
+      "ten": 28,
+      "won": 1,
+      "lost": 2
+    }
+  ],
+  "early": [
+    {
+      "section": "all",
+      "system": "literal",
+      "variant": "normal",
+      "n": 17693,
+      "objects": 2107,
+      "first": 7320,
+      "five": 12169,
+      "ten": 13657,
+      "won": 0,
+      "lost": 0
+    },
+    {
+      "section": "all",
+      "system": "calendar",
+      "variant": "normal",
+      "n": 17693,
+      "objects": 2107,
+      "first": 7335,
+      "five": 12237,
+      "ten": 13662,
+      "won": 680,
+      "lost": 665
+    }
+  ],
+  "components": [
+    {
+      "part": "capped",
+      "variant": 0,
+      "scope": "all",
+      "n": 594,
+      "objects": 495,
+      "answers": 594,
+      "first": 546,
+      "three": 570,
+      "falseHai": 3
+    },
+    {
+      "part": "capped",
+      "variant": 0,
+      "scope": "亥",
+      "n": 32,
+      "objects": 32,
+      "answers": 32,
+      "first": 32,
+      "three": 32,
+      "falseHai": 0
+    },
+    {
+      "part": "capped",
+      "variant": "pool",
+      "scope": "all",
+      "n": 594,
+      "objects": 495,
+      "answers": 594,
+      "first": 550,
+      "three": 573,
+      "falseHai": 3
+    },
+    {
+      "part": "capped",
+      "variant": "pool",
+      "scope": "亥",
+      "n": 32,
+      "objects": 32,
+      "answers": 32,
+      "first": 32,
+      "three": 32,
+      "falseHai": 0
+    },
+    {
+      "part": "compound",
+      "variant": 0,
+      "scope": "all",
+      "n": 80,
+      "objects": 74,
+      "answers": 80,
+      "first": 62,
+      "three": 71,
+      "falseHai": 0
+    },
+    {
+      "part": "compound",
+      "variant": "pool",
+      "scope": "all",
+      "n": 80,
+      "objects": 74,
+      "answers": 80,
+      "first": 65,
+      "three": 75,
+      "falseHai": 1
+    },
+    {
+      "part": "external",
+      "variant": 0,
+      "scope": "all",
+      "n": 47,
+      "objects": 44,
+      "answers": 47,
+      "first": 28,
+      "three": 33,
+      "falseHai": 2
+    },
+    {
+      "part": "external",
+      "variant": "pool",
+      "scope": "all",
+      "n": 47,
+      "objects": 44,
+      "answers": 47,
+      "first": 27,
+      "three": 35,
+      "falseHai": 2
+    },
+    {
+      "part": "held",
+      "variant": 0,
+      "scope": "all",
+      "n": 594,
+      "objects": 495,
+      "answers": 594,
+      "first": 542,
+      "three": 570,
+      "falseHai": 3
+    },
+    {
+      "part": "held",
+      "variant": 0,
+      "scope": "亥",
+      "n": 32,
+      "objects": 32,
+      "answers": 32,
+      "first": 31,
+      "three": 32,
+      "falseHai": 0
+    },
+    {
+      "part": "held",
+      "variant": "pool",
+      "scope": "all",
+      "n": 594,
+      "objects": 495,
+      "answers": 594,
+      "first": 352,
+      "three": 540,
+      "falseHai": 17
+    },
+    {
+      "part": "held",
+      "variant": "pool",
+      "scope": "亥",
+      "n": 32,
+      "objects": 32,
+      "answers": 32,
+      "first": 20,
+      "three": 31,
+      "falseHai": 0
+    },
+    {
+      "part": "names",
+      "variant": 0,
+      "scope": "all",
+      "n": 25,
+      "objects": 25,
+      "answers": 25,
+      "first": 25,
+      "three": 25,
+      "falseHai": 0
+    },
+    {
+      "part": "names",
+      "variant": 0,
+      "scope": "亥",
+      "n": 25,
+      "objects": 25,
+      "answers": 25,
+      "first": 25,
+      "three": 25,
+      "falseHai": 0
+    },
+    {
+      "part": "names",
+      "variant": "pool",
+      "scope": "all",
+      "n": 25,
+      "objects": 25,
+      "answers": 25,
+      "first": 6,
+      "three": 25,
+      "falseHai": 0
+    },
+    {
+      "part": "names",
+      "variant": "pool",
+      "scope": "亥",
+      "n": 25,
+      "objects": 25,
+      "answers": 25,
+      "first": 6,
+      "three": 25,
+      "falseHai": 0
+    },
+    {
+      "part": "numbered",
+      "variant": 0,
+      "scope": "all",
+      "n": 771,
+      "objects": 684,
+      "answers": 771,
+      "first": 587,
+      "three": 711,
+      "falseHai": 11
+    },
+    {
+      "part": "numbered",
+      "variant": "pool",
+      "scope": "all",
+      "n": 771,
+      "objects": 684,
+      "answers": 771,
+      "first": 350,
+      "three": 640,
+      "falseHai": 30
+    }
+  ],
+  "combinations": [
+    {
+      "group": "animal",
+      "scope": "all",
+      "n": 96,
+      "uniqueBase": 32,
+      "possible": 0,
+      "agree": 0,
+      "topKnown": 96,
+      "top": 86,
+      "lowerKnown": 96,
+      "lower": 92,
+      "joint": 83
+    },
+    {
+      "group": "compound",
+      "scope": "all",
+      "n": 80,
+      "uniqueBase": 80,
+      "possible": 0,
+      "agree": 0,
+      "topKnown": 0,
+      "top": 0,
+      "lowerKnown": 80,
+      "lower": 68,
+      "joint": 0
+    },
+    {
+      "group": "different",
+      "scope": "all",
+      "n": 1145,
+      "uniqueBase": 229,
+      "possible": 0,
+      "agree": 0,
+      "topKnown": 1145,
+      "top": 930,
+      "lowerKnown": 1145,
+      "lower": 1058,
+      "joint": 860
+    },
+    {
+      "group": "external",
+      "scope": "all",
+      "n": 47,
+      "uniqueBase": 47,
+      "possible": 0,
+      "agree": 0,
+      "topKnown": 0,
+      "top": 0,
+      "lowerKnown": 47,
+      "lower": 31,
+      "joint": 0
+    },
+    {
+      "group": "held",
+      "scope": "all",
+      "n": 594,
+      "uniqueBase": 594,
+      "possible": 1,
+      "agree": 0,
+      "topKnown": 0,
+      "top": 0,
+      "lowerKnown": 0,
+      "lower": 0,
+      "joint": 0
+    },
+    {
+      "group": "names",
+      "scope": "all",
+      "n": 25,
+      "uniqueBase": 25,
+      "possible": 0,
+      "agree": 0,
+      "topKnown": 0,
+      "top": 0,
+      "lowerKnown": 0,
+      "lower": 0,
+      "joint": 0
+    },
+    {
+      "group": "numbered",
+      "scope": "all",
+      "n": 771,
+      "uniqueBase": 771,
+      "possible": 4,
+      "agree": 1,
+      "topKnown": 0,
+      "top": 0,
+      "lowerKnown": 0,
+      "lower": 0,
+      "joint": 0
+    },
+    {
+      "group": "pair",
+      "scope": "all",
+      "n": 64,
+      "uniqueBase": 32,
+      "possible": 47,
+      "agree": 41,
+      "topKnown": 64,
+      "top": 39,
+      "lowerKnown": 64,
+      "lower": 62,
+      "joint": 37
+    }
+  ],
+  "names": [
+    {
+      "mode": "all",
+      "n": 8,
+      "correct": 0,
+      "objects": 8,
+      "labels": 1,
+      "absent": 0,
+      "hai": 8,
+      "heng": 0
+    },
+    {
+      "mode": "counted",
+      "n": 8,
+      "correct": 8,
+      "objects": 8,
+      "labels": 1,
+      "absent": 0,
+      "hai": 8,
+      "heng": 0
+    },
+    {
+      "mode": "direction",
+      "n": 19,
+      "correct": 15,
+      "objects": 19,
+      "labels": 2,
+      "absent": 0,
+      "hai": 15,
+      "heng": 4
+    },
+    {
+      "mode": "distinct-count",
+      "n": 8,
+      "correct": 8,
+      "objects": 8,
+      "labels": 1,
+      "absent": 0,
+      "hai": 8,
+      "heng": 0
+    },
+    {
+      "mode": "new-frame",
+      "n": 8,
+      "correct": 8,
+      "objects": 8,
+      "labels": 1,
+      "absent": 0,
+      "hai": 8,
+      "heng": 0
+    },
+    {
+      "mode": "same-offering",
+      "n": 8,
+      "correct": 6,
+      "objects": 8,
+      "labels": 1,
+      "absent": 2,
+      "hai": 8,
+      "heng": 0
+    },
+    {
+      "mode": "title",
+      "n": 1,
+      "correct": 0,
+      "objects": 1,
+      "labels": 1,
+      "absent": 1,
+      "hai": 1,
+      "heng": 0
+    },
+    {
+      "mode": "without-fire",
+      "n": 8,
+      "correct": 7,
+      "objects": 8,
+      "labels": 1,
+      "absent": 1,
+      "hai": 8,
+      "heng": 0
+    }
+  ],
+  "parallels": [
+    {
+      "mode": "counted",
+      "n": 8,
+      "objects": 8,
+      "words": 1,
+      "hai": 8,
+      "heng": 0
+    },
+    {
+      "mode": "same-offering",
+      "n": 6,
+      "objects": 6,
+      "words": 1,
+      "hai": 6,
+      "heng": 0
+    },
+    {
+      "mode": "distinct-count",
+      "n": 6,
+      "objects": 6,
+      "words": 1,
+      "hai": 6,
+      "heng": 0
+    },
+    {
+      "mode": "new-frame",
+      "n": 6,
+      "objects": 6,
+      "words": 1,
+      "hai": 6,
+      "heng": 0
+    },
+    {
+      "mode": "without-fire",
+      "n": 1,
+      "objects": 1,
+      "words": 1,
+      "hai": 1,
+      "heng": 0
+    },
+    {
+      "mode": "title",
+      "n": 1,
+      "objects": 1,
+      "words": 1,
+      "hai": 1,
+      "heng": 0
+    },
+    {
+      "mode": "direction",
+      "n": 21,
+      "objects": 21,
+      "words": 4,
+      "hai": 15,
+      "heng": 4
+    },
+    {
+      "mode": "all",
+      "n": 1859,
+      "objects": 1386,
+      "words": 160,
+      "hai": 24,
+      "heng": 5
+    }
+  ],
+  "animals": [
+    {
+      "group": "families",
+      "label": "all",
+      "n": 1399,
+      "families": 1024,
+      "top": 1260,
+      "pair": "",
+      "four": "",
+      "guessedPig": 119,
+      "guessedDog": 89
+    },
+    {
+      "group": "families",
+      "label": "犬豕",
+      "n": 193,
+      "families": 161,
+      "top": 161,
+      "pair": 172,
+      "four": 167,
+      "guessedPig": 103,
+      "guessedDog": 73
+    },
+    {
+      "group": "families",
+      "label": "犬",
+      "n": 82,
+      "families": 74,
+      "top": 66,
+      "pair": 72,
+      "four": 70,
+      "guessedPig": 8,
+      "guessedDog": 66
+    },
+    {
+      "group": "families",
+      "label": "豕",
+      "n": 111,
+      "families": 93,
+      "top": 95,
+      "pair": 100,
+      "four": 97,
+      "guessedPig": 95,
+      "guessedDog": 7
+    },
+    {
+      "group": "families",
+      "label": "豭豚",
+      "n": 56,
+      "families": 32,
+      "top": 37,
+      "pair": "",
+      "four": 39,
+      "guessedPig": 11,
+      "guessedDog": 5
+    },
+    {
+      "group": "families",
+      "label": "羊",
+      "n": 131,
+      "families": 118,
+      "top": 129,
+      "pair": "",
+      "four": "",
+      "guessedPig": 0,
+      "guessedDog": 0
+    },
+    {
+      "group": "families",
+      "label": "羌",
+      "n": 130,
+      "families": 123,
+      "top": 128,
+      "pair": "",
+      "four": "",
+      "guessedPig": 0,
+      "guessedDog": 1
+    },
+    {
+      "group": "families",
+      "label": "亥",
+      "n": 130,
+      "families": 116,
+      "top": 125,
+      "pair": "",
+      "four": "",
+      "guessedPig": 0,
+      "guessedDog": 0
+    },
+    {
+      "group": "families",
+      "label": "豕豚豭犬",
+      "n": 249,
+      "families": 184,
+      "top": 198,
+      "pair": "",
+      "four": 206,
+      "guessedPig": 114,
+      "guessedDog": 78
+    },
+    {
+      "group": "block",
+      "label": "all",
+      "n": 292,
+      "families": 207,
+      "top": 237,
+      "pair": "",
+      "four": "",
+      "guessedPig": 27,
+      "guessedDog": 13
+    },
+    {
+      "group": "block",
+      "label": "犬豕",
+      "n": 33,
+      "families": 27,
+      "top": 14,
+      "pair": 16,
+      "four": 16,
+      "guessedPig": 18,
+      "guessedDog": 11
+    },
+    {
+      "group": "block",
+      "label": "犬",
+      "n": 27,
+      "families": 22,
+      "top": 10,
+      "pair": 12,
+      "four": 12,
+      "guessedPig": 14,
+      "guessedDog": 10
+    },
+    {
+      "group": "block",
+      "label": "豕",
+      "n": 6,
+      "families": 6,
+      "top": 4,
+      "pair": 4,
+      "four": 4,
+      "guessedPig": 4,
+      "guessedDog": 1
+    },
+    {
+      "group": "block",
+      "label": "豭豚",
+      "n": 12,
+      "families": 7,
+      "top": 1,
+      "pair": "",
+      "four": 2,
+      "guessedPig": 9,
+      "guessedDog": 0
+    },
+    {
+      "group": "block",
+      "label": "羊",
+      "n": 35,
+      "families": 33,
+      "top": 34,
+      "pair": "",
+      "four": "",
+      "guessedPig": 0,
+      "guessedDog": 0
+    },
+    {
+      "group": "block",
+      "label": "羌",
+      "n": 41,
+      "families": 37,
+      "top": 40,
+      "pair": "",
+      "four": "",
+      "guessedPig": 0,
+      "guessedDog": 1
+    },
+    {
+      "group": "block",
+      "label": "亥",
+      "n": 33,
+      "families": 30,
+      "top": 29,
+      "pair": "",
+      "four": "",
+      "guessedPig": 0,
+      "guessedDog": 0
+    },
+    {
+      "group": "block",
+      "label": "豕豚豭犬",
+      "n": 45,
+      "families": 32,
+      "top": 15,
+      "pair": "",
+      "four": 18,
+      "guessedPig": 27,
+      "guessedDog": 11
+    },
+    {
+      "group": "different",
+      "label": "all",
+      "n": 416,
+      "families": 376,
+      "top": 332,
+      "pair": "",
+      "four": "",
+      "guessedPig": 32,
+      "guessedDog": 40
+    },
+    {
+      "group": "different",
+      "label": "犬豕",
+      "n": 54,
+      "families": 50,
+      "top": 38,
+      "pair": 40,
+      "four": 40,
+      "guessedPig": 20,
+      "guessedDog": 30
+    },
+    {
+      "group": "different",
+      "label": "犬",
+      "n": 29,
+      "families": 29,
+      "top": 22,
+      "pair": 23,
+      "four": 23,
+      "guessedPig": 4,
+      "guessedDog": 22
+    },
+    {
+      "group": "different",
+      "label": "豕",
+      "n": 25,
+      "families": 22,
+      "top": 16,
+      "pair": 17,
+      "four": 17,
+      "guessedPig": 16,
+      "guessedDog": 8
+    },
+    {
+      "group": "different",
+      "label": "豭豚",
+      "n": 9,
+      "families": 9,
+      "top": 6,
+      "pair": "",
+      "four": 7,
+      "guessedPig": 2,
+      "guessedDog": 0
+    },
+    {
+      "group": "different",
+      "label": "羊",
+      "n": 27,
+      "families": 27,
+      "top": 27,
+      "pair": "",
+      "four": "",
+      "guessedPig": 0,
+      "guessedDog": 0
+    },
+    {
+      "group": "different",
+      "label": "羌",
+      "n": 24,
+      "families": 23,
+      "top": 22,
+      "pair": "",
+      "four": "",
+      "guessedPig": 0,
+      "guessedDog": 0
+    },
+    {
+      "group": "different",
+      "label": "豕豚豭犬",
+      "n": 63,
+      "families": 58,
+      "top": 44,
+      "pair": "",
+      "four": 47,
+      "guessedPig": 22,
+      "guessedDog": 30
+    }
+  ],
+  "correction": {
+    "item": "H32088",
+    "duplicate": "H30448",
+    "archive": "犬",
+    "candidate": "豕",
+    "pinyin": "shǐ",
+    "other": "quǎn",
+    "fits": 6,
+    "views": 4,
+    "variants": 6,
+    "confirmedNew": 0
+  },
+  "figures": {
+    "confirmed": 0,
+    "recovered": 1,
+    "unknown": 1,
+    "conflict": 1,
+    "scanned": 1491,
+    "both": 3,
+    "tests": 1764,
+    "queries": 918
+  },
+  "note": "Plain names, stacked shapes and catalogue blocks are different challenges. The eight labelled parallels contain one name. Mirror views, cuts, related records and synthetic characters sharing a base are not independent confirmations. H30447 and H32088 were proposed before a direct catalogue check. The animal comparison followed a disagreement between editions. The title before the second name is unavailable. No previously unknown word has been established."
+}
