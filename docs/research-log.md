@@ -6,6 +6,22 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 22 December 2026
 
+### 10:57 · One catalogue label can hide a date, a number or a rite
+
+**H177 has two signs catalogued as 御 (*yù*) in one passage.** Looking at the images alone, two GPU-trained models preferred 午 (*wǔ*) for the first and 御 for the second. The first completes the day 甲午 (*jiǎwǔ*). The second precedes a burning rite. We then checked [Lin Xiao’an, p. 38](https://upload.wikimedia.org/wikipedia/commons/e/e2/%E8%80%83%E5%8F%A4%E5%92%8C%E5%8E%86%E5%8F%B2%E8%AF%AD%E8%A8%80%E5%AD%A3%E5%88%8AVol._3.pdf#page=38), who prints 甲午 and 禦 in those positions. The person’s name remains disputed.
+
+* **Known signs first.** With 61 choices, the models got 3,017 of 3,188 held-out signs right. Requiring agreement across views and models plus a minimum score gap left 2,545 calls, 2,514 correct.
+* **42 openings across 41 records.** The combined image score preferred 午 in all 42 occurrences of 御 immediately before 卜 (*bǔ*, divine) in the opening transcription. Of those, 38 cleared the visual threshold and 32 also had the right stem and consecutive source positions. Four passages give a further check through a later date, though two share related wording. We left five missing stems blank.
+* **Why review one position at a time?** On H22305 a date is already complete. The same model still picked 午 where the [concordance](https://eoracle.asia/) gives 禦 (record 63297). On H31137 and H32051 a different form under the same label looks like 十 (*shí*, ten) before [牢 (*láo*, sacrificial animals)](https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/search.php?word=%E7%89%A2).
+
+**How much did grammar help?** On the same 3,188 known positions, giving the model the surrounding transcription raised the number of correct first choices from 3,017 to 3,098 with both images and from 2,629 to 2,884 with the rubbing alone. With both views, 89 errors were fixed and eight correct answers were lost. On 2,760 contexts absent from training the net gain was 77. These are masked-sign comparisons with transcribed neighbors.
+
+**Why keep suggestions separate?** A stricter filter kept 1,770 answers on known signs, 1,769 correct. None of the 89 fixes cleared it. Of 1,000 examples whose answer was missing from the list, 16 still got through. On [HD292, compare Schwartz 292.4](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=294), the drawing supports 歲 (*suì*, sacrifice). Adding context pushed 十 to the top instead. We’ll test that failure directly.
+
+**H1448 remains open.** A visual match to 𩱫 led on seven of seven crops with 30 choices. With 89 choices it led only once. No crop cleared the wider threshold. We kept the proposed ritual role and withheld a specific word.
+
+**Rubbing order.** A stricter direction rule recovered five links and lost none across three historical test sets. It still reversed a shared-source passage on HD2, costing two links in a separate check. The current reader order stays in place. [Schwartz, HYZ 2.1–2.2](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=87) gives both openings as 戊子 (*wùzǐ*), a useful clue for the next test.
+
 ### 09:57 · Four marks on HD391 and a missing comparison on H1448
 
 **[V5 Patch 31](V5-Patch-31.md)** follows four marks on HD391 and compares them with related inscriptions. The reader now ranks 14 cases across 24 passages and brings the dictionary to 353 entries. All 17,150 rows in the browser download matched the saved table. We checked 21,739 box positions on 2,299 rubbings.
