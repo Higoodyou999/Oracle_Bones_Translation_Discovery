@@ -828,5 +828,15 @@
     "series_title": "Disputed readings across inscriptions",
     "patch": 8,
     "legacy_name": "V5 Patch 49"
+  },
+  "82": {
+    "name": "V5.7.9",
+    "phase": "Shang grammar and passage translation",
+    "title": "Which Chinese word fits the offering sign, 升 or 礿?",
+    "version": 5,
+    "series": 7,
+    "series_title": "Disputed readings across inscriptions",
+    "patch": 9,
+    "legacy_name": "V5 Patch 50"
   }
 }

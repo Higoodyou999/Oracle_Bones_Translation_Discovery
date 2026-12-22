@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V5.7.8** reads as phase 5, series 7, patch 8. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
+**V5.7.9** reads as phase 5, series 7, patch 9. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
@@ -12,6 +12,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 
 | Release | What changed | Original label | Run ID |
 | --- | --- | --- | --- |
+| V5.7.9 | Which Chinese word fits the offering sign, 升 or 礿? | V5 Patch 50 | 82 |
 | V5.7.8 | A royal rite for the ancestors. Does the missing sign stand for 磔? | V5 Patch 49 | 81 |
 | V5.7.7 | Will Zi Shang recover? Two readings for a sign enclosing 求 | V5 Patch 48 | 80 |
 | V5.7.6 | A raised dish and the grain from Ding | V5 Patch 47 | 79 |

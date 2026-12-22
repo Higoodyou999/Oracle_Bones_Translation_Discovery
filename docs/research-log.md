@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 04:30 · Three prayers and one disputed sign
+
+[V5.7.9](V5-Patch-50.md) compares **升** read as **陞** (*shēng*, ascend) with **勺** read as **礿** (*yuè*, a rite). The model grouped three signs on HD142 that the archive marked 介, blank and 介. The extra sign on H32113 comes and goes before 歲. H32397 keeps it while the preparation changes. H22930 remains a disagreement about a possible date.
+
+We retrained on the RTX 5070 Ti after finding eight probe families had supplied unrelated images. On 944 held-out known signs, the model scoring both images got 827 right. Adding context raised that to **863**, with 43 gains and seven losses. Twenty unlabelled images matched the indexed family, including thirteen earlier checks. The exact Chinese word is open.
+
+The reader adds 42 drafts, 375 positions and 39 phrase entries. Desktop, phone, local server, export and history checks passed. All 17,150 ranks were preserved. No new decipherment is claimed.
+
 ### 03:40 · A word to test in a royal ceremony
 
 [V5.7.8](V5-Patch-49.md) adds the tentative word 磔 (*zhé*) to the comparisons for H35436 and H35438. The first tests gave 不 with 又 or 力. The drawings then prompted a test of 乇 after the literature and a close line on H22622 suggested it. The result was strongest on the drawing of H35436. The index contradicts a claimed alternation on H22648. The action remains open.

@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 83 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 84 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.7.9 · What comes before the offering?
+
+Three prayer clauses on HD142 repeat a sign before the offering to Ancestor Yi. Try **升** (*shēng*) for an ascent or **礿** (*yuè*) for a separate rite. The word remains disputed.
+
+The image and context model got **863 of 944** known signs right. In a separate check, it matched 20 unlabelled positions to one catalogue group. The reader adds 42 passage drafts and 39 phrases, with two possible column orders on H32199. [Read the study](docs/V5-Patch-50.md) · [Check the measurements](results/V5-Patch-50.json)
 
 ### V5.7.8 · A possible word for a royal offering
 

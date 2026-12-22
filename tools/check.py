@@ -831,6 +831,17 @@ def check_readings(labels):
     require([(t["first"], t["n"]) for t in royal["isolated"] if t["kind"] == "*"] == [(173, 182)], "Single components")
     require([(t["exact"], t["n"]) for t in royal["role"] if t["kind"] == "span-rite"] == [(8, 36)], "Unseen ancestor ranges")
 
+    offering = load(50)
+    require(offering["reader"]["dictionary"] - royal["reader"]["dictionary"] == 39, "Phrases about offering and measures")
+    require((offering["reader"]["positions"], offering["reader"]["pages"]) == (375, 42), "Readings for the short form")
+    require([q["bone"] for q in offering["targets"][:3]] == ["HD142"] * 3, "Three examples on one shell")
+    measures = offering["figures"]
+    require([measures[k] for k in ("image", "first", "known", "families", "gain", "lost")] == [827, 863, 944, 508, 43, 7], "Held-out control counts")
+    require(measures["first"] - measures["image"] == measures["gain"] - measures["lost"], "Paired test")
+    require([measures[k] for k in ("references", "extra", "visual", "repeat", "lowest", "highest", "verified")] == [13, 7, 11, 12, 17, 86, 0], "Stress test and repeated examples")
+    require(len(offering["frames"]) == 20 and all(v["joint"] == v["reference"] == "T1" for v in offering["frames"]), "Unlabelled hits")
+    require(offering["targets"][3]["ritual"] == 217 and offering["targets"][-1]["calendar"] == 189, "Two disputed image votes")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -875,7 +886,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 83 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 84 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

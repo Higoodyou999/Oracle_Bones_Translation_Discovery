@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.7.9 | [What comes before the offering?](../docs/V5-Patch-50.md) | [JSON](V5-Patch-50.json) |
 | V5.7.8 | [A possible word for a royal offering](../docs/V5-Patch-49.md) | [JSON](V5-Patch-49.json) |
 | V5.7.7 | [Will Zi Shang recover?](../docs/V5-Patch-48.md) | [JSON](V5-Patch-48.json) |
 | V5.7.6 | [A raised dish and the grain from Ding](../docs/V5-Patch-47.md) | [JSON](V5-Patch-47.json) |
