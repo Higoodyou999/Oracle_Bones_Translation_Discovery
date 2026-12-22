@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 07:07 · A name across three graphic forms
+
+[V5.8.3](V5-Patch-53.md) compares **戔甲** (*Jiān Jiǎ*) before **羌甲** (*Qiāng Jiǎ*) in five successive pairs of ritual entries. The five belong to two conservative source groups. The printed calendar supports reading the disputed name on H35589, H35656 and H35657. This recovers a known ancestor. The name on H35574 stays tentative.
+
+Seven other signs exposed overlap between H35667 and H35636. Removing the training relative dropped 戔 from first to fourth on H35667. The new cross detector found 102 of 129 known 甲 endings, up from 62. The complete name was right in 95. Turning all images hurt accuracy. H35749 now has an optional rotation for the published ancestor comparison. The reader adds 41 passage drafts and 38 phrases.
+
 ### 06:14 · One sign before two animals
 
 [V5.8.2](V5-Patch-52.md) links a repeated curve on H14358 with **求** (*qiú*). The focused image models suggested the character before comparison with the published plate. Both occurrences belong to one object. Other tests favour 亦 (*yì*) or 禱 (*dǎo*). The title may refer to a specific recipient or a group.

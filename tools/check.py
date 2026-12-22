@@ -862,6 +862,16 @@ def check_readings(labels):
     require([figures[k] for k in ("pairs", "unseen", "retrieval", "binary", "three")] == [129, 124, 1470, 91, 124], "Pairs, references and stroke test")
     require({t["mode"]: t["correct"] for t in prayer["models"]}["joint"] == figures["joint"], "Combined scores")
 
+    names_jia = load(53)
+    require(names_jia["reader"]["dictionary"] - prayer["reader"]["dictionary"] == 38, "Sequence phrases")
+    require((names_jia["reader"]["positions"], names_jia["reader"]["pages"]) == (597, 41), "Ritual names")
+    require([t["candidate"] for t in names_jia["targets"][:4]] == ["戔", "戔甲", "戔", "戔"], "First element and whole name")
+    figures = names_jia["figures"]
+    require([figures[k] for k in ("known", "shape", "joint", "attempted", "verified")] == [896, 613, 736, 944, 0], "Overlapping source excluded")
+    require([figures[k] for k in ("names", "lower", "prefix", "both", "excluded")] == [129, 102, 113, 95, 19], "Held-out name controls")
+    require([figures[k] for k in ("anchors", "error", "rank", "beforeQiang", "families")] == [7, 3.977, 4, 5, 2], "Witness and chronology")
+    require({t["view"]: t["hit"] for t in names_jia["models"]}["main"] == figures["joint"], "Combined image and grammar")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -906,7 +916,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 86 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 87 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 86 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 87 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.8.3 · One name in three forms. Who comes before 羌甲?
+
+On H35589 a likely reading is **甲午彡戔甲** (*Jiǎ wǔ shān Jiān Jiǎ*), a rite for Jian Jia on Jiawu. A different name, 羌甲 (*Qiāng Jiǎ*), follows ten days later. The calendar supports the same sequence on H35656 and H35657. This recovers a known name.
+
+The reader adds 41 passage translations, 38 phrases, an image alignment slider and a half-turn comparison. A new detector found **102 of 129** names ending in 甲 (*jiǎ*). The complete name was correct in 95. Two apparent witnesses overlapped. Removing one from grammar training moved 戔 from first to fourth on the other image. [Read the study](docs/V5-Patch-53.md) · [Check the measurements](results/V5-Patch-53.json)
 
 ### V5.8.2 · A prayer for rain and two offerings. Does the curved sign match 求?
 

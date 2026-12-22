@@ -858,5 +858,15 @@
     "series_title": "Chinese readings for recurring signs",
     "patch": 2,
     "legacy_name": "V5 Patch 52"
+  },
+  "85": {
+    "name": "V5.8.3",
+    "phase": "Shang grammar and passage translation",
+    "title": "One name in three forms. Who comes before 羌甲?",
+    "version": 5,
+    "series": 8,
+    "series_title": "Chinese readings for recurring signs",
+    "patch": 3,
+    "legacy_name": "V5 Patch 53"
   }
 }

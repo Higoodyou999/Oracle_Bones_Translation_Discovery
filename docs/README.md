@@ -19,6 +19,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 | --- | --- | --- |
 | [H1448](research-log.md#h1448) | 勿□于大甲 (*wù □ yú Dà Jiǎ*) suggests withholding an action for Dà Jiǎ. | The specific rite. A larger set of alternatives displaced the first visual match on six of seven images. |
 | [H35903](V5-Patch-27.md#one-sign-on-16-objects) | A ritual for Ancestor Jiǎ, possibly related to hunting. | The form could refer to an act before or after a hunt. |
+| [A name ten days earlier](V5-Patch-53.md) | Two characters fit inside one box. | Does the earlier recipient match 戔甲 (*Jiān Jiǎ*)? |
 | [One sign before two animals](V5-Patch-52.md) | A prayer for rain and a possible title. | Does the bent sign stand for 求 (*qiú*)? |
 | [Who served the king?](V5-Patch-51.md) | A count of three, a granary inspection and a royal command. | When does 南 (*nán*) stand for 豰 (*bó*)? |
 | [What comes before the offering?](V5-Patch-50.md) | Three prayers on HD142, a disputed date and a change of order. | Should we read 升 (*shēng*) or 礿 (*yuè*)? |
@@ -47,6 +48,7 @@ These are research questions. The examples have no confirmed new decipherment. C
 
 | Question | Where to look |
 | --- | --- |
+| Do two catalogue numbers give independent evidence? | [The overlap that changed a prediction](V5-Patch-53.md#the-overlap-that-changed-a-prediction) |
 | Can a repeated character stand for two different words? | [The offering and the forecast](V5-Patch-52.md#a-stronger-translation-on-h30391) |
 | How do we test a name against a similar shape? | [The granary order and its alternatives](V5-Patch-51.md#a-name-in-an-order) |
 | Can grammar overrule a clear image? | [Known signs and misleading contexts](V5-Patch-50.md#tests-on-known-signs) |

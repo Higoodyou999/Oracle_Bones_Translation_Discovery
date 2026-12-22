@@ -1,0 +1,570 @@
+{
+  "release": "V5.8.3",
+  "scope": "Known controls use archive labels. Image and language tests can share cases. Accuracy on a reference task cannot be used as a probability for an unlabelled word.",
+  "reader": {
+    "cases": 8,
+    "positions": 597,
+    "pages": 41,
+    "archive": 17150,
+    "records": 31,
+    "objects": 30,
+    "changes": 89,
+    "open": 0,
+    "dictionary": 910,
+    "revisited": 0
+  },
+  "passage_order_change": false,
+  "targets": [
+    {
+      "bone": "H35656",
+      "part": "before",
+      "candidate": "戔",
+      "reading": "Jiān"
+    },
+    {
+      "bone": "H35589",
+      "part": "cross",
+      "candidate": "戔甲",
+      "reading": "Jiān Jiǎ"
+    },
+    {
+      "bone": "H35667",
+      "part": "overlap",
+      "candidate": "戔",
+      "reading": "Jiān"
+    },
+    {
+      "bone": "H35651",
+      "part": "trees",
+      "candidate": "戔",
+      "reading": "Jiān"
+    },
+    {
+      "bone": "H35668",
+      "part": "order",
+      "candidate": "戔甲",
+      "reading": "Jiān Jiǎ"
+    },
+    {
+      "bone": "H35749",
+      "part": "turn",
+      "candidate": "祖",
+      "reading": "Zǔ"
+    },
+    {
+      "bone": "H35644",
+      "part": "third",
+      "candidate": "象甲",
+      "reading": "Xiàng Jiǎ"
+    },
+    {
+      "bone": "H35574",
+      "part": "missing",
+      "candidate": "戔甲",
+      "reading": "Jiān Jiǎ"
+    }
+  ],
+  "figures": {
+    "known": 896,
+    "attempted": 944,
+    "shape": 613,
+    "joint": 736,
+    "gained": 129,
+    "lost": 6,
+    "before": 730,
+    "stressed": 708,
+    "forced": 9,
+    "novel": 255,
+    "newShape": 166,
+    "newJoint": 188,
+    "anchors": 7,
+    "error": 3.977,
+    "rank": 4,
+    "dates": 49,
+    "outside": 5,
+    "beforeQiang": 5,
+    "families": 2,
+    "names": 129,
+    "lower": 102,
+    "old": 62,
+    "false": 32,
+    "extra": 5,
+    "initial": 14,
+    "prefix": 113,
+    "both": 95,
+    "excluded": 19,
+    "allNames": 629,
+    "orientation": 506,
+    "jointTurn": 572,
+    "upright": 578,
+    "paired": 100,
+    "verified": 0
+  },
+  "models": [
+    {
+      "view": "image",
+      "group": "covered",
+      "n": 896,
+      "families": 501,
+      "words": 68,
+      "image": 613,
+      "grammar": 334,
+      "hit": 613,
+      "five": 811,
+      "gain": 0,
+      "lost": 0,
+      "consistent": 362,
+      "correctStrong": 361,
+      "forcedWrong": 4
+    },
+    {
+      "view": "half",
+      "group": "covered",
+      "n": 896,
+      "families": 501,
+      "words": 68,
+      "image": 613,
+      "grammar": 334,
+      "hit": 697,
+      "five": 828,
+      "gain": 87,
+      "lost": 3,
+      "consistent": 405,
+      "correctStrong": 404,
+      "forcedWrong": 5
+    },
+    {
+      "view": "main",
+      "group": "covered",
+      "n": 896,
+      "families": 501,
+      "words": 68,
+      "image": 613,
+      "grammar": 334,
+      "hit": 736,
+      "five": 836,
+      "gain": 129,
+      "lost": 6,
+      "consistent": 421,
+      "correctStrong": 419,
+      "forcedWrong": 9
+    },
+    {
+      "view": "omit",
+      "group": "covered",
+      "n": 896,
+      "families": 501,
+      "words": 68,
+      "image": 613,
+      "grammar": 334,
+      "hit": 708,
+      "five": 830,
+      "gain": 101,
+      "lost": 6,
+      "consistent": 401,
+      "correctStrong": 398,
+      "forcedWrong": 9
+    },
+    {
+      "view": "strong",
+      "group": "covered",
+      "n": 896,
+      "families": 501,
+      "words": 68,
+      "image": 613,
+      "grammar": 334,
+      "hit": 756,
+      "five": 844,
+      "gain": 163,
+      "lost": 20,
+      "consistent": 427,
+      "correctStrong": 424,
+      "forcedWrong": 10
+    }
+  ],
+  "detector": [
+    {
+      "group": 0,
+      "n": 2350,
+      "families": 1460,
+      "as0": 2198,
+      "as1": 105,
+      "as2": 18,
+      "as3": 29,
+      "allThree": 11
+    },
+    {
+      "group": 1,
+      "n": 651,
+      "families": 345,
+      "as0": 102,
+      "as1": 519,
+      "as2": 2,
+      "as3": 28,
+      "allThree": 0
+    },
+    {
+      "group": 2,
+      "n": 129,
+      "families": 68,
+      "as0": 13,
+      "as1": 9,
+      "as2": 102,
+      "as3": 5,
+      "allThree": 98
+    },
+    {
+      "group": 3,
+      "n": 618,
+      "families": 447,
+      "as0": 93,
+      "as1": 53,
+      "as2": 12,
+      "as3": 460,
+      "allThree": 9
+    },
+    {
+      "group": 4,
+      "n": 1200,
+      "families": 875,
+      "as0": 1117,
+      "as1": 61,
+      "as2": 5,
+      "as3": 17,
+      "allThree": 5
+    }
+  ],
+  "head": [
+    {
+      "method": "prefix",
+      "group": "all",
+      "n": 780,
+      "types": 49,
+      "families": 385,
+      "avail": 764,
+      "hit": 475,
+      "complete": 83,
+      "large": 76,
+      "strong": 73,
+      "absent": 2
+    },
+    {
+      "method": "prefix",
+      "group": "jia",
+      "n": 129,
+      "types": 6,
+      "families": 68,
+      "avail": 129,
+      "hit": 98,
+      "complete": 83,
+      "large": 4,
+      "strong": 3,
+      "absent": 1
+    },
+    {
+      "method": "prefix",
+      "group": "different",
+      "n": 110,
+      "types": 15,
+      "families": 76,
+      "avail": 94,
+      "hit": 21,
+      "complete": 0,
+      "large": 4,
+      "strong": 2,
+      "absent": 1
+    },
+    {
+      "method": "prefix",
+      "group": "without_zu",
+      "n": 508,
+      "types": 42,
+      "families": 270,
+      "avail": 492,
+      "hit": 224,
+      "complete": 18,
+      "large": 22,
+      "strong": 19,
+      "absent": 2
+    },
+    {
+      "method": "both",
+      "group": "all",
+      "n": 780,
+      "types": 49,
+      "families": 385,
+      "avail": 764,
+      "hit": 559,
+      "complete": 90,
+      "large": 146,
+      "strong": 146,
+      "absent": 0
+    },
+    {
+      "method": "both",
+      "group": "jia",
+      "n": 129,
+      "types": 6,
+      "families": 68,
+      "avail": 129,
+      "hit": 106,
+      "complete": 90,
+      "large": 17,
+      "strong": 17,
+      "absent": 0
+    },
+    {
+      "method": "both",
+      "group": "different",
+      "n": 110,
+      "types": 15,
+      "families": 76,
+      "avail": 94,
+      "hit": 25,
+      "complete": 0,
+      "large": 2,
+      "strong": 2,
+      "absent": 0
+    },
+    {
+      "method": "both",
+      "group": "without_zu",
+      "n": 508,
+      "types": 42,
+      "families": 270,
+      "avail": 492,
+      "hit": 302,
+      "complete": 25,
+      "large": 38,
+      "strong": 38,
+      "absent": 0
+    },
+    {
+      "method": "project",
+      "group": "all",
+      "n": 780,
+      "types": 49,
+      "families": 385,
+      "avail": 764,
+      "hit": 642,
+      "complete": 97,
+      "large": 546,
+      "strong": 522,
+      "absent": 38
+    },
+    {
+      "method": "project",
+      "group": "jia",
+      "n": 129,
+      "types": 6,
+      "families": 68,
+      "avail": 129,
+      "hit": 116,
+      "complete": 97,
+      "large": 103,
+      "strong": 101,
+      "absent": 7
+    },
+    {
+      "method": "project",
+      "group": "different",
+      "n": 110,
+      "types": 15,
+      "families": 76,
+      "avail": 94,
+      "hit": 47,
+      "complete": 0,
+      "large": 30,
+      "strong": 18,
+      "absent": 6
+    },
+    {
+      "method": "project",
+      "group": "without_zu",
+      "n": 508,
+      "types": 42,
+      "families": 270,
+      "avail": 492,
+      "hit": 379,
+      "complete": 31,
+      "large": 293,
+      "strong": 272,
+      "absent": 30
+    },
+    {
+      "method": "combined",
+      "group": "all",
+      "n": 780,
+      "types": 49,
+      "families": 385,
+      "avail": 764,
+      "hit": 629,
+      "complete": 95,
+      "large": 585,
+      "strong": 542,
+      "absent": 100
+    },
+    {
+      "method": "combined",
+      "group": "jia",
+      "n": 129,
+      "types": 6,
+      "families": 68,
+      "avail": 129,
+      "hit": 113,
+      "complete": 95,
+      "large": 106,
+      "strong": 102,
+      "absent": 19
+    },
+    {
+      "method": "combined",
+      "group": "different",
+      "n": 110,
+      "types": 15,
+      "families": 76,
+      "avail": 94,
+      "hit": 43,
+      "complete": 0,
+      "large": 46,
+      "strong": 22,
+      "absent": 16
+    },
+    {
+      "method": "combined",
+      "group": "without_zu",
+      "n": 508,
+      "types": 42,
+      "families": 270,
+      "avail": 492,
+      "hit": 366,
+      "complete": 29,
+      "large": 326,
+      "strong": 286,
+      "absent": 74
+    }
+  ],
+  "rotation": [
+    {
+      "method": "observed",
+      "n": 580,
+      "correct": 578,
+      "novel": 504,
+      "recovered": 503,
+      "wrongQie": 0,
+      "wrongYou": 2
+    },
+    {
+      "method": "either",
+      "n": 580,
+      "correct": 506,
+      "novel": 504,
+      "recovered": 442,
+      "wrongQie": 52,
+      "wrongYou": 22
+    },
+    {
+      "method": "grammar",
+      "n": 580,
+      "correct": 565,
+      "novel": 504,
+      "recovered": 490,
+      "wrongQie": 11,
+      "wrongYou": 4
+    },
+    {
+      "method": "combined",
+      "n": 580,
+      "correct": 572,
+      "novel": 504,
+      "recovered": 497,
+      "wrongQie": 6,
+      "wrongYou": 2
+    },
+    {
+      "method": "less",
+      "n": 580,
+      "correct": 552,
+      "novel": 504,
+      "recovered": 478,
+      "wrongQie": 12,
+      "wrongYou": 16
+    },
+    {
+      "method": "no-rotation",
+      "n": 580,
+      "correct": 579,
+      "novel": 504,
+      "recovered": 504,
+      "wrongQie": 0,
+      "wrongYou": 1
+    }
+  ],
+  "localOrder": [
+    {
+      "name": "all",
+      "n": 39303,
+      "families": 8454,
+      "bones": 9071,
+      "down": 39062,
+      "reverse": 241,
+      "nameAfter": 161,
+      "nameBefore": 2
+    },
+    {
+      "name": "late",
+      "n": 2555,
+      "families": 264,
+      "bones": 348,
+      "down": 2545,
+      "reverse": 10,
+      "nameAfter": 161,
+      "nameBefore": 2
+    },
+    {
+      "name": "visit",
+      "n": 1023,
+      "families": 597,
+      "bones": 751,
+      "down": 1015,
+      "reverse": 8,
+      "nameAfter": 161,
+      "nameBefore": 2
+    },
+    {
+      "name": "adjacent",
+      "n": 37993,
+      "families": 8426,
+      "bones": 9043,
+      "down": 37879,
+      "reverse": 114,
+      "nameAfter": 161,
+      "nameBefore": 2
+    },
+    {
+      "name": "recipient",
+      "n": 100,
+      "families": 87,
+      "bones": 96,
+      "down": 100,
+      "reverse": 0,
+      "nameAfter": 161,
+      "nameBefore": 2
+    },
+    {
+      "name": "lateVisit",
+      "n": 219,
+      "families": 122,
+      "bones": 143,
+      "down": 219,
+      "reverse": 0,
+      "nameAfter": 161,
+      "nameBefore": 2
+    }
+  ],
+  "calendar": {
+    "links": 5,
+    "families": 2
+  },
+  "note": "Direct matches, scholarly comparisons and possible restorations remain separate. Control settings can share the same records. No proof of a new decipherment. Neither 戔 nor 陽 was a supervised name prefix. A change in the order of one line is proposed in the reader only."
+}

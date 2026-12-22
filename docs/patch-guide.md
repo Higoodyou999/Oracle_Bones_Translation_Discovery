@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**86 patches across five versions** · From V1.1.1 through V5.8.2
+**87 patches across five versions** · From V1.1.1 through V5.8.3
 
 Read each label as **phase.series.patch**. The first number tracks the research question, the second groups related work and the third counts updates from 1 to 9. Find a previous label in the [release index](releases.md).
 
@@ -12,7 +12,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 52 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 53 patches
 
 ## V1
 
@@ -199,6 +199,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5.7.9** | HD142 has three related signs. Compare **升** (*shēng*, ascend) with **礿** (*yuè*, a rite). Switch the order of the columns on H32199 and inspect where grammar helped or hurt. [Evidence and tests](V5-Patch-50.md) |
 | **V5.8.1** | Try **豰** (*bó*, young animal) on H1742 and **吳** (*Wú*, a proposed name) on H33237. Compare three verbs for royal service. [Evidence and tests](V5-Patch-51.md) |
 | **V5.8.2** | Compare **求** (*qiú*) with 亦 (*yì*) before two animals. A prayer on H30391 gives two different readings for 佑 (*yòu*). [Evidence and tests](V5-Patch-52.md) |
+| **V5.8.3** | Follow **戔甲** (*Jiān Jiǎ*) through five dated pairs. Compare a whole name in one box, an overlapping source and a disputed ancestor sign. [Evidence and tests](V5-Patch-53.md) |
 
 ## Further reading
 
@@ -210,4 +211,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5.8.2. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5.8.3. The project keeps full inscriptions, images, models and the working reader in the local research archive.
