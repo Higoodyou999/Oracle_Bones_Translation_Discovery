@@ -6,6 +6,17 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 12:16 · [V5.8.8 · Two nets and a pig](V5-Patch-58.md)
+
+**往〔網〕豕** (*wǎng [wǎng] shǐ*) may mean “go net pigs”. The action is now the best part of the proposal. The evidence for a particular word is weaker.
+
+- With other hunting verbs and nearby passages removed, the language model recovered 逐 (*zhú*, pursue) on all three direct comparisons. It missed all three when the pig was hidden. In 50 different continuations of “go” it never chose pursue under the first test.
+- The same woven shape appears on both sides of the pig. The printed label 䍡 (*lù*) has a close competitor, 罞 (*méng*, a deer net), that has no example in the drawing index. A later glossary uses distinct terms for deer nets and pig nets.
+- The separate royal forecast is open. The focused image model recovered four pig forms and five of six 求 (*qiú*) signs in the challenge. It favored pig on the broken forecast. Direct stroke comparison still favored 求 on the drawing. Grammar put that word first on only one of the six parallels when the formula was withheld. Those six records form five source groups.
+- The reader has a clickable join, two possible endings of the forecast, 60 passage readings and 26 new phrases. An older search result now opens its own edition. File and local server checks passed on 4,032 positions. The audit preserved all 17,150 passage ranks.
+
+A new test is separating the bird after 吉 (*jí*) from the earlier sign describing the king’s action. No secure new word has been established.
+
 ### 11:40 · A pig between two nets
 
 The strongest lead is a possible use of the net sign to mean “net” or “catch”. On the [proposed join of H10729, H10727 and H10730](https://doi.org/10.5281/zenodo.17749727), the four shapes read provisionally as 往〔網〕豕〔網〕 (*wǎng [wǎng] shǐ [wǎng]*). The first three may mean “go net pigs”. The last net could begin another clause. The pieces count as one object. The transcriptions in the two data releases disagree on the line.

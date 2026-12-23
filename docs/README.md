@@ -19,6 +19,7 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 | --- | --- | --- |
 | [H1448](research-log.md#h1448) | 勿□于大甲 (*wù □ yú Dà Jiǎ*) suggests withholding an action for Dà Jiǎ. | The specific rite. A larger set of alternatives displaced the first visual match on six of seven images. |
 | [H35903](V5-Patch-27.md#one-sign-on-16-objects) | A ritual for Ancestor Jiǎ, possibly related to hunting. | The form could refer to an act before or after a hunt. |
+| [Two nets and a pig](V5-Patch-58.md) | A repeated sign on a proposed join. | Did the king predict pigs or trouble? |
 | [Ten hares or ten traps?](V5-Patch-57.md) | The verb and object in the king’s dream. | Does the same outline represent a person, a trap or game? |
 | [The prince’s dream](V5-Patch-56.md) | A dream image or a dream of recovery. | Do the rubbings support the upper strokes seen in the drawings? |
 | [The king’s dream](V5-Patch-55.md) | A possible wife or a different word. | Does the reading survive the removal of a likely copy? |
@@ -52,6 +53,7 @@ These are research questions. The examples have no confirmed new decipherment. C
 
 | Question | Where to look |
 | --- | --- |
+| Does the adjacent animal matter? | [A test with the pig hidden](V5-Patch-58.md#where-the-break-matters) |
 | When should a number stay with an animal? | [A disputed count after capture](V5-Patch-57.md#when-a-two-changes-the-catch) |
 | Why did the model miss the eye? | [An edge touching the sign](V5-Patch-56.md#the-eye-at-the-edge) |
 | Can one graph stand for a wife and clearing skies? | [Two contexts for 妻](V5-Patch-55.md#one-written-shape-two-words) |

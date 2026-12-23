@@ -908,5 +908,15 @@
     "series_title": "Chinese readings for recurring signs",
     "patch": 7,
     "legacy_name": "V5 Patch 57"
+  },
+  "90": {
+    "name": "V5.8.8",
+    "phase": "Shang grammar and passage translation",
+    "title": "Did the king predict pigs or trouble?",
+    "version": 5,
+    "series": 8,
+    "series_title": "Chinese readings for recurring signs",
+    "patch": 8,
+    "legacy_name": "V5 Patch 58"
   }
 }

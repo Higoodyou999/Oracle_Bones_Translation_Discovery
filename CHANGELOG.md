@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 91 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 92 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.8.8 · Did the king predict pigs or trouble?
+
+**“Go net pigs?”** A proposed join puts the same woven sign on both sides of a pig. Without the other hunting verbs the grammar model recovered 逐 (*zhú*, pursue) on three comparison bones. Hiding the pig dropped that to zero. The first net may name the action. The second may start another phrase.
+
+The forecast is still open. Compare “there will be pigs” with “there will be trouble” on H10730. Switch between the joined strip and the original fragment, hide words and inspect 60 passages and 26 new phrase entries. Search results now open the edition they describe. [Read the study](docs/V5-Patch-58.md) · [Check the measurements](results/V5-Patch-58.json)
 
 ### V5.8.7 · Did the king dream of killing ten hares or setting ten traps?
 

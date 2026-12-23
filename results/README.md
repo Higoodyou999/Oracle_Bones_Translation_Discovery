@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.8.8 | [Did the king predict pigs or trouble?](../docs/V5-Patch-58.md) | [JSON](V5-Patch-58.json) |
 | V5.8.7 | [Did the king dream of killing ten hares or setting ten traps?](../docs/V5-Patch-57.md) | [JSON](V5-Patch-57.json) |
 | V5.8.6 | [Did the prince dream of his own image or of recovery?](../docs/V5-Patch-56.md) | [JSON](V5-Patch-56.json) |
 | V5.8.5 | [Whom did the king dream of? Testing 妻 and 敏 on H17382](../docs/V5-Patch-55.md) | [JSON](V5-Patch-55.json) |

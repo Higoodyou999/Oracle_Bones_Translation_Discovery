@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**91 patches across five versions** · From V1.1.1 through V5.8.7
+**92 patches across five versions** · From V1.1.1 through V5.8.8
 
 Read each label as **phase.series.patch**. The first number tracks the research question, the second groups related work and the third counts updates from 1 to 9. Find a previous label in the [release index](releases.md).
 
@@ -12,7 +12,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 57 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 58 patches
 
 ## V1
 
@@ -204,6 +204,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5.8.5** | Test **妻** (*qī*, wife) and **敏** (*mǐn*) after the king’s dream. A harvest question supports a separate reading **霋** (*qī*, the rain clears). [Evidence and tests](V5-Patch-55.md) |
 | **V5.8.6** | Compare **狀** (*zhuàng*, appearance) and the recovery interpretation of **彗** (*huì*) in a dream. Restore **目** (*mù*, eye) on H13422. Retest the two recovery forms. [Evidence and tests](V5-Patch-56.md) |
 | **V5.8.7** | Compare **兔** (*tù*, hare) with **擭** (*huò*, trap) in the dream. Separate **兕** (*sì*) after capture, trace **㭉** (*huá*) and test compact forms of **陽甲** (*Yáng Jiǎ*). [Evidence and tests](V5-Patch-57.md) |
+| **V5.8.8** | Read **往〔網〕豕** (*wǎng [wǎng] shǐ*) as a possible pig hunt. Separate the visual label **䍡** (*lù*) from the deer-net word **罞** (*méng*) and test a warning against a second pig. [Evidence and tests](V5-Patch-58.md) |
 
 ## Further reading
 
@@ -215,4 +216,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5.8.7. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5.8.8. The project keeps full inscriptions, images, models and the working reader in the local research archive.

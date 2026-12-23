@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V5.8.7** reads as phase 5, series 8, patch 7. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
+**V5.8.8** reads as phase 5, series 8, patch 8. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
@@ -12,6 +12,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 
 | Release | What changed | Original label | Run ID |
 | --- | --- | --- | --- |
+| V5.8.8 | Did the king predict pigs or trouble? | V5 Patch 58 | 90 |
 | V5.8.7 | Did the king dream of killing ten hares or setting ten traps? | V5 Patch 57 | 89 |
 | V5.8.6 | Did the prince dream of his own image or of recovery? | V5 Patch 56 | 88 |
 | V5.8.5 | Whom did the king dream of? Testing 妻 and 敏 on H17382 | V5 Patch 55 | 87 |

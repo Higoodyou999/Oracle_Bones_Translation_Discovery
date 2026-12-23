@@ -916,6 +916,17 @@ def check_readings(labels):
     require([scores[k] for k in ("forkN", "matches", "same", "false")] == [3488, 6, 7, 5], "Forked form")
     require([hunt["targets"][k]["candidate"] for k in (0, 2, 6)] == ["兔", "兕", "陽甲"], "Three readings")
 
+    nets = load(58)
+    require(nets["reader"]["dictionary"] - hunt["reader"]["dictionary"] == 26, "Net and forecast phrases")
+    require([nets["reader"][k] for k in ("pages", "positions", "records", "cases", "changes")] == [60, 318, 54, 9, 57], "Net review scope")
+    figures = nets["figures"]
+    require([figures[k] for k in ("images", "imageN", "pig", "qiu")] == [871, 965, 203, 88], "Animal and forecast controls")
+    require([figures[k] for k in ("exact", "total", "fresh", "freshN")] == [9773, 24424, 8911, 22374], "Forecast holdout")
+    actions = {r["mode"]: r["ok"] for r in nets["actions"] if r["group"] == "往逐豕"}
+    require([actions[k] for k in ("verbs", "next", "short", "blind")] == [3, 0, 3, 0], "Quarry omission")
+    require(figures["formula"] == 1 and figures["families"] == 5, "Independent forecast groups")
+    require([nets["targets"][k]["candidate"] for k in (0, 1, 2, 3, 8)] == ["網", "豕", "䍡", "罞", "無"], "Proposed readings")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -960,7 +971,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 91 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 92 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
