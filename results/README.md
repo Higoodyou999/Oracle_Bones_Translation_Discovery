@@ -24,6 +24,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.8.6 | [Did the prince dream of his own image or of recovery?](../docs/V5-Patch-56.md) | [JSON](V5-Patch-56.json) |
 | V5.8.5 | [Whom did the king dream of? Testing 妻 and 敏 on H17382](../docs/V5-Patch-55.md) | [JSON](V5-Patch-55.json) |
 | V5.8.4 | [A drum beside a sickness sign. What happened to Fu Hao?](../docs/V5-Patch-54.md) | [JSON](V5-Patch-54.json) |
 | V5.8.3 | [One name in three forms. Who comes before 羌甲?](../docs/V5-Patch-53.md) | [JSON](V5-Patch-53.json) |

@@ -888,5 +888,15 @@
     "series_title": "Chinese readings for recurring signs",
     "patch": 5,
     "legacy_name": "V5 Patch 55"
+  },
+  "88": {
+    "name": "V5.8.6",
+    "phase": "Shang grammar and passage translation",
+    "title": "Did the prince dream of his own image or of recovery?",
+    "version": 5,
+    "series": 8,
+    "series_title": "Chinese readings for recurring signs",
+    "patch": 6,
+    "legacy_name": "V5 Patch 56"
   }
 }

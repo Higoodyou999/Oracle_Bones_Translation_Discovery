@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 89 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 90 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.8.6 · Did the prince dream of his own image or of recovery?
+
+Three copies on one bone give a clearer picture of a disputed sign. On HD124 the upper strokes resemble one branch of **彗** (*huì*) in two drawings. The rubbings disagree. The reader lets you compare this proposal with **狀** (*zhuàng*, appearance) or leave that part of the dream open.
+
+A separate, published restoration of **目** (*mù*, eye) survives changes to the crop. The 32 passage drafts and 28 new phrases bring the local dictionary to 1,001 entries. The full collection search finds 54 leads with labelled counterparts. [Read the study](docs/V5-Patch-56.md) · [Check the measurements](results/V5-Patch-56.json)
 
 ### V5.8.5 · Whom did the king dream of? Testing 妻 and 敏 on H17382
 

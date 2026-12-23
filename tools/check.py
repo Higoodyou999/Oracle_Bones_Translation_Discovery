@@ -894,6 +894,17 @@ def check_readings(labels):
     require([figures[k] for k in ("words", "right", "dates", "days", "rescued", "dropped")] == [381, 361, 261, 264, 12, 7], "Dream checks")
     require([row["hit"] for row in dream["clipping"] if row["group"] == "marker"] == [46, 10, 3, 0], "Clipped bird forms")
 
+    crest = load(56)
+    require(crest["reader"]["dictionary"] - dream["reader"]["dictionary"] == 28, "Dream phrases")
+    require([crest["reader"][k] for k in ("pages", "positions", "cases")] == [32, 239, 8], "Dream scope")
+    figures = crest["figures"]
+    require([figures[k] for k in ("hd", "before", "gallery", "after")] == [1523, 1277, 1347, 1351], "HD holdout")
+    require([figures[k] for k in ("known", "raw", "recentred")] == [23159, 14406, 15079], "Crops")
+    require(figures["raw"] + figures["wins"] - figures["losses"] == figures["recentred"], "Edge changes")
+    require([figures[k] for k in ("afterDream", "first", "contentN", "content")] == [16, 5, 5, 0], "Dream limits")
+    require([figures[k] for k in ("open", "selected", "labelled", "false", "unseen")] == [3433, 250, 54, 7, 300], "Screening")
+    require(crest["targets"][1]["candidate"] == "目", "Eye reading")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -938,7 +949,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 89 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 90 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

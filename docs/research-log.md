@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 09:40 · A missing eye and a possible animal after “kill”
+
+[V5.8.6](V5-Patch-56.md) compares the rival dream readings and shows where the proposed characters fail.
+
+Recentring the sign images improved agreement with known labels from 14,406 to 15,079 across 23,159 held-out positions. The change fixed 1,536 readings and lost 863. On H13422, an eye-shaped graph that touches the edge now ranks first as 目 (*mù*, eye). The printed transcription had already been consulted when designing that check.
+
+The three copies on HD124 still leave the content of a dream open. One branch of 彗 (*huì*) resembles the crest in two drawings. None of the rubbing cuts put it first. The earlier HD241–HD467 recovery match holds for the two drawings in the local HD search and weakens in the full collection.
+
+A wider comparison returned 54 reciprocal links from disputed positions to labelled examples. Among them H17391 and H199 agree on a shape labelled 兔 (*tù*, hare). The expanded model recovered two of six known hares, down from four. This candidate needs a dedicated check, including the possibility of a name.
+
 ### 08:49 · A word in a dream and a word about rain
 
 [V5.8.5](V5-Patch-55.md) restores most of a locally blank line on H17382. The first guess in a broad image search was 妻 (*qī*, wife). Removing a likely copy of the target dropped it to second, and restricting the gallery to numbered sources outside the archive put it twelfth. Allowing other identified local plates brought 敏 (*mǐn*) on H532 to the front. The object of the dream is still open.
