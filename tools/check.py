@@ -971,7 +971,39 @@ def check_archive_notes(labels):
             "Recurring signs")
     book_dir = ROOT / "notebooks"
     notebooks = sorted(book_dir.glob("0*.ipynb"))
-    require(len(notebooks) == c["reader"]["public_notebooks"] == 4, "Notebook series")
+    require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
+    d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
+    require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
+    require(len(notebooks) == d["reader"]["public_notebooks"] == 5, "Notebook series")
+    for panel, size, eligible, image, joint in [("held", 878, 621, 372, 444), ("fresh", 269, 191, 97, 140)]:
+        study = d["reference"]["runs"][panel]["unfamiliar"]
+        metrics, by = study["metrics"], study["by_word"]
+        for mode, right in (("image", image), ("joint", joint)):
+            scores = metrics[mode]
+            require(scores["eligible"] == eligible and eligible + scores["unsupported"] == size == scores["total"],
+                    f"Reference coverage for {panel}")
+            require(sum(row[mode]["right"] for row in by.values()) == scores["right"] == right,
+                    f"Reference character counts for {panel}")
+        changes = metrics["change"]
+        require(image + changes["wins"] - changes["losses"] == joint, "Paired counts")
+        reduced = [r for word, r in by.items() if word not in set("辛酉禍")]
+        outcomes = [sum(r[k][v] for r in reduced) for k, v in
+                    [("image", "eligible"), ("image", "right"), ("joint", "right")]]
+        require(outcomes == ([264, 139, 135] if panel == "held" else [74, 37, 43]), "Selected sensitivity")
+    stress = d["stress"]["held"]
+    require(stress["retained"] == 620 and stress["filtered"]["metrics"]["joint"]["right"] == 446 and
+            stress["no_qi"]["metrics"]["joint"]["right"] == 444, "Removal of shared wording")
+    controls = d["region_test"]["metrics"]
+    for region, right, errors in [("whole", 1691, 4), ("middle", 1624, 7), ("outer", 1384, 9)]:
+        record = controls[region]
+        require([record[k] for k in ("total", "correct", "other", "false_calls")] == [1796, right, 850, errors],
+                f"Image regions {region}")
+    require(d["graph_control"] == {"total": 88, "eligible_unfamiliar": 0, "with_subtype": 82},
+            "No transferable subtype test for the vessel graph")
+    require(all(not v["passed"] for v in d["enclosure"].values()) and d["reader"]["rank_changes"] == 0,
+            "Unresolved enclosure")
+    require(d["reader"]["reference_slots"] == 3 * d["reader"]["comparisons"] == 207, "Image comparisons")
+    require(d["screen"]["unmapped"] == 933 and d["screen"]["known_checks"] == 2, "Screen denominator")
     for i, path in enumerate(notebooks, 1):
         book = json.loads(path.read_text(encoding="utf8"))
         cells = book["cells"]
@@ -1040,7 +1072,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 95 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 96 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

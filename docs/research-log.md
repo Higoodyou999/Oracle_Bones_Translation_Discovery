@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 21:45 · [V5.10.3 · Testing the role of context](V5-Patch-62.md)
+
+The image and context search gained 91 correct positions and lost 19 in the larger unfamiliar-form test. Three signs accounted for most of the gain. We repeated the test after excluding reference families with matching phrases, then hid 其 (*qí*) from both sides. That changed the leader on H471. A separate test of the central and outer strokes found a similar disagreement. We retained the blank in the transcription and all existing passage scores.
+
+The [fifth notebook](../notebooks/05-comparing-characters.ipynb) gives the calculations. Each candidate comparison in the reader now shows three original image pairs from separate source families.
+
 ### 20:39 · [V5.10.2 · The enclosed sign](V5-Patch-61.md)
 
 A repeated shape can have a familiar frame and an unusual center. On H471 and H15823 a known 牢 (*láo*) is available for direct comparison on the same object. A component test favored 酉 (*yǒu*) in the drawings of three families. Only the H15823 rubbing agreed. We kept the shortlist open and put the examples beside their candidate characters. The [method notebooks](../notebooks/README.md) preserve the counts, comparisons and limitations.

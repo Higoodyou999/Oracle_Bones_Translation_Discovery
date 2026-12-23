@@ -6,9 +6,17 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 95 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 96 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.10 · Searching for modern words in longer inscriptions
+
+### V5.10.3 · Testing a proposed reading on other bones
+
+**New words** now shows the rubbings and drawings behind each comparison. Choose a candidate to inspect three other bone families. **Reader** links directly to the passage’s place in **Rankings**. **Progress** shows the limits of the new comparison.
+
+On 621 eligible known signs written in unfamiliar forms, adding context raised correct first choices from **372 to 444**. Set aside three influential labels and the count fell from **139 to 135**. On H471 the leading match changed when the model could no longer see 其 (*qí*). The enclosed sign remains open.
+
+[Worked notebook](notebooks/05-comparing-characters.ipynb) · [Study](docs/V5-Patch-62.md) · [Measurements](results/V5-Patch-62.json)
 
 ### V5.10.2 · Ranked candidates and a simpler reader
 

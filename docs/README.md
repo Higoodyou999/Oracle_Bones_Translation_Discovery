@@ -11,6 +11,7 @@ The [notebooks](../notebooks/README.md) give the methods and examples. These stu
 - [Testing image pairs](V5-Patch-59.md) checks what happens when either view is replaced by an image of the wrong occurrence.
 - [Longer passages](V5-Patch-60.md) compares shape and grammar when a word was hidden from model training.
 - [A sign inside an enclosure](V5-Patch-61.md) compares the H471 proposal with a known sign on the same object.
+- [Three source families per candidate](V5-Patch-62.md) tests unfamiliar forms and isolates the center and outer strokes of H471.
 
 ## From a rubbing to a sentence
 

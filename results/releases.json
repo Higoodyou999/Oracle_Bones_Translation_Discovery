@@ -948,5 +948,15 @@
     "series_title": "Searching for modern words in longer inscriptions",
     "patch": 2,
     "legacy_name": "V5 Patch 61"
+  },
+  "94": {
+    "name": "V5.10.3",
+    "phase": "Shang grammar and passage translation",
+    "title": "Comparing unfamiliar characters across bones and testing the center of H471",
+    "version": 5,
+    "series": 10,
+    "series_title": "Searching for modern words in longer inscriptions",
+    "patch": 3,
+    "legacy_name": "V5 Patch 62"
   }
 }
