@@ -987,7 +987,24 @@ def check_archive_notes(labels):
     study = json.loads((RESULTS / "V5-Patch-66.json").read_text(encoding="utf8"))
     require(study["public_notebooks"] == 9, "Ninth research notebook")
     audit = json.loads((RESULTS / "V5-Patch-67.json").read_text(encoding="utf8"))
-    require(len(notebooks) == audit["public_notebooks"] == 10, "Notebook series")
+    require(audit["public_notebooks"] == 10, "Tenth notebook")
+    study11 = json.loads((RESULTS / "V5-Patch-68.json").read_text(encoding="utf8"))
+    require(len(notebooks) == 11 and study11["release"] == labels["100"]["name"], "Notebook 11")
+    for key, panel in study11["grammar"].items():
+        rows = panel["by_family"]
+        require(len(rows) == panel["families"], f"Context family count for {key}")
+        for k, expected in panel["total"].items():
+            require(sum(r[k] for r in rows) == expected, f"Context total {key} {k}")
+        require(all(r["marker"] - r["blank"] == r["gained"] - r["lost"] for r in rows),
+                f"First-choice changes in {key}")
+    known = study11["matched"]
+    require(known["forms"] == 60 and known["methods"]["marker_reverse"]["joint"] == [43, 54],
+            "Paired image and grammar test")
+    guard = study11["controls"]["missing_label"]["marker"]
+    require(guard["absent_passes"] == 1 and guard["agreements"] * 3 == guard["families"] * 2,
+            "Missing animal label")
+    require(study11["open_summary"]["accepted"] == 0, "No new readings")
+    require(study11["sources"]["museum"]["independent_votes"] == 0, "Museum sources remain separate")
     require(audit["release"] == labels["99"]["name"], "Source audit release")
     require(audit["new_readings"] == audit["training_label_changes"] == 0, "No automatic changes")
     for cohort, entry in audit["grouping"].items():
@@ -1192,7 +1209,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 101 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 102 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

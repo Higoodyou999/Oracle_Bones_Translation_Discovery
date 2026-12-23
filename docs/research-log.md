@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 05:34 · [V5.10.9 · Context clues and missing answers](V5-Patch-68.md)
+
+The matched context study gave 15 additional first choices in 227 tests. Removing 于 (*yú*) and 歲 (*suì*) reversed the gain. A false call of 牛 (*niú*, cattle) for 牡 (*mǔ*, male animal) reached the two-thirds threshold on 15 families when the target word was missing from the answer list. The cases on HD223 provide a useful next test because the same surrounding text occurs with both labels.
+
+The historical parallel on H7304 was present in the original text fit. We repeated the experiment without that family, another example of the same subtype and a damaged comparison. The restricted trial used 19,411 training targets. None of the open forms passed. [Notebook 11](../notebooks/11-context-controls.ipynb) reproduces the paired counts and a family-level sensitivity check. The new museum views stay outside training and the word rankings.
+
 ### 04:38 · [V5.10.8 · Repeated signs and independent sources](V5-Patch-67.md)
 
 The H35703 sign sits below 亡 (*wú*). The visible judgment starts in another column. In 23 related sequences a separate 王 (*wáng*) introduces the judgment. Repeated wording links all ten numbered plates behind those sequences. We kept the forecast reading open and added a comparison of grouping rules.

@@ -1,0 +1,5323 @@
+{
+  "release": "V5.10.9",
+  "schema": 1,
+  "units": "Known-form outcomes list first-choice hits and top-three hits in that order. Neighbor tests count one example per connected family and word. Anonymous counts for each subgroup are sorted independently. Overlapping panels cannot be added.",
+  "aim": "Explore generalization after keeping multi-character boxes as anonymous context. No new readings are accepted.",
+  "training": {
+    "targets": 19411,
+    "original": 19420,
+    "removed": 9,
+    "removed_families": 3,
+    "classes": 213,
+    "seed_pairs": 3,
+    "epochs": 18,
+    "fixed_vision": 0.8
+  },
+  "baseline": {
+    "methods": {
+      "previous": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          13,
+          20
+        ],
+        "joint": [
+          42,
+          50
+        ],
+        "passes": 0,
+        "hits": 0,
+        "removed_passes": 0,
+        "ordinary": 0
+      },
+      "sequence": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          16,
+          26
+        ],
+        "joint": [
+          42,
+          53
+        ],
+        "passes": 0,
+        "hits": 0,
+        "removed_passes": 0,
+        "ordinary": 0
+      },
+      "layout": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          17,
+          27
+        ],
+        "joint": [
+          42,
+          53
+        ],
+        "passes": 0,
+        "hits": 0,
+        "removed_passes": 0,
+        "ordinary": 0
+      },
+      "reciprocal": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          17,
+          29
+        ],
+        "joint": [
+          42,
+          54
+        ],
+        "passes": 0,
+        "hits": 0,
+        "removed_passes": 0,
+        "ordinary": 0
+      }
+    },
+    "positions": 2968,
+    "families": 929,
+    "forms": 60,
+    "eight": 43
+  },
+  "before_exclusion": {
+    "methods": {
+      "blank": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          14,
+          26
+        ],
+        "joint": [
+          42,
+          52
+        ],
+        "passes": 0,
+        "hits": 0,
+        "removed_passes": 0,
+        "ordinary": 0
+      },
+      "marker": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          15,
+          24
+        ],
+        "joint": [
+          42,
+          53
+        ],
+        "passes": 0,
+        "hits": 0,
+        "removed_passes": 0,
+        "ordinary": 0
+      },
+      "blank_reverse": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          16,
+          30
+        ],
+        "joint": [
+          43,
+          54
+        ],
+        "passes": 1,
+        "hits": 1,
+        "removed_passes": 0,
+        "ordinary": 0
+      },
+      "marker_reverse": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          17,
+          28
+        ],
+        "joint": [
+          43,
+          54
+        ],
+        "passes": 1,
+        "hits": 1,
+        "removed_passes": 0,
+        "ordinary": 0
+      }
+    },
+    "positions": 2945,
+    "families": 926,
+    "forms": 60,
+    "eight": 43
+  },
+  "matched": {
+    "methods": {
+      "blank": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          15,
+          27
+        ],
+        "joint": [
+          42,
+          52
+        ],
+        "passes": 0,
+        "hits": 0,
+        "removed_passes": 0,
+        "ordinary": 0
+      },
+      "marker": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          15,
+          25
+        ],
+        "joint": [
+          42,
+          53
+        ],
+        "passes": 0,
+        "hits": 0,
+        "removed_passes": 0,
+        "ordinary": 0
+      },
+      "blank_reverse": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          17,
+          32
+        ],
+        "joint": [
+          43,
+          54
+        ],
+        "passes": 1,
+        "hits": 1,
+        "removed_passes": 0,
+        "ordinary": 0
+      },
+      "marker_reverse": {
+        "vision": [
+          42,
+          52
+        ],
+        "context": [
+          16,
+          29
+        ],
+        "joint": [
+          43,
+          54
+        ],
+        "passes": 1,
+        "hits": 1,
+        "removed_passes": 0,
+        "ordinary": 0
+      }
+    },
+    "positions": 2945,
+    "families": 926,
+    "forms": 60,
+    "eight": 43
+  },
+  "controls": {
+    "known": {
+      "image": 25,
+      "text": 2,
+      "same": 1
+    },
+    "after_negative": {
+      "blank": {
+        "known_arrival": {
+          "n": 35,
+          "groups": 35,
+          "earlier": {
+            "right": 5,
+            "top3": 8,
+            "arrive_1": 5,
+            "arrive_3": 8
+          },
+          "isolated": {
+            "right": 5,
+            "top3": 8,
+            "arrive_1": 5,
+            "arrive_3": 8
+          }
+        },
+        "other_after_negative": {
+          "n": 92,
+          "groups": 87,
+          "earlier": {
+            "right": 31,
+            "top3": 44,
+            "arrive_1": 3,
+            "arrive_3": 7
+          },
+          "isolated": {
+            "right": 33,
+            "top3": 45,
+            "arrive_1": 2,
+            "arrive_3": 6
+          }
+        },
+        "one_historical_example": [
+          2,
+          13
+        ]
+      },
+      "marker": {
+        "known_arrival": {
+          "n": 35,
+          "groups": 35,
+          "earlier": {
+            "right": 4,
+            "top3": 8,
+            "arrive_1": 4,
+            "arrive_3": 8
+          },
+          "isolated": {
+            "right": 3,
+            "top3": 8,
+            "arrive_1": 3,
+            "arrive_3": 8
+          }
+        },
+        "other_after_negative": {
+          "n": 92,
+          "groups": 87,
+          "earlier": {
+            "right": 34,
+            "top3": 45,
+            "arrive_1": 3,
+            "arrive_3": 4
+          },
+          "isolated": {
+            "right": 34,
+            "top3": 46,
+            "arrive_1": 2,
+            "arrive_3": 4
+          }
+        },
+        "one_historical_example": [
+          2,
+          24
+        ]
+      },
+      "blank_reverse": {
+        "known_arrival": {
+          "n": 35,
+          "groups": 35,
+          "earlier": {
+            "right": 6,
+            "top3": 10,
+            "arrive_1": 6,
+            "arrive_3": 10
+          },
+          "isolated": {
+            "right": 6,
+            "top3": 10,
+            "arrive_1": 6,
+            "arrive_3": 10
+          }
+        },
+        "other_after_negative": {
+          "n": 92,
+          "groups": 87,
+          "earlier": {
+            "right": 28,
+            "top3": 46,
+            "arrive_1": 2,
+            "arrive_3": 6
+          },
+          "isolated": {
+            "right": 28,
+            "top3": 46,
+            "arrive_1": 2,
+            "arrive_3": 5
+          }
+        },
+        "one_historical_example": [
+          2,
+          17
+        ]
+      },
+      "marker_reverse": {
+        "known_arrival": {
+          "n": 35,
+          "groups": 35,
+          "earlier": {
+            "right": 5,
+            "top3": 10,
+            "arrive_1": 5,
+            "arrive_3": 10
+          },
+          "isolated": {
+            "right": 5,
+            "top3": 10,
+            "arrive_1": 5,
+            "arrive_3": 10
+          }
+        },
+        "other_after_negative": {
+          "n": 92,
+          "groups": 87,
+          "earlier": {
+            "right": 30,
+            "top3": 45,
+            "arrive_1": 3,
+            "arrive_3": 5
+          },
+          "isolated": {
+            "right": 30,
+            "top3": 44,
+            "arrive_1": 2,
+            "arrive_3": 4
+          }
+        },
+        "one_historical_example": [
+          4,
+          28
+        ]
+      }
+    },
+    "missing_label": {
+      "blank": {
+        "agreements": 9,
+        "in_both_views": 8,
+        "families": 15,
+        "leader": "牛",
+        "pass_all": false,
+        "absent_passes": 0
+      },
+      "marker": {
+        "agreements": 10,
+        "in_both_views": 8,
+        "families": 15,
+        "leader": "牛",
+        "pass_all": true,
+        "absent_passes": 1
+      },
+      "blank_reverse": {
+        "agreements": 9,
+        "in_both_views": 8,
+        "families": 15,
+        "leader": "牛",
+        "pass_all": false,
+        "absent_passes": 0
+      },
+      "marker_reverse": {
+        "agreements": 9,
+        "in_both_views": 8,
+        "families": 15,
+        "leader": "牛",
+        "pass_all": false,
+        "absent_passes": 0
+      }
+    },
+    "absent_forms": 136
+  },
+  "grammar": {
+    "all": {
+      "total": {
+        "n": 227,
+        "blank": 49,
+        "marker": 64,
+        "blank3": 86,
+        "marker3": 100,
+        "gained": 26,
+        "lost": 11
+      },
+      "families": 117,
+      "by_family": [
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 2,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 1
+        },
+        {
+          "n": 2,
+          "blank": 2,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 2,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 1,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 2,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 1,
+          "marker": 2,
+          "blank3": 3,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 2,
+          "marker": 1,
+          "blank3": 3,
+          "marker3": 3,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 5,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 6,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 6,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 8,
+          "blank": 2,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 9,
+          "blank": 1,
+          "marker": 3,
+          "blank3": 3,
+          "marker3": 3,
+          "gained": 2,
+          "lost": 0
+        },
+        {
+          "n": 10,
+          "blank": 1,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        }
+      ]
+    },
+    "ordinary": {
+      "total": {
+        "n": 95,
+        "blank": 19,
+        "marker": 30,
+        "blank3": 40,
+        "marker3": 54,
+        "gained": 12,
+        "lost": 1
+      },
+      "families": 65,
+      "by_family": [
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 2,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 2,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 1,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 2,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 1
+        }
+      ]
+    },
+    "withheld": {
+      "total": {
+        "n": 61,
+        "blank": 13,
+        "marker": 13,
+        "blank3": 18,
+        "marker3": 15,
+        "gained": 3,
+        "lost": 3
+      },
+      "families": 55,
+      "by_family": [
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        }
+      ]
+    },
+    "kin": {
+      "total": {
+        "n": 181,
+        "blank": 29,
+        "marker": 41,
+        "blank3": 63,
+        "marker3": 74,
+        "gained": 22,
+        "lost": 10
+      },
+      "families": 77,
+      "by_family": [
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 2,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 1
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 1,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 2,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 1,
+          "marker": 2,
+          "blank3": 3,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 2,
+          "marker": 1,
+          "blank3": 3,
+          "marker3": 3,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 5,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 6,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 6,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 8,
+          "blank": 2,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 9,
+          "blank": 1,
+          "marker": 3,
+          "blank3": 3,
+          "marker3": 3,
+          "gained": 2,
+          "lost": 0
+        },
+        {
+          "n": 10,
+          "blank": 1,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        }
+      ]
+    },
+    "month": {
+      "total": {
+        "n": 46,
+        "blank": 20,
+        "marker": 23,
+        "blank3": 23,
+        "marker3": 26,
+        "gained": 4,
+        "lost": 1
+      },
+      "families": 41,
+      "by_family": [
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 2,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 2,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        }
+      ]
+    },
+    "without_yu_sui": {
+      "total": {
+        "n": 173,
+        "blank": 40,
+        "marker": 38,
+        "blank3": 58,
+        "marker3": 53,
+        "gained": 9,
+        "lost": 11
+      },
+      "families": 106,
+      "by_family": [
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 2,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 2,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 3,
+          "blank": 2,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 4,
+          "blank": 1,
+          "marker": 2,
+          "blank3": 3,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 5,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 6,
+          "blank": 2,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 1
+        },
+        {
+          "n": 7,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 9,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 2,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        }
+      ]
+    },
+    "yu_sui": {
+      "total": {
+        "n": 54,
+        "blank": 9,
+        "marker": 26,
+        "blank3": 28,
+        "marker3": 47,
+        "gained": 17,
+        "lost": 0
+      },
+      "families": 47,
+      "by_family": [
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 0,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 1,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 0,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 0,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 0,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 0,
+          "marker": 2,
+          "blank3": 1,
+          "marker3": 2,
+          "gained": 2,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 1,
+          "blank3": 1,
+          "marker3": 1,
+          "gained": 0,
+          "lost": 0
+        },
+        {
+          "n": 2,
+          "blank": 1,
+          "marker": 2,
+          "blank3": 2,
+          "marker3": 2,
+          "gained": 1,
+          "lost": 0
+        }
+      ]
+    }
+  },
+  "open_summary": {
+    "tested": 21,
+    "positions": 223,
+    "families": 165,
+    "accepted": 0,
+    "selected": {
+      "arrow": {
+        "word": "至",
+        "families": 8,
+        "positions": 9,
+        "methods": {
+          "blank": {
+            "visual_rank": 8,
+            "grammar_rank": 11,
+            "joint_rank": 6,
+            "agree": 0,
+            "paired": 0
+          },
+          "marker": {
+            "visual_rank": 8,
+            "grammar_rank": 12,
+            "joint_rank": 6,
+            "agree": 0,
+            "paired": 0
+          },
+          "blank_reverse": {
+            "visual_rank": 8,
+            "grammar_rank": 18,
+            "joint_rank": 6,
+            "agree": 0,
+            "paired": 0
+          },
+          "marker_reverse": {
+            "visual_rank": 8,
+            "grammar_rank": 15,
+            "joint_rank": 6,
+            "agree": 0,
+            "paired": 0
+          }
+        }
+      },
+      "forecast": {
+        "word": "禍",
+        "families": 9,
+        "positions": 39,
+        "methods": {
+          "blank": {
+            "visual_rank": 52,
+            "grammar_rank": 1,
+            "joint_rank": 8,
+            "agree": 0,
+            "paired": 0
+          },
+          "marker": {
+            "visual_rank": 52,
+            "grammar_rank": 1,
+            "joint_rank": 8,
+            "agree": 0,
+            "paired": 0
+          },
+          "blank_reverse": {
+            "visual_rank": 52,
+            "grammar_rank": 1,
+            "joint_rank": 7,
+            "agree": 0,
+            "paired": 0
+          },
+          "marker_reverse": {
+            "visual_rank": 52,
+            "grammar_rank": 1,
+            "joint_rank": 8,
+            "agree": 0,
+            "paired": 0
+          }
+        }
+      },
+      "king": {
+        "word": "亦",
+        "families": 12,
+        "positions": 15,
+        "methods": {
+          "blank": {
+            "visual_rank": 4,
+            "grammar_rank": 39,
+            "joint_rank": 3,
+            "agree": 0,
+            "paired": 2
+          },
+          "marker": {
+            "visual_rank": 4,
+            "grammar_rank": 45,
+            "joint_rank": 3,
+            "agree": 0,
+            "paired": 2
+          },
+          "blank_reverse": {
+            "visual_rank": 4,
+            "grammar_rank": 40,
+            "joint_rank": 3,
+            "agree": 0,
+            "paired": 2
+          },
+          "marker_reverse": {
+            "visual_rank": 4,
+            "grammar_rank": 42,
+            "joint_rank": 3,
+            "agree": 0,
+            "paired": 2
+          }
+        }
+      },
+      "animal": {
+        "word": "羊",
+        "families": 10,
+        "positions": 14,
+        "methods": {
+          "blank": {
+            "visual_rank": 1,
+            "grammar_rank": 4,
+            "joint_rank": 1,
+            "agree": 2,
+            "paired": 7
+          },
+          "marker": {
+            "visual_rank": 1,
+            "grammar_rank": 4,
+            "joint_rank": 1,
+            "agree": 2,
+            "paired": 7
+          },
+          "blank_reverse": {
+            "visual_rank": 1,
+            "grammar_rank": 4,
+            "joint_rank": 1,
+            "agree": 5,
+            "paired": 7
+          },
+          "marker_reverse": {
+            "visual_rank": 1,
+            "grammar_rank": 4,
+            "joint_rank": 1,
+            "agree": 1,
+            "paired": 7
+          }
+        }
+      }
+    }
+  },
+  "audit": {
+    "forecast": {
+      "visual": {
+        "positions": 24,
+        "plates": 21,
+        "families": 11
+      },
+      "retained": {
+        "positions": 15,
+        "plates": 13,
+        "families": 4
+      },
+      "screen": {
+        "positions": 32,
+        "plates": 22,
+        "families": 6
+      }
+    },
+    "arrow": {
+      "parent": {
+        "families": 29,
+        "plates": 30,
+        "positions": 31
+      },
+      "screen": {
+        "families": 5,
+        "plates": 5,
+        "positions": 6
+      }
+    }
+  },
+  "sources": {
+    "museum": {
+      "total_reference_groups": 54,
+      "indexed_views": 95,
+      "matched_plates": 15,
+      "matched_surfaces": 16,
+      "plates_with_two_long_groups": 10,
+      "british_models": 4,
+      "british_projections": 8,
+      "independent_votes": 0,
+      "admitted_training": 0
+    },
+    "cambridge": {
+      "first": 575,
+      "more": 21,
+      "previews": 312,
+      "small_only": 120,
+      "records": 695
+    }
+  }
+}

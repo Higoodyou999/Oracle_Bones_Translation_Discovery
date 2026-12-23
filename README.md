@@ -20,7 +20,7 @@ The project’s interactive reader brings the images, Traditional Chinese, Manda
 
 ## Research notebooks
 
-The [ten Jupyter notebooks](notebooks/README.md) trace the work from building the archive to testing candidate readings. Start with [the enclosed sign on H471](notebooks/04-character-evidence.ipynb) to see how a plausible reading can run into trouble on the very same bone. [Comparing unfamiliar characters](notebooks/05-comparing-characters.ipynb) shows how we check the same idea on other bones.
+The [eleven Jupyter notebooks](notebooks/README.md) trace the work from building the archive to testing candidate readings. Start with [the enclosed sign on H471](notebooks/04-character-evidence.ipynb) to see how a plausible reading can run into trouble on the very same bone. [Comparing unfamiliar characters](notebooks/05-comparing-characters.ipynb) shows how we check the same idea on other bones.
 
 ## About this repository
 

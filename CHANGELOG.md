@@ -6,9 +6,19 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 101 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 102 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.10 · Searching for modern words in longer inscriptions
+
+### V5.10.9 · Context clues and missing answers
+
+**Reader** adds a side-by-side view of a museum photograph, a drawing and a rubbing where all three exist. Fifteen archive plates have comparisons. Search covers all 695 Cambridge catalogue records, with 120 marked as small previews only.
+
+**New words** shows conflicts between broader image and language tests. None of 21 open forms passed. The four existing comparisons remain provisional.
+
+**Progress** traces an apparent gain to two common words. The marker model recovered 64 of 227 hidden neighbors, up from 49. Excluding those two words, it lost two first choices. A separate check exposed a false match across 15 families when the right answer was missing.
+
+[Notebook 11](notebooks/11-context-controls.ipynb) · [Study](docs/V5-Patch-68.md) · [Results](results/V5-Patch-68.json)
 
 ### V5.10.8 · Repeated signs and independent sources
 

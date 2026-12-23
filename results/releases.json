@@ -1008,5 +1008,15 @@
     "series_title": "Searching for modern words in longer inscriptions",
     "patch": 8,
     "legacy_name": "V5 Patch 67"
+  },
+  "100": {
+    "name": "V5.10.9",
+    "phase": "Shang grammar and passage translation",
+    "title": "Testing context clues against missing answers and comparing museum photographs",
+    "version": 5,
+    "series": 10,
+    "series_title": "Searching for modern words in longer inscriptions",
+    "patch": 9,
+    "legacy_name": "V5 Patch 68"
   }
 }
