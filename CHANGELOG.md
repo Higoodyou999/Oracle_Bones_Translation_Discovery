@@ -6,9 +6,18 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 102 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 103 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.10 · Searching for modern words in longer inscriptions
+
+### V5.11.1 · Weighing the evidence for each sign
+
+- **Reader.** Inspect the exact rubbing and drawing for a selected sign. Search within a plate, follow a mistaken jump between passages and trace 1,218 earlier notes to their original positions.
+- **New words.** Compare the evidence for a candidate on every family, including failures. The three larger tests span 12, 9 and 8 families. The enclosed form has only two. No reading advanced to confirmed status.
+- **Models.** Letting the image weights vary recovered 44 of 60 unfamiliar forms, up from 43. The ordinary word subset fell from 10 to 9. A separate check exposed a confident false match across 31 families.
+- **Sources.** Inspect 100 additional photographs in 48 museum groups. Repeated views count together. The originals stay local.
+
+[Notebook 12](notebooks/12-weighing-evidence.ipynb) · [Study](docs/V5-Patch-69.md) · [Results](results/V5-Patch-69.json)
 
 ### V5.10.9 · Context clues and missing answers
 

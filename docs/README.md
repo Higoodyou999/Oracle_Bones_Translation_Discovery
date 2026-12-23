@@ -18,6 +18,7 @@ The [notebooks](../notebooks/README.md) give the methods and examples. These stu
 - [A misleading neighbor](V5-Patch-66.md) follows one recurring grammatical cue through a false-positive test and explains why the strict rule accepted no known forms.
 - [Repeated signs and independent sources](V5-Patch-67.md) traces a forecast across 55 plates and checks a disputed title against the original passage structure.
 - [Context clues and missing answers](V5-Patch-68.md) examines a misleading prediction across fifteen source families.
+- [Weighing the evidence for each sign](V5-Patch-69.md) separates the contribution of a rubbing, a drawing and the surrounding text.
 
 ## From a rubbing to a sentence
 

@@ -86,6 +86,7 @@
 !/results/V5-Patch-66.json
 !/results/V5-Patch-67.json
 !/results/V5-Patch-68.json
+!/results/V5-Patch-69.json
 !/notebooks/
 !/notebooks/README.md
 !/notebooks/01-archive.ipynb
@@ -99,3 +100,4 @@
 !/notebooks/09-neighbor-transfer.ipynb
 !/notebooks/10-source-dependence.ipynb
 !/notebooks/11-context-controls.ipynb
+!/notebooks/12-weighing-evidence.ipynb

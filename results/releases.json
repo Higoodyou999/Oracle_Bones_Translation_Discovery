@@ -1018,5 +1018,15 @@
     "series_title": "Searching for modern words in longer inscriptions",
     "patch": 9,
     "legacy_name": "V5 Patch 68"
+  },
+  "101": {
+    "name": "V5.11.1",
+    "phase": "Shang grammar and passage translation",
+    "title": "Separating sign detection, reading order and confidence in each image",
+    "version": 5,
+    "series": 11,
+    "series_title": "Testing the evidence for each sign",
+    "patch": 1,
+    "legacy_name": "V5 Patch 69"
   }
 }

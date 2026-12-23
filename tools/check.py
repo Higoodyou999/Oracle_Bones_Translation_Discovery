@@ -989,7 +989,40 @@ def check_archive_notes(labels):
     audit = json.loads((RESULTS / "V5-Patch-67.json").read_text(encoding="utf8"))
     require(audit["public_notebooks"] == 10, "Tenth notebook")
     study11 = json.loads((RESULTS / "V5-Patch-68.json").read_text(encoding="utf8"))
-    require(len(notebooks) == 11 and study11["release"] == labels["100"]["name"], "Notebook 11")
+    require(study11["release"] == labels["100"]["name"], "Notebook 11")
+    study12 = json.loads((RESULTS / "V5-Patch-69.json").read_text(encoding="utf8"))
+    require(len(notebooks) == 12 and study12["release"] == labels["101"]["name"], "Notebook 12")
+    test12 = study12["experiments"]
+    panels12 = study12["animal_panel"]
+    summary12 = study12["outcome"]
+    unique12 = sum(test12[k]["positions"] for k in ("known", "familiar")) + panels12["positions"]
+    require(unique12 - panels12["overlap"] == summary12["distinct_scored_positions"] == 5144,
+            "Shared animal test positions")
+    require(sum(v["positions"] for v in panels12["cases"].values()) == panels12["positions"] == 507,
+            "Animal cases with sufficient neighbors")
+    for cohort12 in ("known", "familiar"):
+        for subset12 in ("totals", "words"):
+            view12 = test12[cohort12][subset12]
+            hits12 = view12["metrics"]
+            require(hits12["adaptive"]["first"] - hits12["fixed"]["first"] ==
+                    len(view12["gained"]) - len(view12["lost"]), "Recovered and lost forms")
+    require(test12["known"]["totals"]["metrics"]["adaptive"]["first"] == 44 and
+            test12["known"]["words"]["metrics"]["adaptive"]["first"] == 9, "Held form recovery")
+    require(test12["familiar"]["suppressed"]["calls"]["adaptive"]["review"] == [1, 0],
+            "Preserve the false alarm")
+    for group12 in summary12["candidate_checks"].values():
+        require(not group12["passed"], "No accepted open signs")
+        for support12 in group12["words"].values():
+            require(0 <= support12["all"] <= support12["both"] <=
+                    min(support12["shape"], support12["grammar"]) <= group12["families"],
+                    "Same-family evidence")
+    pairs12 = study12["order"]["archive"]["pairs"]
+    require(sum(pairs12.values()) == 90552 and pairs12["+"] == 46101, "Reader order audit")
+    photos12 = study12["photographs"]
+    require(sum(a["views"] for a in photos12["collections"].values()) == photos12["retained"] == 100,
+            "Photograph views")
+    require(photos12["new_sentence_labels"] == 0 and photos12["independent_links"] == 0,
+            "No transcriptions or votes from new photography")
     for key, panel in study11["grammar"].items():
         rows = panel["by_family"]
         require(len(rows) == panel["families"], f"Context family count for {key}")
@@ -1209,7 +1242,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 102 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 103 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

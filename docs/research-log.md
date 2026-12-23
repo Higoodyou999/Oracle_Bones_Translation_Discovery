@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 06:22 · [V5.11.1 · Weighing the evidence for each sign](V5-Patch-69.md)
+
+Six image and text networks learned 219 possible answers. Three further models learned how much to trust each channel from 4,439 examples of different target words. The learned scores recovered 弜 (*jiàng*) and 祝 (*zhù*) and lost 艱 (*jiān*). First choices rose from 43 to 44 of 60 withheld forms. Among the ten ordinary words, the score fell from ten to nine.
+
+Restoring 牡 (*mǔ*) to the answer list reduced mistaken 牛 (*niú*) calls from 13 to 2 in 15 families under fixed weights. A second test produced a serious failure. Removing 王 (*wáng*) let 于 (*yú*) pass a comparative screen on 31 families. Only one family supported it strongly in both grammar and shape. The stricter method also missed every correct answer on the unfamiliar-form test. No open sign was promoted.
+
+The historical order audit reproduced all 17,150 passage scores. Drawing-guided boxes recovered 47 links on a separate panel of 885 rubbings. Nineteen of 49 proposed boxes missed their targets. They remain review material. The new Reader shows sign crops, traceable prior interpretations and image-by-image support. A further 100 museum photographs support inspection only.
+
 ### 05:34 · [V5.10.9 · Context clues and missing answers](V5-Patch-68.md)
 
 The matched context study gave 15 additional first choices in 227 tests. Removing 于 (*yú*) and 歲 (*suì*) reversed the gain. A false call of 牛 (*niú*, cattle) for 牡 (*mǔ*, male animal) reached the two-thirds threshold on 15 families when the target word was missing from the answer list. The cases on HD223 provide a useful next test because the same surrounding text occurs with both labels.

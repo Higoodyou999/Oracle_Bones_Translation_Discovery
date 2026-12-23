@@ -1,0 +1,1412 @@
+{
+  "schema": 1,
+  "release": "V5.11.1",
+  "model": {
+    "choices": 219,
+    "added": "牡牝豭豖彘虎",
+    "examples": 47,
+    "images": 14179,
+    "text": 19458,
+    "seeds": 3,
+    "epochs": 18,
+    "gate": {
+      "calibration": 4439,
+      "calibration_words": 144,
+      "calibration_families": 811,
+      "familiar": 41,
+      "familiar_words": 34,
+      "familiar_positions": 1715,
+      "familiar_families": 664
+    },
+    "gate_epochs": 50,
+    "device": "NVIDIA GeForce RTX 5070 Ti",
+    "torch": "2.14.1+cu130"
+  },
+  "experiments": {
+    "known": {
+      "positions": 2945,
+      "families": 926,
+      "totals": {
+        "groups": 60,
+        "at_least_eight": 43,
+        "positions": 2945,
+        "family_tests": 2282,
+        "calls": {
+          "fixed": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              5,
+              5
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              5,
+              5
+            ]
+          }
+        },
+        "metrics": {
+          "drawing": {
+            "first": 43,
+            "top3": 52,
+            "family": 1369,
+            "family_top3": 1798,
+            "reciprocal": 0.7960031225084785
+          },
+          "rubbing": {
+            "first": 40,
+            "top3": 48,
+            "family": 908,
+            "family_top3": 1333,
+            "reciprocal": 0.7445092966267889
+          },
+          "text": {
+            "first": 17,
+            "top3": 29,
+            "family": 191,
+            "family_top3": 410,
+            "reciprocal": 0.41820063935987034
+          },
+          "shape": {
+            "first": 45,
+            "top3": 52,
+            "family": 1282,
+            "family_top3": 1716,
+            "reciprocal": 0.8103801572169977
+          },
+          "fixed": {
+            "first": 43,
+            "top3": 52,
+            "family": 1384,
+            "family_top3": 1795,
+            "reciprocal": 0.7940038496485198
+          },
+          "adaptive": {
+            "first": 44,
+            "top3": 53,
+            "family": 1472,
+            "family_top3": 1869,
+            "reciprocal": 0.8099530196405197
+          }
+        },
+        "gained": [
+          "弜",
+          "祝"
+        ],
+        "lost": [
+          "艱"
+        ]
+      },
+      "words": {
+        "groups": 10,
+        "at_least_eight": 7,
+        "positions": 270,
+        "family_tests": 189,
+        "calls": {
+          "fixed": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              1,
+              1
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              1,
+              1
+            ]
+          }
+        },
+        "metrics": {
+          "drawing": {
+            "first": 9,
+            "top3": 10,
+            "family": 139,
+            "family_top3": 165,
+            "reciprocal": 0.95
+          },
+          "rubbing": {
+            "first": 10,
+            "top3": 10,
+            "family": 103,
+            "family_top3": 131,
+            "reciprocal": 1.0
+          },
+          "text": {
+            "first": 6,
+            "top3": 7,
+            "family": 41,
+            "family_top3": 65,
+            "reciprocal": 0.6517562724014336
+          },
+          "shape": {
+            "first": 10,
+            "top3": 10,
+            "family": 143,
+            "family_top3": 161,
+            "reciprocal": 1.0
+          },
+          "fixed": {
+            "first": 10,
+            "top3": 10,
+            "family": 147,
+            "family_top3": 167,
+            "reciprocal": 1.0
+          },
+          "adaptive": {
+            "first": 9,
+            "top3": 10,
+            "family": 149,
+            "family_top3": 173,
+            "reciprocal": 0.95
+          }
+        },
+        "gained": [],
+        "lost": [
+          "艱"
+        ]
+      },
+      "suppressed": {
+        "groups": 60,
+        "at_least_eight": 43,
+        "positions": 2945,
+        "family_tests": 2282,
+        "calls": {
+          "fixed": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              0,
+              0
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              0,
+              0
+            ]
+          }
+        },
+        "metrics": {}
+      },
+      "weights": [
+        0.5968003809958039,
+        0.22618653155192858,
+        0.17701311669927502
+      ]
+    },
+    "familiar": {
+      "positions": 1715,
+      "families": 664,
+      "totals": {
+        "groups": 41,
+        "at_least_eight": 41,
+        "positions": 1715,
+        "family_tests": 1146,
+        "calls": {
+          "fixed": {
+            "strict": [
+              9,
+              9
+            ],
+            "simultaneous": [
+              7,
+              7
+            ],
+            "review": [
+              20,
+              20
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              9,
+              9
+            ],
+            "simultaneous": [
+              7,
+              7
+            ],
+            "review": [
+              20,
+              20
+            ]
+          }
+        },
+        "metrics": {
+          "drawing": {
+            "first": 40,
+            "top3": 41,
+            "family": 1038,
+            "family_top3": 1102,
+            "reciprocal": 0.9878048780487805
+          },
+          "rubbing": {
+            "first": 39,
+            "top3": 40,
+            "family": 794,
+            "family_top3": 936,
+            "reciprocal": 0.9695121951219512
+          },
+          "text": {
+            "first": 19,
+            "top3": 27,
+            "family": 379,
+            "family_top3": 607,
+            "reciprocal": 0.6221805294976026
+          },
+          "shape": {
+            "first": 40,
+            "top3": 41,
+            "family": 1016,
+            "family_top3": 1098,
+            "reciprocal": 0.9878048780487805
+          },
+          "fixed": {
+            "first": 40,
+            "top3": 41,
+            "family": 1060,
+            "family_top3": 1115,
+            "reciprocal": 0.9878048780487805
+          },
+          "adaptive": {
+            "first": 41,
+            "top3": 41,
+            "family": 1078,
+            "family_top3": 1124,
+            "reciprocal": 1.0
+          }
+        },
+        "gained": [
+          "戊"
+        ],
+        "lost": []
+      },
+      "words": {
+        "groups": 6,
+        "at_least_eight": 6,
+        "positions": 130,
+        "family_tests": 94,
+        "calls": {
+          "fixed": {
+            "strict": [
+              2,
+              2
+            ],
+            "simultaneous": [
+              1,
+              1
+            ],
+            "review": [
+              2,
+              2
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              2,
+              2
+            ],
+            "simultaneous": [
+              1,
+              1
+            ],
+            "review": [
+              2,
+              2
+            ]
+          }
+        },
+        "metrics": {
+          "drawing": {
+            "first": 6,
+            "top3": 6,
+            "family": 82,
+            "family_top3": 88,
+            "reciprocal": 1.0
+          },
+          "rubbing": {
+            "first": 6,
+            "top3": 6,
+            "family": 62,
+            "family_top3": 73,
+            "reciprocal": 1.0
+          },
+          "text": {
+            "first": 4,
+            "top3": 4,
+            "family": 21,
+            "family_top3": 38,
+            "reciprocal": 0.712820512820513
+          },
+          "shape": {
+            "first": 6,
+            "top3": 6,
+            "family": 79,
+            "family_top3": 89,
+            "reciprocal": 1.0
+          },
+          "fixed": {
+            "first": 6,
+            "top3": 6,
+            "family": 88,
+            "family_top3": 91,
+            "reciprocal": 1.0
+          },
+          "adaptive": {
+            "first": 6,
+            "top3": 6,
+            "family": 85,
+            "family_top3": 93,
+            "reciprocal": 1.0
+          }
+        },
+        "gained": [],
+        "lost": []
+      },
+      "suppressed": {
+        "groups": 41,
+        "at_least_eight": 41,
+        "positions": 1715,
+        "family_tests": 1146,
+        "calls": {
+          "fixed": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              1,
+              0
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              1,
+              0
+            ]
+          }
+        },
+        "metrics": {}
+      },
+      "weights": [
+        0.537230872829871,
+        0.2934089608946625,
+        0.1693601935689199
+      ]
+    },
+    "absent": {
+      "positions": 883,
+      "families": 439,
+      "totals": {
+        "groups": 131,
+        "at_least_eight": 16,
+        "positions": 883,
+        "family_tests": 705,
+        "calls": {
+          "fixed": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              0,
+              0
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              0,
+              0
+            ]
+          }
+        },
+        "metrics": {}
+      },
+      "words": {
+        "groups": 26,
+        "at_least_eight": 4,
+        "positions": 252,
+        "family_tests": 197,
+        "calls": {
+          "fixed": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              0,
+              0
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              0,
+              0
+            ],
+            "simultaneous": [
+              0,
+              0
+            ],
+            "review": [
+              0,
+              0
+            ]
+          }
+        },
+        "metrics": {}
+      },
+      "suppressed": {
+        "groups": 0,
+        "at_least_eight": 0,
+        "positions": 0,
+        "family_tests": 0,
+        "calls": {
+          "fixed": {
+            "strict": [
+              0,
+              null
+            ],
+            "simultaneous": [
+              0,
+              null
+            ],
+            "review": [
+              0,
+              null
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              0,
+              null
+            ],
+            "simultaneous": [
+              0,
+              null
+            ],
+            "review": [
+              0,
+              null
+            ]
+          }
+        },
+        "metrics": {}
+      },
+      "weights": [
+        0.6774113107375623,
+        0.11635243018513222,
+        0.20623628879946868
+      ]
+    },
+    "open": {
+      "positions": 223,
+      "families": 165,
+      "totals": {
+        "groups": 21,
+        "at_least_eight": 7,
+        "positions": 223,
+        "family_tests": 167,
+        "calls": {
+          "fixed": {
+            "strict": [
+              0,
+              null
+            ],
+            "simultaneous": [
+              0,
+              null
+            ],
+            "review": [
+              0,
+              null
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              0,
+              null
+            ],
+            "simultaneous": [
+              0,
+              null
+            ],
+            "review": [
+              0,
+              null
+            ]
+          }
+        },
+        "metrics": {}
+      },
+      "words": {
+        "groups": 0,
+        "at_least_eight": 0,
+        "positions": 0,
+        "family_tests": 0,
+        "calls": {
+          "fixed": {
+            "strict": [
+              0,
+              null
+            ],
+            "simultaneous": [
+              0,
+              null
+            ],
+            "review": [
+              0,
+              null
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              0,
+              null
+            ],
+            "simultaneous": [
+              0,
+              null
+            ],
+            "review": [
+              0,
+              null
+            ]
+          }
+        },
+        "metrics": {}
+      },
+      "suppressed": {
+        "groups": 0,
+        "at_least_eight": 0,
+        "positions": 0,
+        "family_tests": 0,
+        "calls": {
+          "fixed": {
+            "strict": [
+              0,
+              null
+            ],
+            "simultaneous": [
+              0,
+              null
+            ],
+            "review": [
+              0,
+              null
+            ]
+          },
+          "adaptive": {
+            "strict": [
+              0,
+              null
+            ],
+            "simultaneous": [
+              0,
+              null
+            ],
+            "review": [
+              0,
+              null
+            ]
+          }
+        },
+        "metrics": {}
+      },
+      "weights": [
+        0.6516616490122449,
+        0.11840069838569837,
+        0.22993768023268524
+      ]
+    }
+  },
+  "animal_panel": {
+    "groups": 242,
+    "cases": {
+      "彘": {
+        "groups": 13,
+        "positions": 15,
+        "fit_image": 6,
+        "fit_text": 6,
+        "available_before": false,
+        "limited": 0,
+        "fixed": 4,
+        "adaptive": 4,
+        "shape": 6,
+        "draw": 5,
+        "rub": 3,
+        "grammar": 0,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      },
+      "牛": {
+        "groups": 71,
+        "positions": 130,
+        "fit_image": 162,
+        "fit_text": 205,
+        "available_before": true,
+        "limited": 66,
+        "fixed": 66,
+        "adaptive": 65,
+        "shape": 65,
+        "draw": 65,
+        "rub": 58,
+        "grammar": 33,
+        "cattle_limited": 66,
+        "cattle_full": 66
+      },
+      "牝": {
+        "groups": 16,
+        "positions": 26,
+        "fit_image": 9,
+        "fit_text": 9,
+        "available_before": false,
+        "limited": 0,
+        "fixed": 5,
+        "adaptive": 7,
+        "shape": 4,
+        "draw": 8,
+        "rub": 2,
+        "grammar": 0,
+        "cattle_limited": 10,
+        "cattle_full": 5
+      },
+      "牡": {
+        "groups": 15,
+        "positions": 26,
+        "fit_image": 9,
+        "fit_text": 9,
+        "available_before": false,
+        "limited": 0,
+        "fixed": 11,
+        "adaptive": 10,
+        "shape": 10,
+        "draw": 9,
+        "rub": 6,
+        "grammar": 7,
+        "cattle_limited": 13,
+        "cattle_full": 2
+      },
+      "牢": {
+        "groups": 85,
+        "positions": 148,
+        "fit_image": 72,
+        "fit_text": 92,
+        "available_before": true,
+        "limited": 83,
+        "fixed": 83,
+        "adaptive": 83,
+        "shape": 82,
+        "draw": 82,
+        "rub": 72,
+        "grammar": 30,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      },
+      "犬": {
+        "groups": 9,
+        "positions": 11,
+        "fit_image": 31,
+        "fit_text": 41,
+        "available_before": true,
+        "limited": 4,
+        "fixed": 4,
+        "adaptive": 4,
+        "shape": 4,
+        "draw": 4,
+        "rub": 3,
+        "grammar": 1,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      },
+      "羊": {
+        "groups": 18,
+        "positions": 23,
+        "fit_image": 43,
+        "fit_text": 51,
+        "available_before": true,
+        "limited": 17,
+        "fixed": 17,
+        "adaptive": 17,
+        "shape": 16,
+        "draw": 16,
+        "rub": 13,
+        "grammar": 3,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      },
+      "羌": {
+        "groups": 51,
+        "positions": 59,
+        "fit_image": 38,
+        "fit_text": 48,
+        "available_before": true,
+        "limited": 38,
+        "fixed": 38,
+        "adaptive": 40,
+        "shape": 37,
+        "draw": 40,
+        "rub": 28,
+        "grammar": 13,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      },
+      "虎": {
+        "groups": 1,
+        "positions": 1,
+        "fit_image": 7,
+        "fit_text": 7,
+        "available_before": false,
+        "limited": 0,
+        "fixed": 0,
+        "adaptive": 0,
+        "shape": 0,
+        "draw": 0,
+        "rub": 0,
+        "grammar": 0,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      },
+      "豕": {
+        "groups": 24,
+        "positions": 31,
+        "fit_image": 28,
+        "fit_text": 39,
+        "available_before": true,
+        "limited": 17,
+        "fixed": 16,
+        "adaptive": 15,
+        "shape": 15,
+        "draw": 12,
+        "rub": 13,
+        "grammar": 3,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      },
+      "豖": {
+        "groups": 3,
+        "positions": 3,
+        "fit_image": 9,
+        "fit_text": 9,
+        "available_before": false,
+        "limited": 0,
+        "fixed": 1,
+        "adaptive": 2,
+        "shape": 1,
+        "draw": 2,
+        "rub": 0,
+        "grammar": 0,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      },
+      "豭": {
+        "groups": 6,
+        "positions": 12,
+        "fit_image": 6,
+        "fit_text": 6,
+        "available_before": false,
+        "limited": 0,
+        "fixed": 1,
+        "adaptive": 1,
+        "shape": 1,
+        "draw": 1,
+        "rub": 1,
+        "grammar": 0,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      },
+      "馬": {
+        "groups": 11,
+        "positions": 13,
+        "fit_image": 13,
+        "fit_text": 16,
+        "available_before": true,
+        "limited": 2,
+        "fixed": 2,
+        "adaptive": 3,
+        "shape": 1,
+        "draw": 4,
+        "rub": 1,
+        "grammar": 0,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      },
+      "鹿": {
+        "groups": 8,
+        "positions": 9,
+        "fit_image": 20,
+        "fit_text": 27,
+        "available_before": true,
+        "limited": 5,
+        "fixed": 5,
+        "adaptive": 6,
+        "shape": 3,
+        "draw": 5,
+        "rub": 2,
+        "grammar": 1,
+        "cattle_limited": 0,
+        "cattle_full": 0
+      }
+    },
+    "positions": 507,
+    "overlap": 23,
+    "diagnostic_only": 2
+  },
+  "outcome": {
+    "distinct_scored_positions": 5144,
+    "unique_positions_including_short": 5146,
+    "error": {
+      "leader": "于",
+      "contrast": 21,
+      "dual": 1,
+      "paired": 31,
+      "together": 1,
+      "ranks": {
+        "drawing": 1,
+        "rubbing": 1,
+        "text": 8,
+        "shape": 1,
+        "fixed": 1,
+        "adaptive": 1
+      },
+      "answer": "王",
+      "families": 31
+    },
+    "candidate_checks": {
+      "forecast": {
+        "families": 9,
+        "positions": 39,
+        "multi": 4,
+        "patterns": 36,
+        "left": 3,
+        "words": {
+          "禍": {
+            "shape": 0,
+            "grammar": 8,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 9
+          },
+          "尤": {
+            "shape": 0,
+            "grammar": 8,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 4
+          },
+          "害": {
+            "shape": 0,
+            "grammar": 6,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 30
+          }
+        },
+        "shortlist": [
+          "禍",
+          "尤",
+          "害"
+        ],
+        "absent": [],
+        "passed": false,
+        "leadRanks": {
+          "drawing": 124,
+          "rubbing": 54,
+          "text": 1,
+          "shape": 90,
+          "fixed": 15,
+          "adaptive": 9
+        },
+        "raw_first": "殻"
+      },
+      "arrow": {
+        "families": 8,
+        "positions": 9,
+        "multi": 2,
+        "patterns": 9,
+        "left": 1,
+        "words": {
+          "至": {
+            "shape": 1,
+            "grammar": 0,
+            "both": 0,
+            "paired": 1,
+            "all": 0,
+            "rank": 4
+          },
+          "延": {
+            "shape": 0,
+            "grammar": 5,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 32
+          },
+          "射": {
+            "shape": 5,
+            "grammar": 0,
+            "both": 0,
+            "paired": 4,
+            "all": 0,
+            "rank": 1
+          }
+        },
+        "shortlist": [
+          "至",
+          "延",
+          "射",
+          "追"
+        ],
+        "absent": [
+          "追"
+        ],
+        "passed": false,
+        "leadRanks": {
+          "drawing": 6,
+          "rubbing": 24,
+          "text": 13,
+          "shape": 11,
+          "fixed": 5,
+          "adaptive": 4
+        },
+        "raw_first": "射"
+      },
+      "king": {
+        "families": 12,
+        "positions": 15,
+        "multi": 4,
+        "patterns": 9,
+        "left": 7,
+        "words": {
+          "亦": {
+            "shape": 5,
+            "grammar": 0,
+            "both": 0,
+            "paired": 4,
+            "all": 0,
+            "rank": 3
+          },
+          "大": {
+            "shape": 1,
+            "grammar": 0,
+            "both": 0,
+            "paired": 3,
+            "all": 0,
+            "rank": 12
+          },
+          "舞": {
+            "shape": 5,
+            "grammar": 0,
+            "both": 0,
+            "paired": 3,
+            "all": 0,
+            "rank": 2
+          },
+          "奏": {
+            "shape": 0,
+            "grammar": 0,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 6
+          },
+          "射": {
+            "shape": 0,
+            "grammar": 0,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 34
+          }
+        },
+        "shortlist": [
+          "亦",
+          "大",
+          "舞",
+          "奏",
+          "射",
+          "夢"
+        ],
+        "absent": [
+          "夢"
+        ],
+        "passed": false,
+        "leadRanks": {
+          "drawing": 1,
+          "rubbing": 2,
+          "text": 176,
+          "shape": 2,
+          "fixed": 3,
+          "adaptive": 3
+        },
+        "raw_first": "不"
+      },
+      "animal": {
+        "families": 10,
+        "positions": 14,
+        "multi": 8,
+        "patterns": 10,
+        "left": 7,
+        "words": {
+          "羊": {
+            "shape": 10,
+            "grammar": 2,
+            "both": 2,
+            "paired": 6,
+            "all": 2,
+            "rank": 1
+          },
+          "牝": {
+            "shape": 0,
+            "grammar": 5,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 11
+          },
+          "牡": {
+            "shape": 0,
+            "grammar": 4,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 16
+          },
+          "牛": {
+            "shape": 0,
+            "grammar": 4,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 4
+          },
+          "豕": {
+            "shape": 0,
+            "grammar": 1,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 49
+          },
+          "豭": {
+            "shape": 0,
+            "grammar": 0,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 58
+          },
+          "彘": {
+            "shape": 0,
+            "grammar": 0,
+            "both": 0,
+            "paired": 0,
+            "all": 0,
+            "rank": 120
+          }
+        },
+        "shortlist": [
+          "羊",
+          "牝",
+          "牡",
+          "牛",
+          "豕",
+          "豭",
+          "彘"
+        ],
+        "absent": [],
+        "passed": false,
+        "leadRanks": {
+          "drawing": 1,
+          "rubbing": 1,
+          "text": 7,
+          "shape": 1,
+          "fixed": 1,
+          "adaptive": 1
+        },
+        "raw_first": "羊"
+      }
+    }
+  },
+  "order": {
+    "archive": {
+      "positions": {
+        "+": 75519,
+        "m": 10940,
+        "-": 21782,
+        "i": 913
+      },
+      "pairs": {
+        "+": 46101,
+        "m": 12682,
+        "-": 29585,
+        "i": 721,
+        "r": 772,
+        "s": 691
+      },
+      "crossings": 296
+    },
+    "panels": {
+      "all": {
+        "assigned": [
+          4124,
+          4136
+        ],
+        "correct": [
+          3309,
+          3356
+        ],
+        "cross": [
+          71,
+          71
+        ],
+        "exact": [
+          239,
+          244
+        ],
+        "f1": [
+          0.532293,
+          0.537734
+        ],
+        "families": 882,
+        "gain_families": 26,
+        "links": 7314,
+        "localized": [
+          3674,
+          3721
+        ],
+        "lost_families": 0,
+        "pages": 885,
+        "passages": 1411,
+        "placed": [
+          3579,
+          3626
+        ],
+        "recall_gain_ci": [
+          0.003967,
+          0.009091
+        ],
+        "split": [
+          144,
+          144
+        ]
+      },
+      "long_multi": {
+        "assigned": [
+          1956,
+          1964
+        ],
+        "correct": [
+          1575,
+          1597
+        ],
+        "cross": [
+          45,
+          45
+        ],
+        "exact": [
+          104,
+          106
+        ],
+        "f1": [
+          0.530392,
+          0.535726
+        ],
+        "families": 240,
+        "gain_families": 12,
+        "links": 3515,
+        "localized": [
+          1791,
+          1813
+        ],
+        "lost_families": 0,
+        "pages": 241,
+        "passages": 636,
+        "placed": [
+          1730,
+          1752
+        ],
+        "recall_gain_ci": [
+          0.00283,
+          0.010377
+        ],
+        "split": [
+          82,
+          82
+        ]
+      },
+      "two_long": {
+        "assigned": [
+          1094,
+          1100
+        ],
+        "correct": [
+          880,
+          895
+        ],
+        "cross": [
+          12,
+          12
+        ],
+        "exact": [
+          47,
+          48
+        ],
+        "f1": [
+          0.523031,
+          0.529899
+        ],
+        "families": 97,
+        "gain_families": 7,
+        "links": 1987,
+        "localized": [
+          1020,
+          1035
+        ],
+        "lost_families": 0,
+        "pages": 97,
+        "passages": 299,
+        "placed": [
+          982,
+          997
+        ],
+        "recall_gain_ci": [
+          0.002452,
+          0.013958
+        ],
+        "split": [
+          52,
+          52
+        ]
+      }
+    },
+    "inserted": {
+      "boxes": 49,
+      "changed_pages": 43,
+      "links_added": 47,
+      "links_lost": 0,
+      "mapped": 30
+    },
+    "failure_types": {
+      "below_iou": 7,
+      "drawing only": 1,
+      "eligible_matched": 30,
+      "gap": 11
+    },
+    "gap_sensitivity": {
+      "gains": 47,
+      "losses": 0,
+      "touch_bu": 19,
+      "vision_gains": 50,
+      "vision_losses": 11
+    }
+  },
+  "review": {
+    "reviews": 1218,
+    "blank_reviews": 547,
+    "passages": 1039,
+    "question_in_catalogue": 503,
+    "multiple": 139,
+    "blank_passages": 440
+  },
+  "photographs": {
+    "collections": {
+      "MET": {
+        "views": 46,
+        "groups": 23,
+        "bytes": 95969059
+      },
+      "NMH": {
+        "views": 54,
+        "groups": 25,
+        "bytes": 2681063
+      }
+    },
+    "retained": 100,
+    "source_groups": 48,
+    "bytes": 98650122,
+    "duplicates": 2,
+    "duplicates_bytes": 98927,
+    "provisional": 45,
+    "inventory_and_surface": 50,
+    "priority": 5,
+    "new_sentence_labels": 0,
+    "independent_links": 0
+  }
+}
