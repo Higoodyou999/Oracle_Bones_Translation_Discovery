@@ -898,5 +898,15 @@
     "series_title": "Chinese readings for recurring signs",
     "patch": 6,
     "legacy_name": "V5 Patch 56"
+  },
+  "89": {
+    "name": "V5.8.7",
+    "phase": "Shang grammar and passage translation",
+    "title": "Did the king dream of killing ten hares or setting ten traps?",
+    "version": 5,
+    "series": 8,
+    "series_title": "Chinese readings for recurring signs",
+    "patch": 7,
+    "legacy_name": "V5 Patch 57"
   }
 }

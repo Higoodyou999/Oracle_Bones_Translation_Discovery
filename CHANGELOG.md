@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 90 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 91 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.8.7 · Did the king dream of killing ten hares or setting ten traps?
+
+One archive code points to different characters in a dream and in a hunt. The drawing on H17391 resembles **兔** (*tù*, hare), but the king may have dreamed of setting ten traps. Both views of the sign after capture on H20732 favor **兕** (*sì*). The number taken remains open.
+
+An independent set of numbered images supports a possible graphic transcription **㭉** (*huá*) at six of seven positions. Its word is still uncertain. The reader adds 41 passage drafts and 19 dictionary entries. The new image model recovers 1,022 more known positions on the same test. [Read the study](docs/V5-Patch-57.md) · [Check the measurements](results/V5-Patch-57.json)
 
 ### V5.8.6 · Did the prince dream of his own image or of recovery?
 

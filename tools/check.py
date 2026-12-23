@@ -905,6 +905,17 @@ def check_readings(labels):
     require([figures[k] for k in ("open", "selected", "labelled", "false", "unseen")] == [3433, 250, 54, 7, 300], "Screening")
     require(crest["targets"][1]["candidate"] == "目", "Eye reading")
 
+    hunt = load(57)
+    require(hunt["reader"]["dictionary"] - crest["reader"]["dictionary"] == 19, "Hunting phrases")
+    require([hunt["reader"][k] for k in ("pages", "positions", "records", "cases")] == [41, 322, 38, 8], "Hunter scope")
+    scores = hunt["figures"]
+    require([scores[k] for k in ("total", "old", "new")] == [36674, 31809, 32831], "Animal model")
+    require(scores["old"] + scores["gain"] - scores["lost"] == scores["new"], "Paired changes")
+    require([scores[k] for k in ("marks", "geometry", "allMarks")] == [1970, 1923, 2075], "Numbers")
+    require([scores[k] for k in ("crosses", "crossN", "mistakes", "negative")] == [82, 92, 0, 429], "Compound")
+    require([scores[k] for k in ("forkN", "matches", "same", "false")] == [3488, 6, 7, 5], "Forked form")
+    require([hunt["targets"][k]["candidate"] for k in (0, 2, 6)] == ["兔", "兕", "陽甲"], "Three readings")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -949,7 +960,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 90 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 91 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

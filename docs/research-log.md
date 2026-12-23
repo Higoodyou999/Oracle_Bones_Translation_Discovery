@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 10:44 · Hares, horned game and the name Yang Jia
+
+[V5.8.7](V5-Patch-57.md) adds 41 passage readings and 19 phrases. Switch between killing ten hares and setting ten traps, or leave the verb and noun open. The expanded image test favors a different noun depending on the references included. H20732 has a firmer candidate, 兕 (*sì*), after capture.
+
+The name comparison excludes animal and compact-name examples during fitting. It links H35886 with H35749 and supplies comparisons for five probable compact forms of 陽甲 (*Yáng Jiǎ*). The separate reading of another recipient on H35750 depends on a transcription.
+
+The local and served pages passed tests covering 3,725 distinct positions, including navigation, images, filters and narrow screens. The export check preserved all 17,150 rankings and original labels. The next investigation returns to a disputed net-shaped graph with two different outlines.
+
 ### 10:36 · One archive code, two different animals
 
 On H17391, a sign in a royal dream and the name 兔 (Tù) on H199 pick each other in two searches. H20732 carries the same archive code, yet the drawing, rubbing and capture formula point to 兕 (sì). The archive labels remain intact. [Zhang, note 26](https://journals.ncl.edu.tw/files/current_chinese_studies/01_043_003_01_05.pdf#page=11) and [Wang, section IV](https://www.fdgwz.org.cn/Web/Show/1095) offer different readings of the dream, killing ten hares or setting ten traps.
