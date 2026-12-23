@@ -1,0 +1,718 @@
+{
+  "release": "V5.10.8",
+  "public_notebooks": 10,
+  "new_readings": 0,
+  "training_label_changes": 0,
+  "notes": "Ordinal plate identifiers are local to each cohort. Connected sets include transitive links through the full archive. Each omitted plate is a singleton. Counts overlap across cohorts.",
+  "grouping": {
+    "forecast": {
+      "counts": {
+        "positions": 32,
+        "plates": 22,
+        "source": 21,
+        "ten": 13,
+        "eight": 10,
+        "six": 6
+      },
+      "occurrences": [
+        1,
+        2,
+        2,
+        2,
+        1,
+        3,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        1,
+        1,
+        1
+      ],
+      "connected": {
+        "source": [
+          [
+            4,
+            17
+          ]
+        ],
+        "ten": [
+          [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            15,
+            17,
+            20
+          ]
+        ],
+        "eight": [
+          [
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            15,
+            17,
+            20,
+            21
+          ],
+          [
+            2,
+            18
+          ]
+        ],
+        "six": [
+          [
+            1,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            15,
+            17,
+            20,
+            21
+          ],
+          [
+            2,
+            3,
+            11,
+            13,
+            18,
+            19
+          ]
+        ]
+      }
+    },
+    "king": {
+      "counts": {
+        "positions": 11,
+        "plates": 11,
+        "source": 9,
+        "ten": 9,
+        "eight": 9,
+        "six": 9
+      },
+      "occurrences": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "connected": {
+        "source": [
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "ten": [
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "eight": [
+          [
+            3,
+            4,
+            5
+          ]
+        ],
+        "six": [
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      }
+    },
+    "enclosure": {
+      "counts": {
+        "positions": 2,
+        "plates": 2,
+        "source": 2,
+        "ten": 2,
+        "eight": 2,
+        "six": 2
+      },
+      "occurrences": [
+        1,
+        1
+      ],
+      "connected": {
+        "source": [],
+        "ten": [],
+        "eight": [],
+        "six": []
+      }
+    },
+    "arrow": {
+      "counts": {
+        "positions": 6,
+        "plates": 5,
+        "source": 5,
+        "ten": 5,
+        "eight": 5,
+        "six": 5
+      },
+      "occurrences": [
+        1,
+        1,
+        1,
+        2,
+        1
+      ],
+      "connected": {
+        "source": [],
+        "ten": [],
+        "eight": [],
+        "six": []
+      }
+    },
+    "before_king": {
+      "counts": {
+        "positions": 23,
+        "plates": 10,
+        "source": 10,
+        "ten": 4,
+        "eight": 1,
+        "six": 1
+      },
+      "occurrences": [
+        3,
+        1,
+        5,
+        3,
+        3,
+        3,
+        1,
+        1,
+        2,
+        1
+      ],
+      "connected": {
+        "source": [],
+        "ten": [
+          [
+            0,
+            2,
+            3,
+            4,
+            5,
+            6,
+            8
+          ]
+        ],
+        "eight": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ],
+        "six": [
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ]
+        ]
+      }
+    },
+    "after_wu": {
+      "counts": {
+        "positions": 96,
+        "plates": 46,
+        "source": 43,
+        "ten": 33,
+        "eight": 26,
+        "six": 20
+      },
+      "occurrences": [
+        2,
+        3,
+        1,
+        4,
+        1,
+        3,
+        1,
+        1,
+        3,
+        4,
+        2,
+        1,
+        6,
+        1,
+        3,
+        4,
+        2,
+        4,
+        1,
+        3,
+        3,
+        1,
+        3,
+        2,
+        1,
+        3,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        3,
+        2,
+        5,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1
+      ],
+      "connected": {
+        "source": [
+          [
+            4,
+            6,
+            32
+          ],
+          [
+            36,
+            40
+          ]
+        ],
+        "ten": [
+          [
+            4,
+            6,
+            8,
+            9,
+            12,
+            14,
+            15,
+            17,
+            19,
+            27,
+            32,
+            33,
+            41
+          ],
+          [
+            36,
+            40
+          ]
+        ],
+        "eight": [
+          [
+            1,
+            4,
+            6,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            17,
+            19,
+            27,
+            29,
+            32,
+            33,
+            41,
+            42
+          ],
+          [
+            3,
+            18,
+            34
+          ],
+          [
+            13,
+            20
+          ],
+          [
+            36,
+            40
+          ]
+        ],
+        "six": [
+          [
+            1,
+            4,
+            6,
+            8,
+            9,
+            10,
+            12,
+            14,
+            15,
+            17,
+            19,
+            23,
+            27,
+            29,
+            32,
+            33,
+            41,
+            42
+          ],
+          [
+            3,
+            5,
+            13,
+            18,
+            20,
+            22,
+            26,
+            34,
+            39
+          ],
+          [
+            36,
+            40
+          ]
+        ]
+      }
+    },
+    "all_forecasts": {
+      "counts": {
+        "positions": 112,
+        "plates": 55,
+        "source": 50,
+        "ten": 40,
+        "eight": 33,
+        "six": 27
+      },
+      "occurrences": [
+        2,
+        3,
+        2,
+        5,
+        1,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        1,
+        2,
+        1,
+        1,
+        6,
+        1,
+        1,
+        3,
+        4,
+        2,
+        4,
+        2,
+        3,
+        3,
+        1,
+        3,
+        2,
+        1,
+        3,
+        1,
+        2,
+        1,
+        3,
+        1,
+        1,
+        3,
+        2,
+        2,
+        5,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        3,
+        2,
+        1,
+        1,
+        1,
+        1
+      ],
+      "connected": {
+        "source": [
+          [
+            4,
+            7,
+            38
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            28,
+            52
+          ],
+          [
+            43,
+            48
+          ]
+        ],
+        "ten": [
+          [
+            4,
+            7,
+            11,
+            12,
+            17,
+            20,
+            21,
+            23,
+            25,
+            33,
+            38,
+            40,
+            49
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            28,
+            52
+          ],
+          [
+            43,
+            48
+          ]
+        ],
+        "eight": [
+          [
+            1,
+            4,
+            7,
+            11,
+            12,
+            14,
+            17,
+            20,
+            21,
+            23,
+            25,
+            33,
+            35,
+            38,
+            40,
+            49,
+            50
+          ],
+          [
+            3,
+            24,
+            41
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            18,
+            26
+          ],
+          [
+            28,
+            52
+          ],
+          [
+            43,
+            48
+          ]
+        ],
+        "six": [
+          [
+            1,
+            4,
+            7,
+            11,
+            12,
+            14,
+            17,
+            20,
+            21,
+            23,
+            25,
+            29,
+            33,
+            35,
+            38,
+            40,
+            49,
+            50
+          ],
+          [
+            3,
+            5,
+            18,
+            24,
+            26,
+            28,
+            32,
+            41,
+            46,
+            52
+          ],
+          [
+            16,
+            19
+          ],
+          [
+            43,
+            48
+          ]
+        ]
+      }
+    }
+  },
+  "layout": {
+    "before": {
+      "positions": 96,
+      "plates": 46,
+      "families": 20,
+      "displacement": {
+        "down": 93,
+        "up": 3
+      }
+    },
+    "ten_days": {
+      "positions": 77,
+      "plates": 38,
+      "families": 12,
+      "displacement": {
+        "down": 74,
+        "up": 3
+      }
+    },
+    "separate_king": {
+      "positions": 23,
+      "plates": 10,
+      "families": 1,
+      "displacement": {
+        "down": 11,
+        "up": 12
+      }
+    },
+    "no_king": {
+      "positions": 1,
+      "plates": 1,
+      "families": 1,
+      "displacement": {
+        "up": 1
+      }
+    },
+    "controls": {
+      "positions": 68,
+      "plates": 47,
+      "families": 31,
+      "displacement": {
+        "down": 61,
+        "up": 7
+      }
+    }
+  },
+  "conflict": {
+    "hd_plates": 113,
+    "matched_lines": 198,
+    "forms": {
+      "子": 13,
+      "巳": 38
+    },
+    "families": 33
+  },
+  "speakers": {
+    "plates": 20,
+    "positions": 29,
+    "labels": {
+      "巳": 21,
+      "子": 8
+    },
+    "reference_editions": 1,
+    "edition_zi": 29,
+    "separate_prayer_comparisons": 2,
+    "calendar_controls": 2
+  },
+  "catalogue": {
+    "new_ids": 1196,
+    "records": 1079,
+    "by_prefix": {
+      "H": 339,
+      "HB": 612,
+      "TN": 127,
+      "UK": 75,
+      "HD": 43
+    }
+  },
+  "continuation": {
+    "index_lines": 7958,
+    "match": 3,
+    "other": 12,
+    "terminal": 1,
+    "matching_entries": 2
+  }
+}

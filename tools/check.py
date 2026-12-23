@@ -970,7 +970,7 @@ def check_archive_notes(labels):
     require(c["unmapped"]["recurring_forms"] == 114 and c["unmapped"]["three_eligible_long"] == 13,
             "Recurring signs")
     book_dir = ROOT / "notebooks"
-    notebooks = sorted(book_dir.glob("0*.ipynb"))
+    notebooks = sorted(book_dir.glob("[0-9][0-9]-*.ipynb"))
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
@@ -985,7 +985,41 @@ def check_archive_notes(labels):
     context = json.loads((RESULTS / "V5-Patch-65-context.json").read_text(encoding="utf8"))
     require(variant["public_notebooks"] == 8, "Eighth notebook")
     study = json.loads((RESULTS / "V5-Patch-66.json").read_text(encoding="utf8"))
-    require(len(notebooks) == study["public_notebooks"] == 9, "Notebook series")
+    require(study["public_notebooks"] == 9, "Ninth research notebook")
+    audit = json.loads((RESULTS / "V5-Patch-67.json").read_text(encoding="utf8"))
+    require(len(notebooks) == audit["public_notebooks"] == 10, "Notebook series")
+    require(audit["release"] == labels["99"]["name"], "Source audit release")
+    require(audit["new_readings"] == audit["training_label_changes"] == 0, "No automatic changes")
+    for cohort, entry in audit["grouping"].items():
+        expected = entry["counts"]
+        frequencies = entry["occurrences"]
+        require(sum(frequencies) == expected["positions"] and len(frequencies) == expected["plates"]
+                and all(isinstance(k, int) and k > 0 for k in frequencies), f"Position totals for {cohort}")
+        previous = []
+        for key in ("source", "ten", "eight", "six"):
+            remain = set(range(len(frequencies)))
+            groups = []
+            for indices in entry["connected"][key]:
+                members = set(indices)
+                require(len(members) == len(indices) > 1 and members <= remain, f"Partition of {cohort}")
+                remain -= members
+                groups.append(members)
+            groups.extend({i} for i in remain)
+            require(len(groups) == expected[key] and all(any(a <= b for b in groups) for a in previous),
+                    f"Connected component counts for {cohort}")
+            previous = groups
+    forecast = audit["grouping"]["forecast"]["counts"]
+    require([forecast[k] for k in ("positions", "plates", "source", "ten", "eight", "six")]
+            == [32, 22, 21, 13, 10, 6], "Forecast counts")
+    require(audit["grouping"]["before_king"]["counts"]["six"] == 1, "Related wording")
+    for key, item in audit["layout"].items():
+        require(sum(item["displacement"].values()) == item["positions"], f"Layout totals for {key}")
+    require(audit["layout"]["controls"]["displacement"] == {"down": 61, "up": 7}, "Direction controls")
+    speech = audit["speakers"]
+    require(sum(speech["labels"].values()) == speech["edition_zi"] == speech["positions"] == 29 and
+            speech["labels"]["巳"] == 21 and speech["reference_editions"] == 1, "Speaker agreement")
+    require(sum(audit["catalogue"]["by_prefix"].values()) == audit["catalogue"]["new_ids"] == 1196,
+            "Catalogue search keys")
     require(study["release"] == labels["98"]["name"], "Unseen forms release")
     require(study["new_readings"] == study["automatic_merges"] == 0, "Open readings")
     after = study["neighbors"]["after_king"]
@@ -1158,7 +1192,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 100 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 101 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

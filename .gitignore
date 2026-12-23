@@ -84,6 +84,7 @@
 !/results/V5-Patch-65.json
 !/results/V5-Patch-65-context.json
 !/results/V5-Patch-66.json
+!/results/V5-Patch-67.json
 !/notebooks/
 !/notebooks/README.md
 !/notebooks/01-archive.ipynb
@@ -95,3 +96,4 @@
 !/notebooks/07-independent-evidence.ipynb
 !/notebooks/08-variant-pairs.ipynb
 !/notebooks/09-neighbor-transfer.ipynb
+!/notebooks/10-source-dependence.ipynb

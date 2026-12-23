@@ -37,6 +37,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.10.8 | [Repeated signs and independent sources](../docs/V5-Patch-67.md) | [Anonymous source groups and label checks](V5-Patch-67.json) |
 | V5.10.7 | [A misleading neighbor](../docs/V5-Patch-66.md) | [Neighbor and transfer tests](V5-Patch-66.json) |
 | V5.10.6 | [Two forms beside the king](../docs/V5-Patch-65.md) | [Pairs](V5-Patch-65.json) · [Context](V5-Patch-65-context.json) |
 | V5.10.5 | [Counting evidence across bones](../docs/V5-Patch-64.md) | [JSON](V5-Patch-64.json) |

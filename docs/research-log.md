@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 04:38 · [V5.10.8 · Repeated signs and independent sources](V5-Patch-67.md)
+
+The H35703 sign sits below 亡 (*wú*). The visible judgment starts in another column. In 23 related sequences a separate 王 (*wáng*) introduces the judgment. Repeated wording links all ten numbered plates behind those sequences. We kept the forecast reading open and added a comparison of grouping rules.
+
+The local review also found 21 differences between archive labels and a published reading of the speaker before 占曰 (*zhān yuē*). The Reader keeps both readings visible. [Notebook 10](../notebooks/10-source-dependence.ipynb) reproduces the counts. No training labels or rankings changed.
+
 ### 01:30 · [Photographic checks on two disputed comparisons](V5-Patch-66.md#checking-the-photographs)
 
 The first views from Cambridge now connect 101 photographed fragments with 296 retained catalogue lines. Twenty-seven records carry a join or grouping warning. The Reader keeps the full line apart from the area visible on a single object.

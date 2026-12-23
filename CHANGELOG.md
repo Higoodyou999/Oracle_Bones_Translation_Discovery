@@ -6,9 +6,19 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 100 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 101 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.10 · Searching for modern words in longer inscriptions
+
+### V5.10.8 · Repeated signs and independent sources
+
+**New words** shows the effect of grouping repeated language. For the forecast sign, 32 usable positions on 22 numbered plates give six comparison groups. H35703 now has a side-by-side view of the column change, with three examples that challenge a simple boundary rule.
+
+**Reader and Dictionary** add 1,196 catalogue search keys and compare the label before 占曰 (*zhān yuē*) on 20 plates. The reader distinguishes the archive label from an edited reading. No sign was automatically relabeled.
+
+**Progress** shows a transcription conflict at 51 positions. Notebook 10 reproduces the grouping counts and the check on vertical movement. Four word comparisons remain open.
+
+[Worked notebook](notebooks/10-source-dependence.ipynb) · [Study](docs/V5-Patch-67.md) · [Results](results/V5-Patch-67.json)
 
 ### V5.10.7 · A misleading neighbor
 

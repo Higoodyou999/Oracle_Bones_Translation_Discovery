@@ -16,6 +16,7 @@ The [notebooks](../notebooks/README.md) give the methods and examples. These stu
 - [Counting evidence across bones](V5-Patch-64.md) separates a recurring sign from a large set of similar pictures. It follows the 夕 (*xī*) and 月 (*yuè*) error through nine families.
 - [Two forms beside the king](V5-Patch-65.md) compares a repeated phrase across seven families with the much weaker evidence for any one reading.
 - [A misleading neighbor](V5-Patch-66.md) follows one recurring grammatical cue through a false-positive test and explains why the strict rule accepted no known forms.
+- [Repeated signs and independent sources](V5-Patch-67.md) traces a forecast across 55 plates and checks a disputed title against the original passage structure.
 
 ## From a rubbing to a sentence
 

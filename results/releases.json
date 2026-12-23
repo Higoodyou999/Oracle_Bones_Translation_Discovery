@@ -998,5 +998,15 @@
     "series_title": "Searching for modern words in longer inscriptions",
     "patch": 7,
     "legacy_name": "V5 Patch 66"
+  },
+  "99": {
+    "name": "V5.10.8",
+    "phase": "Shang grammar and passage translation",
+    "title": "Tracing shared formulas and checking disputed speaker labels",
+    "version": 5,
+    "series": 10,
+    "series_title": "Searching for modern words in longer inscriptions",
+    "patch": 8,
+    "legacy_name": "V5 Patch 67"
   }
 }

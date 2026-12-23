@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V5.10.7** reads as phase 5, series 10, patch 7. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
+**V5.10.8** reads as phase 5, series 10, patch 8. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
@@ -12,6 +12,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 
 | Release | What changed | Original label | Run ID |
 | --- | --- | --- | --- |
+| V5.10.8 | Tracing shared formulas and checking disputed speaker labels | V5 Patch 67 | 99 |
 | V5.10.7 | Testing unfamiliar spellings and checking the sign after the king | V5 Patch 66 | 98 |
 | V5.10.6 | Comparing two written forms across thirteen families and checking the photographs | V5 Patch 65 | 97 |
 | V5.10.5 | More evidence for open readings and a closer view of each passage | V5 Patch 64 | 96 |
