@@ -883,6 +883,17 @@ def check_readings(labels):
     require(sum(a["five"] for a in health["components"] if a["z"] == "疒" and a["mode"] == "near") == 0, "Whole-form rival")
     require([figures[k] for k in ("dates", "datesN", "vertical", "starts")] == [76, 77, 3517, 3518], "Order checks")
 
+    dream = load(55)
+    require(dream["reader"]["dictionary"] - health["reader"]["dictionary"] == 35, "Dream dictionary")
+    require([dream["reader"][k] for k in ("pages", "positions", "cases")] == [50, 297, 8], "Dream passages")
+    require(dream["targets"][0]["candidate"] == "妻", "Disputed wife graph")
+    figures = dream["figures"]
+    require([figures[k] for k in ("n", "lines", "base", "imageLines", "joint", "jointLines")] == [3692, 576, 3332, 334, 3415, 381], "Hidden passages")
+    require(figures["joint"] == figures["base"] + figures["gain"] - figures["lost"], "Context gains")
+    require([figures[k] for k in ("agreement", "complete", "blank", "positions", "valid", "verified")] == [79, 77, 21, 251, 233, 0], "Reading limits")
+    require([figures[k] for k in ("words", "right", "dates", "days", "rescued", "dropped")] == [381, 361, 261, 264, 12, 7], "Dream checks")
+    require([row["hit"] for row in dream["clipping"] if row["group"] == "marker"] == [46, 10, 3, 0], "Clipped bird forms")
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
@@ -927,7 +938,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 88 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 89 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

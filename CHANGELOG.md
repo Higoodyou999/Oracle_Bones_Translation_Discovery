@@ -6,9 +6,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 88 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 89 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.7 · Disputed readings across inscriptions
+
+### V5.8.5 · Whom did the king dream of? Testing 妻 and 敏 on H17382
+
+The king dreamed of … whom? A likely copy made **妻** (*qī*, wife) look more certain than it is on H17382. Compare the alternative **敏** (*mǐn*) and a weather use of the same wife-shaped graph on H10145. The reader lets you remove the copy and change the words visible to the model.
+
+With all labels hidden, grammar improved exact readings from 334 to 381 of 576 known passages. The reader adds 50 drafts and 35 phrases. The last word on H17382 is still missing. [Read the study](docs/V5-Patch-55.md) · [Check the measurements](results/V5-Patch-55.json)
 
 ### V5.8.4 · A drum beside a sickness sign. What happened to Fu Hao?
 

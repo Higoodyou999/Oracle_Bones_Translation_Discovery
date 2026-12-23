@@ -878,5 +878,15 @@
     "series_title": "Chinese readings for recurring signs",
     "patch": 4,
     "legacy_name": "V5 Patch 54"
+  },
+  "87": {
+    "name": "V5.8.5",
+    "phase": "Shang grammar and passage translation",
+    "title": "Whom did the king dream of? Testing 妻 and 敏 on H17382",
+    "version": 5,
+    "series": 8,
+    "series_title": "Chinese readings for recurring signs",
+    "patch": 5,
+    "legacy_name": "V5 Patch 55"
   }
 }

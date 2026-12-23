@@ -1,0 +1,1731 @@
+{
+  "release": "V5.8.5",
+  "scope": "Known controls use archive labels. Image and language tests can share cases. Accuracy on a reference task cannot be used as a probability for an unlabelled word.",
+  "reader": {
+    "cases": 8,
+    "positions": 297,
+    "pages": 50,
+    "archive": 17150,
+    "records": 44,
+    "objects": 42,
+    "changes": 83,
+    "open": 1,
+    "dictionary": 973,
+    "revisited": 0
+  },
+  "passage_order_change": false,
+  "targets": [
+    {
+      "bone": "H17382",
+      "part": "spouse",
+      "candidate": "妻",
+      "reading": "qī"
+    },
+    {
+      "bone": "H17382",
+      "part": "birth",
+      "candidate": "娩",
+      "reading": "miǎn"
+    },
+    {
+      "bone": "H17388",
+      "part": "bird",
+      "candidate": "唯",
+      "reading": "wéi"
+    },
+    {
+      "bone": "H17411",
+      "part": "count",
+      "candidate": "告",
+      "reading": "gào"
+    },
+    {
+      "bone": "H17403",
+      "part": "dream",
+      "candidate": "王",
+      "reading": "wáng"
+    },
+    {
+      "bone": "H17351",
+      "part": "broken",
+      "candidate": "唯",
+      "reading": "wéi"
+    },
+    {
+      "bone": "H16876",
+      "part": "days",
+      "candidate": "禍",
+      "reading": "huò"
+    },
+    {
+      "bone": "H14462",
+      "part": "rain",
+      "candidate": "岳",
+      "reading": "yuè"
+    }
+  ],
+  "figures": {
+    "n": 3692,
+    "lines": 576,
+    "base": 3332,
+    "imageLines": 334,
+    "joint": 3415,
+    "jointLines": 381,
+    "gain": 116,
+    "lost": 33,
+    "back": 3278,
+    "empty": 3359,
+    "agreement": 79,
+    "complete": 77,
+    "blank": 21,
+    "valid": 233,
+    "positions": 251,
+    "pairs": 56,
+    "pairCorrect": 55,
+    "absent": 4,
+    "mix": 0,
+    "bird": 46,
+    "birds": 65,
+    "fp": 11,
+    "words": 381,
+    "right": 361,
+    "days": 264,
+    "dates": 261,
+    "accepted": 209,
+    "acceptedGood": 200,
+    "retained": 3409,
+    "stage": 3679,
+    "rescued": 12,
+    "dropped": 7,
+    "verified": 0
+  },
+  "models": [
+    {
+      "task": "cal",
+      "method": "image",
+      "n": 913,
+      "lines": 144,
+      "hit": 823,
+      "five": 887,
+      "perfect": 73,
+      "gain": 0,
+      "lost": 0,
+      "changed": 0
+    },
+    {
+      "task": "cal",
+      "method": "first",
+      "n": 913,
+      "lines": 144,
+      "hit": 847,
+      "five": 893,
+      "perfect": 91,
+      "gain": 29,
+      "lost": 5,
+      "changed": 47
+    },
+    {
+      "task": "cal",
+      "method": "second",
+      "n": 913,
+      "lines": 144,
+      "hit": 849,
+      "five": 893,
+      "perfect": 94,
+      "gain": 30,
+      "lost": 4,
+      "changed": 46
+    },
+    {
+      "task": "cal",
+      "method": "third",
+      "n": 913,
+      "lines": 144,
+      "hit": 849,
+      "five": 893,
+      "perfect": 94,
+      "gain": 31,
+      "lost": 5,
+      "changed": 48
+    },
+    {
+      "task": "cal",
+      "method": "reverse",
+      "n": 913,
+      "lines": 144,
+      "hit": 809,
+      "five": 881,
+      "perfect": 73,
+      "gain": 6,
+      "lost": 20,
+      "changed": 42
+    },
+    {
+      "task": "cal",
+      "method": "empty",
+      "n": 913,
+      "lines": 144,
+      "hit": 833,
+      "five": 885,
+      "perfect": 80,
+      "gain": 13,
+      "lost": 3,
+      "changed": 23
+    },
+    {
+      "task": "held",
+      "method": "image",
+      "n": 3692,
+      "lines": 576,
+      "hit": 3332,
+      "five": 3571,
+      "perfect": 334,
+      "gain": 0,
+      "lost": 0,
+      "changed": 0
+    },
+    {
+      "task": "held",
+      "method": "first",
+      "n": 3692,
+      "lines": 576,
+      "hit": 3415,
+      "five": 3599,
+      "perfect": 381,
+      "gain": 116,
+      "lost": 33,
+      "changed": 202
+    },
+    {
+      "task": "held",
+      "method": "second",
+      "n": 3692,
+      "lines": 576,
+      "hit": 3421,
+      "five": 3600,
+      "perfect": 384,
+      "gain": 118,
+      "lost": 29,
+      "changed": 201
+    },
+    {
+      "task": "held",
+      "method": "third",
+      "n": 3692,
+      "lines": 576,
+      "hit": 3422,
+      "five": 3598,
+      "perfect": 384,
+      "gain": 121,
+      "lost": 31,
+      "changed": 204
+    },
+    {
+      "task": "held",
+      "method": "reverse",
+      "n": 3692,
+      "lines": 576,
+      "hit": 3278,
+      "five": 3556,
+      "perfect": 310,
+      "gain": 28,
+      "lost": 82,
+      "changed": 176
+    },
+    {
+      "task": "held",
+      "method": "empty",
+      "n": 3692,
+      "lines": 576,
+      "hit": 3359,
+      "five": 3582,
+      "perfect": 343,
+      "gain": 44,
+      "lost": 17,
+      "changed": 110
+    },
+    {
+      "task": "long",
+      "method": "image",
+      "n": 868,
+      "lines": 72,
+      "hit": 780,
+      "five": 838,
+      "perfect": 24,
+      "gain": 0,
+      "lost": 0,
+      "changed": 0
+    },
+    {
+      "task": "long",
+      "method": "first",
+      "n": 868,
+      "lines": 72,
+      "hit": 800,
+      "five": 846,
+      "perfect": 32,
+      "gain": 29,
+      "lost": 9,
+      "changed": 52
+    },
+    {
+      "task": "long",
+      "method": "second",
+      "n": 868,
+      "lines": 72,
+      "hit": 800,
+      "five": 846,
+      "perfect": 32,
+      "gain": 27,
+      "lost": 7,
+      "changed": 50
+    },
+    {
+      "task": "long",
+      "method": "third",
+      "n": 868,
+      "lines": 72,
+      "hit": 800,
+      "five": 845,
+      "perfect": 32,
+      "gain": 27,
+      "lost": 7,
+      "changed": 48
+    },
+    {
+      "task": "long",
+      "method": "reverse",
+      "n": 868,
+      "lines": 72,
+      "hit": 761,
+      "five": 839,
+      "perfect": 16,
+      "gain": 5,
+      "lost": 24,
+      "changed": 48
+    },
+    {
+      "task": "long",
+      "method": "empty",
+      "n": 868,
+      "lines": 72,
+      "hit": 784,
+      "five": 840,
+      "perfect": 26,
+      "gain": 8,
+      "lost": 4,
+      "changed": 24
+    }
+  ],
+  "vision": [
+    {
+      "task": "held",
+      "view": "first",
+      "n": 3692,
+      "lines": 576,
+      "hit": 3333,
+      "five": 3571,
+      "covered": 3672,
+      "perfect": 334
+    },
+    {
+      "task": "held",
+      "view": "base",
+      "n": 3692,
+      "lines": 576,
+      "hit": 3305,
+      "five": 3556,
+      "covered": 3672,
+      "perfect": 319
+    },
+    {
+      "task": "held",
+      "view": "draw",
+      "n": 3692,
+      "lines": 576,
+      "hit": 3096,
+      "five": 3567,
+      "covered": 3672,
+      "perfect": 233
+    },
+    {
+      "task": "held",
+      "view": "rub",
+      "n": 3692,
+      "lines": 576,
+      "hit": 2527,
+      "five": 3289,
+      "covered": 3672,
+      "perfect": 100
+    },
+    {
+      "task": "calibration",
+      "view": "first",
+      "n": 913,
+      "lines": 144,
+      "hit": 823,
+      "five": 887,
+      "covered": 909,
+      "perfect": 73
+    },
+    {
+      "task": "calibration",
+      "view": "base",
+      "n": 913,
+      "lines": 144,
+      "hit": 812,
+      "five": 883,
+      "covered": 909,
+      "perfect": 68
+    },
+    {
+      "task": "calibration",
+      "view": "draw",
+      "n": 913,
+      "lines": 144,
+      "hit": 763,
+      "five": 885,
+      "covered": 909,
+      "perfect": 46
+    },
+    {
+      "task": "calibration",
+      "view": "rub",
+      "n": 913,
+      "lines": 144,
+      "hit": 646,
+      "five": 811,
+      "covered": 909,
+      "perfect": 33
+    },
+    {
+      "task": "all",
+      "view": "first",
+      "n": 5763,
+      "lines": 5763,
+      "hit": 5137,
+      "five": 5547,
+      "covered": 5733,
+      "perfect": 5137
+    },
+    {
+      "task": "all",
+      "view": "base",
+      "n": 5763,
+      "lines": 5763,
+      "hit": 5078,
+      "five": 5522,
+      "covered": 5733,
+      "perfect": 5078
+    },
+    {
+      "task": "all",
+      "view": "draw",
+      "n": 5763,
+      "lines": 5763,
+      "hit": 4756,
+      "five": 5538,
+      "covered": 5733,
+      "perfect": 4756
+    },
+    {
+      "task": "all",
+      "view": "rub",
+      "n": 5763,
+      "lines": 5763,
+      "hit": 3861,
+      "five": 5060,
+      "covered": 5733,
+      "perfect": 3861
+    }
+  ],
+  "agreement": [
+    {
+      "group": "held",
+      "n": 576,
+      "exact": 381,
+      "lo": "0.6219",
+      "hi": "0.6989",
+      "signs": 3692,
+      "hits": 3415
+    },
+    {
+      "group": "phrase-unseen",
+      "n": 454,
+      "exact": 267,
+      "lo": "0.5423",
+      "hi": "0.6325",
+      "signs": 3152,
+      "hits": 2886
+    },
+    {
+      "group": "phrase-known",
+      "n": 122,
+      "exact": 114,
+      "lo": "0.8759",
+      "hi": "0.9664",
+      "signs": 540,
+      "hits": 529
+    },
+    {
+      "group": "all-agree",
+      "n": 79,
+      "exact": 77,
+      "lo": "0.9123",
+      "hi": "0.993",
+      "signs": 358,
+      "hits": 356
+    },
+    {
+      "group": "all-agree-new",
+      "n": 38,
+      "exact": 36,
+      "lo": "0.8271",
+      "hi": "0.9854",
+      "signs": 187,
+      "hits": 185
+    },
+    {
+      "group": "all-agree-seen",
+      "n": 41,
+      "exact": 41,
+      "lo": "0.9143",
+      "hi": "1.0",
+      "signs": 171,
+      "hits": 171
+    },
+    {
+      "group": "all-stable",
+      "n": 347,
+      "exact": 289,
+      "lo": "0.79",
+      "hi": "0.8684",
+      "signs": 2035,
+      "hits": 1969
+    },
+    {
+      "group": "all-new-stable",
+      "n": 242,
+      "exact": 188,
+      "lo": "0.7203",
+      "hi": "0.8248",
+      "signs": 1573,
+      "hits": 1512
+    },
+    {
+      "group": "agree-3",
+      "n": 2,
+      "exact": 2,
+      "lo": "0.3424",
+      "hi": "1.0",
+      "signs": 6,
+      "hits": 6
+    },
+    {
+      "group": "agree-7",
+      "n": 3,
+      "exact": 3,
+      "lo": "0.4385",
+      "hi": "1.0",
+      "signs": 21,
+      "hits": 21
+    },
+    {
+      "group": "strong",
+      "n": 76,
+      "exact": 76,
+      "lo": "0.9519",
+      "hi": "1.0",
+      "signs": 345,
+      "hits": 345
+    },
+    {
+      "group": "ten-days",
+      "n": 6,
+      "exact": 5,
+      "lo": "0.4365",
+      "hi": "0.9699",
+      "signs": 39,
+      "hits": 38
+    },
+    {
+      "group": "long",
+      "n": 72,
+      "exact": 32,
+      "lo": "0.3354",
+      "hi": "0.5591",
+      "signs": 868,
+      "hits": 800
+    },
+    {
+      "group": "long-new",
+      "n": 72,
+      "exact": 32,
+      "lo": "0.3354",
+      "hi": "0.5591",
+      "signs": 868,
+      "hits": 800
+    }
+  ],
+  "clipping": [
+    {
+      "crop": "whole",
+      "group": "all",
+      "n": 23341,
+      "families": 1578,
+      "hit": 20150,
+      "five": 22080,
+      "draw": 20360,
+      "rub": 16258,
+      "called": 57,
+      "near5": 356
+    },
+    {
+      "crop": "whole",
+      "group": "clipped-control",
+      "n": 1311,
+      "families": 632,
+      "hit": 1074,
+      "five": 1220,
+      "draw": 1102,
+      "rub": 860,
+      "called": 53,
+      "near5": 113
+    },
+    {
+      "crop": "whole",
+      "group": "bird",
+      "n": 161,
+      "families": 125,
+      "hit": 107,
+      "five": 136,
+      "draw": 112,
+      "rub": 77,
+      "called": 53,
+      "near5": 98
+    },
+    {
+      "crop": "whole",
+      "group": "marker",
+      "n": 65,
+      "families": 55,
+      "hit": 46,
+      "five": 58,
+      "draw": 49,
+      "rub": 41,
+      "called": 46,
+      "near5": 58
+    },
+    {
+      "crop": "whole",
+      "group": "hard",
+      "n": 96,
+      "families": 73,
+      "hit": 61,
+      "five": 78,
+      "draw": 63,
+      "rub": 36,
+      "called": 7,
+      "near5": 40
+    },
+    {
+      "crop": "whole",
+      "group": "other",
+      "n": 23180,
+      "families": 1577,
+      "hit": 20043,
+      "five": 21944,
+      "draw": 20248,
+      "rub": 16181,
+      "called": 4,
+      "near5": 258
+    },
+    {
+      "crop": "upper24",
+      "group": "all",
+      "n": 1311,
+      "families": 632,
+      "hit": 744,
+      "five": 1055,
+      "draw": 713,
+      "rub": 564,
+      "called": 22,
+      "near5": 59
+    },
+    {
+      "crop": "upper24",
+      "group": "clipped-control",
+      "n": 1311,
+      "families": 632,
+      "hit": 744,
+      "five": 1055,
+      "draw": 713,
+      "rub": 564,
+      "called": 22,
+      "near5": 59
+    },
+    {
+      "crop": "upper24",
+      "group": "bird",
+      "n": 161,
+      "families": 125,
+      "hit": 30,
+      "five": 87,
+      "draw": 30,
+      "rub": 27,
+      "called": 21,
+      "near5": 53
+    },
+    {
+      "crop": "upper24",
+      "group": "marker",
+      "n": 65,
+      "families": 55,
+      "hit": 10,
+      "five": 31,
+      "draw": 8,
+      "rub": 13,
+      "called": 10,
+      "near5": 31
+    },
+    {
+      "crop": "upper24",
+      "group": "hard",
+      "n": 96,
+      "families": 73,
+      "hit": 20,
+      "five": 56,
+      "draw": 22,
+      "rub": 14,
+      "called": 11,
+      "near5": 22
+    },
+    {
+      "crop": "upper24",
+      "group": "other",
+      "n": 1150,
+      "families": 557,
+      "hit": 714,
+      "five": 968,
+      "draw": 683,
+      "rub": 537,
+      "called": 1,
+      "near5": 6
+    },
+    {
+      "crop": "upper38",
+      "group": "all",
+      "n": 1311,
+      "families": 632,
+      "hit": 401,
+      "five": 763,
+      "draw": 383,
+      "rub": 325,
+      "called": 10,
+      "near5": 48
+    },
+    {
+      "crop": "upper38",
+      "group": "clipped-control",
+      "n": 1311,
+      "families": 632,
+      "hit": 401,
+      "five": 763,
+      "draw": 383,
+      "rub": 325,
+      "called": 10,
+      "near5": 48
+    },
+    {
+      "crop": "upper38",
+      "group": "bird",
+      "n": 161,
+      "families": 125,
+      "hit": 10,
+      "five": 47,
+      "draw": 14,
+      "rub": 12,
+      "called": 9,
+      "near5": 42
+    },
+    {
+      "crop": "upper38",
+      "group": "marker",
+      "n": 65,
+      "families": 55,
+      "hit": 3,
+      "five": 21,
+      "draw": 4,
+      "rub": 6,
+      "called": 3,
+      "near5": 21
+    },
+    {
+      "crop": "upper38",
+      "group": "hard",
+      "n": 96,
+      "families": 73,
+      "hit": 7,
+      "five": 26,
+      "draw": 10,
+      "rub": 6,
+      "called": 6,
+      "near5": 21
+    },
+    {
+      "crop": "upper38",
+      "group": "other",
+      "n": 1150,
+      "families": 557,
+      "hit": 391,
+      "five": 716,
+      "draw": 369,
+      "rub": 313,
+      "called": 1,
+      "near5": 6
+    },
+    {
+      "crop": "upper52",
+      "group": "all",
+      "n": 1311,
+      "families": 632,
+      "hit": 181,
+      "five": 482,
+      "draw": 212,
+      "rub": 160,
+      "called": 1,
+      "near5": 24
+    },
+    {
+      "crop": "upper52",
+      "group": "clipped-control",
+      "n": 1311,
+      "families": 632,
+      "hit": 181,
+      "five": 482,
+      "draw": 212,
+      "rub": 160,
+      "called": 1,
+      "near5": 24
+    },
+    {
+      "crop": "upper52",
+      "group": "bird",
+      "n": 161,
+      "families": 125,
+      "hit": 2,
+      "five": 19,
+      "draw": 8,
+      "rub": 4,
+      "called": 1,
+      "near5": 20
+    },
+    {
+      "crop": "upper52",
+      "group": "marker",
+      "n": 65,
+      "families": 55,
+      "hit": 0,
+      "five": 10,
+      "draw": 1,
+      "rub": 2,
+      "called": 0,
+      "near5": 10
+    },
+    {
+      "crop": "upper52",
+      "group": "hard",
+      "n": 96,
+      "families": 73,
+      "hit": 2,
+      "five": 9,
+      "draw": 7,
+      "rub": 2,
+      "called": 1,
+      "near5": 10
+    },
+    {
+      "crop": "upper52",
+      "group": "other",
+      "n": 1150,
+      "families": 557,
+      "hit": 179,
+      "five": 463,
+      "draw": 204,
+      "rub": 156,
+      "called": 0,
+      "near5": 4
+    }
+  ],
+  "days": [
+    {
+      "group": "held",
+      "n": 576,
+      "date": 264,
+      "initial": 247,
+      "forced": 261,
+      "forward": 264,
+      "accepted": 209,
+      "good": 200,
+      "false": 7
+    },
+    {
+      "group": "vertical",
+      "n": 523,
+      "date": 248,
+      "initial": 233,
+      "forced": 245,
+      "forward": 248,
+      "accepted": 209,
+      "good": 200,
+      "false": 7
+    },
+    {
+      "group": "gui",
+      "n": 42,
+      "date": 41,
+      "initial": 41,
+      "forced": 41,
+      "forward": 41,
+      "accepted": 29,
+      "good": 28,
+      "false": 1
+    },
+    {
+      "group": "stem",
+      "n": 264,
+      "date": 264,
+      "initial": 247,
+      "forced": 261,
+      "forward": 264,
+      "accepted": 202,
+      "good": 200,
+      "false": 0
+    },
+    {
+      "group": "no",
+      "n": 312,
+      "date": 0,
+      "initial": 0,
+      "forced": 0,
+      "forward": 0,
+      "accepted": 7,
+      "good": 0,
+      "false": 7
+    },
+    {
+      "group": "clue",
+      "n": 226,
+      "date": 217,
+      "initial": 204,
+      "forced": 215,
+      "forward": 217,
+      "accepted": 209,
+      "good": 200,
+      "false": 7
+    }
+  ],
+  "roles": [
+    {
+      "mode": "picture",
+      "method": "mass",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 239,
+      "okweather": 123,
+      "balanced": "0.9428"
+    },
+    {
+      "mode": "picture",
+      "method": "adjusted",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 228,
+      "okweather": 124,
+      "balanced": "0.9242"
+    },
+    {
+      "mode": "picture",
+      "method": "learned",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 233,
+      "okweather": 128,
+      "balanced": "0.9493"
+    },
+    {
+      "mode": "left",
+      "method": "mass",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 233,
+      "okweather": 124,
+      "balanced": "0.9343"
+    },
+    {
+      "mode": "left",
+      "method": "adjusted",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 221,
+      "okweather": 121,
+      "balanced": "0.8989"
+    },
+    {
+      "mode": "left",
+      "method": "learned",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 232,
+      "okweather": 124,
+      "balanced": "0.9323"
+    },
+    {
+      "mode": "right",
+      "method": "mass",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 184,
+      "okweather": 125,
+      "balanced": "0.8389"
+    },
+    {
+      "mode": "right",
+      "method": "adjusted",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 163,
+      "okweather": 130,
+      "balanced": "0.815"
+    },
+    {
+      "mode": "right",
+      "method": "learned",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 172,
+      "okweather": 129,
+      "balanced": "0.8295"
+    },
+    {
+      "mode": "short",
+      "method": "mass",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 237,
+      "okweather": 125,
+      "balanced": "0.9462"
+    },
+    {
+      "mode": "short",
+      "method": "adjusted",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 225,
+      "okweather": 123,
+      "balanced": "0.9144"
+    },
+    {
+      "mode": "short",
+      "method": "learned",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 232,
+      "okweather": 129,
+      "balanced": "0.951"
+    },
+    {
+      "mode": "empty",
+      "method": "mass",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 191,
+      "okweather": 111,
+      "balanced": "0.8008"
+    },
+    {
+      "mode": "empty",
+      "method": "adjusted",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 107,
+      "okweather": 126,
+      "balanced": "0.6867"
+    },
+    {
+      "mode": "empty",
+      "method": "learned",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 191,
+      "okweather": 111,
+      "balanced": "0.8008"
+    },
+    {
+      "mode": "reverse",
+      "method": "mass",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 228,
+      "okweather": 11,
+      "balanced": "0.5026"
+    },
+    {
+      "mode": "reverse",
+      "method": "adjusted",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 170,
+      "okweather": 83,
+      "balanced": "0.6538"
+    },
+    {
+      "mode": "reverse",
+      "method": "learned",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 223,
+      "okweather": 11,
+      "balanced": "0.4925"
+    },
+    {
+      "mode": "first",
+      "method": "mass",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 233,
+      "okweather": 122,
+      "balanced": "0.9269"
+    },
+    {
+      "mode": "first",
+      "method": "adjusted",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 206,
+      "okweather": 128,
+      "balanced": "0.8946"
+    },
+    {
+      "mode": "first",
+      "method": "learned",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 229,
+      "okweather": 125,
+      "balanced": "0.93"
+    },
+    {
+      "mode": "reference",
+      "method": "mass",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 240,
+      "okweather": 125,
+      "balanced": "0.9522"
+    },
+    {
+      "mode": "reference",
+      "method": "adjusted",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 230,
+      "okweather": 125,
+      "balanced": "0.932"
+    },
+    {
+      "mode": "reference",
+      "method": "learned",
+      "n": 381,
+      "families": 347,
+      "people": 247,
+      "weather": 134,
+      "okperson": 235,
+      "okweather": 128,
+      "balanced": "0.9533"
+    }
+  ],
+  "ending": [
+    {
+      "group": "held",
+      "method": "whole",
+      "n": 381,
+      "objects": 347,
+      "correct": 361,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "held",
+      "method": "pad",
+      "n": 381,
+      "objects": 347,
+      "correct": 356,
+      "gain": 3,
+      "loss": 8
+    },
+    {
+      "group": "held",
+      "method": "cut",
+      "n": 381,
+      "objects": 347,
+      "correct": 246,
+      "gain": 1,
+      "loss": 116
+    },
+    {
+      "group": "held",
+      "method": "bird",
+      "n": 381,
+      "objects": 347,
+      "correct": 361,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "held",
+      "method": "negative",
+      "n": 2,
+      "objects": 2,
+      "correct": 2,
+      "gain": 1,
+      "loss": 0
+    },
+    {
+      "group": "held",
+      "method": "affirmative",
+      "n": 2,
+      "objects": 2,
+      "correct": 1,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "held",
+      "method": "harvest",
+      "n": 2,
+      "objects": 2,
+      "correct": 2,
+      "gain": 1,
+      "loss": 0
+    },
+    {
+      "group": "held",
+      "method": "harvest-negative",
+      "n": 2,
+      "objects": 2,
+      "correct": 2,
+      "gain": 1,
+      "loss": 0
+    },
+    {
+      "group": "held",
+      "method": "known-tail",
+      "n": 2,
+      "objects": 2,
+      "correct": 1,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "other",
+      "method": "whole",
+      "n": 1240,
+      "objects": 707,
+      "correct": 1140,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "other",
+      "method": "pad",
+      "n": 1240,
+      "objects": 707,
+      "correct": 1081,
+      "gain": 19,
+      "loss": 78
+    },
+    {
+      "group": "other",
+      "method": "cut",
+      "n": 1240,
+      "objects": 707,
+      "correct": 504,
+      "gain": 27,
+      "loss": 663
+    },
+    {
+      "group": "other",
+      "method": "bird",
+      "n": 1240,
+      "objects": 707,
+      "correct": 1140,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "other",
+      "method": "negative",
+      "n": 8,
+      "objects": 6,
+      "correct": 3,
+      "gain": 0,
+      "loss": 4
+    },
+    {
+      "group": "other",
+      "method": "affirmative",
+      "n": 8,
+      "objects": 6,
+      "correct": 5,
+      "gain": 0,
+      "loss": 2
+    },
+    {
+      "group": "other",
+      "method": "harvest",
+      "n": 8,
+      "objects": 6,
+      "correct": 8,
+      "gain": 1,
+      "loss": 0
+    },
+    {
+      "group": "other",
+      "method": "harvest-negative",
+      "n": 8,
+      "objects": 6,
+      "correct": 4,
+      "gain": 0,
+      "loss": 3
+    },
+    {
+      "group": "other",
+      "method": "known-tail",
+      "n": 8,
+      "objects": 6,
+      "correct": 6,
+      "gain": 0,
+      "loss": 1
+    },
+    {
+      "group": "tail",
+      "method": "whole",
+      "n": 10,
+      "objects": 8,
+      "correct": 8,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "tail",
+      "method": "pad",
+      "n": 10,
+      "objects": 8,
+      "correct": 9,
+      "gain": 2,
+      "loss": 1
+    },
+    {
+      "group": "tail",
+      "method": "cut",
+      "n": 10,
+      "objects": 8,
+      "correct": 7,
+      "gain": 0,
+      "loss": 1
+    },
+    {
+      "group": "tail",
+      "method": "bird",
+      "n": 10,
+      "objects": 8,
+      "correct": 8,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "tail",
+      "method": "negative",
+      "n": 10,
+      "objects": 8,
+      "correct": 5,
+      "gain": 1,
+      "loss": 4
+    },
+    {
+      "group": "tail",
+      "method": "affirmative",
+      "n": 10,
+      "objects": 8,
+      "correct": 6,
+      "gain": 0,
+      "loss": 2
+    },
+    {
+      "group": "tail",
+      "method": "harvest",
+      "n": 10,
+      "objects": 8,
+      "correct": 10,
+      "gain": 2,
+      "loss": 0
+    },
+    {
+      "group": "tail",
+      "method": "harvest-negative",
+      "n": 10,
+      "objects": 8,
+      "correct": 6,
+      "gain": 1,
+      "loss": 3
+    },
+    {
+      "group": "tail",
+      "method": "known-tail",
+      "n": 10,
+      "objects": 8,
+      "correct": 7,
+      "gain": 0,
+      "loss": 1
+    },
+    {
+      "group": "rainTail",
+      "method": "whole",
+      "n": 3,
+      "objects": 3,
+      "correct": 3,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "rainTail",
+      "method": "pad",
+      "n": 3,
+      "objects": 3,
+      "correct": 2,
+      "gain": 0,
+      "loss": 1
+    },
+    {
+      "group": "rainTail",
+      "method": "cut",
+      "n": 3,
+      "objects": 3,
+      "correct": 3,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "rainTail",
+      "method": "bird",
+      "n": 3,
+      "objects": 3,
+      "correct": 3,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "rainTail",
+      "method": "negative",
+      "n": 3,
+      "objects": 3,
+      "correct": 3,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "rainTail",
+      "method": "affirmative",
+      "n": 3,
+      "objects": 3,
+      "correct": 3,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "rainTail",
+      "method": "harvest",
+      "n": 3,
+      "objects": 3,
+      "correct": 3,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "rainTail",
+      "method": "harvest-negative",
+      "n": 3,
+      "objects": 3,
+      "correct": 3,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "rainTail",
+      "method": "known-tail",
+      "n": 3,
+      "objects": 3,
+      "correct": 3,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "nameTail",
+      "method": "whole",
+      "n": 7,
+      "objects": 5,
+      "correct": 5,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "nameTail",
+      "method": "pad",
+      "n": 7,
+      "objects": 5,
+      "correct": 7,
+      "gain": 2,
+      "loss": 0
+    },
+    {
+      "group": "nameTail",
+      "method": "cut",
+      "n": 7,
+      "objects": 5,
+      "correct": 4,
+      "gain": 0,
+      "loss": 1
+    },
+    {
+      "group": "nameTail",
+      "method": "bird",
+      "n": 7,
+      "objects": 5,
+      "correct": 5,
+      "gain": 0,
+      "loss": 0
+    },
+    {
+      "group": "nameTail",
+      "method": "negative",
+      "n": 7,
+      "objects": 5,
+      "correct": 2,
+      "gain": 1,
+      "loss": 4
+    },
+    {
+      "group": "nameTail",
+      "method": "affirmative",
+      "n": 7,
+      "objects": 5,
+      "correct": 3,
+      "gain": 0,
+      "loss": 2
+    },
+    {
+      "group": "nameTail",
+      "method": "harvest",
+      "n": 7,
+      "objects": 5,
+      "correct": 7,
+      "gain": 2,
+      "loss": 0
+    },
+    {
+      "group": "nameTail",
+      "method": "harvest-negative",
+      "n": 7,
+      "objects": 5,
+      "correct": 3,
+      "gain": 1,
+      "loss": 3
+    },
+    {
+      "group": "nameTail",
+      "method": "known-tail",
+      "n": 7,
+      "objects": 5,
+      "correct": 4,
+      "gain": 0,
+      "loss": 1
+    }
+  ],
+  "retention": [
+    {
+      "name": "vision",
+      "lines": 575,
+      "n": 3679,
+      "hits": 3321,
+      "exact": 334,
+      "rescued": 32,
+      "lost": 115
+    },
+    {
+      "name": "joint",
+      "lines": 575,
+      "n": 3679,
+      "hits": 3404,
+      "exact": 381,
+      "rescued": 0,
+      "lost": 0
+    },
+    {
+      "name": "supported",
+      "lines": 575,
+      "n": 3679,
+      "hits": 3402,
+      "exact": 377,
+      "rescued": 14,
+      "lost": 16
+    },
+    {
+      "name": "traced",
+      "lines": 575,
+      "n": 3679,
+      "hits": 3409,
+      "exact": 382,
+      "rescued": 12,
+      "lost": 7
+    },
+    {
+      "name": "two",
+      "lines": 575,
+      "n": 3679,
+      "hits": 3399,
+      "exact": 376,
+      "rescued": 11,
+      "lost": 16
+    }
+  ],
+  "pairs": [
+    {
+      "group": "all",
+      "n": 341,
+      "agree": 162,
+      "strong": 158,
+      "strongHit": 156,
+      "agreeHit": 160,
+      "visual": 315,
+      "visualFive": 335,
+      "words": 165,
+      "wordsFive": 229,
+      "fusion": 313,
+      "fusionFive": 332,
+      "omitted": 308,
+      "omittedFive": 331
+    },
+    {
+      "group": "two",
+      "n": 341,
+      "agree": 74,
+      "strong": 56,
+      "strongHit": 55,
+      "agreeHit": 73,
+      "visual": 284,
+      "visualFive": 325,
+      "words": 82,
+      "wordsFive": 171,
+      "fusion": 283,
+      "fusionFive": 322,
+      "omitted": 274,
+      "omittedFive": 324
+    },
+    {
+      "group": "excluded-all",
+      "n": 341,
+      "agree": 6,
+      "strong": 6,
+      "strongHit": 0,
+      "agreeHit": 0,
+      "visual": 0,
+      "visualFive": 0,
+      "words": 0,
+      "wordsFive": 0,
+      "fusion": 0,
+      "fusionFive": 0,
+      "omitted": 0,
+      "omittedFive": 0
+    },
+    {
+      "group": "excluded-two",
+      "n": 341,
+      "agree": 4,
+      "strong": 4,
+      "strongHit": 0,
+      "agreeHit": 0,
+      "visual": 0,
+      "visualFive": 0,
+      "words": 0,
+      "wordsFive": 0,
+      "fusion": 0,
+      "fusionFive": 0,
+      "omitted": 0,
+      "omittedFive": 0
+    },
+    {
+      "group": "mixed",
+      "n": 341,
+      "agree": 20,
+      "strong": 0,
+      "strongHit": 0,
+      "agreeHit": 10,
+      "visual": 87,
+      "visualFive": 204,
+      "words": 29,
+      "wordsFive": 83,
+      "fusion": 117,
+      "fusionFive": 216,
+      "omitted": 99,
+      "omittedFive": 204
+    }
+  ],
+  "note": "Character proposals and local recoveries. No new decipherment. Each source family is held together. The blank-line test supplies boxes, passage boundaries and order. Printed readings are editorial checks. The role study tests a subsequent idea prompted by the literature."
+}

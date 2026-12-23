@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 08:49 · A word in a dream and a word about rain
+
+[V5.8.5](V5-Patch-55.md) restores most of a locally blank line on H17382. The first guess in a broad image search was 妻 (*qī*, wife). Removing a likely copy of the target dropped it to second, and restricting the gallery to numbered sources outside the archive put it twelfth. Allowing other identified local plates brought 敏 (*mǐn*) on H532 to the front. The object of the dream is still open.
+
+On H10145, a published reading of the same wife-shaped graph as 霋 (*qī*, rain clearing) fits a harvest question. Changing the following sign from 獲 (*huò*) to 隹 (*zhuī*, read *wéi*) switched the model’s choice from a person to weather. The grammar pass recovered 116 known signs and displaced 33. Keeping picture matches supported by numbered sources rescued another 12 and lost seven on a separate follow-up excluding H10145. The reader adds 50 passage drafts, a comparison of possible copies and 35 phrases.
+
 ### 07:57 · Two disputed signs in one passage
 
 [V5.8.4](V5-Patch-54.md) compares the wide mark above 延 (*yán*) on H17391 with 壴 (*zhù*) beside 疒 (*nè*). The model identified both regions at seven cuts. Removing the closest four source groups pushed the right component to third at the main cut. A cautious gloss is 疾 (*jí*, illness). Liu Ying had proposed a compound here. The word and the middle strokes remain unresolved.
