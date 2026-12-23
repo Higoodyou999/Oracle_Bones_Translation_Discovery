@@ -918,5 +918,35 @@
     "series_title": "Chinese readings for recurring signs",
     "patch": 8,
     "legacy_name": "V5 Patch 58"
+  },
+  "91": {
+    "name": "V5.9.1",
+    "phase": "Shang grammar and passage translation",
+    "title": "When does the rubbing support a proposed word?",
+    "version": 5,
+    "series": 9,
+    "series_title": "Testing word readings against the original images",
+    "patch": 1,
+    "legacy_name": "V5 Patch 59"
+  },
+  "92": {
+    "name": "V5.10.1",
+    "phase": "Shang grammar and passage translation",
+    "title": "Which modern words fit? Testing 372 long passages and 14 unseen words",
+    "version": 5,
+    "series": 10,
+    "series_title": "Searching for modern words in longer inscriptions",
+    "patch": 1,
+    "legacy_name": "V5 Patch 60"
+  },
+  "93": {
+    "name": "V5.10.2",
+    "phase": "Shang grammar and passage translation",
+    "title": "A simpler reader, ranked word candidates and the enclosed sign on H471",
+    "version": 5,
+    "series": 10,
+    "series_title": "Searching for modern words in longer inscriptions",
+    "patch": 2,
+    "legacy_name": "V5 Patch 61"
   }
 }

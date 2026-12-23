@@ -1,6 +1,6 @@
 # Sources, scope and verification
 
-[Home](../README.md) · **[Patch Notes](../CHANGELOG.md)** · [Research](README.md) · [Results](../results/README.md)
+[Home](../README.md) · [Notebooks](../notebooks/README.md) · **[Patch Notes](../CHANGELOG.md)** · [Research](README.md) · [Results](../results/README.md)
 
 ## What is tracked
 
@@ -17,6 +17,9 @@ These links identify sources recorded in the archive. The table distinguishes th
 | [OBIMD](https://huggingface.co/datasets/KLOBIP/OBIMD) | Primary paired inscription material. The archive records conflicting research-only and CC BY terms. The source material remains local pending clarification. |
 | [HUST-OBC](https://figshare.com/articles/dataset/HUST-OBS/25040543) | Isolated glyph reference material. Some samples share origins with other collections. |
 | [EVOBC](https://huggingface.co/datasets/HaisuGuan/EVOBC) | Historical glyph references. Language and organization variants overlap. |
+| [Chronicles-OCR](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR) | Supplemental text on matched training families. Only 164 eligible spans from 43 objects entered the long-context run. |
+| [Tiānyǐtáng](https://eoracle.asia/) and [Academia Sinica terms](https://inscription.asdc.sinica.edu.tw/lbb_c_cpright.php) | Reference sheets for locating signs and testing recognition on additional rubbings. The external plates were excluded from the primary training set. |
+| [Published joins](https://doi.org/10.5281/zenodo.17749727) | Record relationships between fragments. The archive holds joins apart from independent training examples. |
 | [OBWX](https://zenodo.org/records/20037584) | Additional reference collection. Check provenance and duplicates before combining sources. |
 
 The archive keeps an item-level source register and a separate record of terms. This documentation repository includes no source image collection, bulk transcriptions, trained weights, private paths or credentials. No redistribution rights to external collections or models are granted here.
@@ -134,6 +137,8 @@ The [extractor](../tools/snapshot.py) reads these files and emits only the selec
 To regenerate the V3.1.5 files intentionally, omit `--check` from the snapshot command and run `python tools/check.py --render`. Review the resulting diff. For a new model version, retain the V3.1.5 baseline in history and extend the field mapping and checks first. These tools verify the report totals. Running the training or reader tests requires the separate local research environment.
 
 ## Chart and notebook provenance
+
+The [four method notebooks](../notebooks/README.md) contain executable calculations, worked examples and saved outputs. The [image-pair checks](../results/V5-Patch-59.json), [long-passage tests](../results/V5-Patch-60.json) and [component study](../results/V5-Patch-61.json) provide the aggregate measurements. The notebooks can be run with an ordinary Python kernel. Full model fitting depends on the private archive.
 
 The two SVG charts are intended for a browser. The reading-order plot (940 × 587) uses the CSV and the context comparison (940 × 362) uses `summary.json`. Both start bars at zero, print counts and have text alternatives. The charts are deterministic and require only Python’s standard library. Their bars describe the observed sample, without uncertainty estimates.
 

@@ -1,0 +1,27 @@
+# Research notebooks
+
+[Project Oracle](../README.md) · **Notebooks** · [Patch notes](../CHANGELOG.md) · [Studies](../docs/README.md) · [Results](../results/README.md)
+
+These notes follow one sign from the surface of a bone to a shortlist of Chinese readings. Each notebook opens with the evidence, works through a method in Python and records the limits of the result. The saved outputs are readable directly on GitHub.
+
+## Reading order
+
+| Notebook | Working notes |
+| --- | --- |
+| [01 · Building the inscription archive](01-archive.ipynb) | Count objects, views and passages separately. Group copies before splitting the data. Trace which material entered the training set. |
+| [02 · Reading order on rubbings](02-reading-order.ipynb) | Reconstruct neighboring signs, detect a line split or a false join, then compare the same measures across earlier runs. |
+| [03 · Learning from long passages](03-long-context.ipynb) | Compare image and language models on the same hidden positions. Separate the ordinary-word test from the experiment with words withheld during training. |
+| [04 · Evidence for a character reading](04-character-evidence.ipynb) | Follow the enclosure on H471. Test the proposed reading 牢 (*láo*) against signs on the same object and assess the inner resemblance to 酉 (*yǒu*). |
+
+For the proposed character, start with **04**. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
+
+## Running the examples
+
+Open any notebook in Jupyter with a Python 3.10 or newer kernel. Restart the kernel and run all cells in order. The examples use the Python standard library, small worked examples and published aggregate counts. Each notebook runs independently. Where a companion CSV is available, the reading-order notebook checks it against the included measurements.
+
+The calculations reproduce comparisons and diagnostic examples. The original GPU experiments depend on the local images, data splits and trained weights. Their inputs and restrictions are documented in [Sources](../docs/sources.md). See the [long-passage measurements](../results/V5-Patch-60.json) and [component measurements](../results/V5-Patch-61.json) for the recorded test counts.
+
+## Earlier case notes
+
+- [Recurring signs across bones](../analysis/cross-bone-V3-Patch-4.ipynb)
+- [Separating animal terms from offering terms](../analysis/offerings-V3-Patch-5.ipynb)

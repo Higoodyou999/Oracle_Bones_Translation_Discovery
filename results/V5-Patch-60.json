@@ -1,0 +1,140 @@
+{
+  "release": "V5.10.1",
+  "scope": "Tests measure hidden sign recovery, next-sign links and location separately. Subsets overlap. The blind model uses labelled references at search time.",
+  "training": {
+    "passage_units": 2050,
+    "paired_passages": 268,
+    "paired_objects": 119,
+    "paired_families": 118,
+    "single_passages": 47,
+    "background_passages": 1571,
+    "supplementary_ocr_spans": 164,
+    "supplementary_ocr_objects": 43,
+    "candidate_images": 33973,
+    "candidate_alternate_images": 126,
+    "full_model_originals": 33528,
+    "full_model_alternate_images": 121,
+    "full_model_images": 33649,
+    "masked_targets": 15993,
+    "vocabulary": 529
+  },
+  "known": {
+    "positions": 6835,
+    "families": 605,
+    "visual": 6237,
+    "short_context": 6346,
+    "long_context": 6357,
+    "long_context_top_three": 6580
+  },
+  "paired": {
+    "passages": 372,
+    "objects": 151,
+    "positions": 2721,
+    "families": 141,
+    "visual": 2468,
+    "short_context": 2501,
+    "long_context": 2509,
+    "long_context_top_three": 2602,
+    "long_vs_short": {
+      "recovered": 14,
+      "lost": 6,
+      "accuracy_delta": 0.00294,
+      "family_bootstrap_95_interval": [
+        -0.000376,
+        0.006437
+      ]
+    }
+  },
+  "paired_ordinary_words": {
+    "positions": 458,
+    "families": 122,
+    "visual": 393,
+    "short_context": 399,
+    "long_context": 398,
+    "long_context_top_three": 430
+  },
+  "unseen_forms_of_known_words": {
+    "positions": 42,
+    "families": 35,
+    "visual": 17,
+    "short_context": 18,
+    "long_context": 20,
+    "long_context_top_three": 27
+  },
+  "blind": {
+    "withheld_words": 17,
+    "evaluated_words": 14,
+    "positions": 202,
+    "families": 131,
+    "shape": 145,
+    "joint": 163,
+    "joint_top_three": 185,
+    "joint_vs_shape": {
+      "recovered": 27,
+      "lost": 9,
+      "accuracy_delta": 0.089109,
+      "family_bootstrap_95_interval": [
+        0.036181,
+        0.145006
+      ]
+    }
+  },
+  "strict": {
+    "full": {
+      "positions": 6835,
+      "answered": 223,
+      "correct": 223,
+      "accepted_with_correct_label_removed": 1
+    },
+    "blind": {
+      "positions": 202,
+      "answered": 9,
+      "correct": 9,
+      "accepted_with_correct_label_removed": 0
+    }
+  },
+  "geometry": {
+    "next_sign_tests": 6274,
+    "correct_links": 5007
+  },
+  "external_rubbings": {
+    "attempted_objects": 60,
+    "attempted_known_positions": 3087,
+    "retained_objects": 59,
+    "retained_positions": 679,
+    "matching_box_label": 659,
+    "unique_label_tests": 223,
+    "unique_location_correct": 215,
+    "rub_only": 394,
+    "with_context": 445,
+    "triple_agreement": {
+      "n": 36,
+      "correct": 17
+    },
+    "missing_in_text": 986,
+    "missing_in_text_and_aligned_box": 205
+  },
+  "open_search": {
+    "positions": 860,
+    "paired": 424,
+    "eligible": 318,
+    "review": {
+      "Published reading": 13,
+      "No reading verified": 300,
+      "Possible catalogue match": 2,
+      "Related form only": 3
+    },
+    "strict_acceptances": {
+      "full": 0,
+      "probe": 0,
+      "blind": 0
+    }
+  },
+  "rankings": {
+    "passages": 17150,
+    "penalized": 4,
+    "points_deducted_each": 6,
+    "hidden_sign_trials": 372
+  },
+  "new_readings": 0
+}

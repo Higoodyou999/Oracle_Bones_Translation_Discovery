@@ -1,14 +1,32 @@
 # Patch Notes
 
-[Home](README.md) · **Patch Notes** · [Research](docs/README.md) · [Results](results/README.md)
+[Home](README.md) · [Notebooks](notebooks/README.md) · **Patch Notes** · [Research](docs/README.md) · [Results](results/README.md)
 
 Major findings and reader improvements appear here, newest first. The [research log](docs/research-log.md) covers work in progress.
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 92 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 95 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
-## V5.7 · Disputed readings across inscriptions
+## V5.10 · Searching for modern words in longer inscriptions
+
+### V5.10.2 · Ranked candidates and a simpler reader
+
+**New words** opens directly on a sign, its two images and the ranked Chinese candidates. Search plates in **Reader**, compare whole passages in **Rankings** and look up phrases in **Dictionary**. **Progress** shows the test counts behind the graphs. **Patch notes** keeps the history in one place.
+
+On H471, the whole sign resembles **牢** (*láo*, a livestock offering). The same bone also contains a familiar form of 牢 with a different center. Only one of three independent rubbings supports the proposed inner shape. The reading stays open. [Case study](docs/V5-Patch-61.md) · [Four Jupyter notebooks](notebooks/README.md)
+
+### V5.10.1 · Longer passages and hidden words
+
+With labeled references at lookup, shape and context recovered **163 of 202** withheld-word positions, compared with 145 for shape alone. On ordinary words in held-out long passages, the short model led 399 to 398. Four passage ranks received a penalty for potentially detached notes. [Study](docs/V5-Patch-60.md) · [Measurements](results/V5-Patch-60.json)
+
+## V5.9 · Testing word readings against the original images
+
+### V5.9.1 · Matching each rubbing to its drawing
+
+Swapping a rubbing for a different occurrence of the same character exposed misleading image pairs. The strict test answered **363 of 34,658** known positions correctly and left the rest open. [Study](docs/V5-Patch-59.md) · [Measurements](results/V5-Patch-59.json)
+
+## V5.8 · Chinese readings for recurring signs
 
 ### V5.8.8 · Did the king predict pigs or trouble?
 
@@ -59,6 +77,8 @@ Combining both images with grammar recovered **3,593 of 3,851** known positions 
 H1742 may ask about burning three young animals on the coming Guǐhài day. Compare **豰** (*bó*) with 南 (*nán*), and **吳** (*Wú*) with the named shapes closest to a recurring participant. The reader also shows three verbs for the king’s business.
 
 On two specific pairs of characters, adding language to the images raised the score from 2,199 to **2,348 of 2,608**. The reader adds 51 passage drafts and 40 phrases. The species and the name remain open. [Read the study](docs/V5-Patch-51.md) · [Check the measurements](results/V5-Patch-51.json)
+
+## V5.7 · Disputed readings across inscriptions
 
 ### V5.7.9 · What comes before the offering?
 

@@ -1,10 +1,23 @@
 # Results
 
-[Home](../README.md) · **[Patch Notes](../CHANGELOG.md)** · [Research](../docs/README.md) · **Results**
+[Home](../README.md) · [Notebooks](../notebooks/README.md) · **[Patch Notes](../CHANGELOG.md)** · [Research](../docs/README.md) · **Results**
 
 Each study links to the measurements behind it. We test sign recognition, reading order and interpretation separately. A model can identify every sign in a line and still misunderstand the sentence.
 
-## How much does context matter?
+## Sign recovery on unfamiliar material
+
+The [notebooks](../notebooks/README.md) walk through the comparisons. These tests use different groups of positions. A correct first choice means that the proposed label matched the hidden catalogue label.
+
+| Test | Shape | Shape with short context | Shape with longer context |
+| --- | ---: | ---: | ---: |
+| [Long passages](../docs/V5-Patch-60.md) | 2,468 / 2,721 | 2,501 / 2,721 | 2,509 / 2,721 |
+| Ordinary words in those passages | 393 / 458 | 399 / 458 | 398 / 458 |
+| Unfamiliar forms of known words | 17 / 42 | 18 / 42 | 20 / 42 |
+| Words withheld during training, with references at lookup | 145 / 202 | — | 163 / 202 |
+
+The last row tests retrieval with labeled references. The [component study](../docs/V5-Patch-61.md) records a separate difficulty. The model recognized 1,666 of 1,745 single signs and 107 of 213 expected components inside compounds.
+
+## Context in a ten-day formula
 
 In the [ten-day study](../docs/V5-Patch-22.md), the sequence **旬亡□** (*xún wú* □) has a working interpretation of “Will the next ten days pass without trouble?” The last sign is visible but its exact reading remains uncertain.
 
@@ -24,6 +37,9 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.10.2 | [A recurring shape inside an enclosure](../docs/V5-Patch-61.md) | [JSON](V5-Patch-61.json) |
+| V5.10.1 | [Longer passages and hidden words](../docs/V5-Patch-60.md) | [JSON](V5-Patch-60.json) |
+| V5.9.1 | [Matching each rubbing to its drawing](../docs/V5-Patch-59.md) | [JSON](V5-Patch-59.json) |
 | V5.8.8 | [Did the king predict pigs or trouble?](../docs/V5-Patch-58.md) | [JSON](V5-Patch-58.json) |
 | V5.8.7 | [Did the king dream of killing ten hares or setting ten traps?](../docs/V5-Patch-57.md) | [JSON](V5-Patch-57.json) |
 | V5.8.6 | [Did the prince dream of his own image or of recovery?](../docs/V5-Patch-56.md) | [JSON](V5-Patch-56.json) |

@@ -1,8 +1,16 @@
 # Research guide
 
-[Home](../README.md) · **[Patch Notes](../CHANGELOG.md)** · **Research** · [Results](../results/README.md)
+[Home](../README.md) · [Notebooks](../notebooks/README.md) · **[Patch Notes](../CHANGELOG.md)** · **Research** · [Results](../results/README.md)
 
-Follow work in progress in the [research log](research-log.md), browse the [full patch guide](patch-guide.md) or start with a question below. **H** and **HD** numbers identify catalogue records. A square (□) marks an open position in a transcription. Pinyin gives a modern Mandarin reading where one is available.
+Follow work in progress in the [research log](research-log.md), browse the [full patch guide](patch-guide.md) or read the [notebook series](../notebooks/README.md). **H** and **HD** numbers identify catalogue records. A square (□) marks an open position in a transcription. Pinyin gives a modern Mandarin reading where one is available.
+
+## From a sign to a Chinese character
+
+The [notebooks](../notebooks/README.md) give the methods and examples. These studies contain the counts behind them.
+
+- [Testing image pairs](V5-Patch-59.md) checks what happens when either view is replaced by an image of the wrong occurrence.
+- [Longer passages](V5-Patch-60.md) compares shape and grammar when a word was hidden from model training.
+- [A sign inside an enclosure](V5-Patch-61.md) compares the H471 proposal with a known sign on the same object.
 
 ## From a rubbing to a sentence
 

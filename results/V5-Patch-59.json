@@ -1,0 +1,89 @@
+{
+  "release": "V5.9.1",
+  "scope": "The image comparison measures correspondence. The word controls measure recovery of known labels among accepted cases. The tests have different denominators.",
+  "image_pairs": {
+    "training_pairs": 40596,
+    "test_families": 740,
+    "original": {
+      "total": 10699,
+      "kept": 7314
+    },
+    "different_label_rubbing": {
+      "total": 10699,
+      "kept": 46
+    },
+    "different_label_drawing": {
+      "total": 10699,
+      "kept": 42
+    },
+    "same_label_rubbing": {
+      "total": 10393,
+      "kept": 110
+    },
+    "same_label_drawing": {
+      "total": 10393,
+      "kept": 123
+    }
+  },
+  "known": {
+    "positions": 34658,
+    "families": 2896,
+    "in_vocabulary": 5254,
+    "answered": 363,
+    "correct": 363,
+    "abstained": 34295,
+    "families_answered": 193,
+    "words_answered": 18
+  },
+  "supplementary": {
+    "positions": 4539,
+    "families": 398,
+    "in_vocabulary": 773,
+    "answered": 69,
+    "correct": 69,
+    "abstained": 4470,
+    "families_answered": 35,
+    "words_answered": 13
+  },
+  "looser_rule": {
+    "total": 34658,
+    "calls": 665,
+    "correct": 661
+  },
+  "substitutions_after_selection": {
+    "rubbing": {
+      "tested": 363,
+      "remaining": 0
+    },
+    "drawing": {
+      "tested": 363,
+      "remaining": 0
+    }
+  },
+  "family_removal": {
+    "controls": 432,
+    "distinct_removals": 4341,
+    "path_tests": 13023,
+    "minimum_remaining_support": 5
+  },
+  "catalogue": {
+    "positions": 1914,
+    "paired_positions": 1331,
+    "codes": 523,
+    "set_aside": 122,
+    "reasons": {
+      "missing-with-glyph-hint": 40,
+      "mapped": 8,
+      "missing-index": 27,
+      "partial": 47
+    },
+    "remaining_positions": 1792,
+    "remaining_codes": 510,
+    "initial_groups": 25,
+    "mixed_groups": 12,
+    "eligible_forms": 19,
+    "distinct_parent_codes": 18,
+    "forms_with_five_votes": 0
+  },
+  "new_readings": 0
+}

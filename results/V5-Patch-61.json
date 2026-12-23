@@ -1,0 +1,88 @@
+{
+  "release": "V5.10.2",
+  "scope": "Repeated forms receive one vote per family. Component tests measure the first-ranked shape or whether the expected shape is in the first three. Expected components are working hypotheses.",
+  "known": {
+    "positions": 10347,
+    "families": 944,
+    "recurring": {
+      "forms": 322,
+      "visual": 303,
+      "language": 121,
+      "joint": 301
+    },
+    "lexical": {
+      "forms": 80,
+      "visual": 72,
+      "language": 33,
+      "joint": 71
+    },
+    "forms_absent_from_training": {
+      "forms": 2,
+      "visual": 0,
+      "language": 0,
+      "joint": 0
+    }
+  },
+  "unmapped": {
+    "positions": 1914,
+    "recurring_forms": 114,
+    "min_families": 3,
+    "three_primary": 51,
+    "three_clear": 80,
+    "three_eligible_long": 13
+  },
+  "components": {
+    "classes": 34,
+    "training": 5312,
+    "development": 399,
+    "single": {
+      "n": 1745,
+      "families": 715,
+      "correct": 1666,
+      "top3": 1735
+    },
+    "compound": {
+      "n": 213,
+      "families": 135,
+      "correct": 107,
+      "top3": 163
+    },
+    "compound_types": 6,
+    "controls": {
+      "牢": {
+        "positions": 99,
+        "families": 59,
+        "top_牛": 54,
+        "top_羊": 36,
+        "top_酉": 0
+      },
+      "奠": {
+        "positions": 5,
+        "families": 4,
+        "top_酉": 5
+      }
+    }
+  },
+  "enclosure": {
+    "independent_families": 3,
+    "additional_related_views": 1,
+    "crop_windows": 5,
+    "whole_sign_first_choice": "牢",
+    "interior_cue": "酉",
+    "drawing_support": 3,
+    "rubbing_support": 1,
+    "both_views_support": 1
+  },
+  "reader": {
+    "tabs": [
+      "New words",
+      "Reader",
+      "Rankings",
+      "Dictionary",
+      "Progress",
+      "Patch notes"
+    ],
+    "public_notebooks": 4
+  },
+  "new_readings": 0
+}

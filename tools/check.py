@@ -179,7 +179,8 @@ def section_ids(doc):
 
 
 def check_links():
-    for doc in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), *RESULTS.glob("*.md")]:
+    for doc in [*ROOT.glob("*.md"), *(ROOT / "docs").glob("*.md"), *RESULTS.glob("*.md"),
+                *(ROOT / "notebooks").glob("*.md")]:
         for link in re.findall(r"\]\(([^)]+)\)", doc.read_text(encoding="utf-8")):
             url = urlsplit(link)
             if url.scheme:
@@ -928,6 +929,74 @@ def check_readings(labels):
     require([nets["targets"][k]["candidate"] for k in (0, 1, 2, 3, 8)] == ["網", "豕", "䍡", "罞", "無"], "Proposed readings")
 
 
+def check_archive_notes(labels):
+    """Check known-sign totals and publication boundaries without executing notebooks."""
+    a, b, c = (json.loads((RESULTS / f"V5-Patch-{n}.json").read_text(encoding="utf8"))
+               for n in (59, 60, 61))
+    for run, study in zip(("91", "92", "93"), (a, b, c)):
+        require(study["release"] == labels[run]["name"] and study["new_readings"] == 0,
+                f"Unresolved readings in run {run}")
+    for key in ("known", "supplementary"):
+        v = a[key]
+        require(v["answered"] == v["correct"] == v["positions"] - v["abstained"], "Coverage of image checks")
+    images = a["image_pairs"]
+    require(images["original"]["kept"] == 7314 and images["same_label_rubbing"]["kept"] == 110,
+            "Original and substituted images")
+    fit = b["training"]
+    require(sum(fit[k] for k in ("paired_passages", "single_passages", "background_passages", "supplementary_ocr_spans"))
+            == fit["passage_units"] == 2050, "Training units")
+    require(fit["full_model_images"] == fit["full_model_originals"] + fit["full_model_alternate_images"] == 33649,
+            "Eligible and fitted views")
+    for key, baseline, joint, changes, n in [
+        ("paired", "short_context", "long_context", "long_vs_short", 2721),
+        ("blind", "shape", "joint", "joint_vs_shape", 202)
+    ]:
+        v = b[key]
+        z = v[changes]
+        require(v["positions"] == n and v[baseline] + z["recovered"] - z["lost"] == v[joint],
+                f"Net gain on {key}")
+        require(abs((v[joint] - v[baseline]) / n - z["accuracy_delta"]) < 1e-6, f"Accuracy delta in {key}")
+    ordinary = b["paired_ordinary_words"]
+    require([ordinary[k] for k in ("positions", "long_context", "short_context")] == [458, 398, 399],
+            "Ordinary-word comparison")
+    require(sum(b["open_search"]["review"].values()) == b["open_search"]["eligible"] == 318,
+            "Catalogue review of the word search")
+    require(b["rankings"]["passages"] == 17150 and b["rankings"]["penalized"] == 4, "Passage ranking changes")
+    for key, n, hits in (("single", 1745, 1666), ("compound", 213, 107)):
+        v = c["components"][key]
+        require(v["n"] == n and v["correct"] == hits <= v["top3"] <= n, f"Component study {key}")
+    require(c["enclosure"]["both_views_support"] == 1 and c["enclosure"]["independent_families"] == 3,
+            "Enclosure evidence")
+    require(c["unmapped"]["recurring_forms"] == 114 and c["unmapped"]["three_eligible_long"] == 13,
+            "Recurring signs")
+    book_dir = ROOT / "notebooks"
+    notebooks = sorted(book_dir.glob("0*.ipynb"))
+    require(len(notebooks) == c["reader"]["public_notebooks"] == 4, "Notebook series")
+    for i, path in enumerate(notebooks, 1):
+        book = json.loads(path.read_text(encoding="utf8"))
+        cells = book["cells"]
+        require(book["nbformat"] == 4 and "".join(cells[0]["source"]).startswith(f"# {i:02d} · "),
+                f"Title and format in {path.name}")
+        notes = "\n".join("".join(v["source"]) for v in cells if v["cell_type"] == "markdown")
+        require(not re.search(r"^#+.*[?？]", notes, re.M), f"Notebook headings in {path.name}")
+        for link in re.findall(r"\]\(([^)]+)\)", notes):
+            url = urlsplit(link)
+            if url.scheme:
+                require(url.scheme == "https", f"Unexpected URL in {path.name}")
+                continue
+            target = (book_dir / unquote(url.path)).resolve()
+            require(ROOT in target.parents and target.is_file(), f"Notebook link in {path.name} to {link}")
+            if url.fragment and target.suffix == ".md":
+                require(unquote(url.fragment) in section_ids(target), f"Missing section {link}")
+        code = [v for v in cells if v["cell_type"] == "code"]
+        require(len(code) >= 6, f"Worked examples in {path.name}")
+        for j, v in enumerate(code, 1):
+            compile("".join(v["source"]), str(path), "exec")
+            require(v["execution_count"] == j and v["outputs"] and all(
+                part["output_type"] == "stream" and part["name"] == "stdout" for part in v["outputs"]),
+                f"Expected saved output in {path.name}, cell {j}")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--render", action="store_true", help="Rebuild the figures from the published data")
@@ -971,7 +1040,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 92 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 95 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -1221,8 +1290,9 @@ def main():
     check_patch_30(labels)
     check_patch_31(labels)
     check_readings(labels)
+    check_archive_notes(labels)
     check_links()
-    print("Verified release numbering, milestone totals, archived benchmarks, figures and local links.")
+    print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 
 
 if __name__ == "__main__":

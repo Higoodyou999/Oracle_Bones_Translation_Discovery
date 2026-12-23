@@ -1,10 +1,22 @@
 # Research log
 
-[Home](../README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Results](../results/README.md)
+[Home](../README.md) · [Notebooks](../notebooks/README.md) · [Patch Notes](../CHANGELOG.md) · [Research](README.md) · [Results](../results/README.md)
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
 ## 23 December 2026
+
+### 20:39 · [V5.10.2 · The enclosed sign](V5-Patch-61.md)
+
+A repeated shape can have a familiar frame and an unusual center. On H471 and H15823 a known 牢 (*láo*) is available for direct comparison on the same object. A component test favored 酉 (*yǒu*) in the drawings of three families. Only the H15823 rubbing agreed. We kept the shortlist open and put the examples beside their candidate characters. The [method notebooks](../notebooks/README.md) preserve the counts, comparisons and limitations.
+
+### [V5.10.1 · Ordinary words in long passages](V5-Patch-60.md)
+
+We screened the longer material, trained on 2,050 passage units and compared short and long contexts on the same known signs. The longer model gained eight positions overall on 372 passages and lost one on the ordinary-word subset. A separate reference search gained 27 and lost nine among 202 positions. The four possible side notes lowered their passages’ scores by six points each.
+
+### [V5.9.1 · Image correspondence](V5-Patch-59.md)
+
+We tested whether a convincing drawing could conceal a wrong rubbing by substituting other occurrences, including examples of the same character. The revised word check made far fewer calls. Its high accuracy applies to the small group it accepted.
 
 ### 12:16 · [V5.8.8 · Two nets and a pig](V5-Patch-58.md)
 
