@@ -49,3 +49,14 @@ Forty-three of the 60 forms had at least eight family groups. We counted how oft
 The strict rule declined all 60 known forms. It also declined all 136 forms whose labels were outside the available vocabulary. These two sets can share families. The test provides no estimate of precision among accepted readings because the rule never accepted an answer.
 
 The open search contained 217 positions across 160 families, grouped into 21 recurring forms. Six forms had at least eight groups. None passed. The current word rankings remain comparisons for inspection. The next test should measure whether context can distinguish the leading visual alternatives when a familiar phrase is present.
+
+## Checking the photographs
+
+The [Cambridge University Library collection](https://cudl.lib.cam.ac.uk/iiif/collection/wongavery) supplied 526 additional first views. We reused three earlier photos. The [catalogue study by Peichao Qin](https://doi.org/10.17863/CAM.135732) provided identifiers to match against the local graphic index. We kept published interpretations outside the model.
+
+| Check | Observation | Consequence for the word search |
+| --- | --- | --- |
+| [CUL66](https://cudl.lib.cam.ac.uk/iiif/MS-CHI-BONES-CUL-00066) and UK78 | The step along the edge and the narrow tip correspond. The photograph shows writing across much of the empty middle in the drawing. | Require visible strokes in the same area before comparing individual signs. A blank in a drawing can be an omission. |
+| [CUL149](https://cudl.lib.cam.ac.uk/iiif/MS-CHI-BONES-CUL-00149) and UK163 | Six visible forms can be compared with part of a longer entry. The lower-left figure resembles the disputed sign on HD420 and HD391. The legs are longer and the top is more widely spaced. | Keep a single provisional graphic comparison. Avoid assigning every repetition from a proposed join to this one fragment. |
+
+These observations leave a real disagreement. The photograph supports a graphic resemblance. The local sequence does not repeat the king formula, and the characters on either side have yet to settle the verb. No ranked reading or translation changed. The sources remain available for private inspection in the local Reader.

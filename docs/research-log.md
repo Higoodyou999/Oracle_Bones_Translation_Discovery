@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 01:30 · [Photographic checks on two disputed comparisons](V5-Patch-66.md#checking-the-photographs)
+
+The first views from Cambridge now connect 101 photographed fragments with 296 retained catalogue lines. Twenty-seven records carry a join or grouping warning. The Reader keeps the full line apart from the area visible on a single object.
+
+We found a six-sign block on CUL149 that includes a candidate for the branching figure. The shape has long forked legs and a crossbar. The other occurrences in the combined entry are still unlocated. CUL66 also shows writing between two rules across an area missing from its comparison drawing. Neither observation establishes a new word or adds an independent vote.
+
 ### 01:04 · [V5.10.7 · A misleading neighbor](V5-Patch-66.md)
 
 The 248-label comparison was biased toward 夢 (*mèng*, dream) after 王 (*wáng*, king). Removing the previous sign on both sides reduced false matches from 52 to two but missed all three true examples. A separate model trained on 213 labels recovered 42 of 60 withheld forms. Among the 43 forms with at least eight families, only one met the text support threshold. None met the joint threshold. [Notebook 09](../notebooks/09-neighbor-transfer.ipynb) reproduces the counts.
