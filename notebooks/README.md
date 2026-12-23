@@ -13,6 +13,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [03 · Learning from long passages](03-long-context.ipynb) | Compare image and language models on the same hidden positions. Separate the ordinary-word test from the experiment with words withheld during training. |
 | [04 · Evidence for a character reading](04-character-evidence.ipynb) | Follow the enclosure on H471. Test the proposed reading 牢 (*láo*) against signs on the same object and assess the inner resemblance to 酉 (*yǒu*). |
 | [05 · Comparing unfamiliar characters](05-comparing-characters.ipynb) | Hide a character during training and retrieve it from three other families. Trace which signs benefit from grammar and which lose ground. |
+| [06 · Testing a proposed reading](06-testing-a-reading.ipynb) | Follow one proposed word from a six-to-one majority through a known error, two positions on the same bone and a challenge from neighboring signs. |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 
@@ -20,7 +21,7 @@ Read **04** and **05** together for the H471 comparison. The three earlier noteb
 
 Open any notebook in Jupyter with a Python 3.10 or newer kernel. Restart the kernel and run all cells in order. The examples use the Python standard library, small worked examples and published aggregate counts. Each notebook runs independently. Where a companion CSV is available, the reading-order notebook checks it against the included measurements.
 
-The calculations reproduce comparisons and diagnostic examples. The original GPU experiments depend on the local images, data splits and trained weights. Their inputs and restrictions are documented in [Sources](../docs/sources.md). See the [long-passage measurements](../results/V5-Patch-60.json) and [component measurements](../results/V5-Patch-61.json) for the recorded test counts. The fifth notebook checks [reference results](../results/V5-Patch-62.json) when the file is present.
+The calculations reproduce comparisons and diagnostic examples. The original GPU experiments depend on the local images, data splits and trained weights. Their inputs and restrictions are documented in [Sources](../docs/sources.md). See the [long-passage measurements](../results/V5-Patch-60.json) and [component measurements](../results/V5-Patch-61.json) for the recorded test counts. The fifth notebook checks [reference results](../results/V5-Patch-62.json) when the file is present. The sixth uses a small example and [published counts](../results/V5-Patch-63.json) from the check on H32397.
 
 ## Earlier case notes
 

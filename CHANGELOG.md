@@ -6,9 +6,17 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 96 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 97 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.10 · Searching for modern words in longer inscriptions
+
+### V5.10.4 · A known mistake helps rule out a tempting guess
+
+**Six of seven** comparison families favored 歲 (*suì*) for a gap on H32397. The same six votes produced a wrong answer on H32378. On 15 other families, the disputed form stands immediately before 歲. We kept the gaps open.
+
+**Progress** shows the image pairs behind the check. **New words** lists the leading Chinese comparison with pinyin and explains why each reading remains open. A link to an expanded comparison now reopens the selected candidate.
+
+[Worked notebook](notebooks/06-testing-a-reading.ipynb) · [Study](docs/V5-Patch-63.md) · [Measurements](results/V5-Patch-63.json)
 
 ### V5.10.3 · Testing a proposed reading on other bones
 

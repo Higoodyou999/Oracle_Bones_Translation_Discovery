@@ -1,0 +1,500 @@
+{
+  "release": "V5.10.4",
+  "new_readings": 0,
+  "public_notebooks": 6,
+  "rank_changes": 0,
+  "scope": "Aggregate counts for the three-neighbor study. Reference families stay separate from their own tests. The screens overlap and cannot be combined into one sample.",
+  "orientation": {
+    "fresh": {
+      "native_joint": {
+        "total": 269,
+        "eligible": 191,
+        "unsupported": 78,
+        "families": 165,
+        "labels": 8,
+        "right": 139,
+        "top3": 158,
+        "called": 17,
+        "correct_calls": 17,
+        "false_removed": 0,
+        "median": 0.5364212393760681
+      },
+      "either_joint": {
+        "total": 269,
+        "eligible": 191,
+        "unsupported": 78,
+        "families": 165,
+        "labels": 8,
+        "right": 138,
+        "top3": 157,
+        "called": 17,
+        "correct_calls": 17,
+        "false_removed": 0,
+        "median": 0.5500487089157104
+      },
+      "paired_joint": {
+        "total": 269,
+        "eligible": 191,
+        "unsupported": 78,
+        "families": 165,
+        "labels": 8,
+        "right": 141,
+        "top3": 157,
+        "called": 16,
+        "correct_calls": 16,
+        "false_removed": 0,
+        "median": 0.5447037220001221
+      }
+    },
+    "held": {
+      "native_joint": {
+        "total": 878,
+        "eligible": 620,
+        "unsupported": 258,
+        "families": 479,
+        "labels": 10,
+        "right": 446,
+        "top3": 516,
+        "called": 44,
+        "correct_calls": 44,
+        "false_removed": 0,
+        "median": 0.5553396642208099
+      },
+      "either_joint": {
+        "total": 878,
+        "eligible": 620,
+        "unsupported": 258,
+        "families": 479,
+        "labels": 10,
+        "right": 442,
+        "top3": 517,
+        "called": 39,
+        "correct_calls": 39,
+        "false_removed": 0,
+        "median": 0.5684770047664642
+      },
+      "paired_joint": {
+        "total": 878,
+        "eligible": 620,
+        "unsupported": 258,
+        "families": 479,
+        "labels": 10,
+        "right": 445,
+        "top3": 516,
+        "called": 36,
+        "correct_calls": 36,
+        "false_removed": 0,
+        "median": 0.5570928454399109
+      }
+    },
+    "prior": {
+      "native_joint": {
+        "total": 437,
+        "eligible": 327,
+        "unsupported": 110,
+        "families": 254,
+        "labels": 10,
+        "right": 240,
+        "top3": 279,
+        "called": 34,
+        "correct_calls": 34,
+        "false_removed": 0,
+        "median": 0.564867377281189
+      },
+      "either_joint": {
+        "total": 437,
+        "eligible": 327,
+        "unsupported": 110,
+        "families": 254,
+        "labels": 10,
+        "right": 243,
+        "top3": 276,
+        "called": 29,
+        "correct_calls": 29,
+        "false_removed": 0,
+        "median": 0.5733494758605957
+      },
+      "paired_joint": {
+        "total": 437,
+        "eligible": 327,
+        "unsupported": 110,
+        "families": 254,
+        "labels": 10,
+        "right": 242,
+        "top3": 275,
+        "called": 24,
+        "correct_calls": 24,
+        "false_removed": 0,
+        "median": 0.5705909729003906
+      }
+    }
+  },
+  "groups": {
+    "dev": {
+      "cut": 0.8818398714065552,
+      "all": {
+        "anchors": 1315,
+        "supported": 1113,
+        "pure": 900,
+        "above": 221,
+        "right": 215,
+        "triangles": 167,
+        "triangles_right": 164,
+        "patterns": 167
+      },
+      "split": {
+        "anchors": 503,
+        "supported": 301,
+        "pure": 88,
+        "above": 17,
+        "right": 11,
+        "triangles": 10,
+        "triangles_right": 7,
+        "patterns": 10
+      },
+      "cross_code": {
+        "anchors": 416,
+        "supported": 214,
+        "pure": 1,
+        "above": 6,
+        "right": 0,
+        "triangles": 3,
+        "triangles_right": 0,
+        "patterns": 3
+      },
+      "omitted": {
+        "anchors": 88,
+        "supported": 86,
+        "pure": 58,
+        "above": 0,
+        "right": 0,
+        "triangles": 0,
+        "triangles_right": 0,
+        "patterns": 0
+      },
+      "missing": {
+        "anchors": 202,
+        "supported": 0,
+        "pure": 0,
+        "above": 1,
+        "right": 0,
+        "triangles": 1,
+        "triangles_right": 0,
+        "patterns": 1
+      }
+    },
+    "held": {
+      "cut": 0.8818398714065552,
+      "all": {
+        "anchors": 3422,
+        "supported": 3124,
+        "pure": 2399,
+        "above": 422,
+        "right": 401,
+        "triangles": 324,
+        "triangles_right": 307,
+        "patterns": 324
+      },
+      "split": {
+        "anchors": 1349,
+        "supported": 1051,
+        "pure": 326,
+        "above": 34,
+        "right": 13,
+        "triangles": 28,
+        "triangles_right": 11,
+        "patterns": 28
+      },
+      "cross_code": {
+        "anchors": 1024,
+        "supported": 726,
+        "pure": 1,
+        "above": 21,
+        "right": 0,
+        "triangles": 17,
+        "triangles_right": 0,
+        "patterns": 17
+      },
+      "omitted": {
+        "anchors": 256,
+        "supported": 255,
+        "pure": 198,
+        "above": 0,
+        "right": 0,
+        "triangles": 0,
+        "triangles_right": 0,
+        "patterns": 0
+      },
+      "missing": {
+        "anchors": 298,
+        "supported": 0,
+        "pure": 0,
+        "above": 1,
+        "right": 0,
+        "triangles": 1,
+        "triangles_right": 0,
+        "patterns": 1
+      }
+    }
+  },
+  "screens": {
+    "initial": 334,
+    "positions": 318,
+    "families": 240,
+    "forms": 154,
+    "merged": 0,
+    "roles_tested": 13,
+    "roles_accepted": 0,
+    "confirmed": 0
+  },
+  "repeated": {
+    "dev": {
+      "all": {
+        "total": 103,
+        "eligible": 64,
+        "image": 45,
+        "context": 8,
+        "joint": 52,
+        "called": 1,
+        "correct": 1,
+        "false_removed": 0
+      },
+      "lexical": {
+        "total": 24,
+        "eligible": 15,
+        "image": 11,
+        "context": 3,
+        "joint": 12,
+        "called": 1,
+        "correct": 1,
+        "false_removed": 0
+      },
+      "unfamiliar": {
+        "total": 12,
+        "eligible": 9,
+        "image": 5,
+        "context": 2,
+        "joint": 7,
+        "called": 1,
+        "correct": 1,
+        "false_removed": 0
+      }
+    },
+    "held": {
+      "all": {
+        "total": 225,
+        "eligible": 131,
+        "image": 82,
+        "context": 12,
+        "joint": 90,
+        "called": 1,
+        "correct": 1,
+        "false_removed": 0
+      },
+      "lexical": {
+        "total": 62,
+        "eligible": 41,
+        "image": 26,
+        "context": 4,
+        "joint": 26,
+        "called": 1,
+        "correct": 1,
+        "false_removed": 0
+      },
+      "unfamiliar": {
+        "total": 22,
+        "eligible": 15,
+        "image": 11,
+        "context": 1,
+        "joint": 12,
+        "called": 0,
+        "correct": 0,
+        "false_removed": 0
+      }
+    }
+  },
+  "grammar": {
+    "dev": {
+      "2": {
+        "n": 1315,
+        "has_evidence": 492,
+        "right": 234,
+        "calls": 23,
+        "correct": 18,
+        "families": 20
+      },
+      "3": {
+        "n": 1315,
+        "has_evidence": 177,
+        "right": 117,
+        "calls": 9,
+        "correct": 9,
+        "families": 8
+      }
+    },
+    "held": {
+      "2": {
+        "n": 3422,
+        "has_evidence": 910,
+        "right": 346,
+        "calls": 35,
+        "correct": 29,
+        "families": 30
+      },
+      "3": {
+        "n": 3422,
+        "has_evidence": 273,
+        "right": 148,
+        "calls": 17,
+        "correct": 16,
+        "families": 15
+      }
+    }
+  },
+  "open_test": {
+    "tested": 318,
+    "support": 27,
+    "calls": 3,
+    "sources": 2,
+    "agreement": 0,
+    "unanimous": 0
+  },
+  "example": {
+    "reference_families": 7,
+    "agree": 6,
+    "alternative": 1,
+    "control": "H32378",
+    "query": "H32397",
+    "same_bone": 2,
+    "positions": 43,
+    "families": 33,
+    "before": 20,
+    "before_families": 15,
+    "other_query": "H32673",
+    "other_agree": 5,
+    "other_total": 6
+  },
+  "out_of_fold": {
+    "overall": {
+      "n": 11249,
+      "families": 3030,
+      "supported": 2000,
+      "majority": {
+        "n": 104,
+        "right": 99,
+        "wrong": 5,
+        "groups": 96,
+        "words": 9
+      },
+      "unanimous": {
+        "n": 85,
+        "right": 81,
+        "wrong": 4,
+        "groups": 78,
+        "words": 9
+      }
+    },
+    "folds": [
+      {
+        "n": 2249,
+        "families": 594,
+        "supported": 400,
+        "majority": {
+          "n": 19,
+          "right": 19,
+          "wrong": 0,
+          "groups": 18,
+          "words": 8
+        },
+        "unanimous": {
+          "n": 16,
+          "right": 16,
+          "wrong": 0,
+          "groups": 15,
+          "words": 8
+        }
+      },
+      {
+        "n": 2345,
+        "families": 650,
+        "supported": 415,
+        "majority": {
+          "n": 22,
+          "right": 22,
+          "wrong": 0,
+          "groups": 18,
+          "words": 6
+        },
+        "unanimous": {
+          "n": 20,
+          "right": 20,
+          "wrong": 0,
+          "groups": 16,
+          "words": 6
+        }
+      },
+      {
+        "n": 2361,
+        "families": 619,
+        "supported": 398,
+        "majority": {
+          "n": 19,
+          "right": 16,
+          "wrong": 3,
+          "groups": 18,
+          "words": 7
+        },
+        "unanimous": {
+          "n": 19,
+          "right": 16,
+          "wrong": 3,
+          "groups": 18,
+          "words": 7
+        }
+      },
+      {
+        "n": 2165,
+        "families": 594,
+        "supported": 393,
+        "majority": {
+          "n": 21,
+          "right": 20,
+          "wrong": 1,
+          "groups": 20,
+          "words": 6
+        },
+        "unanimous": {
+          "n": 15,
+          "right": 15,
+          "wrong": 0,
+          "groups": 15,
+          "words": 6
+        }
+      },
+      {
+        "n": 2129,
+        "families": 573,
+        "supported": 394,
+        "majority": {
+          "n": 23,
+          "right": 22,
+          "wrong": 1,
+          "groups": 22,
+          "words": 6
+        },
+        "unanimous": {
+          "n": 15,
+          "right": 14,
+          "wrong": 1,
+          "groups": 14,
+          "words": 6
+        }
+      }
+    ]
+  },
+  "catalogue": {
+    "checked": 29,
+    "passages": 5135,
+    "exact_agreements": 0
+  }
+}

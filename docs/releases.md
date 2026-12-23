@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V5.10.3** reads as phase 5, series 10, patch 3. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
+**V5.10.4** reads as phase 5, series 10, patch 4. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
@@ -12,6 +12,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 
 | Release | What changed | Original label | Run ID |
 | --- | --- | --- | --- |
+| V5.10.4 | Checking a ritual word against a known error and neighboring signs | V5 Patch 63 | 95 |
 | V5.10.3 | Comparing unfamiliar characters across bones and testing the center of H471 | V5 Patch 62 | 94 |
 | V5.10.2 | A simpler reader, ranked word candidates and the enclosed sign on H471 | V5 Patch 61 | 93 |
 | V5.10.1 | Which modern words fit? Testing 372 long passages and 14 unseen words | V5 Patch 60 | 92 |

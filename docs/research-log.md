@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 22:10 · [V5.10.4 · Testing the word suggested by a familiar phrase](V5-Patch-63.md)
+
+Matching three or more visible neighbors yielded 17 answers among 3,422 known positions. The sole error used the same frame and reference votes as two gaps on H32397. The [sixth notebook](../notebooks/06-testing-a-reading.ipynb) follows the check on those gaps.
+
+Requiring every reference family to agree removed one error and 18 correct answers in five further family splits. None of the 13 recurring forms in long passages met the joint criteria. No passage score changed.
+
 ### 21:45 · [V5.10.3 · Testing the role of context](V5-Patch-62.md)
 
 The image and context search gained 91 correct positions and lost 19 in the larger unfamiliar-form test. Three signs accounted for most of the gain. We repeated the test after excluding reference families with matching phrases, then hid 其 (*qí*) from both sides. That changed the leader on H471. A separate test of the central and outer strokes found a similar disagreement. We retained the blank in the transcription and all existing passage scores.

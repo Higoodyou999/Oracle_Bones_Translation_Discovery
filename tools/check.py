@@ -974,7 +974,35 @@ def check_archive_notes(labels):
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
-    require(len(notebooks) == d["reader"]["public_notebooks"] == 5, "Notebook series")
+    require(d["reader"]["public_notebooks"] == 5, "Reference study notebook count")
+    e = json.loads((RESULTS / "V5-Patch-63.json").read_text(encoding="utf8"))
+    require(e["release"] == labels["95"]["name"] and e["rank_changes"] == e["new_readings"] == 0,
+            "Test of the proposed reading")
+    require(len(notebooks) == e["public_notebooks"] == 6, "Notebook series")
+    for width, supported, calls, correct in (("2", 910, 35, 29), ("3", 273, 17, 16)):
+        test = e["grammar"]["held"][width]
+        require([test[k] for k in ("n", "has_evidence", "calls", "correct")] == [3422, supported, calls, correct],
+                f"Hidden positions with {width} neighbors")
+    screening, case = e["screens"], e["example"]
+    require(e["open_test"] == dict(tested=318, support=27, calls=3, sources=2, agreement=0, unanimous=0)
+            and screening["positions"] == e["open_test"]["tested"], "Unmapped positions")
+    require([case[k] for k in ("query", "control", "same_bone", "agree", "alternative", "reference_families")]
+            == ["H32397", "H32378", 2, 6, 1, 7], "Counterexample")
+    require([case[k] for k in ("positions", "families", "before", "before_families")] == [43, 33, 20, 15],
+            "Adjacent characters")
+    require(screening["roles_tested"] == 13 and
+            screening["merged"] == screening["roles_accepted"] == screening["confirmed"] == 0, "Open forms")
+    for group, totals in (("all", [225, 131, 82, 12, 90]), ("lexical", [62, 41, 26, 4, 26])):
+        row = e["repeated"]["held"][group]
+        require([row[k] for k in ("total", "eligible", "image", "context", "joint")] == totals,
+                f"Repeated forms {group}")
+    folds, total = e["out_of_fold"]["folds"], e["out_of_fold"]["overall"]
+    require(len(folds) == 5 and all(sum(r[k] for r in folds) == total[k] == n
+            for k, n in (("n", 11249), ("families", 3030), ("supported", 2000))), "Family splits")
+    for rule, right, wrong in (("majority", 99, 5), ("unanimous", 81, 4)):
+        require(all(sum(r[rule][k] for r in folds) == total[rule][k] == n
+                    for k, n in (("right", right), ("wrong", wrong), ("n", right + wrong))), rule)
+    require(e["catalogue"] == dict(checked=29, passages=5135, exact_agreements=0), "Separate catalogue")
     for panel, size, eligible, image, joint in [("held", 878, 621, 372, 444), ("fresh", 269, 191, 97, 140)]:
         study = d["reference"]["runs"][panel]["unfamiliar"]
         metrics, by = study["metrics"], study["by_word"]
@@ -1072,7 +1100,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 96 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 97 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

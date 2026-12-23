@@ -12,6 +12,7 @@ The [notebooks](../notebooks/README.md) give the methods and examples. These stu
 - [Longer passages](V5-Patch-60.md) compares shape and grammar when a word was hidden from model training.
 - [A sign inside an enclosure](V5-Patch-61.md) compares the H471 proposal with a known sign on the same object.
 - [Three source families per candidate](V5-Patch-62.md) tests unfamiliar forms and isolates the center and outer strokes of H471.
+- [Testing a proposed reading](V5-Patch-63.md) follows the same six votes through an error on a known sign and two gaps on H32397.
 
 ## From a rubbing to a sentence
 
