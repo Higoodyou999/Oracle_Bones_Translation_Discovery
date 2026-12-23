@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 23:16 · [V5.10.5 · Requiring each reading to travel across bones](V5-Patch-64.md)
+
+The stricter test made 30 calls among 225 familiar forms. It recovered 29 and mistook 夕 (*xī*, evening) for 月 (*yuè*, moon or month). The mistake persisted when we omitted each of the nine target families in turn. [Notebook 07](../notebooks/07-independent-evidence.ipynb) follows that failure.
+
+On 522 fixed examples, the correct first choices fell from 426 to 390 as the minimum number of comparison families rose from three to twenty. We kept the extra images for inspection. The four comparisons now display 52 positions, including one excluded fragment. No passage score changed.
+
 ### 22:10 · [V5.10.4 · Testing the word suggested by a familiar phrase](V5-Patch-63.md)
 
 Matching three or more visible neighbors yielded 17 answers among 3,422 known positions. The sole error used the same frame and reference votes as two gaps on H32397. The [sixth notebook](../notebooks/06-testing-a-reading.ipynb) follows the check on those gaps.

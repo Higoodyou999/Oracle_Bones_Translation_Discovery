@@ -1,0 +1,778 @@
+{
+  "release": "V5.10.5",
+  "new_readings": 0,
+  "public_notebooks": 7,
+  "scope": "Deidentified aggregate results from two locked checks. No inscriptions, images, fitted models or individual records are included.",
+  "limits": [
+    "A family groups likely related artifacts and editions. Distinct families reduce duplication without proving independence or distinct scribes.",
+    "Known and unmapped tests can share families. No query family trained the 529-class model. Retrieval excludes the query family for its panel.",
+    "The thresholds are screening rules. The tests reuse earlier examples and provide no estimate of discovery accuracy."
+  ],
+  "target_test": {
+    "unit": "One written subtype with a single known label in the selected test rows, present in at least three target families.",
+    "input": {
+      "positions": 3422,
+      "families": 271,
+      "forms": 593
+    },
+    "selected": {
+      "positions": 2968,
+      "families": 271,
+      "forms": 225,
+      "labels": 186,
+      "accepted_labels": 28
+    },
+    "selection": "Usable sign regions in ordered main passages. Keep visible neighbors or an edge and exclude high-risk name, place and date slots. At most one occurrence per label and family.",
+    "model": {
+      "classes": 529,
+      "fitted_now": false,
+      "cap": -8,
+      "pooling": "Subtract the leading score and clip at the lower limit per position. Average repeated contexts within family, then contexts, then families.",
+      "masking": "Hide the answer and repetitions of the answer from the text and its grammatical tags."
+    },
+    "rule": {
+      "minimum_families": 8,
+      "minimum_contexts": 3,
+      "minimum_gap": 0.5,
+      "top_k": 3,
+      "paired_fraction": [
+        2,
+        3
+      ],
+      "all_leave_one_out": true,
+      "ordinary_list_size": 185,
+      "reference_review_minimum": 12
+    },
+    "summary": {
+      "all": {
+        "n": 225,
+        "covered": 208,
+        "right": 190,
+        "calls": 30,
+        "correct": 29,
+        "falseRemoved": 1
+      },
+      "eight": {
+        "n": 96,
+        "covered": 95,
+        "right": 91,
+        "calls": 30,
+        "correct": 29,
+        "falseRemoved": 1
+      },
+      "diverse": {
+        "n": 96,
+        "covered": 95,
+        "right": 91,
+        "calls": 30,
+        "correct": 29,
+        "falseRemoved": 1
+      },
+      "ordinary": {
+        "n": 24,
+        "covered": 24,
+        "right": 22,
+        "calls": 8,
+        "correct": 8,
+        "falseRemoved": 0
+      }
+    },
+    "summary_key": "Rows overlap. All includes every selected form. Eight requires eight families. Diverse also requires three normalized contexts. Ordinary restricts diverse by true label. Covered means in the model vocabulary. Right counts first choices. Calls pass every score check and correct counts those calls that matched.",
+    "removed": {
+      "trials": 225,
+      "class_present": 208,
+      "unchanged_missing": 17,
+      "accepted": 1,
+      "same_error": true
+    },
+    "error": {
+      "expected": "夕",
+      "positions": 9,
+      "families": 9,
+      "contexts": 9,
+      "leader": "月",
+      "runner_up": "夕",
+      "gap": 0.8433958159552679,
+      "stable": 9,
+      "shape": 9,
+      "context": 9,
+      "both": 9,
+      "passed": true,
+      "top1": {
+        "visual": 7,
+        "language": 4,
+        "joint": 7
+      },
+      "view_top3": {
+        "draw": 9,
+        "rub": 6
+      },
+      "removed_winner": "月",
+      "removed_passed": true
+    }
+  },
+  "unmapped": {
+    "input": {
+      "positions": 318,
+      "families": 240,
+      "forms": 154
+    },
+    "overlap_known_families": 87,
+    "repeated": {
+      "positions": 188,
+      "families": 137,
+      "forms": 34,
+      "minimum_families": 2,
+      "eight": 4,
+      "diverse": 4,
+      "passed": 0
+    },
+    "named_before": {
+      "positions": 180,
+      "families": 85
+    },
+    "named_screened": {
+      "positions": 51,
+      "families": 22,
+      "forms": 4
+    },
+    "groups": {
+      "enclosure": {
+        "description": "Enclosed form",
+        "pinyin": "láo",
+        "before": {
+          "positions": 5,
+          "families": 4
+        },
+        "positions": 2,
+        "families": 2,
+        "contexts": 2,
+        "leader": "牢",
+        "runner_up": "祼",
+        "gap": 2.6374571323394775,
+        "stable": 2,
+        "shape": 2,
+        "context": 0,
+        "both": 0,
+        "passed": false
+      },
+      "arrow": {
+        "description": "Arrow-like form",
+        "pinyin": "zhì",
+        "before": {
+          "positions": 29,
+          "families": 27
+        },
+        "positions": 6,
+        "families": 5,
+        "contexts": 6,
+        "leader": "至",
+        "runner_up": "在",
+        "gap": 3.882504558563232,
+        "stable": 5,
+        "shape": 4,
+        "context": 3,
+        "both": 3,
+        "passed": false
+      },
+      "forecast": {
+        "description": "Forecast position",
+        "pinyin": "huò",
+        "before": {
+          "positions": 112,
+          "families": 27
+        },
+        "positions": 32,
+        "families": 6,
+        "contexts": 31,
+        "leader": "禍",
+        "runner_up": "尤",
+        "gap": 0.5914124390658212,
+        "stable": 6,
+        "shape": 0,
+        "context": 6,
+        "both": 0,
+        "passed": false
+      },
+      "king": {
+        "description": "Beside the king sign",
+        "pinyin": "yì",
+        "before": {
+          "positions": 34,
+          "families": 28
+        },
+        "positions": 11,
+        "families": 9,
+        "contexts": 6,
+        "leader": "亦",
+        "runner_up": "大",
+        "gap": 1.537254982524448,
+        "stable": 9,
+        "shape": 6,
+        "context": 0,
+        "both": 0,
+        "passed": false
+      }
+    },
+    "interpretation": "The labels are comparisons. Shape and context count families where the pooled leader is in that channel’s top three. Both counts their intersection. Stable counts first-place results after dropping each family in turn."
+  },
+  "breadth": {
+    "widths": [
+      3,
+      6,
+      12,
+      20
+    ],
+    "overview": "Frozen retrieval with one best reference per label and family. Average the strongest k families. Exclude repeats of a visible normalized passage or eligible immediate frame by family. Exclude identical sign subtypes outside development.",
+    "settings": {
+      "withheld_labels": 16,
+      "image_weight": 0.76,
+      "context_weight": 0.24,
+      "minimum_view": 0.15,
+      "minimum_gap": 0.08,
+      "false_score_quantile": 0.99,
+      "quantile_method": "higher",
+      "cuts": {
+        "3": 0.7964758276939392,
+        "6": 0.7735916972160339,
+        "12": 0.7520788908004761,
+        "20": 0.7332877516746521
+      }
+    },
+    "reference_pools": {
+      "main": {
+        "positions": 33501,
+        "families": 5015,
+        "labels": 521
+      },
+      "fresh": {
+        "positions": 30290,
+        "families": 4665
+      }
+    },
+    "panel_key": "Dev sets score floors. Held and fresh use different query and reference selections. Prior is a sensitivity panel. All panels reuse earlier data. Do not pool them.",
+    "count_key": "The all tables retain all queries. Eligible requires enough families for the true label. Families, labels, right, top3 and calls are counted on eligible positions. False_removed tests all positions after excluding the true label, including positions already unsupported. Fixed keeps the same positions eligible at 20. Gains and losses compare first choices against 3.",
+    "panels": {
+      "held": {
+        "3": {
+          "all": {
+            "total": 878,
+            "eligible": 620,
+            "unsupported": 258,
+            "families": 479,
+            "labels": 10,
+            "right": 446,
+            "top3": 516,
+            "called": 44,
+            "correct_calls": 44,
+            "false_removed": 0
+          },
+          "fixed": {
+            "total": 522,
+            "eligible": 522,
+            "unsupported": 0,
+            "families": 424,
+            "labels": 7,
+            "right": 426,
+            "top3": 481,
+            "called": 44,
+            "correct_calls": 44,
+            "false_removed": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "median_choices": 521
+        },
+        "6": {
+          "all": {
+            "total": 878,
+            "eligible": 552,
+            "unsupported": 326,
+            "families": 435,
+            "labels": 10,
+            "right": 437,
+            "top3": 509,
+            "called": 49,
+            "correct_calls": 49,
+            "false_removed": 0
+          },
+          "fixed": {
+            "total": 522,
+            "eligible": 522,
+            "unsupported": 0,
+            "families": 424,
+            "labels": 7,
+            "right": 421,
+            "top3": 483,
+            "called": 49,
+            "correct_calls": 49,
+            "false_removed": 0,
+            "gains": 4,
+            "losses": 9
+          },
+          "median_choices": 379
+        },
+        "12": {
+          "all": {
+            "total": 878,
+            "eligible": 543,
+            "unsupported": 335,
+            "families": 431,
+            "labels": 10,
+            "right": 415,
+            "top3": 492,
+            "called": 45,
+            "correct_calls": 45,
+            "false_removed": 0
+          },
+          "fixed": {
+            "total": 522,
+            "eligible": 522,
+            "unsupported": 0,
+            "families": 424,
+            "labels": 7,
+            "right": 405,
+            "top3": 474,
+            "called": 45,
+            "correct_calls": 45,
+            "false_removed": 0,
+            "gains": 3,
+            "losses": 24
+          },
+          "median_choices": 260
+        },
+        "20": {
+          "all": {
+            "total": 878,
+            "eligible": 522,
+            "unsupported": 356,
+            "families": 424,
+            "labels": 7,
+            "right": 390,
+            "top3": 468,
+            "called": 36,
+            "correct_calls": 36,
+            "false_removed": 0
+          },
+          "fixed": {
+            "total": 522,
+            "eligible": 522,
+            "unsupported": 0,
+            "families": 424,
+            "labels": 7,
+            "right": 390,
+            "top3": 468,
+            "called": 36,
+            "correct_calls": 36,
+            "false_removed": 0,
+            "gains": 4,
+            "losses": 40
+          },
+          "median_choices": 191
+        }
+      },
+      "fresh": {
+        "3": {
+          "all": {
+            "total": 269,
+            "eligible": 191,
+            "unsupported": 78,
+            "families": 165,
+            "labels": 8,
+            "right": 139,
+            "top3": 158,
+            "called": 17,
+            "correct_calls": 17,
+            "false_removed": 0
+          },
+          "fixed": {
+            "total": 167,
+            "eligible": 167,
+            "unsupported": 0,
+            "families": 143,
+            "labels": 6,
+            "right": 137,
+            "top3": 152,
+            "called": 17,
+            "correct_calls": 17,
+            "false_removed": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "median_choices": 511
+        },
+        "6": {
+          "all": {
+            "total": 269,
+            "eligible": 171,
+            "unsupported": 98,
+            "families": 147,
+            "labels": 7,
+            "right": 140,
+            "top3": 154,
+            "called": 19,
+            "correct_calls": 19,
+            "false_removed": 0
+          },
+          "fixed": {
+            "total": 167,
+            "eligible": 167,
+            "unsupported": 0,
+            "families": 143,
+            "labels": 6,
+            "right": 138,
+            "top3": 150,
+            "called": 19,
+            "correct_calls": 19,
+            "false_removed": 0,
+            "gains": 3,
+            "losses": 2
+          },
+          "median_choices": 369
+        },
+        "12": {
+          "all": {
+            "total": 269,
+            "eligible": 167,
+            "unsupported": 102,
+            "families": 143,
+            "labels": 6,
+            "right": 133,
+            "top3": 149,
+            "called": 18,
+            "correct_calls": 18,
+            "false_removed": 1
+          },
+          "fixed": {
+            "total": 167,
+            "eligible": 167,
+            "unsupported": 0,
+            "families": 143,
+            "labels": 6,
+            "right": 133,
+            "top3": 149,
+            "called": 18,
+            "correct_calls": 18,
+            "false_removed": 0,
+            "gains": 2,
+            "losses": 6
+          },
+          "median_choices": 252
+        },
+        "20": {
+          "all": {
+            "total": 269,
+            "eligible": 167,
+            "unsupported": 102,
+            "families": 143,
+            "labels": 6,
+            "right": 127,
+            "top3": 145,
+            "called": 16,
+            "correct_calls": 16,
+            "false_removed": 1
+          },
+          "fixed": {
+            "total": 167,
+            "eligible": 167,
+            "unsupported": 0,
+            "families": 143,
+            "labels": 6,
+            "right": 127,
+            "top3": 145,
+            "called": 16,
+            "correct_calls": 16,
+            "false_removed": 0,
+            "gains": 1,
+            "losses": 11
+          },
+          "median_choices": 184
+        }
+      },
+      "dev": {
+        "3": {
+          "all": {
+            "total": 1183,
+            "eligible": 1181,
+            "unsupported": 2,
+            "families": 157,
+            "labels": 246,
+            "right": 1026,
+            "top3": 1097,
+            "called": 388,
+            "correct_calls": 388,
+            "false_removed": 9
+          },
+          "fixed": {
+            "total": 1063,
+            "eligible": 1063,
+            "unsupported": 0,
+            "families": 157,
+            "labels": 151,
+            "right": 976,
+            "top3": 1030,
+            "called": 387,
+            "correct_calls": 387,
+            "false_removed": 9,
+            "gains": 0,
+            "losses": 0
+          },
+          "median_choices": 521
+        },
+        "6": {
+          "all": {
+            "total": 1183,
+            "eligible": 1156,
+            "unsupported": 27,
+            "families": 157,
+            "labels": 221,
+            "right": 1014,
+            "top3": 1082,
+            "called": 437,
+            "correct_calls": 436,
+            "false_removed": 10
+          },
+          "fixed": {
+            "total": 1063,
+            "eligible": 1063,
+            "unsupported": 0,
+            "families": 157,
+            "labels": 151,
+            "right": 972,
+            "top3": 1027,
+            "called": 436,
+            "correct_calls": 435,
+            "false_removed": 10,
+            "gains": 5,
+            "losses": 9
+          },
+          "median_choices": 380
+        },
+        "12": {
+          "all": {
+            "total": 1183,
+            "eligible": 1115,
+            "unsupported": 68,
+            "families": 157,
+            "labels": 187,
+            "right": 995,
+            "top3": 1057,
+            "called": 455,
+            "correct_calls": 454,
+            "false_removed": 12
+          },
+          "fixed": {
+            "total": 1063,
+            "eligible": 1063,
+            "unsupported": 0,
+            "families": 157,
+            "labels": 151,
+            "right": 969,
+            "top3": 1023,
+            "called": 455,
+            "correct_calls": 454,
+            "false_removed": 12,
+            "gains": 8,
+            "losses": 15
+          },
+          "median_choices": 261
+        },
+        "20": {
+          "all": {
+            "total": 1183,
+            "eligible": 1063,
+            "unsupported": 120,
+            "families": 157,
+            "labels": 151,
+            "right": 967,
+            "top3": 1021,
+            "called": 475,
+            "correct_calls": 473,
+            "false_removed": 12
+          },
+          "fixed": {
+            "total": 1063,
+            "eligible": 1063,
+            "unsupported": 0,
+            "families": 157,
+            "labels": 151,
+            "right": 967,
+            "top3": 1021,
+            "called": 475,
+            "correct_calls": 473,
+            "false_removed": 12,
+            "gains": 11,
+            "losses": 20
+          },
+          "median_choices": 192
+        }
+      },
+      "prior": {
+        "3": {
+          "all": {
+            "total": 437,
+            "eligible": 327,
+            "unsupported": 110,
+            "families": 254,
+            "labels": 10,
+            "right": 240,
+            "top3": 279,
+            "called": 34,
+            "correct_calls": 34,
+            "false_removed": 0
+          },
+          "fixed": {
+            "total": 285,
+            "eligible": 285,
+            "unsupported": 0,
+            "families": 233,
+            "labels": 9,
+            "right": 237,
+            "top3": 266,
+            "called": 34,
+            "correct_calls": 34,
+            "false_removed": 0,
+            "gains": 0,
+            "losses": 0
+          },
+          "median_choices": 521
+        },
+        "6": {
+          "all": {
+            "total": 437,
+            "eligible": 292,
+            "unsupported": 145,
+            "families": 236,
+            "labels": 10,
+            "right": 234,
+            "top3": 263,
+            "called": 37,
+            "correct_calls": 37,
+            "false_removed": 0
+          },
+          "fixed": {
+            "total": 285,
+            "eligible": 285,
+            "unsupported": 0,
+            "families": 233,
+            "labels": 9,
+            "right": 232,
+            "top3": 260,
+            "called": 37,
+            "correct_calls": 37,
+            "false_removed": 0,
+            "gains": 4,
+            "losses": 9
+          },
+          "median_choices": 380
+        },
+        "12": {
+          "all": {
+            "total": 437,
+            "eligible": 288,
+            "unsupported": 149,
+            "families": 234,
+            "labels": 10,
+            "right": 230,
+            "top3": 256,
+            "called": 37,
+            "correct_calls": 37,
+            "false_removed": 0
+          },
+          "fixed": {
+            "total": 285,
+            "eligible": 285,
+            "unsupported": 0,
+            "families": 233,
+            "labels": 9,
+            "right": 228,
+            "top3": 253,
+            "called": 37,
+            "correct_calls": 37,
+            "false_removed": 0,
+            "gains": 5,
+            "losses": 14
+          },
+          "median_choices": 261
+        },
+        "20": {
+          "all": {
+            "total": 437,
+            "eligible": 285,
+            "unsupported": 152,
+            "families": 233,
+            "labels": 9,
+            "right": 220,
+            "top3": 253,
+            "called": 33,
+            "correct_calls": 33,
+            "false_removed": 0
+          },
+          "fixed": {
+            "total": 285,
+            "eligible": 285,
+            "unsupported": 0,
+            "families": 233,
+            "labels": 9,
+            "right": 220,
+            "top3": 253,
+            "called": 33,
+            "correct_calls": 33,
+            "false_removed": 0,
+            "gains": 3,
+            "losses": 20
+          },
+          "median_choices": 192
+        }
+      }
+    },
+    "unmapped": {
+      "positions": 318,
+      "calls": {
+        "3": 0,
+        "6": 1,
+        "12": 1,
+        "20": 1
+      },
+      "distinct_positions": 1,
+      "distinct_families": 1,
+      "recurring_forms": 0,
+      "comparison": "禱",
+      "pinyin": "dǎo",
+      "prior_review": true,
+      "decision": "The same singleton recurred at three widths. It was already under catalogue review."
+    }
+  },
+  "gallery": {
+    "targets": 52,
+    "choices": 201,
+    "slots": 4381,
+    "distinct": 848,
+    "plates": 759,
+    "families": 743,
+    "target_families": 23,
+    "extra_display_only": 1,
+    "cap_per_choice": 24,
+    "counts": "Targets are displayed sign positions. Choices count candidate and target pairs. Slots include repeated use across different comparisons. Distinct counts unique reference occurrences. Plates and families refer only to those references.",
+    "at_least": {
+      "3": 201,
+      "6": 201,
+      "12": 195,
+      "20": 159
+    },
+    "paired_view_floor": {
+      "3": 102,
+      "6": 87,
+      "12": 67,
+      "20": 40
+    },
+    "paired_view_key": "Counts candidate and target pairs with at least k reference families meeting the minimum in both views anywhere in the filtered pool. The top k by joint score can have weaker views.",
+    "display_sensitivity": {
+      "original_pairs": 69,
+      "changed_records": 28,
+      "changed_rank_vector": 11,
+      "changed_first_three_references": 0,
+      "policy": "Keep the original 18-position batch for the original displays. Wider GPU batches can alter borderline comparisons."
+    }
+  }
+}

@@ -978,7 +978,28 @@ def check_archive_notes(labels):
     e = json.loads((RESULTS / "V5-Patch-63.json").read_text(encoding="utf8"))
     require(e["release"] == labels["95"]["name"] and e["rank_changes"] == e["new_readings"] == 0,
             "Test of the proposed reading")
-    require(len(notebooks) == e["public_notebooks"] == 6, "Notebook series")
+    require(e["public_notebooks"] == 6, "Sixth research notebook")
+    f = json.loads((RESULTS / "V5-Patch-64.json").read_text(encoding="utf8"))
+    require(len(notebooks) == f["public_notebooks"] == 7, "Notebook series")
+    require(f["release"] == labels["96"]["name"] and not f["new_readings"], "Independent evidence")
+    known = f["target_test"]
+    require([known["summary"]["all"][key] for key in ("n", "covered", "right", "calls", "correct")]
+            == [225, 208, 190, 30, 29], "Known forms")
+    error = known["error"]
+    require((error["expected"], error["leader"], error["stable"], error["families"])
+            == ("夕", "月", 9, 9), "Repeated error")
+    unknown = f["unmapped"]
+    for field, n in (("positions", 51), ("families", 22), ("both", 3)):
+        require(sum(row[field] for row in unknown["groups"].values()) == n, field)
+    require(unknown["repeated"]["passed"] == 0 and unknown["repeated"]["eight"] == 4, "Open forms")
+    widths = ("3", "6", "12", "20")
+    for panel, n, scores in (("held", 522, [426, 421, 405, 390]), ("fresh", 167, [137, 138, 133, 127])):
+        rows = [f["breadth"]["panels"][panel][key]["fixed"] for key in widths]
+        require(all(r["total"] == n and r["right"] == scores[0]+r["gains"]-r["losses"] for r in rows)
+                and [r["right"] for r in rows] == scores, "Fixed gallery comparison")
+    gallery = f["gallery"]
+    require([gallery[k] for k in ("targets", "choices", "slots", "distinct", "plates", "families")]
+            == [52, 201, 4381, 848, 759, 743], "Comparison totals")
     for width, supported, calls, correct in (("2", 910, 35, 29), ("3", 273, 17, 16)):
         test = e["grammar"]["held"][width]
         require([test[k] for k in ("n", "has_evidence", "calls", "correct")] == [3422, supported, calls, correct],
@@ -1100,7 +1121,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 97 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 98 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

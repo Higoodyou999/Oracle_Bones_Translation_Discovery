@@ -968,5 +968,15 @@
     "series_title": "Searching for modern words in longer inscriptions",
     "patch": 4,
     "legacy_name": "V5 Patch 63"
+  },
+  "96": {
+    "name": "V5.10.5",
+    "phase": "Shang grammar and passage translation",
+    "title": "More evidence for open readings and a closer view of each passage",
+    "version": 5,
+    "series": 10,
+    "series_title": "Searching for modern words in longer inscriptions",
+    "patch": 5,
+    "legacy_name": "V5 Patch 64"
   }
 }

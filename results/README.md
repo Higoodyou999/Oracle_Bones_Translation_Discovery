@@ -37,6 +37,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.10.5 | [Counting evidence across bones](../docs/V5-Patch-64.md) | [JSON](V5-Patch-64.json) |
 | V5.10.4 | [Testing a proposed reading](../docs/V5-Patch-63.md) | [JSON](V5-Patch-63.json) |
 | V5.10.3 | [Three source families per candidate](../docs/V5-Patch-62.md) | [JSON](V5-Patch-62.json) |
 | V5.10.2 | [A recurring shape inside an enclosure](../docs/V5-Patch-61.md) | [JSON](V5-Patch-61.json) |

@@ -6,9 +6,17 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 97 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 98 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.10 · Searching for modern words in longer inscriptions
+
+### V5.10.5 · A higher bar for new readings
+
+**New words** now shows which families support each candidate by shape, by context and by both together. The strongest overlap belongs to 至 (*zhì*, reach) on three of five families. We require at least eight usable families. No new word passed.
+
+**Reader** adds numbered signs in catalogue order and a guide to neighboring passages. **Rankings** can isolate longer passages and multi-passage bones. **Dictionary** links definitions to examples with pinyin. **Progress** compares four gallery sizes and shows the error that persisted on nine families.
+
+[Worked notebook](notebooks/07-independent-evidence.ipynb) · [Study](docs/V5-Patch-64.md) · [Measurements](results/V5-Patch-64.json)
 
 ### V5.10.4 · A known mistake helps rule out a tempting guess
 

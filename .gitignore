@@ -80,6 +80,7 @@
 !/results/V5-Patch-61.json
 !/results/V5-Patch-62.json
 !/results/V5-Patch-63.json
+!/results/V5-Patch-64.json
 !/notebooks/
 !/notebooks/README.md
 !/notebooks/01-archive.ipynb
@@ -88,3 +89,4 @@
 !/notebooks/04-character-evidence.ipynb
 !/notebooks/05-comparing-characters.ipynb
 !/notebooks/06-testing-a-reading.ipynb
+!/notebooks/07-independent-evidence.ipynb
