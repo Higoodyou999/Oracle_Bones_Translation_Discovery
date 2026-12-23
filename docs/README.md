@@ -19,6 +19,7 @@ The [notebooks](../notebooks/README.md) give the methods and examples. These stu
 - [Repeated signs and independent sources](V5-Patch-67.md) traces a forecast across 55 plates and checks a disputed title against the original passage structure.
 - [Context clues and missing answers](V5-Patch-68.md) examines a misleading prediction across fifteen source families.
 - [Weighing the evidence for each sign](V5-Patch-69.md) separates the contribution of a rubbing, a drawing and the surrounding text.
+- [Testing a wider vocabulary](V5-Patch-70.md) compares the same 60 unfamiliar spellings and checks answers the earlier model lacked.
 
 ## From a rubbing to a sentence
 

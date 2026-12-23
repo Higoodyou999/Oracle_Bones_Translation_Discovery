@@ -1,0 +1,2418 @@
+{
+  "schema": 1,
+  "release": "V5.11.2",
+  "models": {
+    "summary": {
+      "images": 15048,
+      "targets": 20327,
+      "classes": 360,
+      "newLabels": 141,
+      "extraPairs": 869,
+      "newFamilies": 737,
+      "tokens": 437,
+      "newTestUnseenForms": 4,
+      "newTestEight": 15
+    },
+    "seeds": 3,
+    "epochs": 18,
+    "imageSteps": 139,
+    "candidates": {
+      "伐": {
+        "families": 10,
+        "positions": 10,
+        "contexts": 10,
+        "sixPlus": 10,
+        "eightPlus": 8,
+        "multiple": 2
+      },
+      "夢": {
+        "families": 8,
+        "positions": 8,
+        "contexts": 8,
+        "sixPlus": 8,
+        "eightPlus": 6,
+        "multiple": 0
+      },
+      "矢": {
+        "families": 6,
+        "positions": 6,
+        "contexts": 6,
+        "sixPlus": 6,
+        "eightPlus": 4,
+        "multiple": 2
+      },
+      "止": {
+        "families": 5,
+        "positions": 5,
+        "contexts": 5,
+        "sixPlus": 5,
+        "eightPlus": 3,
+        "multiple": 0
+      },
+      "巫": {
+        "families": 6,
+        "positions": 6,
+        "contexts": 6,
+        "sixPlus": 6,
+        "eightPlus": 4,
+        "multiple": 1
+      },
+      "殺": {
+        "families": 5,
+        "positions": 5,
+        "contexts": 5,
+        "sixPlus": 5,
+        "eightPlus": 2,
+        "multiple": 0
+      },
+      "見": {
+        "families": 7,
+        "positions": 7,
+        "contexts": 7,
+        "sixPlus": 7,
+        "eightPlus": 4,
+        "multiple": 1
+      },
+      "鼎": {
+        "families": 4,
+        "positions": 4,
+        "contexts": 4,
+        "sixPlus": 4,
+        "eightPlus": 3,
+        "multiple": 1
+      }
+    },
+    "studies": {
+      "known": {
+        "total": {
+          "forms": 60,
+          "positions": 2945,
+          "available": 60,
+          "atLeastEight": 43,
+          "familyTests": 2282,
+          "knownFamilyTests": 2282,
+          "drawing": {
+            "first": 41,
+            "top3": 50,
+            "familyFirst": 1346,
+            "familyThree": 1771
+          },
+          "rubbing": {
+            "first": 37,
+            "top3": 48,
+            "familyFirst": 903,
+            "familyThree": 1334
+          },
+          "shape": {
+            "first": 42,
+            "top3": 52,
+            "familyFirst": 1255,
+            "familyThree": 1700
+          },
+          "text": {
+            "first": 15,
+            "top3": 25,
+            "familyFirst": 170,
+            "familyThree": 381
+          },
+          "joint": {
+            "first": 41,
+            "top3": 52,
+            "familyFirst": 1362,
+            "familyThree": 1790
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 49
+        },
+        "eight": {
+          "forms": 43,
+          "positions": 2856,
+          "available": 43,
+          "atLeastEight": 43,
+          "familyTests": 2204,
+          "knownFamilyTests": 2204,
+          "drawing": {
+            "first": 30,
+            "top3": 37,
+            "familyFirst": 1300,
+            "familyThree": 1716
+          },
+          "rubbing": {
+            "first": 26,
+            "top3": 35,
+            "familyFirst": 866,
+            "familyThree": 1292
+          },
+          "shape": {
+            "first": 30,
+            "top3": 38,
+            "familyFirst": 1209,
+            "familyThree": 1648
+          },
+          "text": {
+            "first": 10,
+            "top3": 15,
+            "familyFirst": 154,
+            "familyThree": 355
+          },
+          "joint": {
+            "first": 29,
+            "top3": 39,
+            "familyFirst": 1314,
+            "familyThree": 1736
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 49
+        },
+        "ordinary": {
+          "forms": 10,
+          "positions": 270,
+          "available": 10,
+          "atLeastEight": 7,
+          "familyTests": 189,
+          "knownFamilyTests": 189,
+          "drawing": {
+            "first": 9,
+            "top3": 9,
+            "familyFirst": 137,
+            "familyThree": 159
+          },
+          "rubbing": {
+            "first": 9,
+            "top3": 9,
+            "familyFirst": 104,
+            "familyThree": 131
+          },
+          "shape": {
+            "first": 9,
+            "top3": 9,
+            "familyFirst": 136,
+            "familyThree": 158
+          },
+          "text": {
+            "first": 5,
+            "top3": 6,
+            "familyFirst": 38,
+            "familyThree": 58
+          },
+          "joint": {
+            "first": 9,
+            "top3": 9,
+            "familyFirst": 145,
+            "familyThree": 160
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 21
+        },
+        "priorSet": {
+          "forms": 60,
+          "positions": 2945,
+          "available": 60,
+          "atLeastEight": 43,
+          "familyTests": 2282,
+          "knownFamilyTests": 2282,
+          "drawing": {
+            "first": 41,
+            "top3": 50,
+            "familyFirst": 1380,
+            "familyThree": 1797
+          },
+          "rubbing": {
+            "first": 37,
+            "top3": 48,
+            "familyFirst": 921,
+            "familyThree": 1353
+          },
+          "shape": {
+            "first": 42,
+            "top3": 52,
+            "familyFirst": 1278,
+            "familyThree": 1724
+          },
+          "text": {
+            "first": 14,
+            "top3": 25,
+            "familyFirst": 170,
+            "familyThree": 389
+          },
+          "joint": {
+            "first": 42,
+            "top3": 52,
+            "familyFirst": 1382,
+            "familyThree": 1805
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 49
+        },
+        "suppressed": {
+          "forms": 60,
+          "strict": 0
+        }
+      },
+      "familiar": {
+        "total": {
+          "forms": 41,
+          "positions": 1715,
+          "available": 41,
+          "atLeastEight": 41,
+          "familyTests": 1146,
+          "knownFamilyTests": 1146,
+          "drawing": {
+            "first": 40,
+            "top3": 41,
+            "familyFirst": 1032,
+            "familyThree": 1102
+          },
+          "rubbing": {
+            "first": 39,
+            "top3": 40,
+            "familyFirst": 806,
+            "familyThree": 946
+          },
+          "shape": {
+            "first": 40,
+            "top3": 41,
+            "familyFirst": 1015,
+            "familyThree": 1099
+          },
+          "text": {
+            "first": 22,
+            "top3": 27,
+            "familyFirst": 370,
+            "familyThree": 602
+          },
+          "joint": {
+            "first": 40,
+            "top3": 41,
+            "familyFirst": 1058,
+            "familyThree": 1113
+          },
+          "strict": 5,
+          "wrong": 0,
+          "maxConsensus": 114
+        },
+        "eight": {
+          "forms": 41,
+          "positions": 1715,
+          "available": 41,
+          "atLeastEight": 41,
+          "familyTests": 1146,
+          "knownFamilyTests": 1146,
+          "drawing": {
+            "first": 40,
+            "top3": 41,
+            "familyFirst": 1032,
+            "familyThree": 1102
+          },
+          "rubbing": {
+            "first": 39,
+            "top3": 40,
+            "familyFirst": 806,
+            "familyThree": 946
+          },
+          "shape": {
+            "first": 40,
+            "top3": 41,
+            "familyFirst": 1015,
+            "familyThree": 1099
+          },
+          "text": {
+            "first": 22,
+            "top3": 27,
+            "familyFirst": 370,
+            "familyThree": 602
+          },
+          "joint": {
+            "first": 40,
+            "top3": 41,
+            "familyFirst": 1058,
+            "familyThree": 1113
+          },
+          "strict": 5,
+          "wrong": 0,
+          "maxConsensus": 114
+        },
+        "ordinary": {
+          "forms": 6,
+          "positions": 130,
+          "available": 6,
+          "atLeastEight": 6,
+          "familyTests": 94,
+          "knownFamilyTests": 94,
+          "drawing": {
+            "first": 6,
+            "top3": 6,
+            "familyFirst": 77,
+            "familyThree": 90
+          },
+          "rubbing": {
+            "first": 6,
+            "top3": 6,
+            "familyFirst": 60,
+            "familyThree": 73
+          },
+          "shape": {
+            "first": 6,
+            "top3": 6,
+            "familyFirst": 77,
+            "familyThree": 89
+          },
+          "text": {
+            "first": 3,
+            "top3": 4,
+            "familyFirst": 19,
+            "familyThree": 34
+          },
+          "joint": {
+            "first": 6,
+            "top3": 6,
+            "familyFirst": 85,
+            "familyThree": 93
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 14
+        },
+        "priorSet": {
+          "forms": 41,
+          "positions": 1715,
+          "available": 41,
+          "atLeastEight": 41,
+          "familyTests": 1146,
+          "knownFamilyTests": 1146,
+          "drawing": {
+            "first": 40,
+            "top3": 41,
+            "familyFirst": 1037,
+            "familyThree": 1103
+          },
+          "rubbing": {
+            "first": 39,
+            "top3": 40,
+            "familyFirst": 815,
+            "familyThree": 953
+          },
+          "shape": {
+            "first": 40,
+            "top3": 41,
+            "familyFirst": 1020,
+            "familyThree": 1099
+          },
+          "text": {
+            "first": 22,
+            "top3": 27,
+            "familyFirst": 371,
+            "familyThree": 605
+          },
+          "joint": {
+            "first": 40,
+            "top3": 41,
+            "familyFirst": 1062,
+            "familyThree": 1113
+          },
+          "strict": 5,
+          "wrong": 0,
+          "maxConsensus": 114
+        },
+        "suppressed": {
+          "forms": 41,
+          "strict": 0
+        }
+      },
+      "extended": {
+        "total": {
+          "forms": 67,
+          "positions": 565,
+          "available": 67,
+          "atLeastEight": 15,
+          "familyTests": 457,
+          "knownFamilyTests": 457,
+          "drawing": {
+            "first": 52,
+            "top3": 62,
+            "familyFirst": 236,
+            "familyThree": 308
+          },
+          "rubbing": {
+            "first": 41,
+            "top3": 55,
+            "familyFirst": 144,
+            "familyThree": 205
+          },
+          "shape": {
+            "first": 49,
+            "top3": 60,
+            "familyFirst": 219,
+            "familyThree": 290
+          },
+          "text": {
+            "first": 4,
+            "top3": 10,
+            "familyFirst": 24,
+            "familyThree": 32
+          },
+          "joint": {
+            "first": 52,
+            "top3": 58,
+            "familyFirst": 214,
+            "familyThree": 287
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 9
+        },
+        "eight": {
+          "forms": 15,
+          "positions": 289,
+          "available": 15,
+          "atLeastEight": 15,
+          "familyTests": 227,
+          "knownFamilyTests": 227,
+          "drawing": {
+            "first": 11,
+            "top3": 14,
+            "familyFirst": 106,
+            "familyThree": 139
+          },
+          "rubbing": {
+            "first": 9,
+            "top3": 13,
+            "familyFirst": 58,
+            "familyThree": 96
+          },
+          "shape": {
+            "first": 11,
+            "top3": 13,
+            "familyFirst": 92,
+            "familyThree": 128
+          },
+          "text": {
+            "first": 1,
+            "top3": 1,
+            "familyFirst": 11,
+            "familyThree": 15
+          },
+          "joint": {
+            "first": 11,
+            "top3": 13,
+            "familyFirst": 89,
+            "familyThree": 125
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 9
+        },
+        "ordinary": {
+          "forms": 19,
+          "positions": 214,
+          "available": 19,
+          "atLeastEight": 4,
+          "familyTests": 168,
+          "knownFamilyTests": 168,
+          "drawing": {
+            "first": 14,
+            "top3": 16,
+            "familyFirst": 50,
+            "familyThree": 80
+          },
+          "rubbing": {
+            "first": 10,
+            "top3": 13,
+            "familyFirst": 31,
+            "familyThree": 46
+          },
+          "shape": {
+            "first": 12,
+            "top3": 15,
+            "familyFirst": 51,
+            "familyThree": 72
+          },
+          "text": {
+            "first": 2,
+            "top3": 3,
+            "familyFirst": 7,
+            "familyThree": 8
+          },
+          "joint": {
+            "first": 12,
+            "top3": 15,
+            "familyFirst": 48,
+            "familyThree": 70
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 1
+        },
+        "priorSet": {
+          "forms": 67,
+          "positions": 565,
+          "available": 0,
+          "atLeastEight": 15,
+          "familyTests": 457,
+          "knownFamilyTests": 0,
+          "drawing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "rubbing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "shape": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "text": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "joint": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 1
+        },
+        "suppressed": {
+          "forms": 67,
+          "strict": 0
+        }
+      },
+      "absent": {
+        "total": {
+          "forms": 64,
+          "positions": 318,
+          "available": 0,
+          "atLeastEight": 1,
+          "familyTests": 248,
+          "knownFamilyTests": 0,
+          "drawing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "rubbing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "shape": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "text": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "joint": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 1
+        },
+        "eight": {
+          "forms": 1,
+          "positions": 23,
+          "available": 0,
+          "atLeastEight": 1,
+          "familyTests": 11,
+          "knownFamilyTests": 0,
+          "drawing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "rubbing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "shape": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "text": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "joint": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 0
+        },
+        "ordinary": {
+          "forms": 7,
+          "positions": 38,
+          "available": 0,
+          "atLeastEight": 0,
+          "familyTests": 29,
+          "knownFamilyTests": 0,
+          "drawing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "rubbing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "shape": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "text": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "joint": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 0
+        },
+        "priorSet": {
+          "forms": 64,
+          "positions": 318,
+          "available": 0,
+          "atLeastEight": 1,
+          "familyTests": 248,
+          "knownFamilyTests": 0,
+          "drawing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "rubbing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "shape": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "text": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "joint": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "strict": 0,
+          "wrong": 0,
+          "maxConsensus": 1
+        },
+        "suppressed": {
+          "forms": 0,
+          "strict": 0
+        }
+      },
+      "animals": {
+        "total": {
+          "forms": 14,
+          "positions": 507,
+          "available": 14,
+          "atLeastEight": 11,
+          "familyTests": 331,
+          "knownFamilyTests": 331,
+          "drawing": {
+            "first": 11,
+            "top3": 14,
+            "familyFirst": 254,
+            "familyThree": 290
+          },
+          "rubbing": {
+            "first": 9,
+            "top3": 10,
+            "familyFirst": 204,
+            "familyThree": 238
+          },
+          "shape": {
+            "first": 10,
+            "top3": 13,
+            "familyFirst": 250,
+            "familyThree": 283
+          },
+          "text": {
+            "first": 3,
+            "top3": 8,
+            "familyFirst": 82,
+            "familyThree": 144
+          },
+          "joint": {
+            "first": 9,
+            "top3": 13,
+            "familyFirst": 253,
+            "familyThree": 288
+          },
+          "maxConsensus": 50
+        },
+        "eight": {
+          "forms": 11,
+          "positions": 491,
+          "available": 11,
+          "atLeastEight": 11,
+          "familyTests": 321,
+          "knownFamilyTests": 321,
+          "drawing": {
+            "first": 10,
+            "top3": 11,
+            "familyFirst": 251,
+            "familyThree": 282
+          },
+          "rubbing": {
+            "first": 9,
+            "top3": 10,
+            "familyFirst": 204,
+            "familyThree": 237
+          },
+          "shape": {
+            "first": 9,
+            "top3": 11,
+            "familyFirst": 248,
+            "familyThree": 276
+          },
+          "text": {
+            "first": 3,
+            "top3": 8,
+            "familyFirst": 82,
+            "familyThree": 144
+          },
+          "joint": {
+            "first": 9,
+            "top3": 11,
+            "familyFirst": 252,
+            "familyThree": 282
+          },
+          "maxConsensus": 50
+        },
+        "ordinary": {
+          "forms": 13,
+          "positions": 448,
+          "available": 13,
+          "atLeastEight": 10,
+          "familyTests": 280,
+          "knownFamilyTests": 280,
+          "drawing": {
+            "first": 10,
+            "top3": 13,
+            "familyFirst": 213,
+            "familyThree": 245
+          },
+          "rubbing": {
+            "first": 8,
+            "top3": 9,
+            "familyFirst": 176,
+            "familyThree": 204
+          },
+          "shape": {
+            "first": 9,
+            "top3": 12,
+            "familyFirst": 212,
+            "familyThree": 239
+          },
+          "text": {
+            "first": 2,
+            "top3": 7,
+            "familyFirst": 74,
+            "familyThree": 122
+          },
+          "joint": {
+            "first": 8,
+            "top3": 12,
+            "familyFirst": 214,
+            "familyThree": 242
+          },
+          "maxConsensus": 50
+        },
+        "priorSet": {
+          "forms": 14,
+          "positions": 507,
+          "available": 14,
+          "atLeastEight": 11,
+          "familyTests": 331,
+          "knownFamilyTests": 331,
+          "drawing": {
+            "first": 11,
+            "top3": 14,
+            "familyFirst": 255,
+            "familyThree": 290
+          },
+          "rubbing": {
+            "first": 9,
+            "top3": 10,
+            "familyFirst": 205,
+            "familyThree": 239
+          },
+          "shape": {
+            "first": 10,
+            "top3": 13,
+            "familyFirst": 250,
+            "familyThree": 284
+          },
+          "text": {
+            "first": 3,
+            "top3": 8,
+            "familyFirst": 83,
+            "familyThree": 145
+          },
+          "joint": {
+            "first": 9,
+            "top3": 13,
+            "familyFirst": 253,
+            "familyThree": 289
+          },
+          "maxConsensus": 50
+        },
+        "suppressed": {
+          "forms": 14,
+          "strict": null
+        }
+      },
+      "open": {
+        "total": {
+          "forms": 21,
+          "positions": 223,
+          "available": 0,
+          "atLeastEight": 7,
+          "familyTests": 167,
+          "knownFamilyTests": 0,
+          "drawing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "rubbing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "shape": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "text": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "joint": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "strict": 0,
+          "wrong": null,
+          "maxConsensus": 1
+        },
+        "eight": {
+          "forms": 7,
+          "positions": 164,
+          "available": 0,
+          "atLeastEight": 7,
+          "familyTests": 112,
+          "knownFamilyTests": 0,
+          "drawing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "rubbing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "shape": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "text": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "joint": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "strict": 0,
+          "wrong": null,
+          "maxConsensus": 1
+        },
+        "ordinary": {
+          "forms": 0,
+          "positions": 0,
+          "available": 0,
+          "atLeastEight": 0,
+          "familyTests": 0,
+          "knownFamilyTests": 0,
+          "drawing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "rubbing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "shape": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "text": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "joint": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "strict": 0,
+          "wrong": null,
+          "maxConsensus": 0
+        },
+        "priorSet": {
+          "forms": 21,
+          "positions": 223,
+          "available": 0,
+          "atLeastEight": 7,
+          "familyTests": 167,
+          "knownFamilyTests": 0,
+          "drawing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "rubbing": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "shape": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "text": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "joint": {
+            "first": 0,
+            "top3": 0,
+            "familyFirst": 0,
+            "familyThree": 0
+          },
+          "strict": 0,
+          "wrong": null,
+          "maxConsensus": 1
+        },
+        "suppressed": {
+          "forms": 0,
+          "strict": 0
+        }
+      }
+    },
+    "additionalUnfamiliar": {
+      "forms": 4,
+      "positions": 118,
+      "available": 4,
+      "atLeastEight": 2,
+      "familyTests": 98,
+      "knownFamilyTests": 98,
+      "drawing": {
+        "first": 3,
+        "top3": 4,
+        "familyFirst": 22,
+        "familyThree": 39
+      },
+      "rubbing": {
+        "first": 2,
+        "top3": 2,
+        "familyFirst": 11,
+        "familyThree": 22
+      },
+      "shape": {
+        "first": 2,
+        "top3": 3,
+        "familyFirst": 18,
+        "familyThree": 33
+      },
+      "text": {
+        "first": 0,
+        "top3": 0,
+        "familyFirst": 0,
+        "familyThree": 1
+      },
+      "joint": {
+        "first": 2,
+        "top3": 3,
+        "familyFirst": 16,
+        "familyThree": 30
+      },
+      "strict": 0,
+      "wrong": 0,
+      "maxConsensus": 1
+    },
+    "previous": {
+      "drawing": {
+        "first": 43,
+        "top3": 52,
+        "family": 1369,
+        "family_top3": 1798,
+        "reciprocal": 0.7960031225084785
+      },
+      "rubbing": {
+        "first": 40,
+        "top3": 48,
+        "family": 908,
+        "family_top3": 1333,
+        "reciprocal": 0.7445092966267889
+      },
+      "text": {
+        "first": 17,
+        "top3": 29,
+        "family": 191,
+        "family_top3": 410,
+        "reciprocal": 0.41820063935987034
+      },
+      "shape": {
+        "first": 45,
+        "top3": 52,
+        "family": 1282,
+        "family_top3": 1716,
+        "reciprocal": 0.8103801572169977
+      },
+      "fixed": {
+        "first": 43,
+        "top3": 52,
+        "family": 1384,
+        "family_top3": 1795,
+        "reciprocal": 0.7940038496485198
+      },
+      "adaptive": {
+        "first": 44,
+        "top3": 53,
+        "family": 1472,
+        "family_top3": 1869,
+        "reciprocal": 0.8099530196405197
+      }
+    },
+    "narrowChange": [
+      "寅"
+    ],
+    "priorErrors": [
+      "寅",
+      "弜",
+      "祝"
+    ]
+  },
+  "comparisons": {
+    "forecast": {
+      "families": 9,
+      "positions": 39,
+      "words": {
+        "禍": {
+          "rank": 28,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 8,
+          "common": 0
+        },
+        "尤": {
+          "rank": 6,
+          "drawing": 1,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 8,
+          "common": 0
+        },
+        "害": {
+          "rank": 98,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 5,
+          "common": 0
+        },
+        "艱": {
+          "rank": 9,
+          "drawing": 2,
+          "rubbing": 0,
+          "shape": 1,
+          "grammar": 1,
+          "common": 0
+        }
+      },
+      "left": 3,
+      "multiple": 4,
+      "stable": 9,
+      "strict": false
+    },
+    "animal": {
+      "families": 10,
+      "positions": 14,
+      "words": {
+        "羊": {
+          "rank": 1,
+          "drawing": 10,
+          "rubbing": 7,
+          "shape": 9,
+          "grammar": 1,
+          "common": 1
+        },
+        "牝": {
+          "rank": 3,
+          "drawing": 3,
+          "rubbing": 4,
+          "shape": 3,
+          "grammar": 7,
+          "common": 3
+        },
+        "牡": {
+          "rank": 10,
+          "drawing": 0,
+          "rubbing": 3,
+          "shape": 0,
+          "grammar": 5,
+          "common": 0
+        },
+        "牛": {
+          "rank": 4,
+          "drawing": 3,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 8,
+          "common": 0
+        },
+        "豕": {
+          "rank": 109,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 1,
+          "common": 0
+        }
+      },
+      "left": 7,
+      "multiple": 8,
+      "stable": 10,
+      "strict": false
+    },
+    "arrow": {
+      "families": 8,
+      "positions": 9,
+      "words": {
+        "至": {
+          "rank": 7,
+          "drawing": 1,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 0,
+          "common": 0
+        },
+        "延": {
+          "rank": 47,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 3,
+          "common": 0
+        },
+        "射": {
+          "rank": 2,
+          "drawing": 4,
+          "rubbing": 3,
+          "shape": 3,
+          "grammar": 0,
+          "common": 0
+        },
+        "追": {
+          "rank": 97,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 0,
+          "common": 0
+        },
+        "矢": {
+          "rank": 32,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 0,
+          "common": 0
+        },
+        "止": {
+          "rank": 201,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 0,
+          "common": 0
+        },
+        "伐": {
+          "rank": 289,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 0,
+          "common": 0
+        }
+      },
+      "left": 1,
+      "multiple": 2,
+      "stable": 3,
+      "strict": false
+    },
+    "king": {
+      "families": 12,
+      "positions": 15,
+      "words": {
+        "亦": {
+          "rank": 2,
+          "drawing": 4,
+          "rubbing": 3,
+          "shape": 5,
+          "grammar": 0,
+          "common": 0
+        },
+        "大": {
+          "rank": 8,
+          "drawing": 1,
+          "rubbing": 4,
+          "shape": 1,
+          "grammar": 0,
+          "common": 0
+        },
+        "舞": {
+          "rank": 3,
+          "drawing": 9,
+          "rubbing": 4,
+          "shape": 4,
+          "grammar": 0,
+          "common": 0
+        },
+        "奏": {
+          "rank": 11,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 0,
+          "common": 0
+        },
+        "射": {
+          "rank": 34,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 0,
+          "common": 0
+        },
+        "夢": {
+          "rank": 83,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 2,
+          "common": 0
+        },
+        "巫": {
+          "rank": 241,
+          "drawing": 0,
+          "rubbing": 0,
+          "shape": 0,
+          "grammar": 0,
+          "common": 0
+        }
+      },
+      "left": 7,
+      "multiple": 4,
+      "stable": 12,
+      "strict": false,
+      "sibling": {
+        "positions": 7,
+        "located": 4
+      }
+    }
+  },
+  "sequence": {
+    "before": {
+      "complete": {
+        "baseline": {
+          "all": {
+            "calls": 364,
+            "correct": 360,
+            "errors": 4,
+            "families": 53,
+            "lines": 75,
+            "plates": 57,
+            "tests": 714
+          },
+          "content": {
+            "calls": 126,
+            "correct": 123,
+            "errors": 3,
+            "families": 38,
+            "lines": 54,
+            "plates": 41,
+            "tests": 370
+          },
+          "unique": {
+            "calls": 290,
+            "correct": 286,
+            "errors": 4,
+            "families": 53,
+            "lines": 73,
+            "plates": 56,
+            "tests": 580
+          }
+        },
+        "fixed": {
+          "all": {
+            "calls": 180,
+            "correct": 178,
+            "errors": 2,
+            "families": 35,
+            "lines": 45,
+            "plates": 37,
+            "tests": 714
+          },
+          "content": {
+            "calls": 56,
+            "correct": 55,
+            "errors": 1,
+            "families": 26,
+            "lines": 31,
+            "plates": 27,
+            "tests": 370
+          },
+          "unique": {
+            "calls": 134,
+            "correct": 132,
+            "errors": 2,
+            "families": 35,
+            "lines": 45,
+            "plates": 37,
+            "tests": 580
+          }
+        },
+        "reverse": {
+          "all": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 714
+          },
+          "changed": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 0
+          },
+          "content": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 370
+          },
+          "unique": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 580
+          }
+        },
+        "search": {
+          "all": {
+            "calls": 180,
+            "correct": 178,
+            "errors": 2,
+            "families": 35,
+            "lines": 45,
+            "plates": 37,
+            "tests": 714
+          },
+          "changed": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 0
+          },
+          "content": {
+            "calls": 56,
+            "correct": 55,
+            "errors": 1,
+            "families": 26,
+            "lines": 31,
+            "plates": 27,
+            "tests": 370
+          },
+          "unique": {
+            "calls": 134,
+            "correct": 132,
+            "errors": 2,
+            "families": 35,
+            "lines": 45,
+            "plates": 37,
+            "tests": 580
+          }
+        },
+        "searchStrong": {
+          "all": {
+            "calls": 38,
+            "correct": 38,
+            "errors": 0,
+            "families": 20,
+            "lines": 25,
+            "plates": 21,
+            "tests": 714
+          },
+          "content": {
+            "calls": 16,
+            "correct": 16,
+            "errors": 0,
+            "families": 11,
+            "lines": 13,
+            "plates": 11,
+            "tests": 370
+          },
+          "unique": {
+            "calls": 29,
+            "correct": 29,
+            "errors": 0,
+            "families": 18,
+            "lines": 21,
+            "plates": 19,
+            "tests": 580
+          }
+        }
+      },
+      "partial": {
+        "baseline": {
+          "all": {
+            "calls": 552,
+            "correct": 504,
+            "errors": 48,
+            "families": 66,
+            "lines": 107,
+            "plates": 73,
+            "tests": 1108
+          },
+          "content": {
+            "calls": 205,
+            "correct": 184,
+            "errors": 21,
+            "families": 59,
+            "lines": 92,
+            "plates": 64,
+            "tests": 539
+          },
+          "unique": {
+            "calls": 444,
+            "correct": 404,
+            "errors": 40,
+            "families": 66,
+            "lines": 105,
+            "plates": 72,
+            "tests": 892
+          }
+        },
+        "fixed": {
+          "all": {
+            "calls": 203,
+            "correct": 202,
+            "errors": 1,
+            "families": 49,
+            "lines": 62,
+            "plates": 50,
+            "tests": 1108
+          },
+          "content": {
+            "calls": 72,
+            "correct": 71,
+            "errors": 1,
+            "families": 31,
+            "lines": 39,
+            "plates": 31,
+            "tests": 539
+          },
+          "unique": {
+            "calls": 171,
+            "correct": 170,
+            "errors": 1,
+            "families": 48,
+            "lines": 59,
+            "plates": 49,
+            "tests": 892
+          }
+        },
+        "reverse": {
+          "all": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 1108
+          },
+          "changed": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 0
+          },
+          "content": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 539
+          },
+          "unique": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 892
+          }
+        },
+        "search": {
+          "all": {
+            "calls": 213,
+            "correct": 212,
+            "errors": 1,
+            "families": 49,
+            "lines": 65,
+            "plates": 51,
+            "tests": 1108
+          },
+          "changed": {
+            "calls": 10,
+            "correct": 10,
+            "errors": 0,
+            "families": 3,
+            "lines": 3,
+            "plates": 3,
+            "tests": 23
+          },
+          "content": {
+            "calls": 74,
+            "correct": 73,
+            "errors": 1,
+            "families": 31,
+            "lines": 40,
+            "plates": 31,
+            "tests": 539
+          },
+          "unique": {
+            "calls": 177,
+            "correct": 176,
+            "errors": 1,
+            "families": 49,
+            "lines": 62,
+            "plates": 50,
+            "tests": 892
+          }
+        },
+        "searchStrong": {
+          "all": {
+            "calls": 39,
+            "correct": 39,
+            "errors": 0,
+            "families": 21,
+            "lines": 26,
+            "plates": 21,
+            "tests": 1108
+          },
+          "content": {
+            "calls": 23,
+            "correct": 23,
+            "errors": 0,
+            "families": 17,
+            "lines": 20,
+            "plates": 17,
+            "tests": 539
+          },
+          "unique": {
+            "calls": 34,
+            "correct": 34,
+            "errors": 0,
+            "families": 19,
+            "lines": 22,
+            "plates": 19,
+            "tests": 892
+          }
+        }
+      }
+    },
+    "expanded": {
+      "complete": {
+        "baseline": {
+          "all": {
+            "calls": 360,
+            "correct": 356,
+            "errors": 4,
+            "families": 53,
+            "lines": 75,
+            "plates": 57,
+            "tests": 714
+          },
+          "content": {
+            "calls": 126,
+            "correct": 123,
+            "errors": 3,
+            "families": 38,
+            "lines": 54,
+            "plates": 41,
+            "tests": 370
+          },
+          "unique": {
+            "calls": 286,
+            "correct": 282,
+            "errors": 4,
+            "families": 53,
+            "lines": 73,
+            "plates": 56,
+            "tests": 580
+          }
+        },
+        "fixed": {
+          "all": {
+            "calls": 176,
+            "correct": 174,
+            "errors": 2,
+            "families": 35,
+            "lines": 45,
+            "plates": 37,
+            "tests": 714
+          },
+          "content": {
+            "calls": 56,
+            "correct": 55,
+            "errors": 1,
+            "families": 26,
+            "lines": 31,
+            "plates": 27,
+            "tests": 370
+          },
+          "unique": {
+            "calls": 130,
+            "correct": 128,
+            "errors": 2,
+            "families": 35,
+            "lines": 44,
+            "plates": 37,
+            "tests": 580
+          }
+        },
+        "reverse": {
+          "all": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 714
+          },
+          "changed": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 0
+          },
+          "content": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 370
+          },
+          "unique": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 580
+          }
+        },
+        "search": {
+          "all": {
+            "calls": 176,
+            "correct": 174,
+            "errors": 2,
+            "families": 35,
+            "lines": 45,
+            "plates": 37,
+            "tests": 714
+          },
+          "changed": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 0
+          },
+          "content": {
+            "calls": 56,
+            "correct": 55,
+            "errors": 1,
+            "families": 26,
+            "lines": 31,
+            "plates": 27,
+            "tests": 370
+          },
+          "unique": {
+            "calls": 130,
+            "correct": 128,
+            "errors": 2,
+            "families": 35,
+            "lines": 44,
+            "plates": 37,
+            "tests": 580
+          }
+        },
+        "searchStrong": {
+          "all": {
+            "calls": 38,
+            "correct": 38,
+            "errors": 0,
+            "families": 20,
+            "lines": 25,
+            "plates": 21,
+            "tests": 714
+          },
+          "content": {
+            "calls": 16,
+            "correct": 16,
+            "errors": 0,
+            "families": 11,
+            "lines": 13,
+            "plates": 11,
+            "tests": 370
+          },
+          "unique": {
+            "calls": 29,
+            "correct": 29,
+            "errors": 0,
+            "families": 18,
+            "lines": 21,
+            "plates": 19,
+            "tests": 580
+          }
+        }
+      },
+      "partial": {
+        "baseline": {
+          "all": {
+            "calls": 547,
+            "correct": 499,
+            "errors": 48,
+            "families": 66,
+            "lines": 107,
+            "plates": 73,
+            "tests": 1108
+          },
+          "content": {
+            "calls": 205,
+            "correct": 184,
+            "errors": 21,
+            "families": 59,
+            "lines": 92,
+            "plates": 64,
+            "tests": 539
+          },
+          "unique": {
+            "calls": 440,
+            "correct": 400,
+            "errors": 40,
+            "families": 66,
+            "lines": 105,
+            "plates": 72,
+            "tests": 892
+          }
+        },
+        "fixed": {
+          "all": {
+            "calls": 199,
+            "correct": 198,
+            "errors": 1,
+            "families": 48,
+            "lines": 61,
+            "plates": 49,
+            "tests": 1108
+          },
+          "content": {
+            "calls": 72,
+            "correct": 71,
+            "errors": 1,
+            "families": 31,
+            "lines": 39,
+            "plates": 31,
+            "tests": 539
+          },
+          "unique": {
+            "calls": 168,
+            "correct": 167,
+            "errors": 1,
+            "families": 47,
+            "lines": 58,
+            "plates": 48,
+            "tests": 892
+          }
+        },
+        "reverse": {
+          "all": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 1108
+          },
+          "changed": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 0
+          },
+          "content": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 539
+          },
+          "unique": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 892
+          }
+        },
+        "search": {
+          "all": {
+            "calls": 209,
+            "correct": 208,
+            "errors": 1,
+            "families": 48,
+            "lines": 64,
+            "plates": 50,
+            "tests": 1108
+          },
+          "changed": {
+            "calls": 10,
+            "correct": 10,
+            "errors": 0,
+            "families": 3,
+            "lines": 3,
+            "plates": 3,
+            "tests": 23
+          },
+          "content": {
+            "calls": 74,
+            "correct": 73,
+            "errors": 1,
+            "families": 31,
+            "lines": 40,
+            "plates": 31,
+            "tests": 539
+          },
+          "unique": {
+            "calls": 174,
+            "correct": 173,
+            "errors": 1,
+            "families": 48,
+            "lines": 61,
+            "plates": 49,
+            "tests": 892
+          }
+        },
+        "searchStrong": {
+          "all": {
+            "calls": 39,
+            "correct": 39,
+            "errors": 0,
+            "families": 21,
+            "lines": 26,
+            "plates": 21,
+            "tests": 1108
+          },
+          "content": {
+            "calls": 23,
+            "correct": 23,
+            "errors": 0,
+            "families": 17,
+            "lines": 20,
+            "plates": 17,
+            "tests": 539
+          },
+          "unique": {
+            "calls": 34,
+            "correct": 34,
+            "errors": 0,
+            "families": 19,
+            "lines": 22,
+            "plates": 19,
+            "tests": 892
+          }
+        }
+      }
+    },
+    "withdrawals": {
+      "allComponents": 2542,
+      "retainedSeedVotes": 1816,
+      "withdrawnAmbiguous": 5,
+      "withdrawnSeeds": 1
+    },
+    "held": {
+      "newBatch": {
+        "all": {
+          "search": {
+            "calls": 7,
+            "correct": 7,
+            "errors": 0,
+            "families": 3,
+            "lines": 4,
+            "plates": 3,
+            "tests": 121
+          },
+          "searchStrong": {
+            "calls": 1,
+            "correct": 1,
+            "errors": 0,
+            "families": 1,
+            "lines": 1,
+            "plates": 1,
+            "tests": 121
+          }
+        },
+        "content": {
+          "search": {
+            "calls": 1,
+            "correct": 1,
+            "errors": 0,
+            "families": 1,
+            "lines": 1,
+            "plates": 1,
+            "tests": 48
+          },
+          "searchStrong": {
+            "calls": 0,
+            "correct": 0,
+            "errors": 0,
+            "families": 0,
+            "lines": 0,
+            "plates": 0,
+            "tests": 48
+          }
+        },
+        "unique": {
+          "search": {
+            "calls": 5,
+            "correct": 5,
+            "errors": 0,
+            "families": 3,
+            "lines": 3,
+            "plates": 3,
+            "tests": 82
+          },
+          "searchStrong": {
+            "calls": 1,
+            "correct": 1,
+            "errors": 0,
+            "families": 1,
+            "lines": 1,
+            "plates": 1,
+            "tests": 82
+          }
+        }
+      },
+      "outsideOldPanel": {
+        "all": {
+          "search": {
+            "calls": 357,
+            "correct": 352,
+            "errors": 5,
+            "families": 49,
+            "lines": 117,
+            "plates": 49,
+            "tests": 2955
+          },
+          "searchStrong": {
+            "calls": 83,
+            "correct": 81,
+            "errors": 2,
+            "families": 31,
+            "lines": 62,
+            "plates": 31,
+            "tests": 2955
+          }
+        },
+        "content": {
+          "search": {
+            "calls": 126,
+            "correct": 123,
+            "errors": 3,
+            "families": 36,
+            "lines": 73,
+            "plates": 36,
+            "tests": 1387
+          },
+          "searchStrong": {
+            "calls": 31,
+            "correct": 30,
+            "errors": 1,
+            "families": 18,
+            "lines": 28,
+            "plates": 18,
+            "tests": 1387
+          }
+        },
+        "unique": {
+          "search": {
+            "calls": 171,
+            "correct": 166,
+            "errors": 5,
+            "families": 44,
+            "lines": 78,
+            "plates": 44,
+            "tests": 1557
+          },
+          "searchStrong": {
+            "calls": 45,
+            "correct": 43,
+            "errors": 2,
+            "families": 26,
+            "lines": 35,
+            "plates": 26,
+            "tests": 1557
+          }
+        }
+      }
+    },
+    "sourceCohorts": {
+      "new": {
+        "records": 343,
+        "families": 335,
+        "joined": 142,
+        "sameSurface": 307,
+        "twoEight": 180,
+        "singleSurfaces": 296,
+        "withPlate": 17,
+        "controls": 8,
+        "controlFamilies": 8
+      },
+      "extended": {
+        "records": 264,
+        "families": 261,
+        "joined": 166,
+        "sameSurface": 255,
+        "twoEight": 192,
+        "singleSurfaces": 184,
+        "withPlate": 27,
+        "controls": 14,
+        "controlFamilies": 14
+      },
+      "all": {
+        "records": 2636,
+        "families": 2542,
+        "joined": 1210,
+        "sameSurface": 2099,
+        "twoEight": 1405,
+        "singleSurfaces": 2004,
+        "withPlate": 189,
+        "controls": 96,
+        "controlFamilies": 96
+      }
+    },
+    "survey": {
+      "query": {
+        "qualifying": 2144,
+        "already_in_record": 6351,
+        "new_sequences": 1178,
+        "new_line_references": 1265,
+        "extended": 264,
+        "single_marker": 567,
+        "multi_marker": 127,
+        "new_records": 343,
+        "prior_template": 59,
+        "delta_template": 28,
+        "repeat_in_record": 9
+      },
+      "storedBytes": 969103,
+      "eligibleSlots": 9692,
+      "sharedReferences": 87,
+      "distinct": 8935,
+      "allLines": 9223,
+      "newFamilyCount": 325
+    },
+    "controls": {
+      "unassigned": 207,
+      "match": 731,
+      "different": 8,
+      "realigned": 10
+    },
+    "unknown": {
+      "total": {
+        "exactFive": 3,
+        "families": 72,
+        "freshFive": 0,
+        "located": 67,
+        "mapped": 0,
+        "plates": 72,
+        "positions": 207,
+        "repeated": 12,
+        "stable": 67,
+        "sufficient": 0
+      },
+      "active": {
+        "exactFive": 0,
+        "families": 4,
+        "freshFive": 0,
+        "located": 0,
+        "mapped": 0,
+        "plates": 4,
+        "positions": 6,
+        "repeated": 0,
+        "stable": 0,
+        "sufficient": 0
+      },
+      "sibling": {
+        "exactFive": 0,
+        "families": 4,
+        "freshFive": 0,
+        "located": 4,
+        "mapped": 0,
+        "plates": 4,
+        "positions": 7,
+        "repeated": 0,
+        "stable": 4,
+        "sufficient": 0
+      },
+      "changedSubtype": 64
+    }
+  },
+  "order": {
+    "model_training_families": 3530,
+    "training_windows": 114805,
+    "random_initializations": 4,
+    "model_parameters": 519863,
+    "terminal": {
+      "boxes": 42,
+      "exact": 7,
+      "false_or_unusable": 9,
+      "families": 35,
+      "gains": 32,
+      "known_gains": 32,
+      "known_losses": 0,
+      "losses": 0,
+      "net": 32,
+      "new_cross": 0,
+      "new_splits": 0,
+      "old_cross": 0,
+      "old_splits": 0,
+      "placed_boxes": 33,
+      "rates": {
+        "links_per_box": {
+          "ci95": [
+            0.642857,
+            0.88
+          ],
+          "value": 0.761905
+        },
+        "place": {
+          "ci95": [
+            0.659091,
+            0.891304
+          ],
+          "value": 0.785714
+        }
+      }
+    },
+    "contexts": {
+      "families_with_link": 28,
+      "meaningful": 29,
+      "unmapped_main": 2
+    },
+    "interior": {
+      "bridge": {
+        "boxes": 119,
+        "exact": 13,
+        "false_or_unusable": 37,
+        "gains": 137,
+        "known_gains": 127,
+        "known_losses": 2,
+        "losses": 4,
+        "net": 133,
+        "new_cross": 2,
+        "new_splits": 0,
+        "old_cross": 1,
+        "old_splits": 0,
+        "placed_boxes": 82,
+        "visual_gains": 153,
+        "visual_losses": 24
+      },
+      "fallback": {
+        "boxes": 88,
+        "exact": 12,
+        "false_or_unusable": 25,
+        "gains": 108,
+        "known_gains": 99,
+        "known_losses": 2,
+        "losses": 3,
+        "net": 105,
+        "new_cross": 2,
+        "new_splits": 0,
+        "old_cross": 1,
+        "old_splits": 0,
+        "placed_boxes": 63,
+        "visual_gains": 119,
+        "visual_losses": 13
+      }
+    }
+  },
+  "photographs": {
+    "originals": 12,
+    "original_bytes": 9574249,
+    "indexed_views": 11,
+    "preserved_for_review": 1,
+    "matched_plates": 5,
+    "numbered_groups": 18,
+    "groups_with_at_least_eight": 16,
+    "accession_and_layout": 2,
+    "matching_scope": {
+      "layout": 4,
+      "limited detail": 1
+    },
+    "independent_votes": 0
+  },
+  "accepted_readings": 0,
+  "order_deployed": false
+}

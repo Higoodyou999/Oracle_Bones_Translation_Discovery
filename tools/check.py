@@ -991,7 +991,40 @@ def check_archive_notes(labels):
     study11 = json.loads((RESULTS / "V5-Patch-68.json").read_text(encoding="utf8"))
     require(study11["release"] == labels["100"]["name"], "Notebook 11")
     study12 = json.loads((RESULTS / "V5-Patch-69.json").read_text(encoding="utf8"))
-    require(len(notebooks) == 12 and study12["release"] == labels["101"]["name"], "Notebook 12")
+    require(study12["release"] == labels["101"]["name"], "Notebook 12")
+    study13 = json.loads((RESULTS / "V5-Patch-70.json").read_text(encoding="utf8"))
+    require(len(notebooks) == 13 and study13["release"] == labels["102"]["name"], "Notebook 13")
+    experiment13 = study13["models"]
+    basics13 = experiment13["summary"]
+    require(basics13["classes"] - basics13["newLabels"] == 219 and basics13["extraPairs"] == 869,
+            "Supplementary vocabulary and image counts")
+    tests13 = experiment13["studies"]
+    require(tests13["known"]["total"]["joint"]["first"] == 41 and
+            tests13["known"]["priorSet"]["joint"]["first"] == 42, "Fixed-network answer removal")
+    require(tests13["extended"]["total"]["joint"]["first"] == 52 and
+            sum(tests13[panel]["total"]["forms"] for panel in ("extended", "absent")) == 131,
+            "Previously absent choices")
+    for group13 in study13["comparisons"].values():
+        for item13 in group13["words"].values():
+            require(item13["common"] <= min(item13[k] for k in ("grammar","shape","drawing","rubbing")),
+                    "Common support must occur in all channels")
+            require(item13["common"] < 8 and 1 <= item13["rank"] <= 360, "No confirmed proposal")
+    lines13 = study13["sequence"]
+    survey13 = lines13["survey"]
+    require(survey13["query"]["new_line_references"] == survey13["query"]["new_sequences"] +
+            survey13["sharedReferences"] == 1265, "Duplicate sequence pointers")
+    controls13 = [lines13["expanded"][k]["search"]["all"] for k in ("complete", "partial")]
+    controls13 += [lines13["held"][k]["all"]["search"] for k in ("newBatch", "outsideOldPanel")]
+    require(sum(row["errors"] for row in controls13) == lines13["controls"]["different"] == 8,
+            "Wrong matches in disjoint known positions")
+    require(lines13["unknown"]["active"]["located"] == 0 and lines13["unknown"]["sibling"]["located"] == 4,
+            "Do not transfer evidence between subtypes")
+    links13 = study13["order"]["terminal"]
+    require(links13["net"] == links13["gains"] - links13["losses"] == 32 and
+            links13["boxes"] == links13["placed_boxes"] + links13["false_or_unusable"] == 42,
+            "End-of-passage predictions")
+    require(study13["accepted_readings"] == study13["photographs"]["independent_votes"] == 0
+            and not study13["order_deployed"], "Preserve the earlier labels and order")
     test12 = study12["experiments"]
     panels12 = study12["animal_panel"]
     summary12 = study12["outcome"]
@@ -1242,7 +1275,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 103 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 104 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

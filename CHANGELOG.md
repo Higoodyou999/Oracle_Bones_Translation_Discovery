@@ -6,9 +6,18 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 103 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 104 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.10 · Searching for modern words in longer inscriptions
+
+### V5.11.2 · Testing a wider vocabulary
+
+- **New words** shows a candidate’s place on the shortlist and among the 219 model choices. Open the 360-choice comparison to see which readings moved. No proposed word reached eight independent confirmations.
+- **Reader and Rankings** now link eight wrong sign matches, ten corrected positions and 32 proposed passage-end links to the exact signs. Matching neighbors are highlighted. The existing translation scores and automatic paths stay in place.
+- **Dictionary** adds 868 paired examples across 141 extra labels. Each label shows one example per source family. Six labels still lack a verified modern pronunciation.
+- **Progress** shows a tradeoff. The larger model recovered 52 of 67 answers the previous inventory lacked. On 60 unfamiliar forms it scored 41, against the previous 44.
+
+[Notebook 13](notebooks/13-wider-vocabulary.ipynb) · [Study](docs/V5-Patch-70.md) · [Results](results/V5-Patch-70.json)
 
 ### V5.11.1 · Weighing the evidence for each sign
 

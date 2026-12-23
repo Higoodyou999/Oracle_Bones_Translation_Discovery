@@ -6,6 +6,18 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 07:09 · [V5.11.2 · Testing a wider vocabulary](V5-Patch-70.md)
+
+Three new pairs of image and grammar models learned 360 possible answers. The 141 additions came from longer passages in 737 training families. When we withheld 60 written forms, the new model put 41 first. On the 67 forms that previously had no correct answer, it recovered 52. Only four of those spellings were unfamiliar. The main ranking stays on the earlier model.
+
+For the arrow-shaped sign, 射 (*shè*, shoot) ranked second. 矢 (*shǐ*, arrow) ranked 32nd. None of eight families supported either strongly in both grammar and shape. The forecast still suggests harm by grammar alone. No new reading qualified.
+
+The longer-line rescan added 1,178 distinct sequences. After checking neighboring signs, we located 67 unassigned positions. Four apparent matches near the king belonged to a different written form. Seven of 121 known positions on the eight new comparison plates were usable, all correct. The small sample limits conclusions.
+
+The passage-end test recovered 32 known links, including two beside unassigned signs. A drawing-only control recovered the same number. We retained the original automatic order and exposed the proposals in the Reader. The local photo index adds five comparisons and separates similar text on different objects.
+
+[Run the calculations](../notebooks/13-wider-vocabulary.ipynb) · [Published counts](../results/V5-Patch-70.json)
+
 ### 06:22 · [V5.11.1 · Weighing the evidence for each sign](V5-Patch-69.md)
 
 Six image and text networks learned 219 possible answers. Three further models learned how much to trust each channel from 4,439 examples of different target words. The learned scores recovered 弜 (*jiàng*) and 祝 (*zhù*) and lost 艱 (*jiān*). First choices rose from 43 to 44 of 60 withheld forms. Among the ten ordinary words, the score fell from ten to nine.
