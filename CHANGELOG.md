@@ -6,9 +6,19 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 99 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 100 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.10 · Searching for modern words in longer inscriptions
+
+### V5.10.7 · A misleading neighbor
+
+**New words** follows all 54 catalogue marks in the group beside 王 (*wáng*, king). Twelve examples repeat one short sequence. They reduce to ten family groups, and two of the new images remain too faint for shape evidence.
+
+**Reader** adds a searchable Cambridge photo collection, close-ups of reviewed writing and a historical rubbing atlas. Source images stay separate from the counts used to support a word.
+
+**Progress** shows the cost of trusting a familiar phrase. The grammar model guessed 夢 (*mèng*, dream) 54 times after 王 on known signs. It was wrong 52 times. In a separate test, the combined model named 42 of 60 unfamiliar written forms correctly. Its strict rule accepted none.
+
+[Worked notebook](notebooks/09-neighbor-transfer.ipynb) · [Study](docs/V5-Patch-66.md) · [Results](results/V5-Patch-66.json)
 
 ### V5.10.6 · Two forms beside the king
 

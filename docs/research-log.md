@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 01:04 · [V5.10.7 · A misleading neighbor](V5-Patch-66.md)
+
+The 248-label comparison was biased toward 夢 (*mèng*, dream) after 王 (*wáng*, king). Removing the previous sign on both sides reduced false matches from 52 to two but missed all three true examples. A separate model trained on 213 labels recovered 42 of 60 withheld forms. Among the 43 forms with at least eight families, only one met the text support threshold. None met the joint threshold. [Notebook 09](../notebooks/09-neighbor-transfer.ipynb) reproduces the counts.
+
+Cambridge first views and the six-volume historical scan set remain inspection material. No rankings, sign labels or passage orders changed as a result of these checks.
+
 ### 00:08 · [V5.10.6 · Two forms beside the king](V5-Patch-65.md)
 
 [Notebook 08](../notebooks/08-variant-pairs.ipynb) separates finding related forms from naming them. In a follow-up on 657 additional families, ten proposed pairs shared a label. The two false pairs kept their lead when we removed individual families. Removing the six families behind the best three links together displaced both errors and one real match. Three more correct matches had too little evidence left for this test.

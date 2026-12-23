@@ -983,7 +983,23 @@ def check_archive_notes(labels):
     require(f["public_notebooks"] == 7, "Seventh research notebook")
     variant = json.loads((RESULTS / "V5-Patch-65.json").read_text(encoding="utf8"))
     context = json.loads((RESULTS / "V5-Patch-65-context.json").read_text(encoding="utf8"))
-    require(len(notebooks) == variant["public_notebooks"] == 8, "Notebook series")
+    require(variant["public_notebooks"] == 8, "Eighth notebook")
+    study = json.loads((RESULTS / "V5-Patch-66.json").read_text(encoding="utf8"))
+    require(len(notebooks) == study["public_notebooks"] == 9, "Notebook series")
+    require(study["release"] == labels["98"]["name"], "Unseen forms release")
+    require(study["new_readings"] == study["automatic_merges"] == 0, "Open readings")
+    after = study["neighbors"]["after_king"]
+    require((after["positions"], after["dream"], after["false_first"]) == (210, 3, [52, 4, 2]), "Neighbor control")
+    require(study["protocol"]["output_labels"] == 213 and not study["protocol"]["dream_in_output"],
+            "Distinct vocabularies")
+    test = study["controls"]
+    require([test[k] for k in ("positions", "families", "forms", "shape_top1", "joint_top1", "shape_top3", "joint_top3")]
+            == [2968, 929, 60, 42, 42, 52, 48], "Unseen forms")
+    support = test["true_support"]["eight"]
+    require(support["forms"] == 43 and support["forms_at_two_thirds"] == {"shape": 25, "text": 1, "joint": 0},
+            "Family agreement")
+    require(study["open"]["forms"] == 21 and study["open"]["eight"] == 6 and
+            all(study[k]["accepted"] == 0 for k in ("controls", "absent", "open")), "No automatic readings")
     require(context["release"] == variant["release"] == labels["97"]["name"], "Paired forms release")
     require(variant["new_readings"] == variant["automatic_merges"] == 0, "Open forms stay separate")
     for stage, size, top, proposed, correct in (("known", 60, 44, 12, 12), ("fresh", 68, 58, 12, 10)):
@@ -1142,7 +1158,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 99 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 100 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

@@ -1,0 +1,498 @@
+{
+  "release": "V5.10.7",
+  "version": "V5.10.7",
+  "public_notebooks": 9,
+  "new_readings": 0,
+  "automatic_merges": 0,
+  "scope": "Deidentified aggregate measurements. Position, family, written form and family-with-form counts are distinct units.",
+  "neighbors": {
+    "positions": 1460,
+    "gallery": 248,
+    "reference_families_per_score": 12,
+    "interventions": 8,
+    "modes": [
+      "Visible",
+      "Query hidden",
+      "Both hidden"
+    ],
+    "dream_after_king": 15,
+    "dream_gallery": 16,
+    "after_king": {
+      "positions": 210,
+      "families": 200,
+      "dream": 3,
+      "first": [
+        65,
+        49,
+        54
+      ],
+      "positive_first": [
+        2,
+        0,
+        0
+      ],
+      "false_first": [
+        52,
+        4,
+        2
+      ]
+    },
+    "subset": {
+      "positions": 23,
+      "families": 23,
+      "dream": 0,
+      "first": [
+        1,
+        2,
+        2
+      ],
+      "positive_first": [
+        0,
+        0,
+        0
+      ],
+      "false_first": [
+        4,
+        2,
+        0
+      ]
+    },
+    "after_other": {
+      "positions": 72,
+      "families": 70,
+      "dream": 4,
+      "first": [
+        2,
+        0,
+        1
+      ],
+      "positive_first": [
+        0,
+        0,
+        0
+      ],
+      "false_first": [
+        0,
+        0,
+        0
+      ]
+    },
+    "right_marker": {
+      "positions": 46,
+      "families": 41,
+      "dream": 0,
+      "first": [
+        22,
+        18,
+        18
+      ],
+      "positive_first": [
+        0,
+        0,
+        0
+      ],
+      "false_first": [
+        0,
+        0,
+        0
+      ]
+    },
+    "general": {
+      "positions": 1199,
+      "families": 1199,
+      "dream": 0,
+      "first": [
+        269,
+        148,
+        156
+      ],
+      "positive_first": [
+        0,
+        0,
+        0
+      ],
+      "false_first": [
+        15,
+        6,
+        2
+      ]
+    },
+    "catalogue": {
+      "positions": 54,
+      "plates": 43,
+      "families": 39,
+      "eligible": 44
+    },
+    "unresolved": {
+      "original": {
+        "positions": 17,
+        "families": 13,
+        "dream_rank": [
+          1,
+          52,
+          176
+        ]
+      },
+      "original_phrase": {
+        "positions": 9,
+        "families": 7,
+        "dream_rank": [
+          1,
+          11,
+          106
+        ]
+      },
+      "clear_extension": {
+        "positions": 10,
+        "families": 8,
+        "dream_rank": [
+          1,
+          9,
+          97
+        ]
+      },
+      "whole_phrase": {
+        "positions": 12,
+        "families": 10,
+        "dream_rank": [
+          1,
+          12,
+          111
+        ]
+      },
+      "other_predecessors": {
+        "positions": 30,
+        "families": 20,
+        "dream_rank": [
+          106,
+          124,
+          192
+        ]
+      },
+      "all": {
+        "positions": 44,
+        "families": 30,
+        "dream_rank": [
+          1,
+          51,
+          168
+        ]
+      }
+    }
+  },
+  "protocol": {
+    "training_positions": 14132,
+    "training_families": 4164,
+    "output_labels": 213,
+    "input_labels": 434,
+    "dream_in_output": false,
+    "dream_in_input": true,
+    "seeds": 3,
+    "epochs": 14,
+    "family_floor": 12,
+    "minimum_query_families": 3,
+    "minimum_sentence_positions": 4,
+    "minimum_other_labels": 3,
+    "context_slots": 83,
+    "one_side_slots": 24,
+    "other_passage_slots": 34,
+    "mask_probability": [
+      0.15,
+      0.15,
+      0.09,
+      0.61
+    ],
+    "shape_weight": 0.6,
+    "text_weight": 0.4,
+    "deficit_limit": 8,
+    "base": {
+      "families": 8,
+      "phrases": 3,
+      "margin": 0.5,
+      "agreement": [
+        2,
+        3
+      ],
+      "leave_each_out": true
+    },
+    "strict": {
+      "both_images_top5": [
+        1,
+        2
+      ],
+      "remaining_families": 3,
+      "keep_leader": true
+    },
+    "ordinary": {
+      "multi_passage_families": 2,
+      "passages_per_plate": 2,
+      "minimum_labelled_positions": 6
+    },
+    "screened": 519,
+    "qualified": 467,
+    "excluded_labels_after_filter": 3
+  },
+  "development": {
+    "positions": 983,
+    "families": 537,
+    "family_form_pairs": 693,
+    "multi": 12,
+    "forms": 15,
+    "eight": 9,
+    "agreement": 2,
+    "both": 0,
+    "base": 0,
+    "strict": 0,
+    "accepted": 0,
+    "labels": 15,
+    "shape_top1": 12,
+    "joint_top1": 12,
+    "shape_top3": 15,
+    "joint_top3": 14,
+    "models": {
+      "drawing": {
+        "first": 14,
+        "three": 15,
+        "pair_first": 592
+      },
+      "rubbing": {
+        "first": 12,
+        "three": 14,
+        "pair_first": 450
+      },
+      "plain": {
+        "first": 7,
+        "three": 9,
+        "pair_first": 157
+      },
+      "plain_blind": {
+        "first": 5,
+        "three": 7,
+        "pair_first": 145
+      },
+      "robust": {
+        "first": 7,
+        "three": 8,
+        "pair_first": 163
+      },
+      "robust_blind": {
+        "first": 4,
+        "three": 7,
+        "pair_first": 150
+      },
+      "shape": {
+        "first": 12,
+        "three": 15,
+        "pair_first": 571
+      },
+      "joint_plain": {
+        "first": 12,
+        "three": 14,
+        "pair_first": 572
+      },
+      "joint_robust": {
+        "first": 12,
+        "three": 14,
+        "pair_first": 574
+      },
+      "joint_plain_blind": {
+        "first": 12,
+        "three": 13,
+        "pair_first": 564
+      },
+      "joint_robust_blind": {
+        "first": 12,
+        "three": 13,
+        "pair_first": 570
+      }
+    },
+    "suppressed": {
+      "forms": 15,
+      "eight": 9,
+      "agreement": 0,
+      "both": 0,
+      "base": 0,
+      "strict": 0,
+      "accepted": 0
+    }
+  },
+  "controls": {
+    "positions": 2968,
+    "families": 929,
+    "family_form_pairs": 2298,
+    "multi": 50,
+    "forms": 60,
+    "eight": 43,
+    "agreement": 3,
+    "both": 0,
+    "base": 0,
+    "strict": 0,
+    "accepted": 0,
+    "labels": 60,
+    "shape_top1": 42,
+    "joint_top1": 42,
+    "shape_top3": 52,
+    "joint_top3": 48,
+    "models": {
+      "drawing": {
+        "first": 42,
+        "three": 52,
+        "pair_first": 1390
+      },
+      "rubbing": {
+        "first": 40,
+        "three": 48,
+        "pair_first": 942
+      },
+      "plain": {
+        "first": 11,
+        "three": 25,
+        "pair_first": 219
+      },
+      "plain_blind": {
+        "first": 10,
+        "three": 16,
+        "pair_first": 162
+      },
+      "robust": {
+        "first": 13,
+        "three": 20,
+        "pair_first": 194
+      },
+      "robust_blind": {
+        "first": 9,
+        "three": 15,
+        "pair_first": 156
+      },
+      "shape": {
+        "first": 42,
+        "three": 52,
+        "pair_first": 1315
+      },
+      "joint_plain": {
+        "first": 42,
+        "three": 48,
+        "pair_first": 1360
+      },
+      "joint_robust": {
+        "first": 42,
+        "three": 48,
+        "pair_first": 1362
+      },
+      "joint_plain_blind": {
+        "first": 40,
+        "three": 48,
+        "pair_first": 1312
+      },
+      "joint_robust_blind": {
+        "first": 41,
+        "three": 48,
+        "pair_first": 1308
+      }
+    },
+    "suppressed": {
+      "forms": 60,
+      "eight": 43,
+      "agreement": 0,
+      "both": 0,
+      "base": 0,
+      "strict": 0,
+      "accepted": 0
+    },
+    "first_change": {
+      "both": 40,
+      "gained": 2,
+      "lost": 2,
+      "neither": 16
+    },
+    "three_change": {
+      "both": 47,
+      "gained": 1,
+      "lost": 5,
+      "neither": 7
+    },
+    "training_change": {
+      "both": 42,
+      "gained": 0,
+      "lost": 0,
+      "neither": 18
+    },
+    "changed_leader": 10,
+    "agreement_family_counts": [
+      3,
+      5,
+      6
+    ],
+    "ordinary_subset": {
+      "forms": 10,
+      "joint_first": 9
+    },
+    "true_support": {
+      "all": {
+        "forms": 60,
+        "family_form_pairs": 2298,
+        "joint_first": 42,
+        "both": 376,
+        "shape_only": 1366,
+        "text_only": 76,
+        "neither": 480,
+        "forms_at_two_thirds": {
+          "shape": 37,
+          "text": 4,
+          "joint": 3
+        }
+      },
+      "eight": {
+        "forms": 43,
+        "family_form_pairs": 2218,
+        "joint_first": 30,
+        "both": 353,
+        "shape_only": 1336,
+        "text_only": 76,
+        "neither": 453,
+        "forms_at_two_thirds": {
+          "shape": 25,
+          "text": 1,
+          "joint": 0
+        }
+      }
+    }
+  },
+  "absent": {
+    "positions": 981,
+    "families": 461,
+    "family_form_pairs": 769,
+    "multi": 82,
+    "forms": 136,
+    "eight": 20,
+    "agreement": 0,
+    "both": 0,
+    "base": 0,
+    "strict": 0,
+    "accepted": 0,
+    "labels": 127,
+    "families_shared_with_known": 324
+  },
+  "open": {
+    "positions": 217,
+    "families": 160,
+    "family_form_pairs": 162,
+    "multi": 8,
+    "forms": 21,
+    "eight": 6,
+    "agreement": 0,
+    "both": 0,
+    "base": 0,
+    "strict": 0,
+    "accepted": 0,
+    "no_dual_vote": 16,
+    "at_least_eight_max_dual": 1
+  },
+  "limitations": [
+    "The five neighbor panels overlap. The matched intervention hides the previous sign in queries and references while preserving position and boundaries.",
+    "The transfer classifier has 213 possible outputs. The earlier context gallery has 248. The character for dream can occur in input text but has no classifier output.",
+    "The models had no access to the held forms as training targets. Parts of this archive had already appeared in earlier project work.",
+    "The suppressed panel reuses the known test. The absent panel contains different positions and shares some families with that test.",
+    "No known form passed the acceptance rule. Precision among accepted readings is undefined. The open panel has no correctness labels."
+  ]
+}

@@ -988,5 +988,15 @@
     "series_title": "Searching for modern words in longer inscriptions",
     "patch": 6,
     "legacy_name": "V5 Patch 65"
+  },
+  "98": {
+    "name": "V5.10.7",
+    "phase": "Shang grammar and passage translation",
+    "title": "Testing unfamiliar spellings and checking the sign after the king",
+    "version": 5,
+    "series": 10,
+    "series_title": "Searching for modern words in longer inscriptions",
+    "patch": 7,
+    "legacy_name": "V5 Patch 66"
   }
 }
