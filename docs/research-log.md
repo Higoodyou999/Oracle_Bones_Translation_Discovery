@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 10:36 · One archive code, two different animals
+
+On H17391, a sign in a royal dream and the name 兔 (Tù) on H199 pick each other in two searches. H20732 carries the same archive code, yet the drawing, rubbing and capture formula point to 兕 (sì). The archive labels remain intact. [Zhang, note 26](https://journals.ncl.edu.tw/files/current_chinese_studies/01_043_003_01_05.pdf#page=11) and [Wang, section IV](https://www.fdgwz.org.cn/Web/Show/1095) offer different readings of the dream, killing ten hares or setting ten traps.
+
+The new GPU comparison recovered 32,831 of 36,674 known positions, up from 31,809. The layout test assigned 1,970 of 2,075 numbers to the correct type of passage. It would detach twelve actual inline examples of 二 (èr), so the archive order stays in place. Six of seven disputed signs favored 㭉 (huá) against numbered references with all six target bones excluded. The word behind that shape remains open.
+
+The local reader now has 41 new passage reviews and 19 dictionary entries. Interface and navigation checks are in progress.
+
 ### 09:40 · A missing eye and a possible animal after “kill”
 
 [V5.8.6](V5-Patch-56.md) compares the rival dream readings and shows where the proposed characters fail.
