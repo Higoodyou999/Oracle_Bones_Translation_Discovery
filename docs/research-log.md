@@ -6,6 +6,18 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 23 December 2026
 
+### 11:40 · A pig between two nets
+
+The strongest lead is a possible use of the net sign to mean “net” or “catch”. On the [proposed join of H10729, H10727 and H10730](https://doi.org/10.5281/zenodo.17749727), the four shapes read provisionally as 往〔網〕豕〔網〕 (*wǎng [wǎng] shǐ [wǎng]*). The first three may mean “go net pigs”. The last net could begin another clause. The pieces count as one object. The transcriptions in the two data releases disagree on the line.
+
+- The first and second net shapes both retrieved 䍡 (*lù*) in all 12 crop settings. Removing the closest reference group weakens that identification. A [previous study of H10756–57](https://gredos.usal.es/bitstream/handle/10366/139771/DLE_XuJ_Sufijos.pdf?sequence=1#page=90) already discusses this character.
+- The lower shape has a close parallel in the head of 麋 (*mí*). In a five-way test, all seven nearest sources suggested that animal on H10729. Two examples labelled 眉 (*méi*) produced the same unanimous result. A [discussion of the shared component](https://case.ntu.edu.tw/blog/?p=44189) helps explain why.
+- The mark across the break matched 豕 (*shǐ*, pig) with all three comparison sets, including a run without H10227, H10234 or H10634 in training or retrieval. Across 224 labelled pig signs, the model found the right family 178 times and the exact label 91 times. All twelve crops depict one occurrence.
+- The grammar model recovered 逐 (*zhú*, pursue) between 往 and 豕 on the three held-out bones. Given the shorter proposed join, it preferred 獲 (*huò*, capture). This supports an action at that point. It does not identify the disputed sign. An initial training split included one parallel and was rejected before evaluation.
+- The catch formula needs further work. The model missed all nine masked 擒 (*qín*) endings when the formula was withheld. H10784 also has a possible negative. Translating it as an assured catch would hide a genuine conflict.
+
+On the separate, damaged forecast the evidence splits. The local label 求 (*qiú*) has six parallels after 曰有 (*yuē yǒu*). A [study of H16846, example 29](https://tdr.lib.ntu.edu.tw/bitstream/123456789/3870/1/ntu-105-1.pdf#page=124) restores 咎 (*jiù*, trouble) there. On the six held-out parallels the new image model ranked 求 first on four rubbings, falling to three when the corner was covered. It preferred pig forms on H10730, where a tighter cut of the drawing can change the result. I am keeping both alternatives open. No new decipherment has been established.
+
 ### 10:44 · Hares, horned game and the name Yang Jia
 
 [V5.8.7](V5-Patch-57.md) adds 41 passage readings and 19 phrases. Switch between killing ten hares and setting ten traps, or leave the verb and noun open. The expanded image test favors a different noun depending on the references included. H20732 has a firmer candidate, 兕 (*sì*), after capture.
