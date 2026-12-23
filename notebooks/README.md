@@ -15,6 +15,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [05 · Comparing unfamiliar characters](05-comparing-characters.ipynb) | Hide a character during training and retrieve it from three other families. Trace which signs benefit from grammar and which lose ground. |
 | [06 · Testing a proposed reading](06-testing-a-reading.ipynb) | Follow one proposed word from a six-to-one majority through a known error, two positions on the same bone and a challenge from neighboring signs. |
 | [07 · Counting independent evidence](07-independent-evidence.ipynb) | Count each family once, follow a mistake across nine families and compare galleries with three to twenty examples. |
+| [08 · Testing pairs of written forms](08-variant-pairs.ipynb) | Separate a visual match from a word, reproduce the two false pairings and inspect the effect of adding comparison labels. |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 
@@ -22,7 +23,7 @@ Read **04** and **05** together for the H471 comparison. The three earlier noteb
 
 Open any notebook in Jupyter with a Python 3.10 or newer kernel. Restart the kernel and run all cells in order. The examples use the Python standard library, small worked examples and published aggregate counts. Each notebook runs independently. Where a companion CSV is available, the reading-order notebook checks it against the included measurements.
 
-The calculations reproduce comparisons and diagnostic examples. The original GPU experiments depend on the local images, data splits and trained weights. Their inputs and restrictions are documented in [Sources](../docs/sources.md). See the [long-passage measurements](../results/V5-Patch-60.json) and [component measurements](../results/V5-Patch-61.json) for the recorded test counts. The fifth notebook checks [reference results](../results/V5-Patch-62.json) when the file is present. The sixth uses a small example and [published counts](../results/V5-Patch-63.json) from the check on H32397. The seventh requires [the family and reference counts](../results/V5-Patch-64.json). Keep the results folder beside the notebooks folder.
+The calculations reproduce comparisons and diagnostic examples. The original GPU experiments depend on the local images, data splits and trained weights. Their inputs and restrictions are documented in [Sources](../docs/sources.md). See the [long-passage measurements](../results/V5-Patch-60.json) and [component measurements](../results/V5-Patch-61.json) for the recorded test counts. The fifth notebook checks [reference results](../results/V5-Patch-62.json) when the file is present. The sixth uses a small example and [published counts](../results/V5-Patch-63.json) from the check on H32397. The seventh requires [the family and reference counts](../results/V5-Patch-64.json). The eighth reads the [pair tests](../results/V5-Patch-65.json). The [follow-up study](../docs/V5-Patch-65.md#restoring-nearby-words) reports the effect of showing more neighboring signs. Keep the results folder beside the notebooks folder.
 
 ## Earlier case notes
 

@@ -1,0 +1,1890 @@
+{
+  "release": "V5.10.6",
+  "role": "Follow-up diagnostic. Both known panels have been used previously. The three sets of ranks are not independent trials.",
+  "design": {
+    "previously_hidden": 54,
+    "restored_as_neighbors": 48,
+    "lexicon": 200,
+    "comparison": 248,
+    "restarts": 3,
+    "input_sequences_checked": 9,
+    "target_exposed": false,
+    "fixed_images": true,
+    "excluded_label_at": "H30528",
+    "new_readings": 0,
+    "score_changes": 0
+  },
+  "tests": {
+    "dev": {
+      "input": {
+        "positions": 237,
+        "changed": 234,
+        "local": 143,
+        "current": 218,
+        "sibling": 229
+      },
+      "change": {
+        "visual": {
+          "gain": 0,
+          "loss": 0,
+          "both": 19,
+          "neither": 11
+        },
+        "language": {
+          "gain": 1,
+          "loss": 5,
+          "both": 2,
+          "neither": 22
+        },
+        "joint": {
+          "gain": 0,
+          "loss": 0,
+          "both": 20,
+          "neither": 10
+        }
+      },
+      "masked": {
+        "variants": {
+          "n": 408,
+          "same": 19,
+          "mutual": 13,
+          "same_mutual": 13,
+          "called": 11,
+          "correct": 11
+        },
+        "retrieval": {
+          "n": 30,
+          "classes": 14,
+          "represented": 26,
+          "right": 20,
+          "top3": 24,
+          "eight": 12,
+          "called": 0,
+          "correct": 0,
+          "removed": 0,
+          "visual": {
+            "right": 19,
+            "top3": 23
+          },
+          "language": {
+            "right": 7,
+            "top3": 11
+          },
+          "draw": {
+            "right": 16,
+            "top3": 23
+          },
+          "rub": {
+            "right": 14,
+            "top3": 20
+          },
+          "joint": {
+            "right": 20,
+            "top3": 24
+          }
+        },
+        "ordinary": {
+          "n": 10,
+          "classes": 5,
+          "represented": 10,
+          "right": 7,
+          "top3": 8,
+          "eight": 4,
+          "called": 0,
+          "correct": 0,
+          "removed": 0,
+          "visual": {
+            "right": 7,
+            "top3": 8
+          },
+          "language": {
+            "right": 3,
+            "top3": 4
+          },
+          "draw": {
+            "right": 6,
+            "top3": 8
+          },
+          "rub": {
+            "right": 6,
+            "top3": 7
+          },
+          "joint": {
+            "right": 7,
+            "top3": 8
+          }
+        }
+      },
+      "neighbors": {
+        "variants": {
+          "n": 408,
+          "same": 19,
+          "mutual": 13,
+          "same_mutual": 13,
+          "called": 11,
+          "correct": 11
+        },
+        "retrieval": {
+          "n": 30,
+          "classes": 14,
+          "represented": 26,
+          "right": 20,
+          "top3": 24,
+          "eight": 12,
+          "called": 0,
+          "correct": 0,
+          "removed": 0,
+          "visual": {
+            "right": 19,
+            "top3": 23
+          },
+          "language": {
+            "right": 3,
+            "top3": 7
+          },
+          "draw": {
+            "right": 16,
+            "top3": 23
+          },
+          "rub": {
+            "right": 14,
+            "top3": 20
+          },
+          "joint": {
+            "right": 20,
+            "top3": 24
+          }
+        },
+        "ordinary": {
+          "n": 10,
+          "classes": 5,
+          "represented": 10,
+          "right": 7,
+          "top3": 8,
+          "eight": 4,
+          "called": 0,
+          "correct": 0,
+          "removed": 0,
+          "visual": {
+            "right": 7,
+            "top3": 8
+          },
+          "language": {
+            "right": 1,
+            "top3": 3
+          },
+          "draw": {
+            "right": 6,
+            "top3": 8
+          },
+          "rub": {
+            "right": 6,
+            "top3": 7
+          },
+          "joint": {
+            "right": 7,
+            "top3": 8
+          }
+        }
+      }
+    },
+    "known": {
+      "input": {
+        "positions": 709,
+        "changed": 703,
+        "local": 428,
+        "current": 631,
+        "sibling": 683
+      },
+      "change": {
+        "visual": {
+          "gain": 0,
+          "loss": 0,
+          "both": 39,
+          "neither": 21
+        },
+        "language": {
+          "gain": 7,
+          "loss": 4,
+          "both": 3,
+          "neither": 46
+        },
+        "joint": {
+          "gain": 1,
+          "loss": 0,
+          "both": 44,
+          "neither": 15
+        }
+      },
+      "masked": {
+        "variants": {
+          "n": 2040,
+          "same": 26,
+          "mutual": 16,
+          "same_mutual": 15,
+          "called": 12,
+          "correct": 12
+        },
+        "retrieval": {
+          "n": 60,
+          "classes": 37,
+          "represented": 58,
+          "right": 44,
+          "top3": 53,
+          "eight": 27,
+          "called": 2,
+          "correct": 2,
+          "removed": 0,
+          "visual": {
+            "right": 39,
+            "top3": 52
+          },
+          "language": {
+            "right": 7,
+            "top3": 16
+          },
+          "draw": {
+            "right": 41,
+            "top3": 54
+          },
+          "rub": {
+            "right": 34,
+            "top3": 45
+          },
+          "joint": {
+            "right": 44,
+            "top3": 53
+          }
+        },
+        "ordinary": {
+          "n": 25,
+          "classes": 18,
+          "represented": 25,
+          "right": 17,
+          "top3": 21,
+          "eight": 11,
+          "called": 2,
+          "correct": 2,
+          "removed": 0,
+          "visual": {
+            "right": 17,
+            "top3": 21
+          },
+          "language": {
+            "right": 6,
+            "top3": 7
+          },
+          "draw": {
+            "right": 17,
+            "top3": 22
+          },
+          "rub": {
+            "right": 14,
+            "top3": 16
+          },
+          "joint": {
+            "right": 17,
+            "top3": 21
+          }
+        }
+      },
+      "neighbors": {
+        "variants": {
+          "n": 2040,
+          "same": 26,
+          "mutual": 15,
+          "same_mutual": 14,
+          "called": 13,
+          "correct": 12
+        },
+        "retrieval": {
+          "n": 60,
+          "classes": 37,
+          "represented": 58,
+          "right": 45,
+          "top3": 54,
+          "eight": 27,
+          "called": 3,
+          "correct": 3,
+          "removed": 0,
+          "visual": {
+            "right": 39,
+            "top3": 52
+          },
+          "language": {
+            "right": 10,
+            "top3": 21
+          },
+          "draw": {
+            "right": 41,
+            "top3": 54
+          },
+          "rub": {
+            "right": 34,
+            "top3": 45
+          },
+          "joint": {
+            "right": 45,
+            "top3": 54
+          }
+        },
+        "ordinary": {
+          "n": 25,
+          "classes": 18,
+          "represented": 25,
+          "right": 18,
+          "top3": 22,
+          "eight": 11,
+          "called": 1,
+          "correct": 1,
+          "removed": 0,
+          "visual": {
+            "right": 17,
+            "top3": 21
+          },
+          "language": {
+            "right": 5,
+            "top3": 10
+          },
+          "draw": {
+            "right": 17,
+            "top3": 22
+          },
+          "rub": {
+            "right": 14,
+            "top3": 16
+          },
+          "joint": {
+            "right": 18,
+            "top3": 22
+          }
+        }
+      }
+    },
+    "fresh": {
+      "input": {
+        "positions": 1146,
+        "changed": 965,
+        "local": 586,
+        "current": 911,
+        "sibling": 357
+      },
+      "change": {
+        "visual": {
+          "gain": 0,
+          "loss": 0,
+          "both": 55,
+          "neither": 13
+        },
+        "language": {
+          "gain": 10,
+          "loss": 5,
+          "both": 4,
+          "neither": 49
+        },
+        "joint": {
+          "gain": 0,
+          "loss": 0,
+          "both": 60,
+          "neither": 8
+        }
+      },
+      "masked": {
+        "variants": {
+          "n": 2240,
+          "same": 26,
+          "mutual": 19,
+          "same_mutual": 14,
+          "called": 12,
+          "correct": 10
+        },
+        "retrieval": {
+          "n": 68,
+          "classes": 45,
+          "represented": 68,
+          "right": 60,
+          "top3": 67,
+          "eight": 44,
+          "called": 0,
+          "correct": 0,
+          "removed": 0,
+          "visual": {
+            "right": 55,
+            "top3": 66
+          },
+          "language": {
+            "right": 9,
+            "top3": 30
+          },
+          "draw": {
+            "right": 56,
+            "top3": 66
+          },
+          "rub": {
+            "right": 44,
+            "top3": 63
+          },
+          "joint": {
+            "right": 60,
+            "top3": 67
+          }
+        },
+        "ordinary": {
+          "n": 27,
+          "classes": 21,
+          "represented": 27,
+          "right": 26,
+          "top3": 27,
+          "eight": 15,
+          "called": 0,
+          "correct": 0,
+          "removed": 0,
+          "visual": {
+            "right": 23,
+            "top3": 26
+          },
+          "language": {
+            "right": 5,
+            "top3": 13
+          },
+          "draw": {
+            "right": 23,
+            "top3": 26
+          },
+          "rub": {
+            "right": 18,
+            "top3": 23
+          },
+          "joint": {
+            "right": 26,
+            "top3": 27
+          }
+        }
+      },
+      "neighbors": {
+        "variants": {
+          "n": 2240,
+          "same": 26,
+          "mutual": 18,
+          "same_mutual": 12,
+          "called": 11,
+          "correct": 10
+        },
+        "retrieval": {
+          "n": 68,
+          "classes": 45,
+          "represented": 68,
+          "right": 60,
+          "top3": 67,
+          "eight": 44,
+          "called": 1,
+          "correct": 1,
+          "removed": 0,
+          "visual": {
+            "right": 55,
+            "top3": 66
+          },
+          "language": {
+            "right": 14,
+            "top3": 33
+          },
+          "draw": {
+            "right": 56,
+            "top3": 66
+          },
+          "rub": {
+            "right": 44,
+            "top3": 63
+          },
+          "joint": {
+            "right": 60,
+            "top3": 67
+          }
+        },
+        "ordinary": {
+          "n": 27,
+          "classes": 21,
+          "represented": 27,
+          "right": 26,
+          "top3": 27,
+          "eight": 15,
+          "called": 0,
+          "correct": 0,
+          "removed": 0,
+          "visual": {
+            "right": 23,
+            "top3": 26
+          },
+          "language": {
+            "right": 7,
+            "top3": 13
+          },
+          "draw": {
+            "right": 23,
+            "top3": 26
+          },
+          "rub": {
+            "right": 18,
+            "top3": 23
+          },
+          "joint": {
+            "right": 26,
+            "top3": 27
+          }
+        }
+      }
+    }
+  },
+  "open": {
+    "masked": {
+      "variant_pairs": 78,
+      "mutual": 3,
+      "paired_calls": 2,
+      "forms": 13,
+      "proposed": 0
+    },
+    "neighbors": {
+      "variant_pairs": 78,
+      "mutual": 3,
+      "paired_calls": 2,
+      "forms": 13,
+      "proposed": 0
+    }
+  },
+  "candidates": {
+    "original": {
+      "pooled": {
+        "亦": {
+          "rank": {
+            "joint": 1,
+            "visual": 1,
+            "language": 139,
+            "draw": 1,
+            "rub": 1
+          },
+          "votes": {
+            "joint": 7,
+            "visual": 8,
+            "language": 0,
+            "draw": 7,
+            "rub": 5
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 3,
+            "visual": 2,
+            "language": 163,
+            "draw": 2,
+            "rub": 6
+          },
+          "votes": {
+            "joint": 5,
+            "visual": 5,
+            "language": 0,
+            "draw": 6,
+            "rub": 2
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 4,
+            "visual": 4,
+            "language": 107,
+            "draw": 3,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 4,
+            "language": 0,
+            "draw": 3,
+            "rub": 4
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 20,
+            "visual": 21,
+            "language": 88,
+            "draw": 17,
+            "rub": 28
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 90,
+            "visual": 96,
+            "language": 51,
+            "draw": 56,
+            "rub": 156
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 1,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      },
+      "without_shared_bone": {
+        "亦": {
+          "rank": {
+            "joint": 1,
+            "visual": 1,
+            "language": 140,
+            "draw": 1,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 6,
+            "visual": 7,
+            "language": 0,
+            "draw": 6,
+            "rub": 5
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 2,
+            "visual": 3,
+            "language": 160,
+            "draw": 2,
+            "rub": 6
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 4,
+            "language": 0,
+            "draw": 5,
+            "rub": 2
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 3,
+            "visual": 2,
+            "language": 117,
+            "draw": 3,
+            "rub": 1
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 4,
+            "language": 0,
+            "draw": 3,
+            "rub": 4
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 19,
+            "visual": 19,
+            "language": 65,
+            "draw": 16,
+            "rub": 27
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 92,
+            "visual": 101,
+            "language": 40,
+            "draw": 64,
+            "rub": 165
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 1,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      },
+      "A": {
+        "亦": {
+          "rank": {
+            "joint": 1,
+            "visual": 1,
+            "language": 173,
+            "draw": 2,
+            "rub": 1
+          },
+          "votes": {
+            "joint": 5,
+            "visual": 5,
+            "language": 0,
+            "draw": 5,
+            "rub": 3
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 2,
+            "visual": 2,
+            "language": 162,
+            "draw": 1,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 4,
+            "language": 0,
+            "draw": 5,
+            "rub": 3
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 3,
+            "visual": 3,
+            "language": 53,
+            "draw": 3,
+            "rub": 3
+          },
+          "votes": {
+            "joint": 2,
+            "visual": 2,
+            "language": 0,
+            "draw": 2,
+            "rub": 1
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 16,
+            "visual": 17,
+            "language": 57,
+            "draw": 9,
+            "rub": 24
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 53,
+            "visual": 56,
+            "language": 31,
+            "draw": 34,
+            "rub": 128
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      },
+      "B": {
+        "亦": {
+          "rank": {
+            "joint": 2,
+            "visual": 3,
+            "language": 116,
+            "draw": 3,
+            "rub": 4
+          },
+          "votes": {
+            "joint": 2,
+            "visual": 3,
+            "language": 0,
+            "draw": 3,
+            "rub": 2
+          },
+          "both": 0,
+          "n": 22
+        },
+        "大": {
+          "rank": {
+            "joint": 7,
+            "visual": 5,
+            "language": 126,
+            "draw": 8,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 2,
+            "visual": 2,
+            "language": 0,
+            "draw": 1,
+            "rub": 3
+          },
+          "both": 0,
+          "n": 24
+        },
+        "舞": {
+          "rank": {
+            "joint": 9,
+            "visual": 9,
+            "language": 162,
+            "draw": 7,
+            "rub": 10
+          },
+          "votes": {
+            "joint": 1,
+            "visual": 1,
+            "language": 0,
+            "draw": 1,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 20
+        },
+        "奏": {
+          "rank": {
+            "joint": 25,
+            "visual": 25,
+            "language": 132,
+            "draw": 23,
+            "rub": 35
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 101,
+            "visual": 106,
+            "language": 97,
+            "draw": 75,
+            "rub": 179
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 1,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      }
+    },
+    "masked": {
+      "pooled": {
+        "亦": {
+          "rank": {
+            "joint": 1,
+            "visual": 1,
+            "language": 133,
+            "draw": 1,
+            "rub": 1
+          },
+          "votes": {
+            "joint": 7,
+            "visual": 8,
+            "language": 0,
+            "draw": 7,
+            "rub": 5
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 2,
+            "visual": 2,
+            "language": 106,
+            "draw": 2,
+            "rub": 6
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 5,
+            "language": 0,
+            "draw": 6,
+            "rub": 2
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 5,
+            "visual": 4,
+            "language": 170,
+            "draw": 3,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 3,
+            "visual": 4,
+            "language": 0,
+            "draw": 3,
+            "rub": 4
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 20,
+            "visual": 21,
+            "language": 114,
+            "draw": 17,
+            "rub": 28
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 87,
+            "visual": 96,
+            "language": 24,
+            "draw": 56,
+            "rub": 156
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 2,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      },
+      "without_shared_bone": {
+        "亦": {
+          "rank": {
+            "joint": 1,
+            "visual": 1,
+            "language": 127,
+            "draw": 1,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 6,
+            "visual": 7,
+            "language": 0,
+            "draw": 6,
+            "rub": 5
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 2,
+            "visual": 3,
+            "language": 84,
+            "draw": 2,
+            "rub": 6
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 4,
+            "language": 0,
+            "draw": 5,
+            "rub": 2
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 5,
+            "visual": 2,
+            "language": 176,
+            "draw": 3,
+            "rub": 1
+          },
+          "votes": {
+            "joint": 3,
+            "visual": 4,
+            "language": 0,
+            "draw": 3,
+            "rub": 4
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 19,
+            "visual": 19,
+            "language": 108,
+            "draw": 16,
+            "rub": 27
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 90,
+            "visual": 101,
+            "language": 24,
+            "draw": 64,
+            "rub": 165
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 2,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      },
+      "A": {
+        "亦": {
+          "rank": {
+            "joint": 1,
+            "visual": 1,
+            "language": 142,
+            "draw": 2,
+            "rub": 1
+          },
+          "votes": {
+            "joint": 5,
+            "visual": 5,
+            "language": 0,
+            "draw": 5,
+            "rub": 3
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 2,
+            "visual": 2,
+            "language": 144,
+            "draw": 1,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 4,
+            "language": 0,
+            "draw": 5,
+            "rub": 3
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 3,
+            "visual": 3,
+            "language": 81,
+            "draw": 3,
+            "rub": 3
+          },
+          "votes": {
+            "joint": 2,
+            "visual": 2,
+            "language": 0,
+            "draw": 2,
+            "rub": 1
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 16,
+            "visual": 17,
+            "language": 102,
+            "draw": 9,
+            "rub": 24
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 54,
+            "visual": 56,
+            "language": 85,
+            "draw": 34,
+            "rub": 128
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      },
+      "B": {
+        "亦": {
+          "rank": {
+            "joint": 4,
+            "visual": 3,
+            "language": 124,
+            "draw": 3,
+            "rub": 4
+          },
+          "votes": {
+            "joint": 2,
+            "visual": 3,
+            "language": 0,
+            "draw": 3,
+            "rub": 2
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 8,
+            "visual": 9,
+            "language": 107,
+            "draw": 7,
+            "rub": 10
+          },
+          "votes": {
+            "joint": 1,
+            "visual": 1,
+            "language": 0,
+            "draw": 1,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 9,
+            "visual": 5,
+            "language": 190,
+            "draw": 8,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 1,
+            "visual": 2,
+            "language": 0,
+            "draw": 1,
+            "rub": 3
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 26,
+            "visual": 25,
+            "language": 136,
+            "draw": 23,
+            "rub": 35
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 97,
+            "visual": 106,
+            "language": 20,
+            "draw": 75,
+            "rub": 179
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 2,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      }
+    },
+    "neighbors": {
+      "pooled": {
+        "亦": {
+          "rank": {
+            "joint": 1,
+            "visual": 1,
+            "language": 128,
+            "draw": 1,
+            "rub": 1
+          },
+          "votes": {
+            "joint": 6,
+            "visual": 8,
+            "language": 0,
+            "draw": 7,
+            "rub": 5
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 2,
+            "visual": 2,
+            "language": 36,
+            "draw": 2,
+            "rub": 6
+          },
+          "votes": {
+            "joint": 5,
+            "visual": 5,
+            "language": 0,
+            "draw": 6,
+            "rub": 2
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 6,
+            "visual": 4,
+            "language": 140,
+            "draw": 3,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 4,
+            "language": 0,
+            "draw": 3,
+            "rub": 4
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 20,
+            "visual": 21,
+            "language": 52,
+            "draw": 17,
+            "rub": 28
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 59,
+            "visual": 96,
+            "language": 1,
+            "draw": 56,
+            "rub": 156
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 6,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      },
+      "without_shared_bone": {
+        "亦": {
+          "rank": {
+            "joint": 1,
+            "visual": 1,
+            "language": 128,
+            "draw": 1,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 5,
+            "visual": 7,
+            "language": 0,
+            "draw": 6,
+            "rub": 5
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 2,
+            "visual": 3,
+            "language": 36,
+            "draw": 2,
+            "rub": 6
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 4,
+            "language": 0,
+            "draw": 5,
+            "rub": 2
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 6,
+            "visual": 2,
+            "language": 145,
+            "draw": 3,
+            "rub": 1
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 4,
+            "language": 0,
+            "draw": 3,
+            "rub": 4
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 19,
+            "visual": 19,
+            "language": 54,
+            "draw": 16,
+            "rub": 27
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 63,
+            "visual": 101,
+            "language": 1,
+            "draw": 64,
+            "rub": 165
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 6,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      },
+      "A": {
+        "亦": {
+          "rank": {
+            "joint": 1,
+            "visual": 1,
+            "language": 119,
+            "draw": 2,
+            "rub": 1
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 5,
+            "language": 0,
+            "draw": 5,
+            "rub": 3
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 2,
+            "visual": 2,
+            "language": 37,
+            "draw": 1,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 4,
+            "visual": 4,
+            "language": 0,
+            "draw": 5,
+            "rub": 3
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 3,
+            "visual": 3,
+            "language": 120,
+            "draw": 3,
+            "rub": 3
+          },
+          "votes": {
+            "joint": 2,
+            "visual": 2,
+            "language": 0,
+            "draw": 2,
+            "rub": 1
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 14,
+            "visual": 17,
+            "language": 36,
+            "draw": 9,
+            "rub": 24
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 44,
+            "visual": 56,
+            "language": 3,
+            "draw": 34,
+            "rub": 128
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 3,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      },
+      "B": {
+        "亦": {
+          "rank": {
+            "joint": 4,
+            "visual": 3,
+            "language": 141,
+            "draw": 3,
+            "rub": 4
+          },
+          "votes": {
+            "joint": 2,
+            "visual": 3,
+            "language": 0,
+            "draw": 3,
+            "rub": 2
+          },
+          "both": 0,
+          "n": 22
+        },
+        "舞": {
+          "rank": {
+            "joint": 8,
+            "visual": 9,
+            "language": 43,
+            "draw": 7,
+            "rub": 10
+          },
+          "votes": {
+            "joint": 1,
+            "visual": 1,
+            "language": 0,
+            "draw": 1,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 20
+        },
+        "大": {
+          "rank": {
+            "joint": 9,
+            "visual": 5,
+            "language": 151,
+            "draw": 8,
+            "rub": 2
+          },
+          "votes": {
+            "joint": 2,
+            "visual": 2,
+            "language": 0,
+            "draw": 1,
+            "rub": 3
+          },
+          "both": 0,
+          "n": 24
+        },
+        "奏": {
+          "rank": {
+            "joint": 26,
+            "visual": 25,
+            "language": 78,
+            "draw": 23,
+            "rub": 35
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 0,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 19
+        },
+        "夢": {
+          "rank": {
+            "joint": 77,
+            "visual": 106,
+            "language": 1,
+            "draw": 75,
+            "rub": 179
+          },
+          "votes": {
+            "joint": 0,
+            "visual": 0,
+            "language": 4,
+            "draw": 0,
+            "rub": 0
+          },
+          "both": 0,
+          "n": 16
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "role": "Post hoc sensitivity study. No labels or data changed. Open pairs have no outcome.",
+    "scores_reproduced": 4766,
+    "largest_difference": 2.2e-07,
+    "fresh": {
+      "same": {
+        "reciprocal": 6,
+        "insufficient": 3,
+        "displaced": 1
+      },
+      "different": {
+        "displaced": 2
+      }
+    },
+    "without_winning_families": {
+      "fresh": [
+        {
+          "labels": [
+            "王",
+            "王"
+          ],
+          "support": [
+            19,
+            52
+          ],
+          "omitted": 6,
+          "state": "reciprocal",
+          "ranks": [
+            1,
+            1
+          ]
+        },
+        {
+          "labels": [
+            "庚",
+            "庚"
+          ],
+          "support": [
+            51,
+            1
+          ],
+          "omitted": 6,
+          "state": "insufficient",
+          "ranks": []
+        },
+        {
+          "labels": [
+            "未",
+            "未"
+          ],
+          "support": [
+            1,
+            19
+          ],
+          "omitted": 6,
+          "state": "insufficient",
+          "ranks": []
+        },
+        {
+          "labels": [
+            "禍",
+            "禍"
+          ],
+          "support": [
+            0,
+            23
+          ],
+          "omitted": 6,
+          "state": "insufficient",
+          "ranks": []
+        },
+        {
+          "labels": [
+            "辛",
+            "辛"
+          ],
+          "support": [
+            5,
+            38
+          ],
+          "omitted": 6,
+          "state": "reciprocal",
+          "ranks": [
+            1,
+            1
+          ]
+        },
+        {
+          "labels": [
+            "戌",
+            "戊"
+          ],
+          "support": [
+            8,
+            28
+          ],
+          "omitted": 6,
+          "state": "displaced",
+          "ranks": [
+            2,
+            2
+          ]
+        },
+        {
+          "labels": [
+            "叀",
+            "叀"
+          ],
+          "support": [
+            17,
+            29
+          ],
+          "omitted": 6,
+          "state": "reciprocal",
+          "ranks": [
+            1,
+            1
+          ]
+        },
+        {
+          "labels": [
+            "在",
+            "在"
+          ],
+          "support": [
+            20,
+            8
+          ],
+          "omitted": 6,
+          "state": "reciprocal",
+          "ranks": [
+            1,
+            1
+          ]
+        },
+        {
+          "labels": [
+            "牢",
+            "牢"
+          ],
+          "support": [
+            12,
+            14
+          ],
+          "omitted": 6,
+          "state": "reciprocal",
+          "ranks": [
+            1,
+            1
+          ]
+        },
+        {
+          "labels": [
+            "雨",
+            "雨"
+          ],
+          "support": [
+            3,
+            39
+          ],
+          "omitted": 6,
+          "state": "displaced",
+          "ranks": [
+            1,
+            4
+          ]
+        },
+        {
+          "labels": [
+            "日",
+            "日"
+          ],
+          "support": [
+            27,
+            5
+          ],
+          "omitted": 6,
+          "state": "reciprocal",
+          "ranks": [
+            1,
+            1
+          ]
+        },
+        {
+          "labels": [
+            "禱",
+            "來"
+          ],
+          "support": [
+            11,
+            15
+          ],
+          "omitted": 6,
+          "state": "displaced",
+          "ranks": [
+            3,
+            1
+          ]
+        }
+      ],
+      "open": [
+        {
+          "labels": null,
+          "support": [
+            1,
+            5
+          ],
+          "omitted": 6,
+          "state": "insufficient",
+          "ranks": []
+        },
+        {
+          "labels": null,
+          "support": [
+            30,
+            1
+          ],
+          "omitted": 6,
+          "state": "insufficient",
+          "ranks": []
+        }
+      ]
+    }
+  }
+}

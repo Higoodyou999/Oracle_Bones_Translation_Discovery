@@ -81,6 +81,8 @@
 !/results/V5-Patch-62.json
 !/results/V5-Patch-63.json
 !/results/V5-Patch-64.json
+!/results/V5-Patch-65.json
+!/results/V5-Patch-65-context.json
 !/notebooks/
 !/notebooks/README.md
 !/notebooks/01-archive.ipynb
@@ -90,3 +92,4 @@
 !/notebooks/05-comparing-characters.ipynb
 !/notebooks/06-testing-a-reading.ipynb
 !/notebooks/07-independent-evidence.ipynb
+!/notebooks/08-variant-pairs.ipynb

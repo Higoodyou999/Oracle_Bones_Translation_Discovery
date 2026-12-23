@@ -6,9 +6,19 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 98 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 99 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.10 · Searching for modern words in longer inscriptions
+
+### V5.10.6 · Two forms beside the king
+
+**New words** lets you compare the forms together, separately or with a disputed plate removed. Nine instances of 王◇叀吉 (*wáng ◇ huì jí*) reduce to seven independent family groups. Neither form has a confirmed reading.
+
+**Reader** links selected signs to full photographs, alternate rubbings and a reconstruction joining two plate records. A new source view of the same object adds no extra vote.
+
+**Progress** separates two tests. On 68 additional known forms, the model placed 58 labels first. It also proposed 12 pairs of matching forms, of which two were wrong. The follow-up holds the images fixed and restores neighboring words.
+
+[Worked notebook](notebooks/08-variant-pairs.ipynb) · [Study](docs/V5-Patch-65.md) · [Pair tests](results/V5-Patch-65.json) · [Context tests](results/V5-Patch-65-context.json)
 
 ### V5.10.5 · A higher bar for new readings
 

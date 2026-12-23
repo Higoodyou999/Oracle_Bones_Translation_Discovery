@@ -980,7 +980,28 @@ def check_archive_notes(labels):
             "Test of the proposed reading")
     require(e["public_notebooks"] == 6, "Sixth research notebook")
     f = json.loads((RESULTS / "V5-Patch-64.json").read_text(encoding="utf8"))
-    require(len(notebooks) == f["public_notebooks"] == 7, "Notebook series")
+    require(f["public_notebooks"] == 7, "Seventh research notebook")
+    variant = json.loads((RESULTS / "V5-Patch-65.json").read_text(encoding="utf8"))
+    context = json.loads((RESULTS / "V5-Patch-65-context.json").read_text(encoding="utf8"))
+    require(len(notebooks) == variant["public_notebooks"] == 8, "Notebook series")
+    require(context["release"] == variant["release"] == labels["97"]["name"], "Paired forms release")
+    require(variant["new_readings"] == variant["automatic_merges"] == 0, "Open forms stay separate")
+    for stage, size, top, proposed, correct in (("known", 60, 44, 12, 12), ("fresh", 68, 58, 12, 10)):
+        view = variant["expanded"][stage]
+        require((view["retrieval"]["n"], view["retrieval"]["right"]) == (size, top), "Word retrieval")
+        require((view["variants"]["called"], view["variants"]["correct"]) == (proposed, correct), "Pairs")
+    require(not context["design"]["target_exposed"] and context["design"]["fixed_images"], "Matched context")
+    for stage, evidence in (("known", [7, 10, 44, 45]), ("fresh", [9, 14, 60, 60])):
+        results = context["tests"][stage]
+        got = [results[run]["retrieval"][channel]["right"] for channel in ("language", "joint")
+               for run in ("masked", "neighbors")]
+        require(got == evidence and results["change"]["visual"]["gain"] == results["change"]["visual"]["loss"] == 0,
+                "Restoring neighbors")
+    dream = context["candidates"]["neighbors"]["pooled"]["夢"]
+    require((dream["rank"]["language"], dream["rank"]["visual"], dream["both"]) == (1, 96, 0), "Competing cues")
+    extra = context["sensitivity"]
+    require(extra["scores_reproduced"] == 4766 and extra["fresh"]["different"]["displaced"] == 2,
+            "Audit of false matches")
     require(f["release"] == labels["96"]["name"] and not f["new_readings"], "Independent evidence")
     known = f["target_test"]
     require([known["summary"]["all"][key] for key in ("n", "covered", "right", "calls", "correct")]
@@ -1121,7 +1142,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 98 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 99 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

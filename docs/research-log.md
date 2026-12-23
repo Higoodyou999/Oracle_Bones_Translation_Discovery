@@ -4,6 +4,14 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 24 December 2026
+
+### 00:08 · [V5.10.6 · Two forms beside the king](V5-Patch-65.md)
+
+[Notebook 08](../notebooks/08-variant-pairs.ipynb) separates finding related forms from naming them. In a follow-up on 657 additional families, ten proposed pairs shared a label. The two false pairs kept their lead when we removed individual families. Removing the six families behind the best three links together displaced both errors and one real match. Three more correct matches had too little evidence left for this test.
+
+The original context experiment accidentally hid all three neighbors in 王◇叀吉 (*wáng ◇ huì jí*). We compared two new language runs with identical visual inputs. After restoring the neighbors, 夢 (*mèng*, dream) ranked first on wording and 96th by shape. Neither that reading nor 亦 (*yì*, also) had a single family supporting both cues in the top three. We left the forms separate and all 17,150 passage scores unchanged.
+
 ## 23 December 2026
 
 ### 23:16 · [V5.10.5 · Requiring each reading to travel across bones](V5-Patch-64.md)

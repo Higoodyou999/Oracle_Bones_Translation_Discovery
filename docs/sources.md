@@ -20,6 +20,9 @@ These links identify sources recorded in the archive. The table distinguishes th
 | [Chronicles-OCR](https://huggingface.co/datasets/VirtualLUO/Chronicles-OCR) | Supplemental text on matched training families. Only 164 eligible spans from 43 objects entered the long-context run. |
 | [Tiānyǐtáng](https://eoracle.asia/) and [Academia Sinica terms](https://inscription.asdc.sinica.edu.tw/lbb_c_cpright.php) | Reference sheets for locating signs and testing recognition on additional rubbings. The external plates were excluded from the primary training set. |
 | [Published joins](https://doi.org/10.5281/zenodo.17749727) | Record relationships between fragments. The archive holds joins apart from independent training examples. |
+| [Zhang et al., Oracle bone fragment image dataset](https://zenodo.org/records/10849444) | CC BY 4.0. The local collection retains 5,374 individual photographs, 107 distinct reconstructions and three extra fragments. Joined views remain attached to their sources. |
+| [Kyoto University rubbings](https://chise.zinbun.kyoto-u.ac.jp/koukotsu/) | 65 comparison rubbings and 89 plates. Local inspection only pending clarification of reuse rights. |
+| [Ochiai’s inscription search](https://koukotsu.sakura.ne.jp/top.html) | 2,293 records with multiple marked lines for personal and academic review. Encoded glyphs still require alignment. No editorial translation supplied a training answer. |
 | [OBWX](https://zenodo.org/records/20037584) | Additional reference collection. Check provenance and duplicates before combining sources. |
 
 The archive keeps an item-level source register and a separate record of terms. This documentation repository includes no source image collection, bulk transcriptions, trained weights, private paths or credentials. No redistribution rights to external collections or models are granted here.

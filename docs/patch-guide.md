@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**98 patches across five versions** · From V1.1.1 through V5.10.5
+**99 patches across five versions** · From V1.1.1 through V5.10.6
 
 Read each label as **phase.series.patch**. The first number tracks the research question, the second groups related work and the third counts updates from 1 to 9. Find a previous label in the [release index](releases.md).
 
@@ -12,7 +12,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 64 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 65 patches
 
 ## V1
 
@@ -211,6 +211,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5.10.3** | Inspect three original sources for a proposed reading. Check how much repeated wording and the center of an enclosed sign contribute. Add a fifth worked notebook. [Evidence and tests](V5-Patch-62.md) |
 | **V5.10.4** | Test a word against a known mistake and adjacent signs. Show the competing images with the model graphs and add a worked notebook on H32397. [Evidence and tests](V5-Patch-63.md) |
 | **V5.10.5** | Count each target family once. Test an eight-family minimum on known forms and widen the comparison galleries. Add sign order, passage context and source filters to the reader. [Evidence and tests](V5-Patch-64.md) |
+| **V5.10.6** | Compare two forms beside 王 (*wáng*, king). Show the evidence for each separately, restore hidden neighbors in a controlled test and link additional photographs to the relevant plates. [Evidence and tests](V5-Patch-65.md) |
 
 ## Further reading
 
@@ -222,4 +223,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5.10.5. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V5.10.6. The project keeps full inscriptions, images, models and the working reader in the local research archive.

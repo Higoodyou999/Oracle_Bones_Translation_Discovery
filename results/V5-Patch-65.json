@@ -1,0 +1,655 @@
+{
+  "release": "V5.10.6",
+  "public_notebooks": 8,
+  "new_readings": 0,
+  "automatic_merges": 0,
+  "scope": "Aggregate results for form matching and character retrieval. The open forms have no verified answers. Their results record screening decisions only.",
+  "design": {
+    "withheld_labels": 54,
+    "multi_form_labels": 34,
+    "calibration_labels": 14,
+    "held_multi_labels": 20,
+    "extra_labels": 20,
+    "eligible_extra_labels": 17,
+    "known_positions": 946,
+    "known_families": 255,
+    "original_known_open_family_overlap": 79,
+    "previous_fit_families_removed": 1075,
+    "epochs": 12,
+    "minimum_form_families": 3,
+    "matched_edges": 3,
+    "minimum_edges_after_removal": 2,
+    "visual_weight": 0.75,
+    "context_weight": 0.25,
+    "retrieval": {
+      "top_references": 12,
+      "minimum_families": 8,
+      "minimum_contexts": 3,
+      "channel_top_k": 3,
+      "paired_fraction": [
+        2,
+        3
+      ],
+      "stable_after_each_removal": true
+    },
+    "frame_masking": {
+      "neighbors": [
+        "王",
+        "叀",
+        "吉"
+      ],
+      "hidden_in_both_runs": 3,
+      "visible_in_context": 0,
+      "identity_retained": false,
+      "grammar_tag_retained": false,
+      "side_and_order_retained": true
+    }
+  },
+  "transfer": {
+    "plan": {
+      "training_positions": 14772,
+      "training_families": 3578,
+      "training_labels": 325,
+      "gallery_positions": 3154,
+      "gallery_families": 698,
+      "gallery_labels": 99,
+      "families_per_label": [
+        12,
+        48
+      ],
+      "withheld_in_gallery": 38,
+      "seeds": [
+        573677,
+        574117,
+        574997
+      ]
+    },
+    "cuts": {
+      "variants": 0.31933306095500785,
+      "lexical": 0.5037786701150859
+    },
+    "dev": {
+      "positions": 237,
+      "families": 141,
+      "pair_forms": 30,
+      "possible_pairs": 435,
+      "too_few_families": 27,
+      "variants": {
+        "n": 408,
+        "same": 19,
+        "mutual": 13,
+        "same_mutual": 13,
+        "called": 9,
+        "correct": 9
+      },
+      "retrieval": {
+        "n": 30,
+        "classes": 14,
+        "represented": 22,
+        "right": 14,
+        "top3": 21,
+        "eight": 12,
+        "called": 0,
+        "correct": 0,
+        "removed": 0
+      },
+      "accepted_labels": []
+    },
+    "known": {
+      "positions": 709,
+      "families": 240,
+      "pair_forms": 73,
+      "possible_pairs": 2193,
+      "too_few_families": 153,
+      "variants": {
+        "n": 2040,
+        "same": 26,
+        "mutual": 16,
+        "same_mutual": 15,
+        "called": 12,
+        "correct": 12
+      },
+      "retrieval": {
+        "n": 60,
+        "classes": 37,
+        "represented": 48,
+        "right": 39,
+        "top3": 48,
+        "eight": 27,
+        "called": 1,
+        "correct": 1,
+        "removed": 0
+      },
+      "accepted_labels": [
+        "禱"
+      ],
+      "multi_form_labels": {
+        "n": 43,
+        "classes": 20,
+        "represented": 39,
+        "right": 30,
+        "top3": 39,
+        "eight": 18,
+        "called": 0,
+        "correct": 0,
+        "removed": 0
+      },
+      "extra_labels": {
+        "n": 17,
+        "classes": 17,
+        "represented": 9,
+        "right": 9,
+        "top3": 9,
+        "eight": 9,
+        "called": 1,
+        "correct": 1,
+        "removed": 0
+      }
+    },
+    "open": {
+      "input_positions": 318,
+      "input_families": 240,
+      "input_forms": 154,
+      "positions": 143,
+      "families": 99,
+      "queries": 13,
+      "n_pairs": 78,
+      "paired_calls": 1,
+      "proposed": 0
+    }
+  },
+  "expanded": {
+    "plan": {
+      "training_positions": 8827,
+      "training_families": 2503,
+      "training_labels": 200,
+      "gallery_positions": 5462,
+      "gallery_families": 2443,
+      "gallery_labels": 248,
+      "families_per_label": [
+        12,
+        24
+      ],
+      "withheld_in_gallery": 51,
+      "seeds": [
+        681337,
+        682399,
+        686551
+      ]
+    },
+    "cuts": {
+      "variants": 0.3379984674975276,
+      "lexical": 0.520288956258446
+    },
+    "dev": {
+      "positions": 237,
+      "families": 141,
+      "pair_forms": 30,
+      "possible_pairs": 435,
+      "too_few_families": 27,
+      "variants": {
+        "n": 408,
+        "same": 19,
+        "mutual": 13,
+        "same_mutual": 13,
+        "called": 11,
+        "correct": 11
+      },
+      "retrieval": {
+        "n": 30,
+        "classes": 14,
+        "represented": 26,
+        "right": 20,
+        "top3": 24,
+        "eight": 12,
+        "called": 0,
+        "correct": 0,
+        "removed": 0
+      },
+      "accepted_labels": []
+    },
+    "known": {
+      "positions": 709,
+      "families": 240,
+      "pair_forms": 73,
+      "possible_pairs": 2193,
+      "too_few_families": 153,
+      "variants": {
+        "n": 2040,
+        "same": 26,
+        "mutual": 16,
+        "same_mutual": 15,
+        "called": 12,
+        "correct": 12
+      },
+      "retrieval": {
+        "n": 60,
+        "classes": 37,
+        "represented": 58,
+        "right": 44,
+        "top3": 53,
+        "eight": 27,
+        "called": 1,
+        "correct": 1,
+        "removed": 0
+      },
+      "accepted_labels": [
+        "禱"
+      ],
+      "multi_form_labels": {
+        "n": 43,
+        "classes": 20,
+        "represented": 41,
+        "right": 31,
+        "top3": 37,
+        "eight": 18,
+        "called": 0,
+        "correct": 0,
+        "removed": 0
+      },
+      "extra_labels": {
+        "n": 17,
+        "classes": 17,
+        "represented": 17,
+        "right": 13,
+        "top3": 16,
+        "eight": 9,
+        "called": 1,
+        "correct": 1,
+        "removed": 0
+      }
+    },
+    "fresh": {
+      "positions": 1146,
+      "families": 657,
+      "pair_forms": 68,
+      "possible_pairs": 2278,
+      "too_few_families": 38,
+      "variants": {
+        "n": 2240,
+        "same": 26,
+        "mutual": 19,
+        "same_mutual": 14,
+        "called": 12,
+        "correct": 10
+      },
+      "retrieval": {
+        "n": 68,
+        "classes": 45,
+        "represented": 68,
+        "right": 58,
+        "top3": 67,
+        "eight": 44,
+        "called": 0,
+        "correct": 0,
+        "removed": 0
+      },
+      "accepted_labels": [],
+      "false_pairs": [
+        {
+          "labels": [
+            "戌",
+            "戊"
+          ],
+          "score": 0.6537197567522526,
+          "views": {
+            "visual": 0.6681860138972601,
+            "language": 0.6103209853172302,
+            "draw": 0.7096324761708578,
+            "rub": 0.6543705264727274
+          },
+          "support": [
+            11,
+            31
+          ],
+          "shared": 0,
+          "families": 42,
+          "stable": 42,
+          "mutual": true,
+          "pass": true
+        },
+        {
+          "labels": [
+            "禱",
+            "來"
+          ],
+          "score": 0.4886218657096227,
+          "views": {
+            "visual": 0.5546888013680776,
+            "language": 0.290421058734258,
+            "draw": 0.567107101281484,
+            "rub": 0.5531103412310282
+          },
+          "support": [
+            14,
+            18
+          ],
+          "shared": 0,
+          "families": 32,
+          "stable": 32,
+          "mutual": true,
+          "pass": true
+        }
+      ]
+    },
+    "open": {
+      "input_positions": 318,
+      "input_families": 240,
+      "input_forms": 154,
+      "positions": 143,
+      "families": 99,
+      "queries": 13,
+      "n_pairs": 78,
+      "paired_calls": 2,
+      "proposed": 0
+    }
+  },
+  "comparison": {
+    "in_both": {
+      "forms": 48,
+      "right_twice": 34,
+      "gained": 5,
+      "lost": 5,
+      "wrong_twice": 4
+    },
+    "newly_represented": {
+      "forms": 10,
+      "right_twice": 0,
+      "gained": 5,
+      "lost": 0,
+      "wrong_twice": 5
+    },
+    "in_neither": {
+      "forms": 2,
+      "right_twice": 0,
+      "gained": 0,
+      "lost": 0,
+      "wrong_twice": 2
+    },
+    "lost_coverage": {
+      "forms": 0,
+      "right_twice": 0,
+      "gained": 0,
+      "lost": 0,
+      "wrong_twice": 0
+    }
+  },
+  "king": {
+    "visual_audit": {
+      "positions": 17,
+      "plate_ids": 15,
+      "families": 13,
+      "complete_frame": 9,
+      "frame_families": 7,
+      "following_two": 12,
+      "following_one": 14,
+      "corroborating_sheet_positions": 15,
+      "photo_plates": 2,
+      "by_form": {
+        "A": {
+          "positions": 6,
+          "families": 5,
+          "complete_frame": 3,
+          "following_two": 4
+        },
+        "B": {
+          "positions": 11,
+          "families": 9,
+          "complete_frame": 6,
+          "following_two": 8
+        }
+      },
+      "held_out_plate_positions": 3,
+      "conflict_excluded_from_queries_and_fit": true
+    },
+    "transfer": {
+      "pair": {
+        "score": 0.4005618778367837,
+        "views": {
+          "visual": 0.4347275048494339,
+          "language": 0.2980649967988332,
+          "draw": 0.4750339190165202,
+          "rub": 0.4439195990562439
+        },
+        "support": [
+          4,
+          8
+        ],
+        "shared": 1,
+        "families": 13,
+        "stable": 13,
+        "mutual": true,
+        "pass": true
+      },
+      "separate": {
+        "A": {
+          "positions": 6,
+          "families": 5,
+          "contexts": 5,
+          "leader": "大",
+          "runner_up": "賓",
+          "score": 0.26876099530721453,
+          "margin": 0.06696920280216245,
+          "shape_support": 3,
+          "context_support": 1,
+          "both": 0,
+          "stable": 5,
+          "accepted": false
+        },
+        "B": {
+          "positions": 11,
+          "families": 9,
+          "contexts": 6,
+          "leader": "不",
+          "runner_up": "賓",
+          "score": 0.26621488411250604,
+          "margin": 0.010246261425992165,
+          "shape_support": 8,
+          "context_support": 0,
+          "both": 0,
+          "stable": 8,
+          "accepted": false
+        }
+      }
+    },
+    "expanded": {
+      "pair": {
+        "score": 0.43995803222060204,
+        "views": {
+          "visual": 0.508257215221723,
+          "language": 0.23506048321723938,
+          "draw": 0.5838409860928854,
+          "rub": 0.48306262493133545
+        },
+        "support": [
+          4,
+          8
+        ],
+        "shared": 1,
+        "families": 13,
+        "stable": 13,
+        "mutual": true,
+        "pass": true
+      },
+      "separate": {
+        "A": {
+          "positions": 6,
+          "families": 5,
+          "contexts": 5,
+          "leader": "亦",
+          "runner_up": "舞",
+          "score": 0.3405372220984039,
+          "margin": 0.014840772738292207,
+          "shape_support": 5,
+          "context_support": 0,
+          "both": 0,
+          "stable": 5,
+          "accepted": false
+        },
+        "B": {
+          "positions": 11,
+          "families": 9,
+          "contexts": 6,
+          "leader": "高",
+          "runner_up": "亦",
+          "score": 0.2891539807164076,
+          "margin": 0.013611252186819855,
+          "shape_support": 4,
+          "context_support": 0,
+          "both": 0,
+          "stable": 8,
+          "accepted": false
+        }
+      }
+    },
+    "sensitivity": {
+      "pooled": {
+        "positions": 17,
+        "families": 13,
+        "contexts": 10,
+        "leader": "亦",
+        "runner_up": "高",
+        "score": 0.30098909020033854,
+        "margin": 0.01963461704430791,
+        "shape_support": 8,
+        "context_support": 0,
+        "both": 0,
+        "stable": 13,
+        "accepted": false,
+        "rank": {
+          "joint": 1,
+          "visual": 1,
+          "language": 139,
+          "draw": 1,
+          "rub": 1
+        }
+      },
+      "without_H30528": {
+        "positions": 14,
+        "families": 12,
+        "contexts": 8,
+        "leader": "亦",
+        "runner_up": "舞",
+        "score": 0.3030822921977638,
+        "margin": 0.02185086770572936,
+        "shape_support": 7,
+        "context_support": 0,
+        "both": 0,
+        "stable": 12,
+        "accepted": false,
+        "rank": {
+          "joint": 1,
+          "visual": 1,
+          "language": 140,
+          "draw": 1,
+          "rub": 2
+        }
+      },
+      "B_without_H30528": {
+        "positions": 10,
+        "families": 8,
+        "contexts": 5,
+        "leader": "高",
+        "runner_up": "戎",
+        "score": 0.28716417857503984,
+        "margin": 0.000239586277075432,
+        "shape_support": 3,
+        "context_support": 0,
+        "both": 0,
+        "stable": 4,
+        "accepted": false,
+        "rank": {
+          "joint": 1,
+          "visual": 2,
+          "language": 42,
+          "draw": 4,
+          "rub": 4
+        }
+      },
+      "A_without_H30528": {
+        "positions": 4,
+        "families": 4,
+        "contexts": 4,
+        "leader": "亦",
+        "runner_up": "舞",
+        "score": 0.35516431817086414,
+        "margin": 0.026541303108388092,
+        "shape_support": 4,
+        "context_support": 0,
+        "both": 0,
+        "stable": 4,
+        "accepted": false,
+        "rank": {
+          "joint": 1,
+          "visual": 1,
+          "language": 165,
+          "draw": 1,
+          "rub": 1
+        }
+      }
+    }
+  },
+  "arrow": {
+    "known": {
+      "paired": {
+        "positions": 2896,
+        "families": 267,
+        "target": 14,
+        "target_dual": 4,
+        "other": 2882,
+        "other_dual": 0,
+        "immediate_neighbour": 39,
+        "target_at_neighbour": 0
+      },
+      "line": {
+        "positions": 4452,
+        "families": 848,
+        "target": 14,
+        "target_dual": 1,
+        "other": 4438,
+        "other_dual": 0,
+        "immediate_neighbour": 111,
+        "target_at_neighbour": 0
+      }
+    },
+    "screen": {
+      "families": 5,
+      "positions": 6,
+      "originalDual": 3,
+      "grammarRanks": [
+        3,
+        3,
+        3
+      ],
+      "everyOccurrenceStrict": 2,
+      "alsoSentenceOnly": 2,
+      "withoutMotif": 0,
+      "passes": false
+    },
+    "recurrence": {
+      "literal": {
+        "families": 24,
+        "positions": 26
+      },
+      "total": {
+        "families": 27,
+        "positions": 29
+      }
+    }
+  },
+  "definitions": {
+    "form": "One catalogue subtype. Multiple forms may have the same known character label.",
+    "family": "An archive group that keeps potentially related sources together. Counts in overlapping panels cannot be added.",
+    "variants": "n counts comparable form pairs. same counts equal known labels. called counts flagged pairs. correct counts flags with matching labels.",
+    "retrieval": "n counts query forms. classes counts target labels. represented counts forms with an answer in the gallery. right and top3 count exact label hits. called counts accepted readings, removed counts acceptances with the correct label hidden.",
+    "support": "The two counts refer to families available on each side after shared families are removed. A match uses three disjoint pairs.",
+    "open": "queries counts eligible forms. paired_calls counts proposed comparisons. proposed counts accepted readings. No ground truth is available.",
+    "arrow": "Separate audit of the comparison with 至. Dual support requires a top-three place in both shape and grammar. The two known panels use different families."
+  },
+  "limitations": [
+    "Known and open queries can share source families. The expanded controls are new to this follow-up and may have appeared in older studies.",
+    "The larger gallery required retraining with fewer fitting families. Changes between runs cannot be attributed solely to the number of labels.",
+    "Scores measure similarity. A stable pair does not establish a spelling, pronunciation or meaning. Neither target subtype was merged.",
+    "Both transfer runs masked 王, 叀 and 吉 as context words along with the other reserved labels. Their positions remained visible. The pooled text rank for 亦 was 139 of 248 and fell to 140 without H30528. Neither result tests 亦 against the three visible neighbors."
+  ]
+}
