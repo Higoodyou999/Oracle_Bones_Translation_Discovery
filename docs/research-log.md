@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 23:55 · The upper strokes on H35903 change with orientation
+
+The strongest conclusion concerns **where the word belongs**. We found five passages with a known 出 (*chū*) and a related royal formula. In all five, 出 immediately precedes 貞 (*zhēn*). The gap on H35903 follows the named ancestor. That position contained 85 labelled examples from 64 source groups. None read 出. The observation weakens a literal reading of the upper strokes as the whole word.
+
+* In the first image test, two known 出 looked like 隹 (*zhuī*) after a half turn. Two known 隹 made the reverse switch. Six new GPU models compared the two orientations directly. On H35903 the drawing favored inverted 隹 and the rubbing favored 出. A separate check found a connected stroke in the drawing and a gap in the rubbing. Only five of 21 held-out 出 had a clear gap in both media.
+* Seven positions on six sources resembled a turned 隹 above an upright 示 (*shì*). Four source groups remained after setting aside damage and earlier warnings. H35903 itself failed the lower-part check. A search of 2,038 other labelled positions and 133 unlabelled positions produced no additional pair. A repeated arrangement alone cannot identify a word.
+* Preserving stroke direction helped a separate test of when to decline both supplied words. Correct recoveries rose from 14 to 151 of 778, with two wrong choices and ten false acceptances on 778 companion trials where neither word fit. The model declined all but one of 21 known examples of 祭 (*jì*) or 薦 (*jiàn*). Neither reading qualifies on H35903.
+
+Two early scans of H14844 place the surviving stroke near a break. We kept this proposed parallel outside the count. The local reader now shows the disagreements beside the originals, with 40 shape examples and a sentence comparison. No new reading entered the rankings.
+
 ### 22:55 · Two near-identical texts allow different ritual terms
 
 The search for H35903 produced a useful check on our method. Of 19,642 distinct passages with one position hidden and at least six positions in all, 233 patterns occurred in multiple source groups. In 73, different known characters fit the hidden position. Twelve patterns paired a known reading with an unlabelled or disputed sign.
