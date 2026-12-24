@@ -6,6 +6,17 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 20:55 · H35903 and the lower strokes
+
+The lower part of the sign resembles 示 (*shì*), possibly an altar or ancestral tablet. Whether that shape is a component, a separate word or a visual coincidence remains open. Assuming a single missing sign, a new grammar model ranked 薦 (*jiàn*, present an offering) first for H35903 and 祭 (*jì*, conduct a rite) first for H35802. The same model wrongly chose 薦 on H35536. We have started a controlled retraining test to measure how much two closely related lines influence this ranking.
+
+* In an image test learned from standalone signs, ten of 15 provisional lower sections matched 示 in both views through five crop placements. In the previously selected main set, four of seven usable positions matched across three source groups. The method recovered only ten of 24 known instances of the component inside 宗 (*zōng*). Our minimum was twelve.
+* H35903 extends over about twice the ordinary sign height. The paired spacing model correctly distinguished a single character from two separate signs in 1,435 of 1,663 tests. In a group with similar height and spacing it got 44 of 59 right. Predicting a pair every time would have got 48. A separate three-way model recovered just 20 of 42 cases with two readings in one space.
+* With one or two signs hidden behind a common blank, the grammar test found a missing 示 in 18 of 22 held-out groups and also predicted it wrongly in 518 of 1,385 comparison groups. In the closest ancestor formula it missed all ten two-sign spans across three groups. Nine ended in 日 (*rì*), one in 夕 (*xī*).
+* The reader now includes earlier prints, a corrected drawing locator for H35358, and examples where the predictions fail. A separate comparison of 取 (*qǔ*, take) shows the ancestor and disputed sign together before or after the verb. That observation leaves their precise relationship unresolved.
+
+The archive retains the original single box. No modern reading has been promoted. Multiple editions of the same specimen add no independent confirmations.
+
 ### 19:55 · H35903 and the position after an ancestor
 
 The evidence favors an act connected with an offering. The particular word is open. Direct inspection of 34 positions across 25 plate labels produced useful comparisons, including a possible proposal and outcome on H32360 and a tiger with two different recipients on H27339. Several entries repeat a plate or depend on a restoration. None counts as an independent confirmation of a modern character.
