@@ -6,6 +6,17 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 21:55 · H35903 and the cost of relying on a familiar phrase
+
+The first choice changed from 薦 (*jiàn*, present an offering) to 祭 (*jì*, conduct a rite) when training excluded the H35905 group, which includes H35906. Across 24 runs, each of eight training conditions used the same three random seeds. The mean score for 薦 fell from 0.395 to 0.114 in this comparison. The mean for 祭 rose from 0.238 to 0.347. These are model scores. They cannot establish what the graph meant.
+
+* Three new image models learned from 17,489 paired drawings and rubbings across 5,777 linked groups. The final test held out 250 known identities. The strict rule recovered 15 of 319 known repeats on a single plate, no pairs among 815 same-form comparisons across plates, and one of 593 cross-form comparisons. It is too insensitive to settle graph identity. The short-line sign on H32545 ranked first against H35903 in the drawing comparison and 71st in the rubbing comparison.
+* The known references in 64 groups with the royal phrase and 22 groups with the proposed second phrase shared no answer at the target positions. Dropping the requirement for 其 (*qí*) let 祭 and 翌 (*yì*) recur in both positions in the training and final test groups. Neither repeated in both positions in validation. The only final-test 祭 before 于 (*yú*) is cut by the edge of H23132. Both royal examples of 翌 are linked and followed by 日 (*rì*).
+* A separate comparison of the sign catalogued as U+2BA40 recovered 57 of 76 examples across five held-out folds with one false match among 35,183 alternatives. Requiring four models to agree in both media on the separate test recovered six of thirteen. H35459 merits a catalogue check. H35903 did not match.
+* [Academia Sinica’s source table](https://xiaoxue.iis.sinica.edu.tw/obm/) identifies the early prints for H35903 and H35657. The [additional scan](https://commons.wikimedia.org/wiki/File:Yin_xu_shu_qi_(IA_yinxushuqi01luoz).pdf) shows a small tilted outline beside the upper figure on H35657. Its status is unresolved. [Fudan’s register](https://www.fdgwz.org.cn/ZhuLuLab/Home) connects H32546 to two museum fragments, Guobo 033 and 111. They count as one source at most.
+
+The local viewer adds 16 comparisons, including the broken edges. No sign was relabelled, no new independent confirmation was added and the ranking is unchanged.
+
 ### 20:55 · H35903 and the lower strokes
 
 The lower part of the sign resembles 示 (*shì*), possibly an altar or ancestral tablet. Whether that shape is a component, a separate word or a visual coincidence remains open. Assuming a single missing sign, a new grammar model ranked 薦 (*jiàn*, present an offering) first for H35903 and 祭 (*jì*, conduct a rite) first for H35802. The same model wrongly chose 薦 on H35536. We have started a controlled retraining test to measure how much two closely related lines influence this ranking.
