@@ -6,6 +6,17 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 16:55 · H5651 and the limits of shape matching
+
+The folded sign on either side of 不 (*bù*) belongs to an existing scholarly debate. [Shen Pei, note 68](https://www.fdgwz.org.cn/Web/Show/212) discusses this inscription and a possible record of failure. [Schwartz, note 63](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=103) discusses judgments of trust in another collection. [Lee, 2024](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003143365) considers fulfillment of the prediction. The two marks on H5651 count as one source. We have no new decipherment.
+
+* We recorded the local model output before comparing it with the literature in this experiment. Both image channels favored 御 (*yù*). The grammar models disagreed. 孚 (*fú*) was outside the 549-word vocabulary. None of seven source families satisfied the combined rule for the leading word.
+* On 92 known variants held out during training, the wider model placed the correct character first in 62 cases. Four passed the stricter checks. One of those four confused 夕 (*xī*) with 月 (*yuè*). Rubbing-only retrieval found a matching form first in 75 of 92 trials, including only two of six rare forms.
+* In the drawings, a separate stroke ended a median of 28% down the box across seven study families and 76% across 42 comparison families. Four comparison drawings also had short strokes. Replacing the related training examples weakened the visual lead without changing the top choice.
+* We searched 51,656 positions in a second image index with frozen weights. The first two additional hits were portions of larger signs. We checked the two faces of H5611 and both positions on H4530 separately. Extra views and surrounding text help test a hypothesis, but do not add independent votes.
+
+The local Reader now links a comparison of H5651 and related forms. The translation ranks and New words list are unchanged.
+
 ### 10:34 · Training on alternate written forms
 
 We selected 671 additional rubbing and drawing pairs from bones with at least two substantial passages. We split 32 written forms into two sets of 16 and trained 36 models. For each form, one set of models saw examples from other bones and the other set had no examples of that form. The two sets also differed in which other forms they saw. The control results describe this split.
