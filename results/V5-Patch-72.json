@@ -1,0 +1,3521 @@
+{
+  "schema": 1,
+  "release": "V5.11.4",
+  "whole": {
+    "panels": {
+      "check": {
+        "full": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 1032,
+                "first": 933,
+                "selected": 820,
+                "wrong": 9,
+                "blank": 129,
+                "abstain": 212,
+                "kept": 811,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 190,
+                "errorFamilies": 8
+              },
+              "parts": {
+                "positions": 53,
+                "families": 29,
+                "related": 1,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 169,
+                "families": 87,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            },
+            "off": {
+              "all": {
+                "n": 1032,
+                "first": 935,
+                "selected": 820,
+                "wrong": 9,
+                "blank": 130,
+                "abstain": 212,
+                "kept": 809,
+                "added": 2,
+                "lost": 2,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 190,
+                "errorFamilies": 8
+              },
+              "parts": {
+                "positions": 53,
+                "families": 29,
+                "related": 1,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 169,
+                "families": 87,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            },
+            "on": {
+              "all": {
+                "n": 1032,
+                "first": 933,
+                "selected": 820,
+                "wrong": 7,
+                "blank": 121,
+                "abstain": 212,
+                "kept": 801,
+                "added": 12,
+                "lost": 10,
+                "stopped": 2,
+                "introduced": 0,
+                "families": 190,
+                "errorFamilies": 6
+              },
+              "parts": {
+                "positions": 53,
+                "families": 29,
+                "related": 1,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 169,
+                "families": 87,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            }
+          }
+        },
+        "masked": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 974,
+                "first": 0,
+                "selected": 25,
+                "wrong": 25,
+                "blank": 899,
+                "abstain": 949,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 188,
+                "errorFamilies": 21
+              },
+              "parts": {
+                "positions": 53,
+                "families": 29,
+                "related": 36,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 169,
+                "families": 87,
+                "related": 1,
+                "wrongRelated": 0
+              }
+            },
+            "off": {
+              "all": {
+                "n": 974,
+                "first": 0,
+                "selected": 21,
+                "wrong": 21,
+                "blank": 899,
+                "abstain": 953,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 4,
+                "introduced": 0,
+                "families": 188,
+                "errorFamilies": 18
+              },
+              "parts": {
+                "positions": 53,
+                "families": 29,
+                "related": 36,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 169,
+                "families": 87,
+                "related": 1,
+                "wrongRelated": 0
+              }
+            },
+            "on": {
+              "all": {
+                "n": 974,
+                "first": 0,
+                "selected": 18,
+                "wrong": 18,
+                "blank": 893,
+                "abstain": 956,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 7,
+                "introduced": 0,
+                "families": 188,
+                "errorFamilies": 17
+              },
+              "parts": {
+                "positions": 53,
+                "families": 29,
+                "related": 34,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 169,
+                "families": 87,
+                "related": 1,
+                "wrongRelated": 0
+              }
+            }
+          }
+        }
+      },
+      "fresh": {
+        "full": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 362,
+                "first": 289,
+                "selected": 206,
+                "wrong": 5,
+                "blank": 97,
+                "abstain": 156,
+                "kept": 201,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 57,
+                "errorFamilies": 5
+              },
+              "parts": {
+                "positions": 9,
+                "families": 8,
+                "related": 0,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 40,
+                "families": 32,
+                "related": 5,
+                "wrongRelated": 3
+              }
+            },
+            "off": {
+              "all": {
+                "n": 362,
+                "first": 288,
+                "selected": 208,
+                "wrong": 5,
+                "blank": 94,
+                "abstain": 154,
+                "kept": 200,
+                "added": 3,
+                "lost": 1,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 57,
+                "errorFamilies": 5
+              },
+              "parts": {
+                "positions": 9,
+                "families": 8,
+                "related": 0,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 40,
+                "families": 32,
+                "related": 5,
+                "wrongRelated": 3
+              }
+            },
+            "on": {
+              "all": {
+                "n": 362,
+                "first": 294,
+                "selected": 217,
+                "wrong": 7,
+                "blank": 83,
+                "abstain": 145,
+                "kept": 197,
+                "added": 13,
+                "lost": 4,
+                "stopped": 0,
+                "introduced": 2,
+                "families": 57,
+                "errorFamilies": 7
+              },
+              "parts": {
+                "positions": 9,
+                "families": 8,
+                "related": 0,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 40,
+                "families": 32,
+                "related": 5,
+                "wrongRelated": 4
+              }
+            }
+          }
+        },
+        "masked": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 344,
+                "first": 0,
+                "selected": 8,
+                "wrong": 8,
+                "blank": 320,
+                "abstain": 336,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 57,
+                "errorFamilies": 8
+              },
+              "parts": {
+                "positions": 9,
+                "families": 8,
+                "related": 1,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 40,
+                "families": 32,
+                "related": 6,
+                "wrongRelated": 3
+              }
+            },
+            "off": {
+              "all": {
+                "n": 344,
+                "first": 0,
+                "selected": 6,
+                "wrong": 6,
+                "blank": 320,
+                "abstain": 338,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 2,
+                "introduced": 0,
+                "families": 57,
+                "errorFamilies": 6
+              },
+              "parts": {
+                "positions": 9,
+                "families": 8,
+                "related": 1,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 40,
+                "families": 32,
+                "related": 6,
+                "wrongRelated": 3
+              }
+            },
+            "on": {
+              "all": {
+                "n": 344,
+                "first": 0,
+                "selected": 11,
+                "wrong": 11,
+                "blank": 318,
+                "abstain": 333,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 3,
+                "families": 57,
+                "errorFamilies": 11
+              },
+              "parts": {
+                "positions": 9,
+                "families": 8,
+                "related": 1,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 40,
+                "families": 32,
+                "related": 5,
+                "wrongRelated": 4
+              }
+            }
+          }
+        }
+      },
+      "known": {
+        "full": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 2945,
+                "first": 1831,
+                "selected": 758,
+                "wrong": 151,
+                "blank": 1448,
+                "abstain": 2187,
+                "kept": 607,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 926,
+                "errorFamilies": 133
+              },
+              "parts": {
+                "positions": 187,
+                "families": 147,
+                "related": 2,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 415,
+                "families": 261,
+                "related": 179,
+                "wrongRelated": 93
+              }
+            },
+            "off": {
+              "all": {
+                "n": 2945,
+                "first": 1827,
+                "selected": 773,
+                "wrong": 146,
+                "blank": 1452,
+                "abstain": 2172,
+                "kept": 592,
+                "added": 35,
+                "lost": 15,
+                "stopped": 12,
+                "introduced": 7,
+                "families": 926,
+                "errorFamilies": 126
+              },
+              "parts": {
+                "positions": 187,
+                "families": 147,
+                "related": 3,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 415,
+                "families": 261,
+                "related": 182,
+                "wrongRelated": 95
+              }
+            },
+            "on": {
+              "all": {
+                "n": 2945,
+                "first": 1872,
+                "selected": 842,
+                "wrong": 157,
+                "blank": 1422,
+                "abstain": 2103,
+                "kept": 586,
+                "added": 99,
+                "lost": 21,
+                "stopped": 11,
+                "introduced": 17,
+                "families": 926,
+                "errorFamilies": 135
+              },
+              "parts": {
+                "positions": 187,
+                "families": 147,
+                "related": 2,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 415,
+                "families": 261,
+                "related": 177,
+                "wrongRelated": 92
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 60,
+              "available": 60,
+              "first": 45,
+              "three": 51,
+              "selected": 3,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 41
+            },
+            "off": {
+              "n": 60,
+              "available": 60,
+              "first": 45,
+              "three": 51,
+              "selected": 3,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 40
+            },
+            "on": {
+              "n": 60,
+              "available": 60,
+              "first": 44,
+              "three": 52,
+              "selected": 3,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 41
+            }
+          },
+          "shared": 0
+        },
+        "masked": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 2945,
+                "first": 0,
+                "selected": 193,
+                "wrong": 193,
+                "blank": 2509,
+                "abstain": 2752,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 926,
+                "errorFamilies": 160
+              },
+              "parts": {
+                "positions": 187,
+                "families": 147,
+                "related": 25,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 415,
+                "families": 261,
+                "related": 245,
+                "wrongRelated": 124
+              }
+            },
+            "off": {
+              "all": {
+                "n": 2945,
+                "first": 0,
+                "selected": 189,
+                "wrong": 189,
+                "blank": 2509,
+                "abstain": 2756,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 10,
+                "introduced": 6,
+                "families": 926,
+                "errorFamilies": 154
+              },
+              "parts": {
+                "positions": 187,
+                "families": 147,
+                "related": 18,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 415,
+                "families": 261,
+                "related": 245,
+                "wrongRelated": 126
+              }
+            },
+            "on": {
+              "all": {
+                "n": 2945,
+                "first": 0,
+                "selected": 197,
+                "wrong": 197,
+                "blank": 2494,
+                "abstain": 2748,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 18,
+                "introduced": 22,
+                "families": 926,
+                "errorFamilies": 164
+              },
+              "parts": {
+                "positions": 187,
+                "families": 147,
+                "related": 25,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 415,
+                "families": 261,
+                "related": 242,
+                "wrongRelated": 120
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 60,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 29
+            },
+            "off": {
+              "n": 60,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 29
+            },
+            "on": {
+              "n": 60,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 29
+            }
+          },
+          "shared": 0
+        }
+      },
+      "familiar": {
+        "full": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 1715,
+                "first": 1619,
+                "selected": 1312,
+                "wrong": 8,
+                "blank": 209,
+                "abstain": 403,
+                "kept": 1304,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 664,
+                "errorFamilies": 8
+              },
+              "parts": {
+                "positions": 203,
+                "families": 130,
+                "related": 1,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 265,
+                "families": 182,
+                "related": 7,
+                "wrongRelated": 1
+              }
+            },
+            "off": {
+              "all": {
+                "n": 1715,
+                "first": 1613,
+                "selected": 1320,
+                "wrong": 9,
+                "blank": 198,
+                "abstain": 395,
+                "kept": 1290,
+                "added": 21,
+                "lost": 14,
+                "stopped": 0,
+                "introduced": 1,
+                "families": 664,
+                "errorFamilies": 9
+              },
+              "parts": {
+                "positions": 203,
+                "families": 130,
+                "related": 1,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 265,
+                "families": 182,
+                "related": 7,
+                "wrongRelated": 1
+              }
+            },
+            "on": {
+              "all": {
+                "n": 1715,
+                "first": 1618,
+                "selected": 1339,
+                "wrong": 9,
+                "blank": 188,
+                "abstain": 376,
+                "kept": 1278,
+                "added": 52,
+                "lost": 26,
+                "stopped": 1,
+                "introduced": 2,
+                "families": 664,
+                "errorFamilies": 8
+              },
+              "parts": {
+                "positions": 203,
+                "families": 130,
+                "related": 1,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 265,
+                "families": 182,
+                "related": 6,
+                "wrongRelated": 1
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 41,
+              "available": 41,
+              "first": 41,
+              "three": 41,
+              "selected": 9,
+              "wrong": 0,
+              "confirmed": 3,
+              "bestIndependent": 113
+            },
+            "off": {
+              "n": 41,
+              "available": 41,
+              "first": 41,
+              "three": 41,
+              "selected": 9,
+              "wrong": 0,
+              "confirmed": 3,
+              "bestIndependent": 113
+            },
+            "on": {
+              "n": 41,
+              "available": 41,
+              "first": 41,
+              "three": 41,
+              "selected": 11,
+              "wrong": 0,
+              "confirmed": 3,
+              "bestIndependent": 113
+            }
+          },
+          "shared": 3
+        },
+        "masked": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 1715,
+                "first": 0,
+                "selected": 27,
+                "wrong": 27,
+                "blank": 1625,
+                "abstain": 1688,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 664,
+                "errorFamilies": 26
+              },
+              "parts": {
+                "positions": 203,
+                "families": 130,
+                "related": 13,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 265,
+                "families": 182,
+                "related": 51,
+                "wrongRelated": 17
+              }
+            },
+            "off": {
+              "all": {
+                "n": 1715,
+                "first": 0,
+                "selected": 28,
+                "wrong": 28,
+                "blank": 1624,
+                "abstain": 1687,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 1,
+                "families": 664,
+                "errorFamilies": 27
+              },
+              "parts": {
+                "positions": 203,
+                "families": 130,
+                "related": 13,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 265,
+                "families": 182,
+                "related": 50,
+                "wrongRelated": 17
+              }
+            },
+            "on": {
+              "all": {
+                "n": 1715,
+                "first": 0,
+                "selected": 36,
+                "wrong": 36,
+                "blank": 1612,
+                "abstain": 1679,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 9,
+                "families": 664,
+                "errorFamilies": 34
+              },
+              "parts": {
+                "positions": 203,
+                "families": 130,
+                "related": 11,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 265,
+                "families": 182,
+                "related": 52,
+                "wrongRelated": 18
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 41,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 5
+            },
+            "off": {
+              "n": 41,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 5
+            },
+            "on": {
+              "n": 41,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 5
+            }
+          },
+          "shared": 0
+        }
+      },
+      "extended": {
+        "full": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 565,
+                "first": 351,
+                "selected": 134,
+                "wrong": 3,
+                "blank": 314,
+                "abstain": 431,
+                "kept": 131,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 340,
+                "errorFamilies": 3
+              },
+              "parts": {
+                "positions": 12,
+                "families": 10,
+                "related": 1,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 120,
+                "families": 92,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            },
+            "off": {
+              "all": {
+                "n": 565,
+                "first": 356,
+                "selected": 146,
+                "wrong": 4,
+                "blank": 312,
+                "abstain": 419,
+                "kept": 129,
+                "added": 13,
+                "lost": 2,
+                "stopped": 0,
+                "introduced": 1,
+                "families": 340,
+                "errorFamilies": 4
+              },
+              "parts": {
+                "positions": 12,
+                "families": 10,
+                "related": 1,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 120,
+                "families": 92,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            },
+            "on": {
+              "all": {
+                "n": 565,
+                "first": 353,
+                "selected": 141,
+                "wrong": 4,
+                "blank": 321,
+                "abstain": 424,
+                "kept": 114,
+                "added": 23,
+                "lost": 17,
+                "stopped": 0,
+                "introduced": 1,
+                "families": 340,
+                "errorFamilies": 4
+              },
+              "parts": {
+                "positions": 12,
+                "families": 10,
+                "related": 1,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 120,
+                "families": 92,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 67,
+              "available": 67,
+              "first": 59,
+              "three": 63,
+              "selected": 3,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 8
+            },
+            "off": {
+              "n": 67,
+              "available": 67,
+              "first": 60,
+              "three": 63,
+              "selected": 4,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 8
+            },
+            "on": {
+              "n": 67,
+              "available": 67,
+              "first": 58,
+              "three": 64,
+              "selected": 5,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 8
+            }
+          },
+          "shared": 0
+        },
+        "masked": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 565,
+                "first": 0,
+                "selected": 4,
+                "wrong": 4,
+                "blank": 537,
+                "abstain": 561,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 340,
+                "errorFamilies": 4
+              },
+              "parts": {
+                "positions": 12,
+                "families": 10,
+                "related": 9,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 120,
+                "families": 92,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            },
+            "off": {
+              "all": {
+                "n": 565,
+                "first": 0,
+                "selected": 4,
+                "wrong": 4,
+                "blank": 539,
+                "abstain": 561,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 1,
+                "introduced": 1,
+                "families": 340,
+                "errorFamilies": 4
+              },
+              "parts": {
+                "positions": 12,
+                "families": 10,
+                "related": 8,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 120,
+                "families": 92,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            },
+            "on": {
+              "all": {
+                "n": 565,
+                "first": 0,
+                "selected": 4,
+                "wrong": 4,
+                "blank": 533,
+                "abstain": 561,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 1,
+                "introduced": 1,
+                "families": 340,
+                "errorFamilies": 4
+              },
+              "parts": {
+                "positions": 12,
+                "families": 10,
+                "related": 8,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 120,
+                "families": 92,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 67,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 0
+            },
+            "off": {
+              "n": 67,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 1
+            },
+            "on": {
+              "n": 67,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 1
+            }
+          },
+          "shared": 0
+        }
+      },
+      "absent": {
+        "full": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 318,
+                "first": 0,
+                "selected": 9,
+                "wrong": 9,
+                "blank": 290,
+                "abstain": 309,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 180,
+                "errorFamilies": 8
+              },
+              "parts": {
+                "positions": 0,
+                "families": 0,
+                "related": 0,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 0,
+                "families": 0,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            },
+            "off": {
+              "all": {
+                "n": 318,
+                "first": 0,
+                "selected": 9,
+                "wrong": 9,
+                "blank": 291,
+                "abstain": 309,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 1,
+                "introduced": 1,
+                "families": 180,
+                "errorFamilies": 8
+              },
+              "parts": {
+                "positions": 0,
+                "families": 0,
+                "related": 0,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 0,
+                "families": 0,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            },
+            "on": {
+              "all": {
+                "n": 318,
+                "first": 0,
+                "selected": 9,
+                "wrong": 9,
+                "blank": 287,
+                "abstain": 309,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 2,
+                "introduced": 2,
+                "families": 180,
+                "errorFamilies": 9
+              },
+              "parts": {
+                "positions": 0,
+                "families": 0,
+                "related": 0,
+                "wrongRelated": 0
+              },
+              "similar": {
+                "positions": 0,
+                "families": 0,
+                "related": 0,
+                "wrongRelated": 0
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 64,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 0
+            },
+            "off": {
+              "n": 64,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 0
+            },
+            "on": {
+              "n": 64,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 0
+            }
+          },
+          "shared": 0
+        }
+      },
+      "animals": {
+        "full": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 507,
+                "first": 410,
+                "selected": 317,
+                "wrong": 7,
+                "blank": 116,
+                "abstain": 190,
+                "kept": 310,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 242,
+                "errorFamilies": 7
+              },
+              "parts": {
+                "positions": 455,
+                "families": 220,
+                "related": 25,
+                "wrongRelated": 2
+              },
+              "similar": {
+                "positions": 153,
+                "families": 83,
+                "related": 1,
+                "wrongRelated": 0
+              }
+            },
+            "off": {
+              "all": {
+                "n": 507,
+                "first": 409,
+                "selected": 316,
+                "wrong": 5,
+                "blank": 118,
+                "abstain": 191,
+                "kept": 307,
+                "added": 4,
+                "lost": 3,
+                "stopped": 2,
+                "introduced": 0,
+                "families": 242,
+                "errorFamilies": 5
+              },
+              "parts": {
+                "positions": 455,
+                "families": 220,
+                "related": 25,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 153,
+                "families": 83,
+                "related": 1,
+                "wrongRelated": 0
+              }
+            },
+            "on": {
+              "all": {
+                "n": 507,
+                "first": 411,
+                "selected": 339,
+                "wrong": 6,
+                "blank": 109,
+                "abstain": 168,
+                "kept": 306,
+                "added": 27,
+                "lost": 4,
+                "stopped": 3,
+                "introduced": 2,
+                "families": 242,
+                "errorFamilies": 6
+              },
+              "parts": {
+                "positions": 455,
+                "families": 220,
+                "related": 20,
+                "wrongRelated": 2
+              },
+              "similar": {
+                "positions": 153,
+                "families": 83,
+                "related": 1,
+                "wrongRelated": 0
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 14,
+              "available": 14,
+              "first": 11,
+              "three": 13,
+              "selected": 1,
+              "wrong": 0,
+              "confirmed": null,
+              "bestIndependent": 43
+            },
+            "off": {
+              "n": 14,
+              "available": 14,
+              "first": 11,
+              "three": 13,
+              "selected": 1,
+              "wrong": 0,
+              "confirmed": null,
+              "bestIndependent": 44
+            },
+            "on": {
+              "n": 14,
+              "available": 14,
+              "first": 11,
+              "three": 13,
+              "selected": 1,
+              "wrong": 0,
+              "confirmed": null,
+              "bestIndependent": 46
+            }
+          },
+          "shared": 0
+        },
+        "masked": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 507,
+                "first": 0,
+                "selected": 18,
+                "wrong": 18,
+                "blank": 446,
+                "abstain": 489,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 242,
+                "errorFamilies": 17
+              },
+              "parts": {
+                "positions": 455,
+                "families": 220,
+                "related": 154,
+                "wrongRelated": 9
+              },
+              "similar": {
+                "positions": 153,
+                "families": 83,
+                "related": 30,
+                "wrongRelated": 0
+              }
+            },
+            "off": {
+              "all": {
+                "n": 507,
+                "first": 0,
+                "selected": 18,
+                "wrong": 18,
+                "blank": 449,
+                "abstain": 489,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 242,
+                "errorFamilies": 17
+              },
+              "parts": {
+                "positions": 455,
+                "families": 220,
+                "related": 148,
+                "wrongRelated": 9
+              },
+              "similar": {
+                "positions": 153,
+                "families": 83,
+                "related": 31,
+                "wrongRelated": 0
+              }
+            },
+            "on": {
+              "all": {
+                "n": 507,
+                "first": 0,
+                "selected": 16,
+                "wrong": 16,
+                "blank": 452,
+                "abstain": 491,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 5,
+                "introduced": 3,
+                "families": 242,
+                "errorFamilies": 15
+              },
+              "parts": {
+                "positions": 455,
+                "families": 220,
+                "related": 148,
+                "wrongRelated": 7
+              },
+              "similar": {
+                "positions": 153,
+                "families": 83,
+                "related": 26,
+                "wrongRelated": 0
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 14,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": null,
+              "bestIndependent": 4
+            },
+            "off": {
+              "n": 14,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": null,
+              "bestIndependent": 4
+            },
+            "on": {
+              "n": 14,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": null,
+              "bestIndependent": 3
+            }
+          },
+          "shared": 0
+        }
+      },
+      "contrast": {
+        "full": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 6849,
+                "first": 5995,
+                "selected": 4710,
+                "wrong": 63,
+                "blank": 1277,
+                "abstain": 2139,
+                "kept": 4647,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 1023,
+                "errorFamilies": 41
+              },
+              "parts": {
+                "positions": 285,
+                "families": 172,
+                "related": 3,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 831,
+                "families": 416,
+                "related": 48,
+                "wrongRelated": 31
+              }
+            },
+            "off": {
+              "all": {
+                "n": 6849,
+                "first": 5991,
+                "selected": 4654,
+                "wrong": 60,
+                "blank": 1264,
+                "abstain": 2195,
+                "kept": 4552,
+                "added": 42,
+                "lost": 95,
+                "stopped": 5,
+                "introduced": 2,
+                "families": 1023,
+                "errorFamilies": 39
+              },
+              "parts": {
+                "positions": 285,
+                "families": 172,
+                "related": 3,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 831,
+                "families": 416,
+                "related": 47,
+                "wrongRelated": 32
+              }
+            },
+            "on": {
+              "all": {
+                "n": 6849,
+                "first": 5989,
+                "selected": 4753,
+                "wrong": 65,
+                "blank": 1260,
+                "abstain": 2096,
+                "kept": 4534,
+                "added": 154,
+                "lost": 113,
+                "stopped": 7,
+                "introduced": 9,
+                "families": 1023,
+                "errorFamilies": 44
+              },
+              "parts": {
+                "positions": 285,
+                "families": 172,
+                "related": 7,
+                "wrongRelated": 1
+              },
+              "similar": {
+                "positions": 831,
+                "families": 416,
+                "related": 48,
+                "wrongRelated": 32
+              }
+            }
+          }
+        },
+        "masked": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 6632,
+                "first": 0,
+                "selected": 123,
+                "wrong": 123,
+                "blank": 6189,
+                "abstain": 6509,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 1022,
+                "errorFamilies": 71
+              },
+              "parts": {
+                "positions": 285,
+                "families": 172,
+                "related": 107,
+                "wrongRelated": 6
+              },
+              "similar": {
+                "positions": 831,
+                "families": 416,
+                "related": 184,
+                "wrongRelated": 57
+              }
+            },
+            "off": {
+              "all": {
+                "n": 6632,
+                "first": 0,
+                "selected": 125,
+                "wrong": 125,
+                "blank": 6189,
+                "abstain": 6507,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 8,
+                "introduced": 10,
+                "families": 1022,
+                "errorFamilies": 73
+              },
+              "parts": {
+                "positions": 285,
+                "families": 172,
+                "related": 104,
+                "wrongRelated": 7
+              },
+              "similar": {
+                "positions": 831,
+                "families": 416,
+                "related": 182,
+                "wrongRelated": 60
+              }
+            },
+            "on": {
+              "all": {
+                "n": 6632,
+                "first": 0,
+                "selected": 137,
+                "wrong": 137,
+                "blank": 6147,
+                "abstain": 6495,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 18,
+                "introduced": 32,
+                "families": 1022,
+                "errorFamilies": 73
+              },
+              "parts": {
+                "positions": 285,
+                "families": 172,
+                "related": 103,
+                "wrongRelated": 4
+              },
+              "similar": {
+                "positions": 831,
+                "families": 416,
+                "related": 187,
+                "wrongRelated": 69
+              }
+            }
+          }
+        }
+      },
+      "long": {
+        "full": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 8399,
+                "first": 7059,
+                "selected": 5168,
+                "wrong": 100,
+                "blank": 1979,
+                "abstain": 3231,
+                "kept": 5068,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 226,
+                "errorFamilies": 46
+              },
+              "parts": {
+                "positions": 491,
+                "families": 125,
+                "related": 12,
+                "wrongRelated": 3
+              },
+              "similar": {
+                "positions": 1286,
+                "families": 183,
+                "related": 116,
+                "wrongRelated": 57
+              }
+            },
+            "off": {
+              "all": {
+                "n": 8399,
+                "first": 7050,
+                "selected": 5152,
+                "wrong": 95,
+                "blank": 1954,
+                "abstain": 3247,
+                "kept": 4981,
+                "added": 76,
+                "lost": 87,
+                "stopped": 10,
+                "introduced": 5,
+                "families": 226,
+                "errorFamilies": 43
+              },
+              "parts": {
+                "positions": 491,
+                "families": 125,
+                "related": 13,
+                "wrongRelated": 3
+              },
+              "similar": {
+                "positions": 1286,
+                "families": 183,
+                "related": 112,
+                "wrongRelated": 55
+              }
+            },
+            "on": {
+              "all": {
+                "n": 8399,
+                "first": 7043,
+                "selected": 5227,
+                "wrong": 113,
+                "blank": 1919,
+                "abstain": 3172,
+                "kept": 4911,
+                "added": 203,
+                "lost": 157,
+                "stopped": 8,
+                "introduced": 21,
+                "families": 226,
+                "errorFamilies": 48
+              },
+              "parts": {
+                "positions": 491,
+                "families": 125,
+                "related": 12,
+                "wrongRelated": 4
+              },
+              "similar": {
+                "positions": 1286,
+                "families": 183,
+                "related": 115,
+                "wrongRelated": 63
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 98,
+              "available": 98,
+              "first": 90,
+              "three": 96,
+              "selected": 27,
+              "wrong": 0,
+              "confirmed": 10,
+              "bestIndependent": 138
+            },
+            "off": {
+              "n": 98,
+              "available": 98,
+              "first": 90,
+              "three": 95,
+              "selected": 29,
+              "wrong": 0,
+              "confirmed": 11,
+              "bestIndependent": 138
+            },
+            "on": {
+              "n": 98,
+              "available": 98,
+              "first": 90,
+              "three": 95,
+              "selected": 30,
+              "wrong": 0,
+              "confirmed": 10,
+              "bestIndependent": 136
+            }
+          },
+          "shared": 10
+        },
+        "masked": {
+          "positions": {
+            "prior": {
+              "all": {
+                "n": 7983,
+                "first": 0,
+                "selected": 181,
+                "wrong": 181,
+                "blank": 7378,
+                "abstain": 7802,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 0,
+                "introduced": 0,
+                "families": 226,
+                "errorFamilies": 65
+              },
+              "parts": {
+                "positions": 491,
+                "families": 125,
+                "related": 213,
+                "wrongRelated": 10
+              },
+              "similar": {
+                "positions": 1286,
+                "families": 183,
+                "related": 232,
+                "wrongRelated": 95
+              }
+            },
+            "off": {
+              "all": {
+                "n": 7983,
+                "first": 0,
+                "selected": 177,
+                "wrong": 177,
+                "blank": 7378,
+                "abstain": 7806,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 16,
+                "introduced": 12,
+                "families": 226,
+                "errorFamilies": 59
+              },
+              "parts": {
+                "positions": 491,
+                "families": 125,
+                "related": 207,
+                "wrongRelated": 10
+              },
+              "similar": {
+                "positions": 1286,
+                "families": 183,
+                "related": 231,
+                "wrongRelated": 96
+              }
+            },
+            "on": {
+              "all": {
+                "n": 7983,
+                "first": 0,
+                "selected": 202,
+                "wrong": 202,
+                "blank": 7346,
+                "abstain": 7781,
+                "kept": 0,
+                "added": 0,
+                "lost": 0,
+                "stopped": 22,
+                "introduced": 43,
+                "families": 226,
+                "errorFamilies": 69
+              },
+              "parts": {
+                "positions": 491,
+                "families": 125,
+                "related": 181,
+                "wrongRelated": 8
+              },
+              "similar": {
+                "positions": 1286,
+                "families": 183,
+                "related": 237,
+                "wrongRelated": 103
+              }
+            }
+          },
+          "forms": {
+            "prior": {
+              "n": 98,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 5
+            },
+            "off": {
+              "n": 98,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 5
+            },
+            "on": {
+              "n": 98,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": 0,
+              "confirmed": 0,
+              "bestIndependent": 5
+            }
+          },
+          "shared": 0
+        }
+      },
+      "open": {
+        "full": {
+          "forms": {
+            "prior": {
+              "n": 21,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": null,
+              "confirmed": 0,
+              "bestIndependent": 0
+            },
+            "off": {
+              "n": 21,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": null,
+              "confirmed": 0,
+              "bestIndependent": 0
+            },
+            "on": {
+              "n": 21,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": null,
+              "confirmed": 0,
+              "bestIndependent": 0
+            }
+          },
+          "shared": 0
+        }
+      },
+      "recurring": {
+        "full": {
+          "forms": {
+            "prior": {
+              "n": 22,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": null,
+              "confirmed": 0,
+              "bestIndependent": 7
+            },
+            "off": {
+              "n": 22,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": null,
+              "confirmed": 0,
+              "bestIndependent": 8
+            },
+            "on": {
+              "n": 22,
+              "available": 0,
+              "first": 0,
+              "three": 0,
+              "selected": 0,
+              "wrong": null,
+              "confirmed": 0,
+              "bestIndependent": 8
+            }
+          },
+          "shared": 0
+        }
+      }
+    },
+    "eligible": {
+      "safe": false,
+      "checks": {
+        "longfull": false,
+        "retained": true,
+        "longmasked": false,
+        "freshfull": false,
+        "freshmasked": false,
+        "unfamiliar": false
+      }
+    },
+    "fit": {
+      "positions": 2778,
+      "families": 585,
+      "labels": 301,
+      "newShapes": 191,
+      "ordinary": 411,
+      "absent": 170,
+      "longer": 743,
+      "residualPriorFamily": 585
+    },
+    "gallery": 15028,
+    "galleryFamilies": 4196,
+    "seeds": [
+      1180121,
+      1180223,
+      1180333,
+      1180459,
+      1180559
+    ],
+    "phases": [
+      "check",
+      "fresh",
+      "known",
+      "familiar",
+      "extended",
+      "absent",
+      "animals",
+      "contrast",
+      "long",
+      "open",
+      "recurring"
+    ],
+    "familiesPerWord": 3,
+    "rankedLabels": 360,
+    "top": 24,
+    "additionalInputs": 64,
+    "threshold": 0.9
+  },
+  "slots": {
+    "panels": {
+      "unused": {
+        "full": {
+          "total": {
+            "gold": 613,
+            "guessed": 613,
+            "correct": 506,
+            "selected": 122,
+            "right": 119
+          },
+          "named": {
+            "gold": 113,
+            "guessed": 175,
+            "correct": 88,
+            "selected": 66,
+            "right": 64
+          },
+          "day": {
+            "gold": 33,
+            "guessed": 44,
+            "correct": 33,
+            "selected": 29,
+            "right": 28
+          },
+          "ordinary": {
+            "gold": 15,
+            "guessed": 51,
+            "correct": 1,
+            "selected": 0,
+            "right": 0
+          },
+          "categories": {
+            "elsewhere": {
+              "gold": 500,
+              "families": 130,
+              "guessed": 438,
+              "correct": 418,
+              "selected": 56,
+              "selectedFamilies": 50,
+              "right": 55,
+              "rightFamilies": 50
+            },
+            "first": {
+              "gold": 17,
+              "families": 13,
+              "guessed": 25,
+              "correct": 17,
+              "selected": 17,
+              "selectedFamilies": 14,
+              "right": 16,
+              "rightFamilies": 13
+            },
+            "second": {
+              "gold": 16,
+              "families": 13,
+              "guessed": 19,
+              "correct": 16,
+              "selected": 12,
+              "selectedFamilies": 9,
+              "right": 12,
+              "rightFamilies": 9
+            },
+            "number": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 22,
+              "correct": 0,
+              "selected": 1,
+              "selectedFamilies": 1,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "time": {
+              "gold": 65,
+              "families": 64,
+              "guessed": 58,
+              "correct": 54,
+              "selected": 36,
+              "selectedFamilies": 35,
+              "right": 36,
+              "rightFamilies": 35
+            },
+            "animal": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 3,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "outcome": {
+              "gold": 4,
+              "families": 4,
+              "guessed": 4,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "movement": {
+              "gold": 8,
+              "families": 8,
+              "guessed": 37,
+              "correct": 1,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "offering": {
+              "gold": 3,
+              "families": 3,
+              "guessed": 2,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "hunt": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 5,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            }
+          }
+        },
+        "reduced": {
+          "total": {
+            "gold": 613,
+            "guessed": 613,
+            "correct": 344,
+            "selected": 30,
+            "right": 18
+          },
+          "named": {
+            "gold": 113,
+            "guessed": 257,
+            "correct": 47,
+            "selected": 29,
+            "right": 17
+          },
+          "day": {
+            "gold": 33,
+            "guessed": 118,
+            "correct": 22,
+            "selected": 16,
+            "right": 5
+          },
+          "ordinary": {
+            "gold": 15,
+            "guessed": 80,
+            "correct": 1,
+            "selected": 0,
+            "right": 0
+          },
+          "categories": {
+            "elsewhere": {
+              "gold": 500,
+              "families": 130,
+              "guessed": 356,
+              "correct": 297,
+              "selected": 1,
+              "selectedFamilies": 1,
+              "right": 1,
+              "rightFamilies": 1
+            },
+            "first": {
+              "gold": 17,
+              "families": 13,
+              "guessed": 100,
+              "correct": 11,
+              "selected": 16,
+              "selectedFamilies": 14,
+              "right": 5,
+              "rightFamilies": 3
+            },
+            "second": {
+              "gold": 16,
+              "families": 13,
+              "guessed": 18,
+              "correct": 11,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "number": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 1,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "time": {
+              "gold": 65,
+              "families": 64,
+              "guessed": 58,
+              "correct": 24,
+              "selected": 13,
+              "selectedFamilies": 13,
+              "right": 12,
+              "rightFamilies": 12
+            },
+            "animal": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 3,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "outcome": {
+              "gold": 4,
+              "families": 4,
+              "guessed": 7,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "movement": {
+              "gold": 8,
+              "families": 8,
+              "guessed": 64,
+              "correct": 1,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "offering": {
+              "gold": 3,
+              "families": 3,
+              "guessed": 0,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "hunt": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 6,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            }
+          }
+        },
+        "n": 613,
+        "families": 130
+      },
+      "variants": {
+        "full": {
+          "total": {
+            "gold": 2945,
+            "guessed": 2945,
+            "correct": 2031,
+            "selected": 809,
+            "right": 730
+          },
+          "named": {
+            "gold": 1142,
+            "guessed": 1630,
+            "correct": 889,
+            "selected": 735,
+            "right": 674
+          },
+          "day": {
+            "gold": 784,
+            "guessed": 904,
+            "correct": 759,
+            "selected": 635,
+            "right": 606
+          },
+          "ordinary": {
+            "gold": 178,
+            "guessed": 548,
+            "correct": 85,
+            "selected": 76,
+            "right": 53
+          },
+          "categories": {
+            "elsewhere": {
+              "gold": 1803,
+              "families": 768,
+              "guessed": 1315,
+              "correct": 1142,
+              "selected": 74,
+              "selectedFamilies": 65,
+              "right": 56,
+              "rightFamilies": 54
+            },
+            "first": {
+              "gold": 428,
+              "families": 308,
+              "guessed": 481,
+              "correct": 420,
+              "selected": 392,
+              "selectedFamilies": 285,
+              "right": 378,
+              "rightFamilies": 276
+            },
+            "second": {
+              "gold": 356,
+              "families": 266,
+              "guessed": 423,
+              "correct": 339,
+              "selected": 243,
+              "selectedFamilies": 182,
+              "right": 228,
+              "rightFamilies": 174
+            },
+            "number": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 100,
+              "correct": 0,
+              "selected": 7,
+              "selectedFamilies": 7,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "time": {
+              "gold": 180,
+              "families": 135,
+              "guessed": 78,
+              "correct": 45,
+              "selected": 17,
+              "selectedFamilies": 17,
+              "right": 15,
+              "rightFamilies": 15
+            },
+            "animal": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 98,
+              "correct": 0,
+              "selected": 1,
+              "selectedFamilies": 1,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "outcome": {
+              "gold": 119,
+              "families": 68,
+              "guessed": 121,
+              "correct": 77,
+              "selected": 59,
+              "selectedFamilies": 26,
+              "right": 53,
+              "rightFamilies": 21
+            },
+            "movement": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 240,
+              "correct": 0,
+              "selected": 15,
+              "selectedFamilies": 7,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "offering": {
+              "gold": 56,
+              "families": 47,
+              "guessed": 58,
+              "correct": 7,
+              "selected": 1,
+              "selectedFamilies": 1,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "hunt": {
+              "gold": 3,
+              "families": 3,
+              "guessed": 31,
+              "correct": 1,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            }
+          }
+        },
+        "reduced": {
+          "total": {
+            "gold": 2945,
+            "guessed": 2945,
+            "correct": 1887,
+            "selected": 450,
+            "right": 401
+          },
+          "named": {
+            "gold": 1142,
+            "guessed": 1500,
+            "correct": 721,
+            "selected": 436,
+            "right": 394
+          },
+          "day": {
+            "gold": 784,
+            "guessed": 856,
+            "correct": 647,
+            "selected": 399,
+            "right": 366
+          },
+          "ordinary": {
+            "gold": 178,
+            "guessed": 414,
+            "correct": 51,
+            "selected": 34,
+            "right": 28
+          },
+          "categories": {
+            "elsewhere": {
+              "gold": 1803,
+              "families": 768,
+              "guessed": 1445,
+              "correct": 1166,
+              "selected": 14,
+              "selectedFamilies": 12,
+              "right": 7,
+              "rightFamilies": 7
+            },
+            "first": {
+              "gold": 428,
+              "families": 308,
+              "guessed": 466,
+              "correct": 370,
+              "selected": 359,
+              "selectedFamilies": 266,
+              "right": 331,
+              "rightFamilies": 243
+            },
+            "second": {
+              "gold": 356,
+              "families": 266,
+              "guessed": 390,
+              "correct": 277,
+              "selected": 40,
+              "selectedFamilies": 30,
+              "right": 35,
+              "rightFamilies": 29
+            },
+            "number": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 135,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "time": {
+              "gold": 180,
+              "families": 135,
+              "guessed": 95,
+              "correct": 23,
+              "selected": 3,
+              "selectedFamilies": 3,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "animal": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 95,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "outcome": {
+              "gold": 119,
+              "families": 68,
+              "guessed": 104,
+              "correct": 48,
+              "selected": 30,
+              "selectedFamilies": 11,
+              "right": 28,
+              "rightFamilies": 9
+            },
+            "movement": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 123,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "offering": {
+              "gold": 56,
+              "families": 47,
+              "guessed": 62,
+              "correct": 2,
+              "selected": 4,
+              "selectedFamilies": 2,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "hunt": {
+              "gold": 3,
+              "families": 3,
+              "guessed": 30,
+              "correct": 1,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            }
+          }
+        },
+        "n": 2945,
+        "families": 926
+      },
+      "long": {
+        "full": {
+          "total": {
+            "gold": 8399,
+            "guessed": 8399,
+            "correct": 5329,
+            "selected": 1768,
+            "right": 1512
+          },
+          "named": {
+            "gold": 2776,
+            "guessed": 4331,
+            "correct": 1807,
+            "selected": 1456,
+            "right": 1210
+          },
+          "day": {
+            "gold": 1474,
+            "guessed": 1879,
+            "correct": 1383,
+            "selected": 1175,
+            "right": 1052
+          },
+          "ordinary": {
+            "gold": 619,
+            "guessed": 1710,
+            "correct": 184,
+            "selected": 123,
+            "right": 47
+          },
+          "categories": {
+            "elsewhere": {
+              "gold": 5623,
+              "families": 226,
+              "guessed": 4068,
+              "correct": 3522,
+              "selected": 312,
+              "selectedFamilies": 106,
+              "right": 302,
+              "rightFamilies": 104
+            },
+            "first": {
+              "gold": 794,
+              "families": 173,
+              "guessed": 1005,
+              "correct": 747,
+              "selected": 669,
+              "selectedFamilies": 175,
+              "right": 625,
+              "rightFamilies": 166
+            },
+            "second": {
+              "gold": 680,
+              "families": 155,
+              "guessed": 874,
+              "correct": 636,
+              "selected": 506,
+              "selectedFamilies": 141,
+              "right": 427,
+              "rightFamilies": 128
+            },
+            "number": {
+              "gold": 381,
+              "families": 121,
+              "guessed": 626,
+              "correct": 207,
+              "selected": 148,
+              "selectedFamilies": 62,
+              "right": 104,
+              "rightFamilies": 47
+            },
+            "time": {
+              "gold": 302,
+              "families": 40,
+              "guessed": 116,
+              "correct": 33,
+              "selected": 10,
+              "selectedFamilies": 4,
+              "right": 7,
+              "rightFamilies": 3
+            },
+            "animal": {
+              "gold": 56,
+              "families": 20,
+              "guessed": 501,
+              "correct": 23,
+              "selected": 29,
+              "selectedFamilies": 21,
+              "right": 4,
+              "rightFamilies": 4
+            },
+            "outcome": {
+              "gold": 187,
+              "families": 34,
+              "guessed": 328,
+              "correct": 117,
+              "selected": 74,
+              "selectedFamilies": 10,
+              "right": 38,
+              "rightFamilies": 6
+            },
+            "movement": {
+              "gold": 177,
+              "families": 80,
+              "guessed": 486,
+              "correct": 15,
+              "selected": 12,
+              "selectedFamilies": 8,
+              "right": 2,
+              "rightFamilies": 2
+            },
+            "offering": {
+              "gold": 159,
+              "families": 60,
+              "guessed": 313,
+              "correct": 22,
+              "selected": 7,
+              "selectedFamilies": 2,
+              "right": 2,
+              "rightFamilies": 1
+            },
+            "hunt": {
+              "gold": 40,
+              "families": 17,
+              "guessed": 82,
+              "correct": 7,
+              "selected": 1,
+              "selectedFamilies": 1,
+              "right": 1,
+              "rightFamilies": 1
+            }
+          }
+        },
+        "reduced": {
+          "total": {
+            "gold": 8399,
+            "guessed": 8399,
+            "correct": 4943,
+            "selected": 867,
+            "right": 789
+          },
+          "named": {
+            "gold": 2776,
+            "guessed": 4162,
+            "correct": 1470,
+            "selected": 715,
+            "right": 644
+          },
+          "day": {
+            "gold": 1474,
+            "guessed": 1711,
+            "correct": 1271,
+            "selected": 672,
+            "right": 631
+          },
+          "ordinary": {
+            "gold": 619,
+            "guessed": 1659,
+            "correct": 88,
+            "selected": 37,
+            "right": 13
+          },
+          "categories": {
+            "elsewhere": {
+              "gold": 5623,
+              "families": 226,
+              "guessed": 4237,
+              "correct": 3473,
+              "selected": 152,
+              "selectedFamilies": 53,
+              "right": 145,
+              "rightFamilies": 52
+            },
+            "first": {
+              "gold": 794,
+              "families": 173,
+              "guessed": 899,
+              "correct": 690,
+              "selected": 580,
+              "selectedFamilies": 155,
+              "right": 543,
+              "rightFamilies": 148
+            },
+            "second": {
+              "gold": 680,
+              "families": 155,
+              "guessed": 812,
+              "correct": 581,
+              "selected": 92,
+              "selectedFamilies": 37,
+              "right": 88,
+              "rightFamilies": 35
+            },
+            "number": {
+              "gold": 381,
+              "families": 121,
+              "guessed": 692,
+              "correct": 99,
+              "selected": 5,
+              "selectedFamilies": 5,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "time": {
+              "gold": 302,
+              "families": 40,
+              "guessed": 100,
+              "correct": 12,
+              "selected": 1,
+              "selectedFamilies": 1,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "animal": {
+              "gold": 56,
+              "families": 20,
+              "guessed": 471,
+              "correct": 7,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "outcome": {
+              "gold": 187,
+              "families": 34,
+              "guessed": 311,
+              "correct": 56,
+              "selected": 27,
+              "selectedFamilies": 3,
+              "right": 10,
+              "rightFamilies": 1
+            },
+            "movement": {
+              "gold": 177,
+              "families": 80,
+              "guessed": 546,
+              "correct": 9,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "offering": {
+              "gold": 159,
+              "families": 60,
+              "guessed": 246,
+              "correct": 11,
+              "selected": 10,
+              "selectedFamilies": 3,
+              "right": 3,
+              "rightFamilies": 2
+            },
+            "hunt": {
+              "gold": 40,
+              "families": 17,
+              "guessed": 85,
+              "correct": 5,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            }
+          }
+        },
+        "n": 8399,
+        "families": 226
+      },
+      "novel": {
+        "full": {
+          "total": {
+            "gold": 318,
+            "guessed": 318,
+            "correct": 209,
+            "selected": 2,
+            "right": 1
+          },
+          "named": {
+            "gold": 3,
+            "guessed": 106,
+            "correct": 0,
+            "selected": 1,
+            "right": 0
+          },
+          "day": {
+            "gold": 0,
+            "guessed": 15,
+            "correct": 0,
+            "selected": 0,
+            "right": 0
+          },
+          "ordinary": {
+            "gold": 0,
+            "guessed": 69,
+            "correct": 0,
+            "selected": 1,
+            "right": 0
+          },
+          "categories": {
+            "elsewhere": {
+              "gold": 315,
+              "families": 177,
+              "guessed": 212,
+              "correct": 209,
+              "selected": 1,
+              "selectedFamilies": 1,
+              "right": 1,
+              "rightFamilies": 1
+            },
+            "first": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 7,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "second": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 8,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "number": {
+              "gold": 3,
+              "families": 3,
+              "guessed": 21,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "time": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 1,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "animal": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 31,
+              "correct": 0,
+              "selected": 1,
+              "selectedFamilies": 1,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "outcome": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 12,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "movement": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 13,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "offering": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 6,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "hunt": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 7,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            }
+          }
+        },
+        "reduced": {
+          "total": {
+            "gold": 318,
+            "guessed": 318,
+            "correct": 234,
+            "selected": 0,
+            "right": 0
+          },
+          "named": {
+            "gold": 3,
+            "guessed": 81,
+            "correct": 0,
+            "selected": 0,
+            "right": 0
+          },
+          "day": {
+            "gold": 0,
+            "guessed": 7,
+            "correct": 0,
+            "selected": 0,
+            "right": 0
+          },
+          "ordinary": {
+            "gold": 0,
+            "guessed": 49,
+            "correct": 0,
+            "selected": 0,
+            "right": 0
+          },
+          "categories": {
+            "elsewhere": {
+              "gold": 315,
+              "families": 177,
+              "guessed": 237,
+              "correct": 234,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "first": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 4,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "second": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 3,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "number": {
+              "gold": 3,
+              "families": 3,
+              "guessed": 22,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "time": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 3,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "animal": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 21,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "outcome": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 9,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "movement": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 12,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "offering": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 2,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            },
+            "hunt": {
+              "gold": 0,
+              "families": 0,
+              "guessed": 5,
+              "correct": 0,
+              "selected": 0,
+              "selectedFamilies": 0,
+              "right": 0,
+              "rightFamilies": 0
+            }
+          }
+        },
+        "n": 318,
+        "families": 180
+      }
+    },
+    "starts": [
+      1190027,
+      1190113,
+      1190227
+    ],
+    "folds": [
+      {
+        "n": 15874,
+        "families": 4972,
+        "roles": {
+          "elsewhere": 11495,
+          "time": 486,
+          "first": 630,
+          "second": 1011,
+          "hunt": 189,
+          "outcome": 337,
+          "movement": 396,
+          "number": 706,
+          "offering": 210,
+          "animal": 414
+        },
+        "hidden": 72
+      },
+      {
+        "n": 14863,
+        "families": 4910,
+        "roles": {
+          "elsewhere": 10103,
+          "time": 452,
+          "movement": 510,
+          "animal": 462,
+          "hunt": 97,
+          "second": 1144,
+          "outcome": 364,
+          "first": 623,
+          "number": 785,
+          "offering": 323
+        },
+        "hidden": 71
+      },
+      {
+        "n": 16098,
+        "families": 4932,
+        "roles": {
+          "elsewhere": 11324,
+          "time": 262,
+          "movement": 592,
+          "animal": 384,
+          "hunt": 214,
+          "second": 1019,
+          "outcome": 153,
+          "first": 1084,
+          "offering": 229,
+          "number": 837
+        },
+        "hidden": 72
+      },
+      {
+        "n": 16465,
+        "families": 5014,
+        "roles": {
+          "elsewhere": 11469,
+          "first": 1038,
+          "second": 980,
+          "movement": 605,
+          "animal": 449,
+          "outcome": 341,
+          "hunt": 177,
+          "number": 651,
+          "offering": 348,
+          "time": 407
+        },
+        "hidden": 72
+      },
+      {
+        "n": 15957,
+        "families": 4984,
+        "roles": {
+          "elsewhere": 11285,
+          "time": 373,
+          "first": 1013,
+          "second": 919,
+          "movement": 645,
+          "animal": 227,
+          "hunt": 219,
+          "number": 601,
+          "offering": 338,
+          "outcome": 337
+        },
+        "hidden": 73
+      }
+    ],
+    "heldClasses": [
+      72,
+      71,
+      72,
+      72,
+      73
+    ],
+    "cutoff": 0.9,
+    "open": {
+      "positions": 589,
+      "families": 407,
+      "types": 31,
+      "large": 22,
+      "passes": 0,
+      "offering": {
+        "leader": "offering",
+        "score": 0.46527432803529595,
+        "n": 17,
+        "positions": 25,
+        "support": 5,
+        "both": 5,
+        "patterns": 20,
+        "multis": 2,
+        "strong": 1,
+        "stable": 17,
+        "screen": false
+      },
+      "forecast": {
+        "leader": "outcome",
+        "score": 0.600407500798771,
+        "n": 19,
+        "positions": 91,
+        "support": 1,
+        "both": 0,
+        "patterns": 80,
+        "multis": 6,
+        "strong": 1,
+        "stable": 19,
+        "screen": false
+      }
+    },
+    "examplesAreLabels": true
+  },
+  "order": {
+    "held": {
+      "baseline": {
+        "cross": 68,
+        "exact": 239,
+        "hits": 3302,
+        "links": 7288,
+        "localized": 3667,
+        "mixed_paths": 53,
+        "pages": 883,
+        "passages": 1405,
+        "placed": 3572,
+        "pred": 5106,
+        "splits": 144,
+        "turn_hits": 1264,
+        "turn_triples": 920,
+        "turns": 3155
+      },
+      "changed_pages": 18,
+      "cross_gained": 0,
+      "cross_lost": 0,
+      "improved_pages": 12,
+      "incorrect_new_steps": 7,
+      "link_gained": 18,
+      "link_lost": 0,
+      "new_boxes": 19,
+      "new_steps": 25,
+      "split_gained": 1,
+      "split_lost": 0,
+      "strict": {
+        "cross": 68,
+        "exact": 242,
+        "hits": 3320,
+        "links": 7288,
+        "localized": 3686,
+        "mixed_paths": 53,
+        "pages": 883,
+        "passages": 1405,
+        "placed": 3591,
+        "pred": 5125,
+        "splits": 145,
+        "turn_hits": 1269,
+        "turn_triples": 925,
+        "turns": 3155
+      },
+      "turn_gained": 5,
+      "turn_lost": 0,
+      "unmatched": 3,
+      "worse_pages": 0
+    },
+    "knownFirst": {
+      "baseline": {
+        "cross": 63,
+        "exact": 200,
+        "hits": 3049,
+        "links": 4267,
+        "localized": 3344,
+        "mixed_paths": 50,
+        "pages": 883,
+        "passages": 395,
+        "placed": 3265,
+        "pred": 3824,
+        "splits": 109,
+        "turn_hits": 911,
+        "turn_triples": 798,
+        "turns": 1334
+      },
+      "changed_pages": 18,
+      "cross_gained": 0,
+      "cross_lost": 0,
+      "improved_pages": 12,
+      "incorrect_new_steps": 7,
+      "link_gained": 18,
+      "link_lost": 0,
+      "new_boxes": 19,
+      "new_steps": 25,
+      "split_gained": 1,
+      "split_lost": 0,
+      "strict": {
+        "cross": 63,
+        "exact": 202,
+        "hits": 3067,
+        "links": 4267,
+        "localized": 3363,
+        "mixed_paths": 50,
+        "pages": 883,
+        "passages": 395,
+        "placed": 3284,
+        "pred": 3836,
+        "splits": 110,
+        "turn_hits": 915,
+        "turn_triples": 803,
+        "turns": 1334
+      },
+      "turn_gained": 5,
+      "turn_lost": 0,
+      "unmatched": 3,
+      "worse_pages": 0
+    },
+    "multiple": {
+      "baseline": {
+        "cross": 68,
+        "exact": 162,
+        "hits": 1822,
+        "links": 4078,
+        "localized": 2072,
+        "mixed_paths": 53,
+        "pages": 338,
+        "passages": 867,
+        "placed": 2000,
+        "pred": 2800,
+        "splits": 93,
+        "turn_hits": 683,
+        "turn_triples": 509,
+        "turns": 1703
+      },
+      "changed_pages": 9,
+      "cross_gained": 0,
+      "cross_lost": 0,
+      "improved_pages": 6,
+      "incorrect_new_steps": 3,
+      "link_gained": 10,
+      "link_lost": 0,
+      "new_boxes": 10,
+      "new_steps": 13,
+      "split_gained": 1,
+      "split_lost": 0,
+      "strict": {
+        "cross": 68,
+        "exact": 164,
+        "hits": 1832,
+        "links": 4078,
+        "localized": 2083,
+        "mixed_paths": 53,
+        "pages": 338,
+        "passages": 867,
+        "placed": 2011,
+        "pred": 2810,
+        "splits": 94,
+        "turn_hits": 686,
+        "turn_triples": 513,
+        "turns": 1703
+      },
+      "turn_gained": 4,
+      "turn_lost": 0,
+      "unmatched": 1,
+      "worse_pages": 0
+    },
+    "external": {
+      "reference": {
+        "anchors": 174,
+        "confirmed_adjacent": 96,
+        "numbered_lines": 63,
+        "plates": 29
+      },
+      "historical": {
+        "correct_adjacent": 77,
+        "cross": 0,
+        "other_same_number": 5,
+        "predictions_between_anchors": 82
+      },
+      "masked": {
+        "correct_adjacent": 70,
+        "cross": 0,
+        "other_same_number": 3,
+        "predictions_between_anchors": 73
+      }
+    },
+    "families": 880,
+    "matched": {
+      "geometry": {
+        "cross_gained": 0,
+        "link_gained": 15,
+        "link_lost": 0,
+        "split_gained": 0,
+        "turn_gained": 3,
+        "unmatched": 6
+      },
+      "drawing": {
+        "cross_gained": 0,
+        "link_gained": 19,
+        "link_lost": 0,
+        "split_gained": 0,
+        "turn_gained": 10,
+        "unmatched": 4
+      }
+    },
+    "coordinateSensitivity": {
+      "cross": 73,
+      "fixed_cross": 0,
+      "fixed_split": 2,
+      "gain": 97,
+      "hits": 3389,
+      "loss": 10,
+      "new_cross": 5,
+      "new_split": 11,
+      "splits": 153,
+      "turn_gain": 38,
+      "turn_loss": 4,
+      "turn_triples": 954
+    }
+  },
+  "new_readings": 0,
+  "automatic_order": false,
+  "translation_rewrites": 0,
+  "sources": {
+    "source_files": 32,
+    "original_bytes": 5364215,
+    "menzies_pages": 30,
+    "menzies_bytes": 5254401,
+    "museum_views": 2,
+    "museum_bytes": 109814,
+    "figures": 42,
+    "comparisons": 13,
+    "substantial": 8,
+    "unlinked": 29,
+    "adjacent_holds": 3,
+    "museum_links": 1,
+    "rejections": 18,
+    "areas": 59,
+    "drawings_with_areas": 21,
+    "prior_groups": 35,
+    "prior_positions": 261,
+    "prior_assigned": 192,
+    "focus_groups": 21,
+    "focus_groups_5plus": 17,
+    "focus_positions": 168,
+    "focus_assigned": 119,
+    "additional_confirmed_bones": 0,
+    "new_sign_labels": 0,
+    "new_sentence_boundaries": 0,
+    "new_translation_votes": 0,
+    "training_eligible": 0
+  },
+  "forecast": {
+    "errors": {
+      "n": 5,
+      "plates": 2,
+      "families": 1
+    },
+    "exceptions": {
+      "n": 9,
+      "plates": 4,
+      "families": 2
+    },
+    "photo": {
+      "fit": 8,
+      "reserved": 8,
+      "median_error": 11.7,
+      "max_error": 22.94
+    },
+    "kyoto": 3
+  }
+}

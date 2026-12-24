@@ -6,9 +6,18 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 105 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 106 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.11 · Testing the evidence for each sign
+
+### V5.11.4 · Checking whole signs and the role of a missing word
+
+- **Reader** puts the word meaning and bilingual translation before the study notes. On wide screens the rubbing and drawing stay in view. Search MEN412 to inspect the outline match that failed and the match supported by the interior marks.
+- **New words** shows five high scores for an offering on five families. Their shared formula supplies only one kind of context. The sign remains outside the confirmed list.
+- **Rankings and Dictionary** link selected positions to lookalikes, additional source photographs and day-pair tests. Translation ranks remain unchanged.
+- **Progress** shows more correct first choices alongside more confident errors. The order trial recovered 18 links on 883 plates. A separate test of the rubbing-only model favored the previous system.
+
+[Notebook 15](notebooks/15-whole-signs.ipynb) · [Study](docs/V5-Patch-72.md) · [Results](results/V5-Patch-72.json)
 
 ### V5.11.3 · Recovering known words and leaving unknowns open
 

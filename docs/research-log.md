@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 08:46 · [V5.11.4 · Whole signs and missing words](V5-Patch-72.md)
+
+Adding two-way stroke coverage raised first-place recovery from 289 to 294 of 362 positions on 57 reserved families. Confident mistakes rose from five to seven and from 100 to 113 in the additional long-passage test. We kept the earlier model.
+
+Five of 17 families favored an offering context. All five shared one formula. Two of seven high offering scores agreed with known references in the long test. The separate reading-order trial recovered 18 links without losing any, but added a split. The previous single-view model did better on a separate set of numbered lines.
+
+The Reader places translations above research notes, keeps the plate visible on wide screens and lets readers search 44 historical and museum comparisons. Thirty-two new files added no independent votes. No word was confirmed.
+
+[Notebook 15](../notebooks/15-whole-signs.ipynb) · [Results](../results/V5-Patch-72.json)
+
 ### 08:00 · [V5.11.3 · Recovering known words and leaving unknowns open](V5-Patch-71.md)
 
 The new model placed 45 of 60 unfamiliar forms first, up from 41. When 月 (*yuè*, month) was unavailable, the images and grammar agreed on 夕 (*xī*, evening) in 29 of 63 families. The wider rule rejected that reading. On 8,399 additional long-passage positions the model made 100 high-scoring errors. The Reader links those occurrences back to the original images.

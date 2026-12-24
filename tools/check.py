@@ -995,7 +995,50 @@ def check_archive_notes(labels):
     study13 = json.loads((RESULTS / "V5-Patch-70.json").read_text(encoding="utf8"))
     require(study13["release"] == labels["102"]["name"], "Notebook 13")
     study14 = json.loads((RESULTS / "V5-Patch-71.json").read_text(encoding="utf8"))
-    require(len(notebooks) == 14 and study14["release"] == labels["103"]["name"], "Notebook 14")
+    require(study14["release"] == labels["103"]["name"], "Notebook 14")
+    study15 = json.loads((RESULTS / "V5-Patch-72.json").read_text(encoding="utf8"))
+    require(len(notebooks) == 15 and study15["release"] == labels["104"]["name"], "Notebook 15")
+    visual = study15["whole"]
+    decision = {}
+    for name in ("fresh", "long"):
+        for mode in ("full", "masked"):
+            group = visual["panels"][name][mode]["positions"]
+            base = group["prior"]["all"]
+            new = group["on"]["all"]
+            for arm in group.values():
+                row = arm["all"]
+                require(row["kept"] + row["added"] == row["selected"] - row["wrong"] and
+                        row["kept"] + row["lost"] == base["selected"] - base["wrong"] and
+                        row["wrong"] == base["wrong"] - row["stopped"] + row["introduced"],
+                        "Selection differences must reconcile")
+            decision[name + mode] = (new["wrong"] < base["wrong"] if name == "long"
+                                     else new["wrong"] <= base["wrong"])
+            if (name, mode) == ("long", "full"):
+                decision["retained"] = new["kept"] * 100 >= 95 * (base["selected"] - base["wrong"])
+    variants = visual["panels"]["known"]["full"]["forms"]
+    decision["unfamiliar"] = variants["on"]["first"] >= variants["prior"]["first"]
+    require(decision == visual["eligible"]["checks"] and not all(decision.values())
+            and not visual["eligible"]["safe"], "Rejected whole-sign trial")
+    slots = study15["slots"]
+    require(sum(slots["heldClasses"]) == visual["rankedLabels"] == 360, "Word fold coverage")
+    for sample in slots["panels"].values():
+        for key in ("full", "reduced"):
+            records = sample[key]["categories"]
+            require(sum(x["gold"] for x in records.values()) == sample["n"]
+                    == sum(x["guessed"] for x in records.values()), "Context test coverage")
+            require(all(0 <= x["right"] <= min(x["correct"], x["selected"]) <= x["guessed"]
+                        for x in records.values()), "Context category counts")
+    offering = slots["open"]["offering"]
+    require(offering["strong"] == 1 and offering["support"] * 3 < 2 * offering["n"]
+            and not offering["screen"] and not slots["open"]["passes"], "One repeated formula")
+    held = study15["order"]["held"]
+    require(held["strict"]["hits"] == held["baseline"]["hits"] + held["link_gained"] - held["link_lost"]
+            and held["new_steps"] == held["link_gained"] + held["incorrect_new_steps"], "Reading-order changes")
+    sources = study15["sources"]
+    require(sources["menzies_bytes"] + sources["museum_bytes"] == sources["original_bytes"]
+            and sources["new_translation_votes"] == sources["training_eligible"] == 0, "New views only")
+    require(not any(study15[k] for k in ("new_readings", "automatic_order", "translation_rewrites")),
+            "Exploratory results stayed separate")
     refusal = study14["refusal"]
     for scores in refusal["panels"].values():
         for section in ("full", "masked"):
@@ -1312,7 +1355,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 105 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 106 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
