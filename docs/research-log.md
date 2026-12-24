@@ -6,6 +6,15 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 17:55 · H35903 and a test using the ancestor’s day
+
+A branching sign appears after the name of Ancestor Jia on H35903. Three context models suggested 祭 (*jì*, perform a rite). The closest visual label was 寧 (*níng*, pacify). They disagree, and neither identifies the word. [An earlier study, pp. 10–11](https://lib1.ypu.edu.tw/var/file/21/1021/img/234974522.pdf#page=10) already compares H35903 with H35802. The [UK encoding proposal](https://www.babelstone.co.uk/CJK/IRGN2107R2.pdf#page=14) documents a related printed form. Its code supplies no pronunciation here.
+
+* Preserving compound references in the context model recovered 114 more of 3,846 affected known positions across 296 held-out families. There were 207 gains and 93 losses. Adding the calendar feature lost seven of the net gains on this subset.
+* With one image pair as the query, 376 of 552 searches returned the same recorded form from another family first. These are six correlated queries per held-out form. Only 17 of 36 searches on the six rarer forms succeeded at rank one.
+* The first masked comparison found no clear whole-sign match in 173 checks. A further date-first search returned two drawings worth comparing and another with supplied context. A separate test retrieved the right two-character combination first in 37 of 40 cases when scoring both parts. Naming both parts from standalone signs succeeded on just 2 of 41 eligible pairs without numerals.
+* The date test reproduced a [published contrast between the evening and the main day](https://www.dpm.org.cn/Uploads/pdf/1516/T00049_00.pdf) for a different ritual sign. Among 19 comparison records, ten had a day marker on the named stem and two an evening marker one stem earlier. Three markers were supplied and four absent. These are editorial comparisons, with no new word promoted.
+
 ### 16:55 · H5651 and the limits of shape matching
 
 The folded sign on either side of 不 (*bù*) belongs to an existing scholarly debate. [Shen Pei, note 68](https://www.fdgwz.org.cn/Web/Show/212) discusses this inscription and a possible record of failure. [Schwartz, note 63](https://www.degruyterbrill.com/document/doi/10.1515/9781501505294/pdf#page=103) discusses judgments of trust in another collection. [Lee, 2024](https://www.kci.go.kr/kciportal/landing/article.kci?arti_id=ART003143365) considers fulfillment of the prediction. The two marks on H5651 count as one source. We have no new decipherment.
