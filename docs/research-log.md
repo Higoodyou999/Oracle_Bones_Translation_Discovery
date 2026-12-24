@@ -6,6 +6,17 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 18:55 · H35903 and the direction of the upper figure
+
+The current lead is a ritual action. In the new context test, 祭 (*jì*, conduct a rite) and 薦 (*jiàn*, present an offering) came close together on H35903. H32545 and H30677 share a possible construction with different signs in the repeated position. Across other held-out plates only 3 of 12 eligible short lines repeated the reference in the longer construction. All three repeated 佑 (*yòu*). Randomly reassigning the short-line words gave at least three matches in about 18% of trials.
+
+* In the same 41 two-sign boxes without numerals, identifying both positions in order rose from 2 to 12. There were 11 gains and one loss across 20 source families. Eight gains involved 小 (*xiǎo*). The new model also succeeded 12 times without turning any image.
+* In a separate search among 3,256 bronze headings the correct label came first in 75 of 433 held-out trials. An apparent match to 畢 (*bì*) on H35903 fell from fourth to 253rd after removing it and competing labels from training. The retrained model also missed all eight known 畢 controls in the top 20.
+* All nine selected upper figures matched three bird-like reference shapes better upside down. Other labels shared that preference. Seven met a closer two-part comparison with both views combined, but only two passed on the drawing and rubbing separately. The criteria were set after inspecting those nine examples.
+* Six classifiers recognized 84 of 109 known examples of 隹, 獲 and 雀. None of the three passed the full reliability checks. We have no new word to add to the rankings.
+
+[Liu Zhao’s 2013 study](https://www.fdgwz.org.cn/Web/Show/2094) already discusses a living offering in connection with H32545. This is a published interpretation to test. The models did not establish it. The local study now shows both source views, alternate orientations and the results of hiding contextual clues.
+
 ### 17:55 · H35903 and a test using the ancestor’s day
 
 A branching sign appears after the name of Ancestor Jia on H35903. Three context models suggested 祭 (*jì*, perform a rite). The closest visual label was 寧 (*níng*, pacify). They disagree, and neither identifies the word. [An earlier study, pp. 10–11](https://lib1.ypu.edu.tw/var/file/21/1021/img/234974522.pdf#page=10) already compares H35903 with H35802. The [UK encoding proposal](https://www.babelstone.co.uk/CJK/IRGN2107R2.pdf#page=14) documents a related printed form. Its code supplies no pronunciation here.
