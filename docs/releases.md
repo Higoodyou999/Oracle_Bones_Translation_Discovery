@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V5.11.4** reads as phase 5, series 11, patch 4. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
+**V5.11.5** reads as phase 5, series 11, patch 5. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
@@ -12,6 +12,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 
 | Release | What changed | Original label | Run ID |
 | --- | --- | --- | --- |
+| V5.11.5 | Withholding whole words and comparing the printed evidence for ritual readings | V5 Patch 73 | 105 |
 | V5.11.4 | Checking whole signs, calendar pairs and repeated offering formulas | V5 Patch 72 | 104 |
 | V5.11.3 | Recovering known words and leaving unknowns open | V5 Patch 71 | 103 |
 | V5.11.2 | Testing 360 possible characters and matching passages on both sides of a gap | V5 Patch 70 | 102 |

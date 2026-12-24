@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 09:40 · [V5.11.5 · Learning without the right word](V5-Patch-73.md)
+
+We trained 18 paired models on complete and reduced vocabularies. On 7,918 long-passage positions, hiding the answer after training produced 104 high errors. Omitting it throughout training produced 162. The difference included 98 newly introduced mistakes and 40 reversals. No replacement passed.
+
+The Reader links 20 examples of 宜 (*yí*) confused with 且 (*qiě*) to the exact signs. It adds nine dictionary entries, a three-date comparison and 89 source records. Seventy-one additional image files contributed no extra votes. No unresolved form reached eight families with the required agreement.
+
+[Notebook 16](../notebooks/16-missing-words.ipynb) · [Results](../results/V5-Patch-73.json)
+
 ### 08:46 · [V5.11.4 · Whole signs and missing words](V5-Patch-72.md)
 
 Adding two-way stroke coverage raised first-place recovery from 289 to 294 of 362 positions on 57 reserved families. Confident mistakes rose from five to seven and from 100 to 113 in the additional long-passage test. We kept the earlier model.

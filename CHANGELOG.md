@@ -6,9 +6,18 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 106 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 107 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.11 · Testing the evidence for each sign
+
+### V5.11.5 · Learning without the right word
+
+- **New words** shows how many families agree on an answer across drawings, rubbings and text at the decision cutoff. Five was the highest count in this trial. The minimum remains eight.
+- **Reader** adds 89 source comparisons. Search JH-04 for a photograph and drawing that disagree on orientation. Search SMB-140641 to compare standard and ultraviolet light.
+- **Rankings and Dictionary** link 162 errors to the original signs in 154 passages. Nine entries explain ritual expressions and ancestral names. All 17,150 passages retain their previous ranks.
+- **Progress** compares two ways of withholding known words. The trial made 58 more high-scoring mistakes when words disappeared from training. No new word or translation passed.
+
+[Notebook 16](notebooks/16-missing-words.ipynb) · [Study](docs/V5-Patch-73.md) · [Results](results/V5-Patch-73.json)
 
 ### V5.11.4 · Checking whole signs and the role of a missing word
 

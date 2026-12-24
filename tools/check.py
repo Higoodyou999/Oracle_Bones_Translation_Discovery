@@ -997,7 +997,36 @@ def check_archive_notes(labels):
     study14 = json.loads((RESULTS / "V5-Patch-71.json").read_text(encoding="utf8"))
     require(study14["release"] == labels["103"]["name"], "Notebook 14")
     study15 = json.loads((RESULTS / "V5-Patch-72.json").read_text(encoding="utf8"))
-    require(len(notebooks) == 15 and study15["release"] == labels["104"]["name"], "Notebook 15")
+    require(study15["release"] == labels["104"]["name"], "Notebook 15")
+    study16 = json.loads((RESULTS / "V5-Patch-73.json").read_text(encoding="utf8"))
+    require(len(notebooks) == 16 and study16["release"] == labels["105"]["name"], "Notebook 16")
+    fits = study16["fits"]
+    require(len(fits) == study16["folds"] + 1 and sum(x["hidden"] for x in fits.values()) == fits["all"]["classes"]
+            and all(x["classes"] + x["hidden"] == fits["all"]["classes"] for x in fits.values()), "Vocabulary partitions")
+    for key, test in study16["tests"].items():
+        n = test["full"]["included"]
+        require(test["full"]["n"] == study16["panels"][key]["positions"]
+                and sum(test["omissionTransition"].values()) == n
+                and sum(test["retentionTransition"].values()) == 4 * n, "Matched omissions")
+        for method in ("remove", "relearn"):
+            for band, size in (("omitted", n), ("available", 4 * n)):
+                counts = test[method][band]["overall"]
+                require(counts["n"] == size and counts["right"] + counts["errors"] == counts["selected"]
+                        and counts["selected"] <= size, "Position decisions")
+                if band == "omitted":
+                    require(counts["right"] == 0, "No missing answer can win")
+        change = test["omissionTransition"]
+        require(test["relearn"]["omitted"]["overall"]["errors"] == change.get("wrong to wrong", 0)
+                + change.get("defer to wrong", 0), "New omission errors")
+        require(test["remove"]["omitted"]["overall"]["errors"] == change.get("wrong to wrong", 0)
+                + change.get("wrong to defer", 0), "Original omission errors")
+    require(not study16["promoted"] and not study16["open"]["replacements"]
+            and study16["open"]["joint_max"] < 8 and not study16["open"]["pass_all"]
+            and not study16["new_readings"] and not study16["translation_rewrites"], "Unresolved words remain open")
+    additions = study16["sources"]
+    require(additions["bytes"] == additions["books"]["additional_bytes"] + additions["museum"]["bytes"]
+            + additions["photographs"]["bytes"] and additions["labels"] == additions["additional_votes"] == 0,
+            "Image-only comparisons")
     visual = study15["whole"]
     decision = {}
     for name in ("fresh", "long"):
@@ -1355,7 +1384,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 106 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 107 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

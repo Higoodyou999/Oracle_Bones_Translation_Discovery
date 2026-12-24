@@ -22,6 +22,7 @@ The [notebooks](../notebooks/README.md) give the methods and examples. These stu
 - [Testing a wider vocabulary](V5-Patch-70.md) compares the same 60 unfamiliar spellings and checks answers the earlier model lacked.
 - [Recovering known words and leaving unknowns open](V5-Patch-71.md) traces a repeated mistake through the images, grammar and family count.
 - [Whole signs and missing words](V5-Patch-72.md) traces a day sign mistaken for an arrow and five offering examples that share one formula.
+- [Learning without the right word](V5-Patch-73.md) compares a rite with an ancestral name, follows each kind of error and checks a three-date sequence.
 
 ## From a rubbing to a sentence
 

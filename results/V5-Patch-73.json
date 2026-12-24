@@ -1,0 +1,1993 @@
+{
+  "schema": 1,
+  "release": "V5.11.5",
+  "fits": {
+    "all": {
+      "classes": 307,
+      "hidden": 0,
+      "image": 11975,
+      "grammar": 20057,
+      "families": 5187,
+      "image_steps": 118,
+      "distinct_shapes": 553
+    },
+    "drop-0": {
+      "classes": 245,
+      "hidden": 62,
+      "image": 9865,
+      "grammar": 16567,
+      "families": 5024,
+      "image_steps": 94,
+      "distinct_shapes": 428
+    },
+    "drop-1": {
+      "classes": 246,
+      "hidden": 61,
+      "image": 8667,
+      "grammar": 14728,
+      "families": 4951,
+      "image_steps": 95,
+      "distinct_shapes": 443
+    },
+    "drop-2": {
+      "classes": 246,
+      "hidden": 61,
+      "image": 9861,
+      "grammar": 16435,
+      "families": 4951,
+      "image_steps": 95,
+      "distinct_shapes": 449
+    },
+    "drop-3": {
+      "classes": 246,
+      "hidden": 61,
+      "image": 9902,
+      "grammar": 16432,
+      "families": 4999,
+      "image_steps": 95,
+      "distinct_shapes": 448
+    },
+    "drop-4": {
+      "classes": 245,
+      "hidden": 62,
+      "image": 9605,
+      "grammar": 16066,
+      "families": 4914,
+      "image_steps": 94,
+      "distinct_shapes": 444
+    }
+  },
+  "tests": {
+    "check": {
+      "full": {
+        "n": 1032,
+        "families": 190,
+        "included": 968,
+        "top": 916,
+        "fixed": 902,
+        "selected": 782,
+        "errors": 5,
+        "errorFamilies": 5,
+        "right": 777,
+        "blank": 148,
+        "joint": 383,
+        "wrongJoint": 0
+      },
+      "forms": {
+        "n": 0,
+        "correct": 0,
+        "pass_all": 0,
+        "wrong": 0
+      },
+      "relearn": {
+        "omitted": {
+          "overall": {
+            "n": 968,
+            "families": 187,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 16,
+            "errors": 16,
+            "errorFamilies": 14,
+            "right": 0,
+            "blank": 854,
+            "joint": 6,
+            "wrongJoint": 6
+          },
+          "ordinary": {
+            "n": 183,
+            "families": 85,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 1,
+            "errors": 1,
+            "errorFamilies": 1,
+            "right": 0,
+            "blank": 165,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 649,
+            "families": 166,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 13,
+            "errors": 13,
+            "errorFamilies": 12,
+            "right": 0,
+            "blank": 566,
+            "joint": 6,
+            "wrongJoint": 6
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 3872,
+            "families": 187,
+            "included": 3872,
+            "top": 3659,
+            "fixed": 3610,
+            "selected": 3077,
+            "errors": 9,
+            "errorFamilies": 3,
+            "right": 3068,
+            "blank": 385,
+            "joint": 1526,
+            "wrongJoint": 1
+          },
+          "ordinary": {
+            "n": 732,
+            "families": 85,
+            "included": 732,
+            "top": 682,
+            "fixed": 659,
+            "selected": 535,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 535,
+            "blank": 98,
+            "joint": 253,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 2596,
+            "families": 166,
+            "included": 2596,
+            "top": 2452,
+            "fixed": 2427,
+            "selected": 2128,
+            "errors": 9,
+            "errorFamilies": 3,
+            "right": 2119,
+            "blank": 219,
+            "joint": 1039,
+            "wrongJoint": 1
+          }
+        }
+      },
+      "remove": {
+        "omitted": {
+          "overall": {
+            "n": 968,
+            "families": 187,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 17,
+            "errors": 17,
+            "errorFamilies": 15,
+            "right": 0,
+            "blank": 904,
+            "joint": 7,
+            "wrongJoint": 7
+          },
+          "ordinary": {
+            "n": 183,
+            "families": 85,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 3,
+            "errors": 3,
+            "errorFamilies": 2,
+            "right": 0,
+            "blank": 177,
+            "joint": 1,
+            "wrongJoint": 1
+          },
+          "nonoverlap": {
+            "n": 649,
+            "families": 166,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 14,
+            "errors": 14,
+            "errorFamilies": 13,
+            "right": 0,
+            "blank": 601,
+            "joint": 6,
+            "wrongJoint": 6
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 3872,
+            "families": 187,
+            "included": 3872,
+            "top": 3683,
+            "fixed": 3632,
+            "selected": 3174,
+            "errors": 9,
+            "errorFamilies": 3,
+            "right": 3165,
+            "blank": 339,
+            "joint": 1669,
+            "wrongJoint": 0
+          },
+          "ordinary": {
+            "n": 732,
+            "families": 85,
+            "included": 732,
+            "top": 693,
+            "fixed": 672,
+            "selected": 558,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 558,
+            "blank": 95,
+            "joint": 261,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 2596,
+            "families": 166,
+            "included": 2596,
+            "top": 2473,
+            "fixed": 2448,
+            "selected": 2201,
+            "errors": 9,
+            "errorFamilies": 3,
+            "right": 2192,
+            "blank": 200,
+            "joint": 1143,
+            "wrongJoint": 0
+          }
+        }
+      },
+      "omissionTransition": {
+        "defer to defer": 943,
+        "wrong to wrong": 8,
+        "wrong to defer": 9,
+        "defer to wrong": 8
+      },
+      "retentionTransition": {
+        "right to right": 3003,
+        "defer to right": 65,
+        "defer to defer": 633,
+        "right to defer": 162,
+        "wrong to wrong": 9
+      },
+      "criteria": {
+        "fewerMissing": true,
+        "keepOrdinary": false,
+        "preserve": false
+      }
+    },
+    "independent": {
+      "full": {
+        "n": 613,
+        "families": 130,
+        "included": 591,
+        "top": 455,
+        "fixed": 400,
+        "selected": 249,
+        "errors": 7,
+        "errorFamilies": 6,
+        "right": 242,
+        "blank": 211,
+        "joint": 115,
+        "wrongJoint": 3
+      },
+      "forms": {
+        "n": 0,
+        "correct": 0,
+        "pass_all": 0,
+        "wrong": 0
+      },
+      "relearn": {
+        "omitted": {
+          "overall": {
+            "n": 591,
+            "families": 130,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 2,
+            "errors": 2,
+            "errorFamilies": 1,
+            "right": 0,
+            "blank": 556,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "ordinary": {
+            "n": 106,
+            "families": 101,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 101,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 442,
+            "families": 126,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 1,
+            "errors": 1,
+            "errorFamilies": 1,
+            "right": 0,
+            "blank": 417,
+            "joint": 0,
+            "wrongJoint": 0
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 2364,
+            "families": 130,
+            "included": 2364,
+            "top": 1809,
+            "fixed": 1619,
+            "selected": 944,
+            "errors": 33,
+            "errorFamilies": 12,
+            "right": 911,
+            "blank": 851,
+            "joint": 442,
+            "wrongJoint": 8
+          },
+          "ordinary": {
+            "n": 424,
+            "families": 101,
+            "included": 424,
+            "top": 370,
+            "fixed": 355,
+            "selected": 285,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 285,
+            "blank": 86,
+            "joint": 138,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 1768,
+            "families": 126,
+            "included": 1768,
+            "top": 1350,
+            "fixed": 1195,
+            "selected": 709,
+            "errors": 23,
+            "errorFamilies": 8,
+            "right": 686,
+            "blank": 604,
+            "joint": 339,
+            "wrongJoint": 8
+          }
+        }
+      },
+      "remove": {
+        "omitted": {
+          "overall": {
+            "n": 591,
+            "families": 130,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 1,
+            "errors": 1,
+            "errorFamilies": 1,
+            "right": 0,
+            "blank": 564,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "ordinary": {
+            "n": 106,
+            "families": 101,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 103,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 442,
+            "families": 126,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 422,
+            "joint": 0,
+            "wrongJoint": 0
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 2364,
+            "families": 130,
+            "included": 2364,
+            "top": 1846,
+            "fixed": 1642,
+            "selected": 1037,
+            "errors": 26,
+            "errorFamilies": 8,
+            "right": 1011,
+            "blank": 753,
+            "joint": 504,
+            "wrongJoint": 8
+          },
+          "ordinary": {
+            "n": 424,
+            "families": 101,
+            "included": 424,
+            "top": 362,
+            "fixed": 351,
+            "selected": 304,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 304,
+            "blank": 76,
+            "joint": 166,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 1768,
+            "families": 126,
+            "included": 1768,
+            "top": 1387,
+            "fixed": 1224,
+            "selected": 781,
+            "errors": 20,
+            "errorFamilies": 5,
+            "right": 761,
+            "blank": 546,
+            "joint": 385,
+            "wrongJoint": 8
+          }
+        }
+      },
+      "omissionTransition": {
+        "defer to defer": 589,
+        "defer to wrong": 1,
+        "wrong to wrong": 1
+      },
+      "retentionTransition": {
+        "defer to defer": 1255,
+        "right to right": 848,
+        "defer to right": 63,
+        "right to defer": 163,
+        "defer to wrong": 9,
+        "wrong to wrong": 24,
+        "wrong to defer": 2
+      },
+      "criteria": {
+        "fewerMissing": false,
+        "keepOrdinary": false,
+        "preserve": false
+      }
+    },
+    "known": {
+      "full": {
+        "n": 2945,
+        "families": 926,
+        "included": 2945,
+        "top": 1852,
+        "fixed": 1684,
+        "selected": 696,
+        "errors": 117,
+        "errorFamilies": 103,
+        "right": 579,
+        "blank": 1472,
+        "joint": 98,
+        "wrongJoint": 22
+      },
+      "forms": {
+        "n": 60,
+        "correct": 44,
+        "pass_all": 0,
+        "wrong": 0
+      },
+      "relearn": {
+        "omitted": {
+          "overall": {
+            "n": 2945,
+            "families": 926,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 112,
+            "errors": 112,
+            "errorFamilies": 94,
+            "right": 0,
+            "blank": 2527,
+            "joint": 13,
+            "wrongJoint": 13
+          },
+          "ordinary": {
+            "n": 270,
+            "families": 177,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 5,
+            "errors": 5,
+            "errorFamilies": 5,
+            "right": 0,
+            "blank": 249,
+            "joint": 2,
+            "wrongJoint": 2
+          },
+          "nonoverlap": {
+            "n": 1802,
+            "families": 746,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 68,
+            "errors": 68,
+            "errorFamilies": 60,
+            "right": 0,
+            "blank": 1537,
+            "joint": 9,
+            "wrongJoint": 9
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 11780,
+            "families": 926,
+            "included": 11780,
+            "top": 7497,
+            "fixed": 6845,
+            "selected": 2657,
+            "errors": 384,
+            "errorFamilies": 131,
+            "right": 2273,
+            "blank": 6251,
+            "joint": 457,
+            "wrongJoint": 78
+          },
+          "ordinary": {
+            "n": 1080,
+            "families": 177,
+            "included": 1080,
+            "top": 809,
+            "fixed": 711,
+            "selected": 334,
+            "errors": 3,
+            "errorFamilies": 2,
+            "right": 331,
+            "blank": 506,
+            "joint": 85,
+            "wrongJoint": 2
+          },
+          "nonoverlap": {
+            "n": 7208,
+            "families": 746,
+            "included": 7208,
+            "top": 4592,
+            "fixed": 4202,
+            "selected": 1674,
+            "errors": 209,
+            "errorFamilies": 81,
+            "right": 1465,
+            "blank": 3743,
+            "joint": 253,
+            "wrongJoint": 25
+          }
+        }
+      },
+      "remove": {
+        "omitted": {
+          "overall": {
+            "n": 2945,
+            "families": 926,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 91,
+            "errors": 91,
+            "errorFamilies": 79,
+            "right": 0,
+            "blank": 2647,
+            "joint": 16,
+            "wrongJoint": 16
+          },
+          "ordinary": {
+            "n": 270,
+            "families": 177,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 6,
+            "errors": 6,
+            "errorFamilies": 5,
+            "right": 0,
+            "blank": 240,
+            "joint": 1,
+            "wrongJoint": 1
+          },
+          "nonoverlap": {
+            "n": 1802,
+            "families": 746,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 59,
+            "errors": 59,
+            "errorFamilies": 53,
+            "right": 0,
+            "blank": 1615,
+            "joint": 8,
+            "wrongJoint": 8
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 11780,
+            "families": 926,
+            "included": 11780,
+            "top": 7673,
+            "fixed": 7029,
+            "selected": 2961,
+            "errors": 423,
+            "errorFamilies": 126,
+            "right": 2538,
+            "blank": 5814,
+            "joint": 469,
+            "wrongJoint": 95
+          },
+          "ordinary": {
+            "n": 1080,
+            "families": 177,
+            "included": 1080,
+            "top": 802,
+            "fixed": 724,
+            "selected": 337,
+            "errors": 5,
+            "errorFamilies": 2,
+            "right": 332,
+            "blank": 457,
+            "joint": 79,
+            "wrongJoint": 1
+          },
+          "nonoverlap": {
+            "n": 7208,
+            "families": 746,
+            "included": 7208,
+            "top": 4715,
+            "fixed": 4297,
+            "selected": 1846,
+            "errors": 223,
+            "errorFamilies": 75,
+            "right": 1623,
+            "blank": 3461,
+            "joint": 270,
+            "wrongJoint": 33
+          }
+        }
+      },
+      "omissionTransition": {
+        "defer to defer": 2812,
+        "defer to wrong": 42,
+        "wrong to defer": 21,
+        "wrong to wrong": 70
+      },
+      "retentionTransition": {
+        "defer to defer": 8475,
+        "right to right": 2000,
+        "defer to right": 273,
+        "right to defer": 538,
+        "wrong to wrong": 313,
+        "wrong to defer": 110,
+        "defer to wrong": 71
+      },
+      "criteria": {
+        "fewerMissing": false,
+        "keepOrdinary": false,
+        "preserve": false
+      }
+    },
+    "familiar": {
+      "full": {
+        "n": 1715,
+        "families": 664,
+        "included": 1715,
+        "top": 1604,
+        "fixed": 1573,
+        "selected": 1276,
+        "errors": 5,
+        "errorFamilies": 5,
+        "right": 1271,
+        "blank": 188,
+        "joint": 492,
+        "wrongJoint": 1
+      },
+      "forms": {
+        "n": 41,
+        "correct": 41,
+        "pass_all": 3,
+        "wrong": 0
+      },
+      "relearn": {
+        "omitted": {
+          "overall": {
+            "n": 1715,
+            "families": 664,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 61,
+            "errors": 61,
+            "errorFamilies": 46,
+            "right": 0,
+            "blank": 1417,
+            "joint": 13,
+            "wrongJoint": 13
+          },
+          "ordinary": {
+            "n": 130,
+            "families": 91,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 1,
+            "errors": 1,
+            "errorFamilies": 1,
+            "right": 0,
+            "blank": 124,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 1123,
+            "families": 509,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 47,
+            "errors": 47,
+            "errorFamilies": 38,
+            "right": 0,
+            "blank": 904,
+            "joint": 10,
+            "wrongJoint": 10
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 6860,
+            "families": 664,
+            "included": 6860,
+            "top": 6432,
+            "fixed": 6284,
+            "selected": 5016,
+            "errors": 21,
+            "errorFamilies": 9,
+            "right": 4995,
+            "blank": 855,
+            "joint": 2003,
+            "wrongJoint": 2
+          },
+          "ordinary": {
+            "n": 520,
+            "families": 91,
+            "included": 520,
+            "top": 473,
+            "fixed": 465,
+            "selected": 253,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 253,
+            "blank": 132,
+            "joint": 43,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 4492,
+            "families": 509,
+            "included": 4492,
+            "top": 4258,
+            "fixed": 4175,
+            "selected": 3409,
+            "errors": 11,
+            "errorFamilies": 5,
+            "right": 3398,
+            "blank": 512,
+            "joint": 1398,
+            "wrongJoint": 0
+          }
+        }
+      },
+      "remove": {
+        "omitted": {
+          "overall": {
+            "n": 1715,
+            "families": 664,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 14,
+            "errors": 14,
+            "errorFamilies": 12,
+            "right": 0,
+            "blank": 1582,
+            "joint": 28,
+            "wrongJoint": 28
+          },
+          "ordinary": {
+            "n": 130,
+            "families": 91,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 1,
+            "errors": 1,
+            "errorFamilies": 1,
+            "right": 0,
+            "blank": 128,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 1123,
+            "families": 509,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 8,
+            "errors": 8,
+            "errorFamilies": 7,
+            "right": 0,
+            "blank": 1034,
+            "joint": 21,
+            "wrongJoint": 21
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 6860,
+            "families": 664,
+            "included": 6860,
+            "top": 6449,
+            "fixed": 6337,
+            "selected": 5218,
+            "errors": 17,
+            "errorFamilies": 5,
+            "right": 5201,
+            "blank": 729,
+            "joint": 2118,
+            "wrongJoint": 5
+          },
+          "ordinary": {
+            "n": 520,
+            "families": 91,
+            "included": 520,
+            "top": 467,
+            "fixed": 466,
+            "selected": 269,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 269,
+            "blank": 121,
+            "joint": 48,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 4492,
+            "families": 509,
+            "included": 4492,
+            "top": 4265,
+            "fixed": 4208,
+            "selected": 3561,
+            "errors": 6,
+            "errorFamilies": 2,
+            "right": 3555,
+            "blank": 449,
+            "joint": 1493,
+            "wrongJoint": 1
+          }
+        }
+      },
+      "omissionTransition": {
+        "defer to defer": 1651,
+        "defer to wrong": 50,
+        "wrong to wrong": 11,
+        "wrong to defer": 3
+      },
+      "retentionTransition": {
+        "right to right": 4837,
+        "wrong to defer": 2,
+        "defer to defer": 1478,
+        "right to defer": 364,
+        "defer to right": 158,
+        "defer to wrong": 6,
+        "wrong to wrong": 15
+      },
+      "criteria": {
+        "fewerMissing": false,
+        "keepOrdinary": false,
+        "preserve": false
+      }
+    },
+    "extended": {
+      "full": {
+        "n": 565,
+        "families": 340,
+        "included": 445,
+        "top": 198,
+        "fixed": 180,
+        "selected": 57,
+        "errors": 2,
+        "errorFamilies": 2,
+        "right": 55,
+        "blank": 447,
+        "joint": 10,
+        "wrongJoint": 0
+      },
+      "forms": {
+        "n": 67,
+        "correct": 37,
+        "pass_all": 0,
+        "wrong": 0
+      },
+      "relearn": {
+        "omitted": {
+          "overall": {
+            "n": 445,
+            "families": 294,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 7,
+            "errors": 7,
+            "errorFamilies": 6,
+            "right": 0,
+            "blank": 396,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "ordinary": {
+            "n": 166,
+            "families": 132,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 161,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 266,
+            "families": 204,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 5,
+            "errors": 5,
+            "errorFamilies": 4,
+            "right": 0,
+            "blank": 231,
+            "joint": 0,
+            "wrongJoint": 0
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 1780,
+            "families": 294,
+            "included": 1780,
+            "top": 836,
+            "fixed": 740,
+            "selected": 194,
+            "errors": 5,
+            "errorFamilies": 4,
+            "right": 189,
+            "blank": 1340,
+            "joint": 58,
+            "wrongJoint": 5
+          },
+          "ordinary": {
+            "n": 664,
+            "families": 132,
+            "included": 664,
+            "top": 183,
+            "fixed": 173,
+            "selected": 47,
+            "errors": 5,
+            "errorFamilies": 4,
+            "right": 42,
+            "blank": 565,
+            "joint": 8,
+            "wrongJoint": 5
+          },
+          "nonoverlap": {
+            "n": 1064,
+            "families": 204,
+            "included": 1064,
+            "top": 548,
+            "fixed": 506,
+            "selected": 141,
+            "errors": 2,
+            "errorFamilies": 2,
+            "right": 139,
+            "blank": 752,
+            "joint": 41,
+            "wrongJoint": 1
+          }
+        }
+      },
+      "remove": {
+        "omitted": {
+          "overall": {
+            "n": 445,
+            "families": 294,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 422,
+            "joint": 2,
+            "wrongJoint": 2
+          },
+          "ordinary": {
+            "n": 166,
+            "families": 132,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 159,
+            "joint": 2,
+            "wrongJoint": 2
+          },
+          "nonoverlap": {
+            "n": 266,
+            "families": 204,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 250,
+            "joint": 2,
+            "wrongJoint": 2
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 1780,
+            "families": 294,
+            "included": 1780,
+            "top": 850,
+            "fixed": 769,
+            "selected": 234,
+            "errors": 2,
+            "errorFamilies": 1,
+            "right": 232,
+            "blank": 1302,
+            "joint": 47,
+            "wrongJoint": 1
+          },
+          "ordinary": {
+            "n": 664,
+            "families": 132,
+            "included": 664,
+            "top": 177,
+            "fixed": 166,
+            "selected": 55,
+            "errors": 2,
+            "errorFamilies": 1,
+            "right": 53,
+            "blank": 551,
+            "joint": 3,
+            "wrongJoint": 1
+          },
+          "nonoverlap": {
+            "n": 1064,
+            "families": 204,
+            "included": 1064,
+            "top": 549,
+            "fixed": 513,
+            "selected": 178,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 178,
+            "blank": 732,
+            "joint": 32,
+            "wrongJoint": 1
+          }
+        }
+      },
+      "omissionTransition": {
+        "defer to defer": 438,
+        "defer to wrong": 7
+      },
+      "retentionTransition": {
+        "defer to defer": 1519,
+        "right to defer": 66,
+        "defer to right": 23,
+        "right to right": 166,
+        "defer to wrong": 4,
+        "wrong to wrong": 1,
+        "wrong to defer": 1
+      },
+      "criteria": {
+        "fewerMissing": false,
+        "keepOrdinary": false,
+        "preserve": false
+      }
+    },
+    "absent": {
+      "full": {
+        "n": 318,
+        "families": 180,
+        "included": 0,
+        "top": 0,
+        "fixed": 0,
+        "selected": 3,
+        "errors": 3,
+        "errorFamilies": 3,
+        "right": 0,
+        "blank": 289,
+        "joint": 0,
+        "wrongJoint": 0
+      },
+      "forms": {
+        "n": 64,
+        "correct": 0,
+        "pass_all": 0,
+        "wrong": 0
+      },
+      "relearn": {
+        "omitted": {
+          "overall": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "ordinary": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "ordinary": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          }
+        }
+      },
+      "remove": {
+        "omitted": {
+          "overall": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "ordinary": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "ordinary": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 0,
+            "families": 0,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 0,
+            "errors": 0,
+            "errorFamilies": 0,
+            "right": 0,
+            "blank": 0,
+            "joint": 0,
+            "wrongJoint": 0
+          }
+        }
+      },
+      "omissionTransition": {},
+      "retentionTransition": {},
+      "criteria": {
+        "fewerMissing": false,
+        "keepOrdinary": true,
+        "preserve": true
+      }
+    },
+    "animals": {
+      "full": {
+        "n": 507,
+        "families": 242,
+        "included": 491,
+        "top": 393,
+        "fixed": 388,
+        "selected": 268,
+        "errors": 3,
+        "errorFamilies": 3,
+        "right": 265,
+        "blank": 149,
+        "joint": 99,
+        "wrongJoint": 0
+      },
+      "forms": {
+        "n": 0,
+        "correct": 0,
+        "pass_all": 0,
+        "wrong": 0
+      },
+      "relearn": {
+        "omitted": {
+          "overall": {
+            "n": 491,
+            "families": 237,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 20,
+            "errors": 20,
+            "errorFamilies": 18,
+            "right": 0,
+            "blank": 412,
+            "joint": 13,
+            "wrongJoint": 13
+          },
+          "ordinary": {
+            "n": 432,
+            "families": 203,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 17,
+            "errors": 17,
+            "errorFamilies": 15,
+            "right": 0,
+            "blank": 360,
+            "joint": 13,
+            "wrongJoint": 13
+          },
+          "nonoverlap": {
+            "n": 296,
+            "families": 161,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 13,
+            "errors": 13,
+            "errorFamilies": 12,
+            "right": 0,
+            "blank": 246,
+            "joint": 7,
+            "wrongJoint": 7
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 1964,
+            "families": 237,
+            "included": 1964,
+            "top": 1584,
+            "fixed": 1533,
+            "selected": 1089,
+            "errors": 10,
+            "errorFamilies": 7,
+            "right": 1079,
+            "blank": 570,
+            "joint": 417,
+            "wrongJoint": 2
+          },
+          "ordinary": {
+            "n": 1728,
+            "families": 203,
+            "included": 1728,
+            "top": 1395,
+            "fixed": 1353,
+            "selected": 987,
+            "errors": 10,
+            "errorFamilies": 7,
+            "right": 977,
+            "blank": 467,
+            "joint": 380,
+            "wrongJoint": 2
+          },
+          "nonoverlap": {
+            "n": 1184,
+            "families": 161,
+            "included": 1184,
+            "top": 984,
+            "fixed": 961,
+            "selected": 732,
+            "errors": 9,
+            "errorFamilies": 6,
+            "right": 723,
+            "blank": 267,
+            "joint": 313,
+            "wrongJoint": 1
+          }
+        }
+      },
+      "remove": {
+        "omitted": {
+          "overall": {
+            "n": 491,
+            "families": 237,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 19,
+            "errors": 19,
+            "errorFamilies": 18,
+            "right": 0,
+            "blank": 426,
+            "joint": 11,
+            "wrongJoint": 11
+          },
+          "ordinary": {
+            "n": 432,
+            "families": 203,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 16,
+            "errors": 16,
+            "errorFamilies": 15,
+            "right": 0,
+            "blank": 372,
+            "joint": 10,
+            "wrongJoint": 10
+          },
+          "nonoverlap": {
+            "n": 296,
+            "families": 161,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 13,
+            "errors": 13,
+            "errorFamilies": 13,
+            "right": 0,
+            "blank": 255,
+            "joint": 6,
+            "wrongJoint": 6
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 1964,
+            "families": 237,
+            "included": 1964,
+            "top": 1600,
+            "fixed": 1571,
+            "selected": 1104,
+            "errors": 11,
+            "errorFamilies": 4,
+            "right": 1093,
+            "blank": 521,
+            "joint": 446,
+            "wrongJoint": 0
+          },
+          "ordinary": {
+            "n": 1728,
+            "families": 203,
+            "included": 1728,
+            "top": 1414,
+            "fixed": 1392,
+            "selected": 997,
+            "errors": 11,
+            "errorFamilies": 4,
+            "right": 986,
+            "blank": 438,
+            "joint": 413,
+            "wrongJoint": 0
+          },
+          "nonoverlap": {
+            "n": 1184,
+            "families": 161,
+            "included": 1184,
+            "top": 988,
+            "fixed": 986,
+            "selected": 753,
+            "errors": 11,
+            "errorFamilies": 4,
+            "right": 742,
+            "blank": 245,
+            "joint": 323,
+            "wrongJoint": 0
+          }
+        }
+      },
+      "omissionTransition": {
+        "defer to defer": 461,
+        "defer to wrong": 11,
+        "wrong to wrong": 9,
+        "wrong to defer": 10
+      },
+      "retentionTransition": {
+        "right to right": 1019,
+        "defer to defer": 795,
+        "right to defer": 74,
+        "defer to right": 60,
+        "wrong to wrong": 5,
+        "defer to wrong": 5,
+        "wrong to defer": 6
+      },
+      "criteria": {
+        "fewerMissing": false,
+        "keepOrdinary": false,
+        "preserve": false
+      }
+    },
+    "long": {
+      "full": {
+        "n": 8399,
+        "families": 226,
+        "included": 7918,
+        "top": 6923,
+        "fixed": 6647,
+        "selected": 4667,
+        "errors": 72,
+        "errorFamilies": 35,
+        "right": 4595,
+        "blank": 2206,
+        "joint": 1662,
+        "wrongJoint": 15
+      },
+      "forms": {
+        "n": 98,
+        "correct": 90,
+        "pass_all": 8,
+        "wrong": 0
+      },
+      "relearn": {
+        "omitted": {
+          "overall": {
+            "n": 7918,
+            "families": 226,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 162,
+            "errors": 162,
+            "errorFamilies": 70,
+            "right": 0,
+            "blank": 7077,
+            "joint": 27,
+            "wrongJoint": 27
+          },
+          "ordinary": {
+            "n": 1309,
+            "families": 191,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 33,
+            "errors": 33,
+            "errorFamilies": 17,
+            "right": 0,
+            "blank": 1162,
+            "joint": 2,
+            "wrongJoint": 2
+          },
+          "nonoverlap": {
+            "n": 4563,
+            "families": 225,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 99,
+            "errors": 99,
+            "errorFamilies": 58,
+            "right": 0,
+            "blank": 4042,
+            "joint": 20,
+            "wrongJoint": 20
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 31672,
+            "families": 226,
+            "included": 31672,
+            "top": 27721,
+            "fixed": 26618,
+            "selected": 18311,
+            "errors": 246,
+            "errorFamilies": 46,
+            "right": 18065,
+            "blank": 7535,
+            "joint": 6906,
+            "wrongJoint": 39
+          },
+          "ordinary": {
+            "n": 5236,
+            "families": 191,
+            "included": 5236,
+            "top": 4587,
+            "fixed": 4401,
+            "selected": 2890,
+            "errors": 14,
+            "errorFamilies": 6,
+            "right": 2876,
+            "blank": 1377,
+            "joint": 907,
+            "wrongJoint": 5
+          },
+          "nonoverlap": {
+            "n": 18252,
+            "families": 225,
+            "included": 18252,
+            "top": 16110,
+            "fixed": 15546,
+            "selected": 11069,
+            "errors": 141,
+            "errorFamilies": 31,
+            "right": 10928,
+            "blank": 3968,
+            "joint": 4539,
+            "wrongJoint": 26
+          }
+        }
+      },
+      "remove": {
+        "omitted": {
+          "overall": {
+            "n": 7918,
+            "families": 226,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 104,
+            "errors": 104,
+            "errorFamilies": 48,
+            "right": 0,
+            "blank": 7401,
+            "joint": 39,
+            "wrongJoint": 39
+          },
+          "ordinary": {
+            "n": 1309,
+            "families": 191,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 17,
+            "errors": 17,
+            "errorFamilies": 8,
+            "right": 0,
+            "blank": 1225,
+            "joint": 5,
+            "wrongJoint": 5
+          },
+          "nonoverlap": {
+            "n": 4563,
+            "families": 225,
+            "included": 0,
+            "top": 0,
+            "fixed": 0,
+            "selected": 61,
+            "errors": 61,
+            "errorFamilies": 36,
+            "right": 0,
+            "blank": 4248,
+            "joint": 22,
+            "wrongJoint": 22
+          }
+        },
+        "available": {
+          "overall": {
+            "n": 31672,
+            "families": 226,
+            "included": 31672,
+            "top": 28011,
+            "fixed": 26969,
+            "selected": 19299,
+            "errors": 236,
+            "errorFamilies": 39,
+            "right": 19063,
+            "blank": 6812,
+            "joint": 7266,
+            "wrongJoint": 55
+          },
+          "ordinary": {
+            "n": 5236,
+            "families": 191,
+            "included": 5236,
+            "top": 4607,
+            "fixed": 4457,
+            "selected": 3017,
+            "errors": 16,
+            "errorFamilies": 6,
+            "right": 3001,
+            "blank": 1242,
+            "joint": 874,
+            "wrongJoint": 3
+          },
+          "nonoverlap": {
+            "n": 18252,
+            "families": 225,
+            "included": 18252,
+            "top": 16295,
+            "fixed": 15727,
+            "selected": 11676,
+            "errors": 139,
+            "errorFamilies": 27,
+            "right": 11537,
+            "blank": 3549,
+            "joint": 4706,
+            "wrongJoint": 35
+          }
+        }
+      },
+      "omissionTransition": {
+        "defer to defer": 7716,
+        "defer to wrong": 98,
+        "wrong to wrong": 64,
+        "wrong to defer": 40
+      },
+      "retentionTransition": {
+        "right to right": 17057,
+        "defer to defer": 11300,
+        "right to defer": 2006,
+        "defer to right": 1008,
+        "wrong to defer": 55,
+        "defer to wrong": 65,
+        "wrong to wrong": 181
+      },
+      "criteria": {
+        "fewerMissing": false,
+        "keepOrdinary": false,
+        "preserve": false
+      }
+    }
+  },
+  "panels": {
+    "learn": {
+      "positions": 2778,
+      "families": 585,
+      "isolated": 1897,
+      "labels": 301,
+      "included": 2585,
+      "appeared": 2562,
+      "ordinary": 411,
+      "multi": 743
+    },
+    "check": {
+      "positions": 1032,
+      "families": 190,
+      "isolated": 681,
+      "labels": 179,
+      "included": 968,
+      "appeared": 956,
+      "ordinary": 190,
+      "multi": 313
+    },
+    "known": {
+      "positions": 2945,
+      "families": 926,
+      "isolated": 1802,
+      "labels": 60,
+      "included": 2945,
+      "appeared": 0,
+      "ordinary": 270,
+      "multi": 959
+    },
+    "familiar": {
+      "positions": 1715,
+      "families": 664,
+      "isolated": 1123,
+      "labels": 34,
+      "included": 1715,
+      "appeared": 1715,
+      "ordinary": 130,
+      "multi": 684
+    },
+    "extended": {
+      "positions": 565,
+      "families": 340,
+      "isolated": 317,
+      "labels": 63,
+      "included": 445,
+      "appeared": 327,
+      "ordinary": 214,
+      "multi": 220
+    },
+    "animals": {
+      "positions": 507,
+      "families": 242,
+      "isolated": 302,
+      "labels": 14,
+      "included": 491,
+      "appeared": 417,
+      "ordinary": 448,
+      "multi": 267
+    },
+    "absent": {
+      "positions": 318,
+      "families": 180,
+      "isolated": 143,
+      "labels": 59,
+      "included": 0,
+      "appeared": 0,
+      "ordinary": 38,
+      "multi": 201
+    },
+    "long": {
+      "positions": 8399,
+      "families": 226,
+      "isolated": 4783,
+      "labels": 473,
+      "included": 7918,
+      "appeared": 5980,
+      "ordinary": 1360,
+      "multi": 8399
+    },
+    "independent": {
+      "positions": 613,
+      "families": 130,
+      "isolated": 456,
+      "labels": 95,
+      "included": 591,
+      "appeared": 56,
+      "ordinary": 109,
+      "multi": 0
+    },
+    "open": {
+      "positions": 589,
+      "families": 407,
+      "isolated": 351,
+      "labels": 0,
+      "included": 0,
+      "appeared": 0,
+      "ordinary": 0,
+      "multi": 226
+    }
+  },
+  "folds": 5,
+  "starts": 3,
+  "gate_starts": 5,
+  "threshold": 0.9,
+  "new_readings": 0,
+  "translation_rewrites": 0,
+  "promoted": false,
+  "old_to_complete": {
+    "right to right": 4363,
+    "defer to right": 232,
+    "defer to defer": 2985,
+    "defer to wrong": 14,
+    "right to defer": 705,
+    "wrong to wrong": 58,
+    "wrong to defer": 42
+  },
+  "review": {
+    "errors": 162,
+    "passages": 154,
+    "pairs": 58,
+    "second_pair": 20,
+    "second_families": 9,
+    "second_passages": 20
+  },
+  "open": {
+    "forms": 31,
+    "repeated": 22,
+    "joint_max": 5,
+    "pass_all": 0,
+    "replacements": false
+  },
+  "sources": {
+    "files": 71,
+    "bytes": 80644794,
+    "additional_votes": 0,
+    "labels": 0,
+    "books": {
+      "pages": 156,
+      "retained": 48,
+      "additional_bytes": 12395841,
+      "paired_detail": 100,
+      "paired_available": 107,
+      "paired_slots": 132
+    },
+    "pairs": 7,
+    "photographs": {
+      "sheets": 11,
+      "fresh": 9,
+      "bytes": 5492209,
+      "prior": 2,
+      "compared": 19019,
+      "proposals": 34,
+      "found": 7
+    },
+    "museum": {
+      "files": 14,
+      "bytes": 62756744,
+      "accessions": 3,
+      "uv": 3,
+      "windows": 104,
+      "pairs": 70,
+      "first_visual": 56
+    }
+  },
+  "calendar": {
+    "triples": 1,
+    "passes": 3,
+    "challenges": 9,
+    "extra_pass": 0,
+    "independent_new": 0
+  }
+}

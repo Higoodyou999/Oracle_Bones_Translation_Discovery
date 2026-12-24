@@ -1058,5 +1058,15 @@
     "series_title": "Testing the evidence for each sign",
     "patch": 4,
     "legacy_name": "V5 Patch 72"
+  },
+  "105": {
+    "name": "V5.11.5",
+    "phase": "Shang grammar and passage translation",
+    "title": "Withholding whole words and comparing the printed evidence for ritual readings",
+    "version": 5,
+    "series": 11,
+    "series_title": "Testing the evidence for each sign",
+    "patch": 5,
+    "legacy_name": "V5 Patch 73"
   }
 }
