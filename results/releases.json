@@ -1038,5 +1038,15 @@
     "series_title": "Testing the evidence for each sign",
     "patch": 2,
     "legacy_name": "V5 Patch 70"
+  },
+  "103": {
+    "name": "V5.11.3",
+    "phase": "Shang grammar and passage translation",
+    "title": "Recovering known words and leaving unknowns open",
+    "version": 5,
+    "series": 11,
+    "series_title": "Testing the evidence for each sign",
+    "patch": 3,
+    "legacy_name": "V5 Patch 71"
   }
 }

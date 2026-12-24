@@ -6,9 +6,18 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 104 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 105 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
-## V5.10 · Searching for modern words in longer inscriptions
+## V5.11 · Testing the evidence for each sign
+
+### V5.11.3 · Recovering known words and leaving unknowns open
+
+- **New words** shows a blank when the candidate list offers little support. Compare 18 selected pairs of drawings and rubbings from the wider search.
+- **Reader** adds 343 catalogue entries and more lines on 264 others. Compare a rubbing and photograph of Kyoto B0824, or inspect a conflicting caption on sheet 249.
+- **Rankings and Dictionary** trace confident errors back to individual positions. A month and evening example shows how 29 families can favor the wrong word.
+- **Progress** separates first-place recovery from the decision to select a word. On 60 unfamiliar forms, first place rose from 41 to 45 and top-three recovery fell from 52 to 51. No new reading passed the full test.
+
+[Notebook 14](notebooks/14-missing-answers.ipynb) · [Study](docs/V5-Patch-71.md) · [Results](results/V5-Patch-71.json)
 
 ### V5.11.2 · Testing a wider vocabulary
 
@@ -27,6 +36,8 @@ Major findings and reader improvements appear here, newest first. The [research 
 - **Sources.** Inspect 100 additional photographs in 48 museum groups. Repeated views count together. The originals stay local.
 
 [Notebook 12](notebooks/12-weighing-evidence.ipynb) · [Study](docs/V5-Patch-69.md) · [Results](results/V5-Patch-69.json)
+
+## V5.10 · Searching for modern words in longer inscriptions
 
 ### V5.10.9 · Context clues and missing answers
 

@@ -993,7 +993,44 @@ def check_archive_notes(labels):
     study12 = json.loads((RESULTS / "V5-Patch-69.json").read_text(encoding="utf8"))
     require(study12["release"] == labels["101"]["name"], "Notebook 12")
     study13 = json.loads((RESULTS / "V5-Patch-70.json").read_text(encoding="utf8"))
-    require(len(notebooks) == 13 and study13["release"] == labels["102"]["name"], "Notebook 13")
+    require(study13["release"] == labels["102"]["name"], "Notebook 13")
+    study14 = json.loads((RESULTS / "V5-Patch-71.json").read_text(encoding="utf8"))
+    require(len(notebooks) == 14 and study14["release"] == labels["103"]["name"], "Notebook 14")
+    refusal = study14["refusal"]
+    for scores in refusal["panels"].values():
+        for section in ("full", "masked"):
+            if section not in scores:
+                continue
+            r = scores[section]["all"]
+            require(r["first"] == r["fixed"] + len(r["gained"]) - len(r["lost"]),
+                    "Paired changes must add up")
+            require(0 <= r["selected"] <= r["n"] and r["first"] <= r["three"] <= r["available"],
+                    "Candidate ranks and nonblank selections")
+            if section == "masked":
+                require(r["selected"] == 0, "No masked group should have crossed the cutoff")
+    missing = refusal["panels"]["absent"]["full"]["all"]
+    require(missing["n"] == missing["blank"] == 64, "Natural absence test")
+    moon = refusal["moonControl"]
+    require(8 <= moon["common"] < moon["n"] * 2 / 3 and moon["score"] < refusal["threshold"]
+            and not moon["certified"], "Repeated false alternative rejected")
+    extra = refusal["longer"]["full"]
+    positions = extra["positions"]["all"]
+    require(positions["selected"] + positions["abstain"] == positions["n"] == 8399 and
+            positions["wrong"] == 100, "Long position coverage and errors")
+    require(extra["forms"]["all"]["confirmed"] == len(refusal["recognized"]) == 10 and
+            not extra["forms"]["unseenShape"]["confirmed"], "Strong known examples")
+    screened = refusal["survey"]["panels"]
+    require(screened["longOnly"]["n"] == 3 and screened["recurring"]["n"] == 22 and
+            not any(t["confirmed"] for t in screened.values()) and not study14["new_readings"],
+            "Recurring signs remain unconfirmed")
+    require(sum(v["illustrations"] for v in refusal["familiesPerCase"].values()) == 18,
+            "Visual examples count once per family")
+    require(not study14["automatic_order"] and not study14["order"]["approved"], "Order trial stayed offline")
+    for view in refusal["calibration"].values():
+        require(view["original"] + view["extra"] + view["absent"] == view["positions"],
+                "Word availability in each partition")
+    require(sum(item["bytes"] for item in study14["sources"]["kyoto"]["by_kind"].values()) ==
+            study14["sources"]["kyoto"]["bytes"], "Intake bytes")
     experiment13 = study13["models"]
     basics13 = experiment13["summary"]
     require(basics13["classes"] - basics13["newLabels"] == 219 and basics13["extraPairs"] == 869,
@@ -1275,7 +1312,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 104 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 105 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

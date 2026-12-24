@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 08:00 · [V5.11.3 · Recovering known words and leaving unknowns open](V5-Patch-71.md)
+
+The new model placed 45 of 60 unfamiliar forms first, up from 41. When 月 (*yuè*, month) was unavailable, the images and grammar agreed on 夕 (*xī*, evening) in 29 of 63 families. The wider rule rejected that reading. On 8,399 additional long-passage positions the model made 100 high-scoring errors. The Reader links those occurrences back to the original images.
+
+Of 22 unassigned forms on eight or more families, only three kept that coverage on long inscriptions. None passed. The separate external search covered 789 families. Its strongest motion example overlapped an existing character assignment. The new order trial added 14 links on known passages and left automatic order unchanged.
+
+[Notebook 14](../notebooks/14-missing-answers.ipynb) · [Measurements](../results/V5-Patch-71.json)
+
 ### 07:09 · [V5.11.2 · Testing a wider vocabulary](V5-Patch-70.md)
 
 Three new pairs of image and grammar models learned 360 possible answers. The 141 additions came from longer passages in 737 training families. When we withheld 60 written forms, the new model put 41 first. On the 67 forms that previously had no correct answer, it recovered 52. Only four of those spellings were unfamiliar. The main ranking stays on the earlier model.

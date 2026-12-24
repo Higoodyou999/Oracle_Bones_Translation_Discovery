@@ -1,0 +1,1514 @@
+{
+  "schema": 1,
+  "release": "V5.11.3",
+  "refusal": {
+    "calibration": {
+      "learn": {
+        "positions": 2778,
+        "families": 585,
+        "labels": 301,
+        "subtypes": 361,
+        "earlierDiagnosticFamilies": 375,
+        "original": 2540,
+        "absent": 170,
+        "extra": 68
+      },
+      "check": {
+        "positions": 1032,
+        "families": 190,
+        "labels": 179,
+        "subtypes": 194,
+        "earlierDiagnosticFamilies": 122,
+        "original": 949,
+        "absent": 58,
+        "extra": 25
+      }
+    },
+    "device": "NVIDIA GeForce RTX 5070 Ti",
+    "params": 6561,
+    "starts": 5,
+    "epochs": 34,
+    "threshold": 0.9,
+    "labels": 360,
+    "shortlist": 24,
+    "earlier": 219,
+    "plateOverlap": "Long test positions are distinct. Earlier experiments evaluated other positions on the same plates.",
+    "moonControl": {
+      "truth": "月",
+      "leader": "夕",
+      "score": 0.8766649628991863,
+      "n": 63,
+      "positions": 81,
+      "common": 29,
+      "supporting": 48,
+      "select": false,
+      "certified": false
+    },
+    "panels": {
+      "known": {
+        "positions": 2945,
+        "families": 926,
+        "full": {
+          "all": {
+            "n": 60,
+            "available": 60,
+            "fixed": 41,
+            "first": 45,
+            "three": 51,
+            "gained": [
+              "亥",
+              "夕",
+              "弜",
+              "祝"
+            ],
+            "lost": [],
+            "selected": 3,
+            "wrong": 0,
+            "blank": 33,
+            "agreement": 49,
+            "confirmed": 0,
+            "bestIndependent": 41
+          },
+          "eight": {
+            "n": 43,
+            "available": 43,
+            "fixed": 29,
+            "first": 33,
+            "three": 39,
+            "gained": [
+              "亥",
+              "夕",
+              "弜",
+              "祝"
+            ],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 25,
+            "agreement": 36,
+            "confirmed": 0,
+            "bestIndependent": 41
+          },
+          "ordinary": {
+            "n": 10,
+            "available": 10,
+            "fixed": 9,
+            "first": 9,
+            "three": 9,
+            "gained": [],
+            "lost": [],
+            "selected": 1,
+            "wrong": 0,
+            "blank": 4,
+            "agreement": 10,
+            "confirmed": 0,
+            "bestIndependent": 19
+          },
+          "unseenShape": {
+            "n": 0,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 0,
+            "agreement": 0,
+            "confirmed": 0,
+            "bestIndependent": 0
+          }
+        },
+        "masked": {
+          "all": {
+            "n": 60,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 55,
+            "agreement": 29,
+            "confirmed": 0,
+            "bestIndependent": 29
+          },
+          "eight": {
+            "n": 43,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 38,
+            "agreement": 22,
+            "confirmed": 0,
+            "bestIndependent": 29
+          },
+          "ordinary": {
+            "n": 10,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 10,
+            "agreement": 4,
+            "confirmed": 0,
+            "bestIndependent": 1
+          },
+          "unseenShape": {
+            "n": 0,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 0,
+            "agreement": 0,
+            "confirmed": 0,
+            "bestIndependent": 0
+          }
+        }
+      },
+      "familiar": {
+        "positions": 1715,
+        "families": 664,
+        "full": {
+          "all": {
+            "n": 41,
+            "available": 41,
+            "fixed": 40,
+            "first": 41,
+            "three": 41,
+            "gained": [
+              "戊"
+            ],
+            "lost": [],
+            "selected": 9,
+            "wrong": 0,
+            "blank": 4,
+            "agreement": 40,
+            "confirmed": 3,
+            "bestIndependent": 113
+          },
+          "eight": {
+            "n": 41,
+            "available": 41,
+            "fixed": 40,
+            "first": 41,
+            "three": 41,
+            "gained": [
+              "戊"
+            ],
+            "lost": [],
+            "selected": 9,
+            "wrong": 0,
+            "blank": 4,
+            "agreement": 40,
+            "confirmed": 3,
+            "bestIndependent": 113
+          },
+          "ordinary": {
+            "n": 6,
+            "available": 6,
+            "fixed": 6,
+            "first": 6,
+            "three": 6,
+            "gained": [],
+            "lost": [],
+            "selected": 1,
+            "wrong": 0,
+            "blank": 0,
+            "agreement": 6,
+            "confirmed": 0,
+            "bestIndependent": 11
+          },
+          "unseenShape": {
+            "n": 0,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 0,
+            "agreement": 0,
+            "confirmed": 0,
+            "bestIndependent": 0
+          }
+        },
+        "masked": {
+          "all": {
+            "n": 41,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 39,
+            "agreement": 22,
+            "confirmed": 0,
+            "bestIndependent": 5
+          },
+          "eight": {
+            "n": 41,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 39,
+            "agreement": 22,
+            "confirmed": 0,
+            "bestIndependent": 5
+          },
+          "ordinary": {
+            "n": 6,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 6,
+            "agreement": 2,
+            "confirmed": 0,
+            "bestIndependent": 0
+          },
+          "unseenShape": {
+            "n": 0,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 0,
+            "agreement": 0,
+            "confirmed": 0,
+            "bestIndependent": 0
+          }
+        }
+      },
+      "extended": {
+        "positions": 565,
+        "families": 340,
+        "full": {
+          "all": {
+            "n": 67,
+            "available": 67,
+            "fixed": 52,
+            "first": 59,
+            "three": 63,
+            "gained": [
+              "夢",
+              "妾",
+              "元",
+              "疒",
+              "寇",
+              "女",
+              "殺",
+              "臣"
+            ],
+            "lost": [
+              "𣎆"
+            ],
+            "selected": 3,
+            "wrong": 0,
+            "blank": 35,
+            "agreement": 55,
+            "confirmed": 0,
+            "bestIndependent": 8
+          },
+          "eight": {
+            "n": 15,
+            "available": 15,
+            "fixed": 11,
+            "first": 14,
+            "three": 14,
+            "gained": [
+              "寇",
+              "殺",
+              "臣"
+            ],
+            "lost": [],
+            "selected": 1,
+            "wrong": 0,
+            "blank": 6,
+            "agreement": 11,
+            "confirmed": 0,
+            "bestIndependent": 8
+          },
+          "ordinary": {
+            "n": 19,
+            "available": 19,
+            "fixed": 12,
+            "first": 15,
+            "three": 16,
+            "gained": [
+              "夢",
+              "女",
+              "殺"
+            ],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 13,
+            "agreement": 14,
+            "confirmed": 0,
+            "bestIndependent": 1
+          },
+          "unseenShape": {
+            "n": 4,
+            "available": 4,
+            "fixed": 2,
+            "first": 3,
+            "three": 3,
+            "gained": [
+              "夢"
+            ],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 3,
+            "agreement": 2,
+            "confirmed": 0,
+            "bestIndependent": 0
+          }
+        },
+        "masked": {
+          "all": {
+            "n": 67,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 67,
+            "agreement": 33,
+            "confirmed": 0,
+            "bestIndependent": 0
+          },
+          "eight": {
+            "n": 15,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 15,
+            "agreement": 8,
+            "confirmed": 0,
+            "bestIndependent": 0
+          },
+          "ordinary": {
+            "n": 19,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 19,
+            "agreement": 10,
+            "confirmed": 0,
+            "bestIndependent": 0
+          },
+          "unseenShape": {
+            "n": 4,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 4,
+            "agreement": 2,
+            "confirmed": 0,
+            "bestIndependent": 0
+          }
+        }
+      },
+      "absent": {
+        "positions": 318,
+        "families": 180,
+        "full": {
+          "all": {
+            "n": 64,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 64,
+            "agreement": 26,
+            "confirmed": 0,
+            "bestIndependent": 0
+          },
+          "eight": {
+            "n": 1,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 1,
+            "agreement": 0,
+            "confirmed": 0,
+            "bestIndependent": 0
+          },
+          "ordinary": {
+            "n": 7,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 7,
+            "agreement": 3,
+            "confirmed": 0,
+            "bestIndependent": 0
+          },
+          "unseenShape": {
+            "n": 0,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 0,
+            "agreement": 0,
+            "confirmed": 0,
+            "bestIndependent": 0
+          }
+        }
+      },
+      "animals": {
+        "positions": 507,
+        "families": 242,
+        "full": {
+          "all": {
+            "n": 14,
+            "available": 14,
+            "fixed": 9,
+            "first": 11,
+            "three": 13,
+            "gained": [
+              "牝",
+              "豖"
+            ],
+            "lost": [],
+            "selected": 1,
+            "wrong": 0,
+            "blank": 9
+          },
+          "eight": {
+            "n": 11,
+            "available": 11,
+            "fixed": 9,
+            "first": 10,
+            "three": 11,
+            "gained": [
+              "牝"
+            ],
+            "lost": [],
+            "selected": 1,
+            "wrong": 0,
+            "blank": 6
+          },
+          "ordinary": {
+            "n": 13,
+            "available": 13,
+            "fixed": 8,
+            "first": 10,
+            "three": 12,
+            "gained": [
+              "牝",
+              "豖"
+            ],
+            "lost": [],
+            "selected": 1,
+            "wrong": 0,
+            "blank": 9
+          },
+          "unseenShape": {
+            "n": 0,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 0
+          }
+        },
+        "masked": {
+          "all": {
+            "n": 14,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 14
+          },
+          "eight": {
+            "n": 11,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 11
+          },
+          "ordinary": {
+            "n": 13,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 13
+          },
+          "unseenShape": {
+            "n": 0,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 0
+          }
+        }
+      },
+      "open": {
+        "positions": 223,
+        "families": 165,
+        "full": {
+          "all": {
+            "n": 21,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": null,
+            "blank": 21,
+            "agreement": 10,
+            "confirmed": 0,
+            "bestIndependent": 0
+          },
+          "eight": {
+            "n": 7,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": null,
+            "blank": 7,
+            "agreement": 2,
+            "confirmed": 0,
+            "bestIndependent": 0
+          },
+          "ordinary": {
+            "n": 0,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 0,
+            "agreement": 0,
+            "confirmed": 0,
+            "bestIndependent": 0
+          },
+          "unseenShape": {
+            "n": 0,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 0,
+            "agreement": 0,
+            "confirmed": 0,
+            "bestIndependent": 0
+          }
+        }
+      }
+    },
+    "singleCheck": {
+      "full": {
+        "all": {
+          "n": 1032,
+          "first": 933,
+          "selected": 820,
+          "wrong": 9,
+          "blank": 129,
+          "abstain": 212
+        },
+        "original": {
+          "n": 949,
+          "first": 916,
+          "selected": 809,
+          "wrong": 6,
+          "blank": 63,
+          "abstain": 140
+        },
+        "absent": {
+          "n": 58,
+          "first": 0,
+          "selected": 3,
+          "wrong": 3,
+          "blank": 52,
+          "abstain": 55
+        },
+        "added": {
+          "n": 25,
+          "first": 17,
+          "selected": 8,
+          "wrong": 0,
+          "blank": 14,
+          "abstain": 17
+        }
+      },
+      "masked": {
+        "all": {
+          "n": 974,
+          "first": 0,
+          "selected": 25,
+          "wrong": 25,
+          "blank": 899,
+          "abstain": 949
+        },
+        "original": {
+          "n": 949,
+          "first": 0,
+          "selected": 25,
+          "wrong": 25,
+          "blank": 875,
+          "abstain": 924
+        },
+        "added": {
+          "n": 25,
+          "first": 0,
+          "selected": 0,
+          "wrong": 0,
+          "blank": 24,
+          "abstain": 25
+        }
+      }
+    },
+    "longer": {
+      "full": {
+        "positions": {
+          "all": {
+            "n": 8399,
+            "first": 7059,
+            "selected": 5168,
+            "wrong": 100,
+            "blank": 1979,
+            "abstain": 3231
+          },
+          "original": {
+            "n": 7800,
+            "first": 6952,
+            "selected": 5131,
+            "wrong": 87,
+            "blank": 1487,
+            "abstain": 2669
+          },
+          "absent": {
+            "n": 416,
+            "first": 0,
+            "selected": 10,
+            "wrong": 10,
+            "blank": 379,
+            "abstain": 406
+          },
+          "added": {
+            "n": 183,
+            "first": 107,
+            "selected": 27,
+            "wrong": 3,
+            "blank": 113,
+            "abstain": 156
+          }
+        },
+        "priorUnseen": {
+          "all": {
+            "n": 2347,
+            "first": 1382,
+            "selected": 664,
+            "wrong": 72,
+            "blank": 1186,
+            "abstain": 1683
+          },
+          "original": {
+            "n": 1884,
+            "first": 1368,
+            "selected": 652,
+            "wrong": 61,
+            "blank": 765,
+            "abstain": 1232
+          },
+          "absent": {
+            "n": 416,
+            "first": 0,
+            "selected": 10,
+            "wrong": 10,
+            "blank": 379,
+            "abstain": 406
+          },
+          "added": {
+            "n": 47,
+            "first": 14,
+            "selected": 2,
+            "wrong": 1,
+            "blank": 42,
+            "abstain": 45
+          }
+        },
+        "refusalUnseen": {
+          "all": {
+            "n": 2497,
+            "first": 1596,
+            "selected": 932,
+            "wrong": 78,
+            "blank": 1096,
+            "abstain": 1565
+          },
+          "absent": {
+            "n": 336,
+            "first": 0,
+            "selected": 10,
+            "wrong": 10,
+            "blank": 302,
+            "abstain": 326
+          },
+          "original": {
+            "n": 2016,
+            "first": 1510,
+            "selected": 905,
+            "wrong": 68,
+            "blank": 701,
+            "abstain": 1111
+          },
+          "added": {
+            "n": 145,
+            "first": 86,
+            "selected": 17,
+            "wrong": 0,
+            "blank": 93,
+            "abstain": 128
+          }
+        },
+        "ordinary": {
+          "all": {
+            "n": 1360,
+            "first": 1191,
+            "selected": 838,
+            "wrong": 5,
+            "blank": 327,
+            "abstain": 522
+          },
+          "original": {
+            "n": 1272,
+            "first": 1161,
+            "selected": 834,
+            "wrong": 5,
+            "blank": 257,
+            "abstain": 438
+          },
+          "added": {
+            "n": 52,
+            "first": 30,
+            "selected": 4,
+            "wrong": 0,
+            "blank": 35,
+            "abstain": 48
+          },
+          "absent": {
+            "n": 36,
+            "first": 0,
+            "selected": 0,
+            "wrong": 0,
+            "blank": 35,
+            "abstain": 36
+          }
+        },
+        "forms": {
+          "all": {
+            "n": 98,
+            "available": 98,
+            "fixed": 88,
+            "first": 90,
+            "three": 96,
+            "gained": [
+              "七",
+              "亥"
+            ],
+            "lost": [],
+            "selected": 27,
+            "wrong": 0,
+            "blank": 17,
+            "agreement": 95,
+            "confirmed": 10,
+            "bestIndependent": 138
+          },
+          "eight": {
+            "n": 98,
+            "available": 98,
+            "fixed": 88,
+            "first": 90,
+            "three": 96,
+            "gained": [
+              "七",
+              "亥"
+            ],
+            "lost": [],
+            "selected": 27,
+            "wrong": 0,
+            "blank": 17,
+            "agreement": 95,
+            "confirmed": 10,
+            "bestIndependent": 138
+          },
+          "ordinary": {
+            "n": 21,
+            "available": 21,
+            "fixed": 20,
+            "first": 20,
+            "three": 21,
+            "gained": [],
+            "lost": [],
+            "selected": 8,
+            "wrong": 0,
+            "blank": 3,
+            "agreement": 21,
+            "confirmed": 3,
+            "bestIndependent": 46
+          },
+          "unseenShape": {
+            "n": 29,
+            "available": 29,
+            "fixed": 20,
+            "first": 21,
+            "three": 27,
+            "gained": [
+              "亥"
+            ],
+            "lost": [],
+            "selected": 1,
+            "wrong": 0,
+            "blank": 12,
+            "agreement": 27,
+            "confirmed": 0,
+            "bestIndependent": 20
+          }
+        },
+        "newLabels": {
+          "n": 30,
+          "available": 30,
+          "fixed": 22,
+          "first": 23,
+          "three": 28,
+          "gained": [
+            "亥"
+          ],
+          "lost": [],
+          "selected": 2,
+          "wrong": 0,
+          "blank": 10,
+          "agreement": 28,
+          "confirmed": 1,
+          "bestIndependent": 13
+        }
+      },
+      "masked": {
+        "positions": {
+          "all": {
+            "n": 7983,
+            "first": 0,
+            "selected": 181,
+            "wrong": 181,
+            "blank": 7378,
+            "abstain": 7802
+          },
+          "original": {
+            "n": 7800,
+            "first": 0,
+            "selected": 178,
+            "wrong": 178,
+            "blank": 7204,
+            "abstain": 7622
+          },
+          "added": {
+            "n": 183,
+            "first": 0,
+            "selected": 3,
+            "wrong": 3,
+            "blank": 174,
+            "abstain": 180
+          }
+        },
+        "priorUnseen": {
+          "all": {
+            "n": 1931,
+            "first": 0,
+            "selected": 106,
+            "wrong": 106,
+            "blank": 1695,
+            "abstain": 1825
+          },
+          "original": {
+            "n": 1884,
+            "first": 0,
+            "selected": 105,
+            "wrong": 105,
+            "blank": 1649,
+            "abstain": 1779
+          },
+          "added": {
+            "n": 47,
+            "first": 0,
+            "selected": 1,
+            "wrong": 1,
+            "blank": 46,
+            "abstain": 46
+          }
+        },
+        "refusalUnseen": {
+          "all": {
+            "n": 2161,
+            "first": 0,
+            "selected": 120,
+            "wrong": 120,
+            "blank": 1897,
+            "abstain": 2041
+          },
+          "original": {
+            "n": 2016,
+            "first": 0,
+            "selected": 120,
+            "wrong": 120,
+            "blank": 1755,
+            "abstain": 1896
+          },
+          "added": {
+            "n": 145,
+            "first": 0,
+            "selected": 0,
+            "wrong": 0,
+            "blank": 142,
+            "abstain": 145
+          }
+        },
+        "ordinary": {
+          "all": {
+            "n": 1324,
+            "first": 0,
+            "selected": 23,
+            "wrong": 23,
+            "blank": 1245,
+            "abstain": 1301
+          },
+          "original": {
+            "n": 1272,
+            "first": 0,
+            "selected": 23,
+            "wrong": 23,
+            "blank": 1194,
+            "abstain": 1249
+          },
+          "added": {
+            "n": 52,
+            "first": 0,
+            "selected": 0,
+            "wrong": 0,
+            "blank": 51,
+            "abstain": 52
+          }
+        },
+        "forms": {
+          "all": {
+            "n": 98,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 94,
+            "agreement": 43,
+            "confirmed": 0,
+            "bestIndependent": 5
+          },
+          "eight": {
+            "n": 98,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 94,
+            "agreement": 43,
+            "confirmed": 0,
+            "bestIndependent": 5
+          },
+          "ordinary": {
+            "n": 21,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 21,
+            "agreement": 6,
+            "confirmed": 0,
+            "bestIndependent": 1
+          },
+          "unseenShape": {
+            "n": 29,
+            "available": 0,
+            "fixed": 0,
+            "first": 0,
+            "three": 0,
+            "gained": [],
+            "lost": [],
+            "selected": 0,
+            "wrong": 0,
+            "blank": 26,
+            "agreement": 14,
+            "confirmed": 0,
+            "bestIndependent": 5
+          }
+        },
+        "newLabels": {
+          "n": 30,
+          "available": 0,
+          "fixed": 0,
+          "first": 0,
+          "three": 0,
+          "gained": [],
+          "lost": [],
+          "selected": 0,
+          "wrong": 0,
+          "blank": 27,
+          "agreement": 17,
+          "confirmed": 0,
+          "bestIndependent": 5
+        }
+      }
+    },
+    "survey": {
+      "screen": {
+        "missed": {},
+        "long": {
+          "n": 8399,
+          "families": 226,
+          "newFamilies": 0,
+          "types": 701,
+          "freshSubtype": 2347,
+          "freshLabel": 2497,
+          "common": 7800,
+          "absent": 416,
+          "new": 183
+        },
+        "unassigned": {
+          "n": 1432,
+          "families": 978,
+          "newFamilies": 173,
+          "types": 470,
+          "freshSubtype": 1432,
+          "freshLabel": 1432,
+          "unassigned": 1432
+        },
+        "knownGroups": 98,
+        "unassignedGroups": 22,
+        "longerUnassigned": 3,
+        "priorReused": 223
+      },
+      "panels": {
+        "recurring": {
+          "n": 22,
+          "available": 0,
+          "fixed": 0,
+          "first": 0,
+          "three": 0,
+          "gained": [],
+          "lost": [],
+          "selected": 0,
+          "wrong": null,
+          "blank": 21,
+          "agreement": 9,
+          "confirmed": 0,
+          "bestIndependent": 7
+        },
+        "longOnly": {
+          "n": 3,
+          "available": 0,
+          "fixed": 0,
+          "first": 0,
+          "three": 0,
+          "gained": [],
+          "lost": [],
+          "selected": 0,
+          "wrong": null,
+          "blank": 2,
+          "agreement": 2,
+          "confirmed": 0,
+          "bestIndependent": 1
+        }
+      },
+      "positions": 561,
+      "testedFamilies": 380,
+      "longPositions": 75,
+      "longFamilies": 38
+    },
+    "confusions": [
+      {
+        "label": "子",
+        "choice": "巳",
+        "n": 32
+      },
+      {
+        "label": "月",
+        "choice": "夕",
+        "n": 14
+      },
+      {
+        "label": "夕",
+        "choice": "月",
+        "n": 6
+      },
+      {
+        "label": "肩",
+        "choice": "禍",
+        "n": 5
+      },
+      {
+        "label": "寅",
+        "choice": "矢",
+        "n": 3
+      },
+      {
+        "label": "豭",
+        "choice": "豕",
+        "n": 3
+      }
+    ],
+    "recognized": [
+      "丑",
+      "禱",
+      "牛",
+      "卯",
+      "卜",
+      "癸",
+      "乙",
+      "于",
+      "己",
+      "帚"
+    ],
+    "familiesPerCase": {
+      "king": {
+        "prior": 12,
+        "n": 21,
+        "longer": 5,
+        "support": 0,
+        "positions": 27,
+        "blank": true,
+        "passed": false,
+        "illustrations": 9
+      },
+      "arrow": {
+        "prior": 8,
+        "n": 13,
+        "longer": 2,
+        "support": 0,
+        "positions": 14,
+        "blank": true,
+        "passed": false,
+        "illustrations": 3
+      },
+      "forecast": {
+        "prior": 9,
+        "n": 19,
+        "longer": 6,
+        "support": 0,
+        "positions": 91,
+        "blank": true,
+        "passed": false,
+        "illustrations": 6
+      }
+    }
+  },
+  "sources": {
+    "kyoto": {
+      "files": 91,
+      "bytes": 295544393,
+      "by_kind": {
+        "Individual rubbing": {
+          "files": 1,
+          "bytes": 336576
+        },
+        "Photograph sheet": {
+          "files": 14,
+          "bytes": 43944855
+        },
+        "Rubbing sheet": {
+          "files": 69,
+          "bytes": 228372151
+        },
+        "Volume index": {
+          "files": 7,
+          "bytes": 22890811
+        }
+      },
+      "nominal_unseen_kyoto_numbers": 909,
+      "printed_captions_checked": 269,
+      "new_views": {
+        "entries": 150,
+        "earlier_screen": {
+          "no indexed overlap": 65,
+          "possible": 20,
+          "prior": 65
+        },
+        "overlap": {
+          "no indexed overlap": 64,
+          "possible": 3,
+          "prior": 65,
+          "earlier figure": 18
+        },
+        "priority": {
+          "Inspect first": 13,
+          "Check extent": 17,
+          "Pattern control": 20,
+          "Low detail": 14,
+          "Hold": 3,
+          "Comparison": 83
+        },
+        "families": 149,
+        "shared_page_groups": 48,
+        "k_with_photos": 34,
+        "new_photos": 28,
+        "k_with_comparisons": 52,
+        "two_eight_proxy": 56,
+        "corrected_on_another_page": 5
+      },
+      "new_independent_objects_confirmed": 0,
+      "training_admissions": 0
+    },
+    "printed": {
+      "original": 2293,
+      "added": 343,
+      "extended": 264,
+      "records": 2636,
+      "extraPaths": 204,
+      "paths": 4704,
+      "delta": {
+        "mapped": 12473,
+        "lines": 1265,
+        "spaces": 39
+      },
+      "counts": {
+        "mapped": 95250,
+        "lines": 9223,
+        "unsupported": 12,
+        "spaces": 335
+      },
+      "use": "Private glyph-only comparison. Keep the exact font pair. No model inputs or reading labels."
+    },
+    "extraIds": {
+      "plateNumbers": 1418,
+      "records": 1284,
+      "lines": 5017
+    }
+  },
+  "order": {
+    "held": {
+      "context": {
+        "calendar_pair": 4,
+        "connected_kept": 0,
+        "connected_withheld": 4,
+        "correct": 14,
+        "known_links": 14,
+        "long": 12,
+        "proposed": 25
+      },
+      "families": 3530,
+      "paired_over_drawing_ci95": [
+        0.0,
+        3.0
+      ],
+      "paired_over_drawing_links": 1,
+      "plates": 3628,
+      "reader_baseline": {
+        "cross": 50,
+        "exact": 1266,
+        "hits": 14954,
+        "links": 29182,
+        "pred": 21053,
+        "sequences": 5567,
+        "splits": 103
+      },
+      "trial": {
+        "drawing": {
+          "boxes": 25,
+          "exact": -1,
+          "false_or_unusable": 10,
+          "gains": 13,
+          "losses": 0,
+          "new_crossings": 1,
+          "new_splits": 0,
+          "placed_boxes": 15
+        },
+        "drawing_unguarded": {
+          "boxes": 25,
+          "exact": 5,
+          "false_or_unusable": 6,
+          "gains": 17,
+          "losses": 0,
+          "new_crossings": 0,
+          "new_splits": 0,
+          "placed_boxes": 19
+        },
+        "paired": {
+          "boxes": 25,
+          "exact": 1,
+          "false_or_unusable": 10,
+          "gains": 14,
+          "losses": 0,
+          "new_crossings": 0,
+          "new_splits": 0,
+          "placed_boxes": 15
+        },
+        "paired_unguarded": {
+          "boxes": 25,
+          "exact": 9,
+          "false_or_unusable": 5,
+          "gains": 17,
+          "losses": 0,
+          "new_crossings": 0,
+          "new_splits": 0,
+          "placed_boxes": 20
+        }
+      }
+    },
+    "external": {
+      "candidates": 49852,
+      "caution": "Research-only Chronicles-OCR control. Plate labels and image hashes excluded from training. Earlier project systems evaluated the same source. Only transcript-adjacent unique spotting matches are scored. These labels establish no passage boundaries and do not estimate missing-sign detection.",
+      "hits": {
+        "downward": 525,
+        "mask": 629,
+        "nearest": 120,
+        "rubbing": 596
+      },
+      "images": 265,
+      "in_six": 734,
+      "mapped_pairs": 870,
+      "plates_contributing": 220,
+      "rubbing_minus_mask_ci95": [
+        -54.0,
+        -12.0
+      ],
+      "unique_pairs": 1259
+    },
+    "approved": false
+  },
+  "lexicalCheck": {
+    "known": {
+      "asked": 608,
+      "scored": 604,
+      "families": 152,
+      "pairs_same": 17,
+      "pairs_different": 34
+    },
+    "regions": 63969,
+    "extraVerified": 0,
+    "admitted": 0
+  },
+  "new_readings": 0,
+  "automatic_order": false,
+  "translation_rewrites": 0
+}

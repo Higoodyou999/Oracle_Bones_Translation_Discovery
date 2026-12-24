@@ -37,6 +37,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.11.3 | [Recovering known words and leaving unknowns open](../docs/V5-Patch-71.md) | [Refusals, long passages and cross-family controls](V5-Patch-71.json) |
 | V5.11.2 | [Testing a wider vocabulary](../docs/V5-Patch-70.md) | [Vocabulary, alignment and link tests](V5-Patch-70.json) |
 | V5.11.1 | [Weighing the evidence for each sign](../docs/V5-Patch-69.md) | [Word tests, order audit and museum counts](V5-Patch-69.json) |
 | V5.10.9 | [Context clues and missing answers](../docs/V5-Patch-68.md) | [Paired tests and family counts](V5-Patch-68.json) |
