@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 22:55 · Two near-identical texts allow different ritual terms
+
+The search for H35903 produced a useful check on our method. Of 19,642 distinct passages with one position hidden and at least six positions in all, 233 patterns occurred in multiple source groups. In 73, different known characters fit the hidden position. Twelve patterns paired a known reading with an unlabelled or disputed sign.
+
+* H35612 and H35615 agree in nine of ten positions, including the date. The known word is 祭 (*jì*, perform a rite). H35872 and H35867 also agree in nine of ten. Here the known word is 薦 (*jiàn*, present an offering). The two gaps belong to the same catalogue family, distinct from H35903. Neither pair supplies another occurrence of the target.
+* On a choice between these two words, the drawing and rubbing both preferred the correct word for 17 of 21 known examples across development and test. They also agreed on a wrong word for 492 of 778 test signs that meant neither. A stricter score threshold rejected every known example of the two words. The preference for 薦 on H35903 therefore carries no identification credit.
+* Training with more examples of other words improved their recovery from 8 to 76 of 98 in a fixed test. Recovery fell from 22 to 16 of 30 ritual terms and from 25 to 10 of 28 animal terms. A separate test of which word came first improved from 93 to 107 of 128 pairs. Always using the more common order got 114 right.
+
+The local reader now compares the royal passages against examples naming animals. H35903 remains unresolved. A [1978 journal scan](https://toaj.stpi.niar.org.tw/journals/4b1141f97ce46933017ce469b63f009c/issues/4b1141f991fa0f28019207c5e65a0182/articles/4b1141f991fa0f28019207c6577f0188) groups the example from 1.20.1 with one from 4.34.5 on preview page 16. We will check the original rubbing before counting a second witness. The machine-readable text misrepresents the printed graph.
+
 ### 21:55 · H35903 and the cost of relying on a familiar phrase
 
 The first choice changed from 薦 (*jiàn*, present an offering) to 祭 (*jì*, conduct a rite) when training excluded the H35905 group, which includes H35906. Across 24 runs, each of eight training conditions used the same three random seeds. The mean score for 薦 fell from 0.395 to 0.114 in this comparison. The mean for 祭 rose from 0.238 to 0.347. These are model scores. They cannot establish what the graph meant.
