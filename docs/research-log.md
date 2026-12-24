@@ -6,6 +6,17 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 19:55 · H35903 and the position after an ancestor
+
+The evidence favors an act connected with an offering. The particular word is open. Direct inspection of 34 positions across 25 plate labels produced useful comparisons, including a possible proposal and outcome on H32360 and a tiger with two different recipients on H27339. Several entries repeat a plate or depend on a restoration. None counts as an independent confirmation of a modern character.
+
+* Across 68 linked source families with 賓 (*bīn*), an ancestor and a readable following sign, 17 different references fill that position. None belongs to the 16 animal names in our test. Requiring 王 (*wáng*, king) immediately before 賓 still leaves 15 references in 60 families.
+* We ran 24 GPU fits with separate words and source families withheld. Both approaches favored the ritual group on H35903 and H35802. Neither cleared the reliability check for that group. The selected model identified 198 of 727 held-out ritual examples. Only 13 of 64 families with material terms behaved like animal examples.
+* On H10316, the known 獲 (*huò*, catch) ranked first in both views among 170 options. For the damaged mark after 鹿 (*lù*, deer), only one of three upper cuts favored that same rotated sign in both views against four local alternatives. None cleared the threshold for a repeat.
+* Matching earlier and later Chinese contexts identified just one of 25 withheld words in first place. Direct overlap found two. We left this method out of the rankings.
+
+The local reader now includes the source comparisons and lets readers test how the crop affects H10316. No new word has entered the confirmed list.
+
 ### 18:55 · H35903 and the direction of the upper figure
 
 The current lead is a ritual action. In the new context test, 祭 (*jì*, conduct a rite) and 薦 (*jiàn*, present an offering) came close together on H35903. H32545 and H30677 share a possible construction with different signs in the repeated position. Across other held-out plates only 3 of 12 eligible short lines repeated the reference in the longer construction. All three repeated 佑 (*yòu*). Randomly reassigning the short-line words gave at least three matches in about 18% of trials.
