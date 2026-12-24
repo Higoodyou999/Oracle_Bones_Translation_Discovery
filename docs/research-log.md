@@ -6,6 +6,18 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 24 December 2026
 
+### 10:34 · Training on alternate written forms
+
+We selected 671 additional rubbing and drawing pairs from bones with at least two substantial passages. We split 32 written forms into two sets of 16 and trained 36 models. For each form, one set of models saw examples from other bones and the other set had no examples of that form. The two sets also differed in which other forms they saw. The control results describe this split.
+
+* With examples, 30 of 32 forms ranked first, up from 24. Across 2,691 positions, correct first choices rose from 1,657 to 2,362 and confident errors fell from 113 to 69. 日 (*rì*) overtook 丁 (*dīng*). One form of 子 (*zǐ*) still ranked below 巳 (*sì*).
+* On the 28 forms unseen by both sets, averaging the models recovered 20 first choices against the preceding model’s 19. On the long-passage test with the correct word withheld, confident errors fell from 162 to 126 across 7,918 positions. When the word remained available in four related trials per position, the average kept 16,875 of 18,065 earlier high-confidence correct choices. This missed the 95% requirement.
+* A separate experiment combined neighborhood counts and image similarity. With the same number of decisions across five related trials per position, it reduced long-passage errors from 432 to 386. At the fixed threshold, errors on withheld answers rose from 162 to 165.
+
+All known panels ran before the open cases. None of the 31 recurring forms cleared the evidence checks. The Reader keeps the earlier predictions. The order trial recovered a stable link on H52 but lost two correct links overall on the 312 historical sheets. It remains under review.
+
+We retained 175 additional full-page images from 續編 and 97 from the six 鐵雲藏龜 volumes including the supplement. These are additional views. H16795 appears as two pieces in the early collection. Repeated signs around 不 (*bù*) on H5651 support a possible contrast between an action and its negation. The exact word remains open.
+
 ### 09:40 · [V5.11.5 · Learning without the right word](V5-Patch-73.md)
 
 We trained 18 paired models on complete and reduced vocabularies. On 7,918 long-passage positions, hiding the answer after training produced 104 high errors. Omitting it throughout training produced 162. The difference included 98 newly introduced mistakes and 40 reversals. No replacement passed.
