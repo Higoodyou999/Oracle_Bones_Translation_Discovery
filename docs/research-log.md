@@ -6,6 +6,17 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 25 December 2026
 
+### 15:04 · The mark below H30270 and a disputed label on H33363
+
+**H30270.** Five of the eight passages had enough local context and an uninterrupted order. Together they ranked 奏 (*zòu*, perform or present) first by grammar and eleventh by shape. No passage on its own ranked 奏 first. Dropping H30271 moved it to nineteenth. H30270 itself has gaps in the recorded order. Its three occurrences of 風 (*fēng*, wind) help distinguish the weather clause from 雨 (*yǔ*, rain) on H30271. They give no independent votes for the missing word.
+
+**H33363.** An edge crosses the part of the figure that might distinguish it from 偁 (*chēng*). Two catalogues group this example differently. We kept the local label and marked it for review. The original image model had seen the disputed record. We trained four fresh models without any of the six related source groups, then supplied four reference images. The remaining known example on H15929 ranked fourth. The models also incorrectly chose 偁 for 官 (*guān*) on HD248.
+
+* On 251 held-out groups of known signs, one context recovered 48 answers at rank one. Six different contexts recovered 117. Only 36 of 40 suggestions above the cutoff were correct, well short of the goal of recovering a quarter of all groups reliably.
+* On 614 two-character boxes with an available second label, a model trained to choose an image region recovered 342 second labels. The strongest unweighted region recovered 257, the whole image 118 and a fixed lower crop 75. The trained method recovered 22 of 46 combinations absent from its training pairs. The strict acceptance rule declined every box.
+
+We recorded the local predictions before comparing the catalogues and [Liu Zhao’s discussion at Fudan University](https://www.fdgwz.org.cn/Web/Show/599). The proposed connection with a structure used during royal travel predates this project. The two indexes together point to 28 catalogue records to check. This count includes the original eight and does not establish 28 independent examples. No new reading entered the rankings.
+
 ### 14:04 · A missing label on H33069 and a stricter test for H35903
 
 **H33069, position 52.** The drawing and rubbing each ranked 步 (*bù*, walk or set out) first among 449 labels. The result survived removing each of the six reference groups in turn. We recorded the prediction before checking two archived transcriptions. Both place 步 after 貞 (*zhēn*), although they number the passage differently. This recovers a known word for the local reader. Both catalogues describe one bone. The other 53 positions still need their reading order checked.
