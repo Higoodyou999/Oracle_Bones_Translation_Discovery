@@ -6,9 +6,18 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 108 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 109 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.11 · Testing the evidence for each sign
+
+### V5.11.7 · A six-rayed mark above a box
+
+- **New words** compares H32742 with H30937 and H30981. On the latter two, the catalogue treats the parts separately. Each comparison keeps the original reading visible.
+- **Reader** locates nine lower boxes in eleven examples. The whole shape suggests 暮 (*mù*, dusk). The context suggests an offering. The modern word stays open.
+- **Rankings** compares 1,293 known passages. Adding grammar improved recognition on 137 and worsened it on 35. The main translation scores stay unchanged.
+- **Progress** shows the 109 additional correct first choices on 6,436 known signs. Rare signs lost four. On the separate test of 41 words excluded from training, the combined search ranked 25 first.
+
+[Notebook 18](notebooks/18-lower-enclosures.ipynb) · [Study](docs/V5-Patch-75.md) · [Results](results/V5-Patch-75.json)
 
 ### V5.11.6 · Reading a detached stroke
 

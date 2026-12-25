@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 25 December 2026
 
+### 23:06 · A sign, a pair and the limit of a shape match
+
+**H32742.** A small lower enclosure recurs on nine plates. Two other records, H30937 and H30981, split the marks into separate positions. In the [comparison](V5-Patch-75.md) we considered both ways of dividing the inscription. Seven cases meet the longer-passage rule. The strongest image match, 暮 (*mù*, dusk), ranked 343rd on the surrounding words.
+
+**Measurements.** A model that receives only the supplied rubbing crop located 1,257 of 2,110 lower enclosures on known signs. The intensity check located 618. The strict cutoff gave 418 correct proposals out of 519, below our precision target. On the original paired crops, adding grammar gained 149 correct readings and lost 40 across 603 source families. A separate later-script comparison recovered 25 of 41 held-out words.
+
+**Release.** The reader adds the images and a comparison of 1,293 passages. [Notebook 18](../notebooks/18-lower-enclosures.ipynb) reconstructs the tests from [aggregate data](../results/V5-Patch-75.json), including a family bootstrap interval of 1.24 to 2.14 percentage points for the overall gain on known signs. The investigation left the modern character open.
+
 ### 21:12 · A detached stroke on H32508 and H32113
 
 **The two images agree on a detail.** H32508 and H32113 both show a small separate stroke beside a forked figure. The sequence 佑 □ 歲 于 (*yòu … suì yú*) appears 13 times on eight source families. Six families meet the long-passage requirement. Two also pass the location and component checks. The masked sentence model returned an adjacent word on 12 of the 13 examples.

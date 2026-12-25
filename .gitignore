@@ -92,6 +92,7 @@
 !/results/V5-Patch-72.json
 !/results/V5-Patch-73.json
 !/results/V5-Patch-74.json
+!/results/V5-Patch-75.json
 !/notebooks/
 !/notebooks/README.md
 !/notebooks/01-archive.ipynb
@@ -111,3 +112,4 @@
 !/notebooks/15-whole-signs.ipynb
 !/notebooks/16-missing-words.ipynb
 !/notebooks/17-rubbing-components.ipynb
+!/notebooks/18-lower-enclosures.ipynb

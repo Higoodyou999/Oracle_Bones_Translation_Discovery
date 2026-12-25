@@ -1001,7 +1001,7 @@ def check_archive_notes(labels):
     study16 = json.loads((RESULTS / "V5-Patch-73.json").read_text(encoding="utf8"))
     require(study16["release"] == labels["105"]["name"], "Notebook 16")
     study17 = json.loads((RESULTS / "V5-Patch-74.json").read_text(encoding="utf8"))
-    require(len(notebooks) == study17["public_notebooks"] == 17
+    require(study17["public_notebooks"] == 17
             and labels["106"]["name"] == study17["release"], "Notebook 17")
     whole = study17["whole"]
     require(sum(sum(row) for row in study17["optimization"]["steps"].values())
@@ -1361,6 +1361,34 @@ def check_archive_notes(labels):
             "Unresolved enclosure")
     require(d["reader"]["reference_slots"] == 3 * d["reader"]["comparisons"] == 207, "Image comparisons")
     require(d["screen"]["unmapped"] == 933 and d["screen"]["known_checks"] == 2, "Screen denominator")
+    study18 = json.loads((RESULTS / "V5-Patch-75.json").read_text(encoding="utf8"))
+    require(len(notebooks) == 18 and labels["107"]["name"] == study18["release"], "Notebook 18")
+    require(sum(map(sum, study18["optimization"]["steps"].values())) == study18["optimization"]["updates"]
+            == 65250 and study18["optimization"]["fits"] == 15, "GPU studies for the lower enclosure")
+    known18 = study18["knownAndOpen"]
+    rows18 = study18["source_bins"]["rows"]
+    require([sum(row[i] * row[-1] for row in rows18) for i in range(4)] == [6436, 149, 40, 5917]
+            and sum(row[-1] for row in rows18) == 603, "Held families and gains")
+    for name, block in known18["measured"].items():
+        require(block["shape"]["correct"] + block["gained"] - block["lost"] == block["joint"]["correct"],
+                f"Context changes for {name}")
+    cross18 = study18["earlierScriptTest"]
+    require(cross18["shape"]["first"] + cross18["gain"] - cross18["loss"] == cross18["joint"]["first"] == 289
+            and cross18["joint"]["pooledFirst"] == 25 and cross18["samples"]["test"]["labels"] == 41,
+            "Held words in the bronze comparison")
+    box18 = known18["knownLower"]["lower"]
+    require([box18[k]["matched"] for k in ("direct", "model", "strict")] == [618, 1257, 418]
+            and box18["strict"]["precision"] < study18["comparison"]["strictTarget"],
+            "Enclosure targets and the strict false calls")
+    ranks18 = known18["options"]["all"]["table"]
+    require(ranks18["暮"]["shape"]["rank"] == 1 and ranks18["暮"]["grammar"]["rank"] == 343
+            and ranks18["歲"]["shape"]["rank"] == 437 and ranks18["歲"]["grammar"]["rank"] == 1,
+            "Image and grammar disagreement")
+    p18 = known18["passages"]
+    require(p18["gain"] + p18["loss"] + p18["tie"] == p18["n"] == 1293
+            and p18["matched"] == known18["measured"]["all"]["joint"]["correct"] == 6066
+            and known18["observations"]["hadLongFlag"] < study18["rule"]["minimumLongFamilies"]
+            and study18["new_readings"] == study18["translation_rewrites"] == 0, "Passage scores and limits")
     for i, path in enumerate(notebooks, 1):
         book = json.loads(path.read_text(encoding="utf8"))
         cells = book["cells"]
@@ -1429,7 +1457,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 108 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 109 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

@@ -24,6 +24,7 @@ The [notebooks](../notebooks/README.md) give the methods and examples. These stu
 - [Whole signs and missing words](V5-Patch-72.md) traces a day sign mistaken for an arrow and five offering examples that share one formula.
 - [Learning without the right word](V5-Patch-73.md) compares a rite with an ancestral name, follows each kind of error and checks a three-date sequence.
 - [Reading a detached stroke on two bones](V5-Patch-74.md) compares H32508 and H32113 and checks why 八 (*bā*, eight) keeps appearing when the right word is missing.
+- [A six-rayed mark above a box](V5-Patch-75.md) compares H32742 with two possible joins and checks whether the shape and sentence support the same word.
 
 ## From a rubbing to a sentence
 

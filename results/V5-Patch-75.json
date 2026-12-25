@@ -1,0 +1,3152 @@
+{
+  "release": "V5.11.7",
+  "case": "H32742",
+  "checks": [
+    "H30937",
+    "H30981"
+  ],
+  "optimization": {
+    "fits": 15,
+    "updates": 65250,
+    "steps": {
+      "vision": [
+        5200,
+        5200,
+        5200
+      ],
+      "grammar": [
+        4300,
+        4300,
+        4300
+      ],
+      "pyre-ink": [
+        4900,
+        4900,
+        4900
+      ],
+      "pyre-hole": [
+        3600,
+        3600,
+        3600
+      ],
+      "pyre-context": [
+        3750,
+        3750,
+        3750
+      ]
+    }
+  },
+  "earlierScriptTest": {
+    "samples": {
+      "train": {
+        "all": 46049,
+        "availableFamilies": 6440,
+        "n": 35815,
+        "labels": 837,
+        "families": 6399,
+        "long": 4719,
+        "groupsWithEight": 284
+      },
+      "dev": {
+        "all": 10700,
+        "availableFamilies": 942,
+        "pixelOverlaps": 0,
+        "n": 1187,
+        "labels": 27,
+        "families": 522,
+        "long": 392,
+        "groupsWithEight": 17,
+        "inGallery": 1165,
+        "coveredLabels": 25
+      },
+      "test": {
+        "all": 6757,
+        "availableFamilies": 603,
+        "pixelOverlaps": 0,
+        "n": 608,
+        "labels": 41,
+        "families": 310,
+        "long": 199,
+        "groupsWithEight": 21,
+        "inGallery": 491,
+        "coveredLabels": 31
+      },
+      "bronze": {
+        "total": 41475,
+        "classes": 3256,
+        "overlapRemoved": 0,
+        "train": 17749,
+        "joint": 568
+      }
+    },
+    "gain": 104,
+    "loss": 28,
+    "absent": 117,
+    "open": {
+      "main": {
+        "all": {
+          "positions": 1714,
+          "groups": 500,
+          "atLeastEight": 33,
+          "threshold": 0
+        },
+        "long": {
+          "positions": 577,
+          "groups": 186,
+          "atLeastEight": 7,
+          "threshold": 0
+        },
+        "review": {
+          "positions": 130,
+          "groups": 64,
+          "atLeastEight": 2,
+          "threshold": 0
+        }
+      },
+      "sub": {
+        "all": {
+          "positions": 1714,
+          "groups": 578,
+          "atLeastEight": 29,
+          "threshold": 0
+        },
+        "long": {
+          "positions": 577,
+          "groups": 207,
+          "atLeastEight": 5,
+          "threshold": 0
+        },
+        "review": {
+          "positions": 130,
+          "groups": 69,
+          "atLeastEight": 2,
+          "threshold": 0
+        }
+      }
+    },
+    "shape": {
+      "first": 213,
+      "three": 315,
+      "pooledFirst": 20,
+      "pooledThree": 23
+    },
+    "joint": {
+      "first": 289,
+      "three": 377,
+      "pooledFirst": 25,
+      "pooledThree": 25
+    },
+    "oldContext": {
+      "first": 288,
+      "three": 374,
+      "pooledFirst": 25,
+      "pooledThree": 25
+    }
+  },
+  "knownAndOpen": {
+    "measured": {
+      "all": {
+        "shape": {
+          "n": 6436,
+          "correct": 5957,
+          "first3": 6239,
+          "macro": 0.796054,
+          "labels": 358
+        },
+        "drawing": {
+          "n": 6436,
+          "correct": 5939,
+          "first3": 6222,
+          "macro": 0.801037,
+          "labels": 358
+        },
+        "rubbing": {
+          "n": 6436,
+          "correct": 5103,
+          "first3": 5702,
+          "macro": 0.603322,
+          "labels": 358
+        },
+        "local": {
+          "n": 6436,
+          "correct": 2447,
+          "first3": 3495,
+          "macro": 0.132918,
+          "labels": 358
+        },
+        "formula": {
+          "n": 6436,
+          "correct": 2374,
+          "first3": 3423,
+          "macro": 0.143605,
+          "labels": 358
+        },
+        "neighbor": {
+          "n": 6436,
+          "correct": 2412,
+          "first3": 3482,
+          "macro": 0.1324,
+          "labels": 358
+        },
+        "grammar": {
+          "n": 6436,
+          "correct": 2648,
+          "first3": 3743,
+          "macro": 0.164486,
+          "labels": 358
+        },
+        "joint": {
+          "n": 6436,
+          "correct": 6066,
+          "first3": 6297,
+          "macro": 0.800297,
+          "labels": 358
+        },
+        "gained": 149,
+        "lost": 40
+      },
+      "long": {
+        "shape": {
+          "n": 2154,
+          "correct": 2035,
+          "first3": 2105,
+          "macro": 0.870895,
+          "labels": 214
+        },
+        "drawing": {
+          "n": 2154,
+          "correct": 2028,
+          "first3": 2104,
+          "macro": 0.867541,
+          "labels": 214
+        },
+        "rubbing": {
+          "n": 2154,
+          "correct": 1697,
+          "first3": 1903,
+          "macro": 0.658973,
+          "labels": 214
+        },
+        "local": {
+          "n": 2154,
+          "correct": 881,
+          "first3": 1254,
+          "macro": 0.194263,
+          "labels": 214
+        },
+        "formula": {
+          "n": 2154,
+          "correct": 870,
+          "first3": 1256,
+          "macro": 0.21316,
+          "labels": 214
+        },
+        "neighbor": {
+          "n": 2154,
+          "correct": 852,
+          "first3": 1248,
+          "macro": 0.182905,
+          "labels": 214
+        },
+        "grammar": {
+          "n": 2154,
+          "correct": 949,
+          "first3": 1356,
+          "macro": 0.23354,
+          "labels": 214
+        },
+        "joint": {
+          "n": 2154,
+          "correct": 2071,
+          "first3": 2125,
+          "macro": 0.891424,
+          "labels": 214
+        },
+        "gained": 44,
+        "lost": 8
+      },
+      "newForm": {
+        "shape": {
+          "n": 31,
+          "correct": 16,
+          "first3": 17,
+          "macro": 0.5,
+          "labels": 26
+        },
+        "drawing": {
+          "n": 31,
+          "correct": 16,
+          "first3": 19,
+          "macro": 0.5,
+          "labels": 26
+        },
+        "rubbing": {
+          "n": 31,
+          "correct": 8,
+          "first3": 12,
+          "macro": 0.269231,
+          "labels": 26
+        },
+        "local": {
+          "n": 31,
+          "correct": 2,
+          "first3": 3,
+          "macro": 0.076923,
+          "labels": 26
+        },
+        "formula": {
+          "n": 31,
+          "correct": 2,
+          "first3": 4,
+          "macro": 0.076923,
+          "labels": 26
+        },
+        "neighbor": {
+          "n": 31,
+          "correct": 2,
+          "first3": 5,
+          "macro": 0.076923,
+          "labels": 26
+        },
+        "grammar": {
+          "n": 31,
+          "correct": 2,
+          "first3": 5,
+          "macro": 0.076923,
+          "labels": 26
+        },
+        "joint": {
+          "n": 31,
+          "correct": 16,
+          "first3": 19,
+          "macro": 0.519231,
+          "labels": 26
+        },
+        "gained": 1,
+        "lost": 1
+      },
+      "rare": {
+        "shape": {
+          "n": 379,
+          "correct": 263,
+          "first3": 320,
+          "macro": 0.670614,
+          "labels": 163
+        },
+        "drawing": {
+          "n": 379,
+          "correct": 265,
+          "first3": 316,
+          "macro": 0.689165,
+          "labels": 163
+        },
+        "rubbing": {
+          "n": 379,
+          "correct": 176,
+          "first3": 257,
+          "macro": 0.461316,
+          "labels": 163
+        },
+        "local": {
+          "n": 379,
+          "correct": 23,
+          "first3": 37,
+          "macro": 0.034092,
+          "labels": 163
+        },
+        "formula": {
+          "n": 379,
+          "correct": 29,
+          "first3": 46,
+          "macro": 0.054934,
+          "labels": 163
+        },
+        "neighbor": {
+          "n": 379,
+          "correct": 24,
+          "first3": 40,
+          "macro": 0.033511,
+          "labels": 163
+        },
+        "grammar": {
+          "n": 379,
+          "correct": 32,
+          "first3": 46,
+          "macro": 0.056391,
+          "labels": 163
+        },
+        "joint": {
+          "n": 379,
+          "correct": 259,
+          "first3": 315,
+          "macro": 0.664222,
+          "labels": 163
+        },
+        "gained": 15,
+        "lost": 19
+      },
+      "novelContext": {
+        "shape": {
+          "n": 5785,
+          "correct": 5358,
+          "first3": 5611,
+          "macro": 0.802982,
+          "labels": 346
+        },
+        "drawing": {
+          "n": 5785,
+          "correct": 5343,
+          "first3": 5596,
+          "macro": 0.805968,
+          "labels": 346
+        },
+        "rubbing": {
+          "n": 5785,
+          "correct": 4597,
+          "first3": 5137,
+          "macro": 0.622908,
+          "labels": 346
+        },
+        "local": {
+          "n": 5785,
+          "correct": 2231,
+          "first3": 3186,
+          "macro": 0.13967,
+          "labels": 346
+        },
+        "formula": {
+          "n": 5785,
+          "correct": 2182,
+          "first3": 3137,
+          "macro": 0.15339,
+          "labels": 346
+        },
+        "neighbor": {
+          "n": 5785,
+          "correct": 2206,
+          "first3": 3189,
+          "macro": 0.142368,
+          "labels": 346
+        },
+        "grammar": {
+          "n": 5785,
+          "correct": 2417,
+          "first3": 3427,
+          "macro": 0.175492,
+          "labels": 346
+        },
+        "joint": {
+          "n": 5785,
+          "correct": 5463,
+          "first3": 5668,
+          "macro": 0.811559,
+          "labels": 346
+        },
+        "gained": 136,
+        "lost": 31
+      },
+      "ritualSet": {
+        "shape": {
+          "n": 305,
+          "correct": 288,
+          "first3": 298,
+          "macro": 0.927926,
+          "labels": 10
+        },
+        "drawing": {
+          "n": 305,
+          "correct": 287,
+          "first3": 297,
+          "macro": 0.921503,
+          "labels": 10
+        },
+        "rubbing": {
+          "n": 305,
+          "correct": 253,
+          "first3": 274,
+          "macro": 0.749225,
+          "labels": 10
+        },
+        "local": {
+          "n": 305,
+          "correct": 70,
+          "first3": 109,
+          "macro": 0.165555,
+          "labels": 10
+        },
+        "formula": {
+          "n": 305,
+          "correct": 78,
+          "first3": 133,
+          "macro": 0.185459,
+          "labels": 10
+        },
+        "neighbor": {
+          "n": 305,
+          "correct": 75,
+          "first3": 120,
+          "macro": 0.167948,
+          "labels": 10
+        },
+        "grammar": {
+          "n": 305,
+          "correct": 80,
+          "first3": 131,
+          "macro": 0.178397,
+          "labels": 10
+        },
+        "joint": {
+          "n": 305,
+          "correct": 295,
+          "first3": 300,
+          "macro": 0.944953,
+          "labels": 10
+        },
+        "gained": 8,
+        "lost": 1
+      }
+    },
+    "openLower": {
+      "registered": {
+        "direct": {
+          "known": 9,
+          "proposed": 7,
+          "matched": 6,
+          "precision": 0.857143,
+          "recall": 0.666667,
+          "F1": 0.75
+        },
+        "model": {
+          "known": 9,
+          "proposed": 7,
+          "matched": 7,
+          "precision": 1.0,
+          "recall": 0.777778,
+          "F1": 0.875
+        },
+        "strict": {
+          "known": 9,
+          "proposed": 6,
+          "matched": 6,
+          "precision": 1.0,
+          "recall": 0.666667,
+          "F1": 0.8
+        }
+      },
+      "combined": {
+        "direct": {
+          "known": 2,
+          "proposed": 2,
+          "matched": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "model": {
+          "known": 2,
+          "proposed": 2,
+          "matched": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "strict": {
+          "known": 2,
+          "proposed": 2,
+          "matched": 2,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        }
+      },
+      "allTargets": {
+        "direct": {
+          "known": 11,
+          "proposed": 9,
+          "matched": 8,
+          "precision": 0.888889,
+          "recall": 0.727273,
+          "F1": 0.8
+        },
+        "model": {
+          "known": 11,
+          "proposed": 9,
+          "matched": 9,
+          "precision": 1.0,
+          "recall": 0.818182,
+          "F1": 0.9
+        },
+        "strict": {
+          "known": 11,
+          "proposed": 8,
+          "matched": 8,
+          "precision": 1.0,
+          "recall": 0.727273,
+          "F1": 0.842105
+        }
+      },
+      "otherControls": {
+        "direct": {
+          "known": 4,
+          "proposed": 10,
+          "matched": 2,
+          "precision": 0.2,
+          "recall": 0.5,
+          "F1": 0.285714
+        },
+        "model": {
+          "known": 4,
+          "proposed": 3,
+          "matched": 1,
+          "precision": 0.333333,
+          "recall": 0.25,
+          "F1": 0.285714
+        },
+        "strict": {
+          "known": 4,
+          "proposed": 0,
+          "matched": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        }
+      }
+    },
+    "knownLower": {
+      "all": {
+        "n": 6436,
+        "direct": {
+          "known": 7933,
+          "proposed": 5539,
+          "matched": 2747,
+          "precision": 0.495938,
+          "recall": 0.346275,
+          "F1": 0.407809
+        },
+        "model": {
+          "known": 7933,
+          "proposed": 7200,
+          "matched": 5341,
+          "precision": 0.741806,
+          "recall": 0.673264,
+          "F1": 0.705875
+        },
+        "strict": {
+          "known": 7933,
+          "proposed": 2395,
+          "matched": 2188,
+          "precision": 0.91357,
+          "recall": 0.27581,
+          "F1": 0.423703
+        }
+      },
+      "lower": {
+        "n": 6436,
+        "direct": {
+          "known": 2110,
+          "proposed": 1706,
+          "matched": 618,
+          "precision": 0.362251,
+          "recall": 0.292891,
+          "F1": 0.323899
+        },
+        "model": {
+          "known": 2110,
+          "proposed": 1837,
+          "matched": 1257,
+          "precision": 0.684268,
+          "recall": 0.595735,
+          "F1": 0.636939
+        },
+        "strict": {
+          "known": 2110,
+          "proposed": 519,
+          "matched": 418,
+          "precision": 0.805395,
+          "recall": 0.198104,
+          "F1": 0.317992
+        }
+      },
+      "commonConfusions": {
+        "n": 342,
+        "direct": {
+          "known": 45,
+          "proposed": 54,
+          "matched": 8,
+          "precision": 0.148148,
+          "recall": 0.177778,
+          "F1": 0.161616
+        },
+        "model": {
+          "known": 45,
+          "proposed": 30,
+          "matched": 16,
+          "precision": 0.533333,
+          "recall": 0.355556,
+          "F1": 0.426667
+        },
+        "strict": {
+          "known": 45,
+          "proposed": 7,
+          "matched": 5,
+          "precision": 0.714286,
+          "recall": 0.111111,
+          "F1": 0.192308
+        }
+      },
+      "motion": {
+        "n": 29,
+        "direct": {
+          "known": 3,
+          "proposed": 1,
+          "matched": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "model": {
+          "known": 3,
+          "proposed": 2,
+          "matched": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "strict": {
+          "known": 3,
+          "proposed": 1,
+          "matched": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        }
+      },
+      "declaration": {
+        "n": 23,
+        "direct": {
+          "known": 19,
+          "proposed": 8,
+          "matched": 5,
+          "precision": 0.625,
+          "recall": 0.263158,
+          "F1": 0.37037
+        },
+        "model": {
+          "known": 19,
+          "proposed": 18,
+          "matched": 14,
+          "precision": 0.777778,
+          "recall": 0.736842,
+          "F1": 0.756757
+        },
+        "strict": {
+          "known": 19,
+          "proposed": 6,
+          "matched": 5,
+          "precision": 0.833333,
+          "recall": 0.263158,
+          "F1": 0.4
+        }
+      },
+      "evening": {
+        "n": 2,
+        "direct": {
+          "known": 1,
+          "proposed": 0,
+          "matched": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        },
+        "model": {
+          "known": 1,
+          "proposed": 1,
+          "matched": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "F1": 1.0
+        },
+        "strict": {
+          "known": 1,
+          "proposed": 0,
+          "matched": 0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "F1": 0.0
+        }
+      }
+    },
+    "samples": {
+      "stats": {
+        "train": {
+          "n": 43207,
+          "analyzedLabels": 576,
+          "sources": 6429,
+          "ctClashes": 0,
+          "compoundControls": 506,
+          "endingDing": 136,
+          "byClass": {
+            "尞": 153,
+            "丁": 700,
+            "木": 5,
+            "口": 9,
+            "米": 2,
+            "帝": 59,
+            "未": 310,
+            "火": 10,
+            "日": 431,
+            "告": 123,
+            "來": 226
+          }
+        },
+        "dev": {
+          "n": 10019,
+          "analyzedLabels": 404,
+          "sources": 939,
+          "ctClashes": 0,
+          "compoundControls": 70,
+          "endingDing": 17,
+          "byClass": {
+            "尞": 47,
+            "丁": 198,
+            "木": 2,
+            "口": 2,
+            "米": 0,
+            "帝": 16,
+            "未": 97,
+            "火": 0,
+            "日": 127,
+            "告": 28,
+            "來": 46
+          }
+        },
+        "test": {
+          "n": 6436,
+          "analyzedLabels": 358,
+          "sources": 603,
+          "ctClashes": 0,
+          "compoundControls": 92,
+          "endingDing": 28,
+          "byClass": {
+            "尞": 29,
+            "丁": 136,
+            "木": 5,
+            "口": 2,
+            "米": 0,
+            "帝": 9,
+            "未": 77,
+            "火": 0,
+            "日": 51,
+            "告": 23,
+            "來": 15
+          }
+        }
+      },
+      "vocabulary": 576,
+      "blockedFamilies": 1366,
+      "primarySelection": "known eligible single-character images within the index, restricted to classes on three train families, plus scarce rice"
+    },
+    "half": {
+      "single": 560,
+      "singleAsDing": 25,
+      "singleHasGap": 47,
+      "singleDingGap": 1,
+      "compounds": 92,
+      "stem": 74,
+      "both": 59,
+      "dingPred": 20,
+      "rootAvailable": 85,
+      "rootFound": 64,
+      "other": 64,
+      "otherAsDing": 1,
+      "singleVerticalDing": 12,
+      "singleVerticalCleanDing": 0,
+      "singleVerticalCleanDingPyre": 0,
+      "ding": 28,
+      "dingFound": 19,
+      "dingVertical": 10,
+      "dingVerticalFound": 4,
+      "dingLiteralVertical": 4,
+      "dingClean": 18,
+      "dingCleanFound": 14,
+      "dingBoth": 18
+    },
+    "dates": {
+      "all": {
+        "n": 1737,
+        "families": 201,
+        "before": 856,
+        "after": 862,
+        "gain": 18,
+        "lost": 12,
+        "originalJoint": 1657,
+        "changedJoint": 1657
+      },
+      "focused": {
+        "n": 248,
+        "families": 88,
+        "before": 88,
+        "after": 87,
+        "gain": 5,
+        "lost": 6,
+        "originalJoint": 235,
+        "changedJoint": 234
+      },
+      "verbs": {
+        "n": 152,
+        "families": 70,
+        "before": 51,
+        "after": 47,
+        "gain": 1,
+        "lost": 5,
+        "originalJoint": 147,
+        "changedJoint": 146
+      },
+      "long": {
+        "n": 1013,
+        "families": 93,
+        "before": 473,
+        "after": 477,
+        "gain": 13,
+        "lost": 9,
+        "originalJoint": 967,
+        "changedJoint": 968
+      }
+    },
+    "spacing": {
+      "all": {
+        "n": 2810,
+        "sources": [
+          179,
+          9,
+          504
+        ],
+        "rows": [
+          [
+            234,
+            61,
+            45
+          ],
+          [
+            4,
+            4,
+            5
+          ],
+          [
+            85,
+            345,
+            2027
+          ]
+        ],
+        "meanRecallByFamily": 0.609539
+      },
+      "bottomEnclosure": {
+        "n": 933,
+        "sources": [
+          35,
+          3,
+          370
+        ],
+        "rows": [
+          [
+            21,
+            12,
+            9
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            31,
+            125,
+            731
+          ]
+        ],
+        "meanRecallByFamily": 0.433522
+      },
+      "endingDing": {
+        "n": 46,
+        "sources": [
+          0,
+          4,
+          35
+        ],
+        "rows": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            4,
+            0,
+            2
+          ],
+          [
+            7,
+            1,
+            32
+          ]
+        ],
+        "meanRecallByFamily": 0.392857
+      },
+      "squareDing": {
+        "n": 44,
+        "sources": [
+          0,
+          3,
+          35
+        ],
+        "rows": [
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            2
+          ],
+          [
+            7,
+            1,
+            32
+          ]
+        ],
+        "meanRecallByFamily": 0.392857
+      }
+    },
+    "choice": 0.021,
+    "covered": {
+      "暮": {
+        "n": 2,
+        "hits": 2,
+        "top3": 2,
+        "falseFirst": 0,
+        "falseTop3": 4
+      },
+      "尞": {
+        "n": 29,
+        "hits": 29,
+        "top3": 29,
+        "falseFirst": 2,
+        "falseTop3": 23
+      },
+      "木": {
+        "n": 5,
+        "hits": 3,
+        "top3": 4,
+        "falseFirst": 1,
+        "falseTop3": 8
+      },
+      "丁": {
+        "n": 136,
+        "hits": 134,
+        "top3": 136,
+        "falseFirst": 1,
+        "falseTop3": 155
+      },
+      "歲": {
+        "n": 53,
+        "hits": 53,
+        "top3": 53,
+        "falseFirst": 1,
+        "falseTop3": 42
+      },
+      "告": {
+        "n": 23,
+        "hits": 22,
+        "top3": 22,
+        "falseFirst": 0,
+        "falseTop3": 52
+      },
+      "禱": {
+        "n": 17,
+        "hits": 16,
+        "top3": 17,
+        "falseFirst": 1,
+        "falseTop3": 46
+      },
+      "祼": {
+        "n": 44,
+        "hits": 44,
+        "top3": 44,
+        "falseFirst": 4,
+        "falseTop3": 77
+      },
+      "卯": {
+        "n": 77,
+        "hits": 77,
+        "top3": 77,
+        "falseFirst": 0,
+        "falseTop3": 49
+      },
+      "伐": {
+        "n": 43,
+        "hits": 43,
+        "top3": 43,
+        "falseFirst": 0,
+        "falseTop3": 63
+      },
+      "祭": {
+        "n": 4,
+        "hits": 3,
+        "top3": 3,
+        "falseFirst": 0,
+        "falseTop3": 6
+      },
+      "宜": {
+        "n": 8,
+        "hits": 7,
+        "top3": 7,
+        "falseFirst": 0,
+        "falseTop3": 15
+      },
+      "佑": {
+        "n": 82,
+        "hits": 76,
+        "top3": 80,
+        "falseFirst": 5,
+        "falseTop3": 256
+      },
+      "其": {
+        "n": 180,
+        "hits": 179,
+        "top3": 179,
+        "falseFirst": 1,
+        "falseTop3": 225
+      },
+      "于": {
+        "n": 168,
+        "hits": 165,
+        "top3": 166,
+        "falseFirst": 8,
+        "falseTop3": 214
+      },
+      "一": {
+        "n": 40,
+        "hits": 40,
+        "top3": 40,
+        "falseFirst": 1,
+        "falseTop3": 39
+      },
+      "三": {
+        "n": 34,
+        "hits": 34,
+        "top3": 34,
+        "falseFirst": 4,
+        "falseTop3": 74
+      },
+      "五": {
+        "n": 18,
+        "hits": 18,
+        "top3": 18,
+        "falseFirst": 0,
+        "falseTop3": 39
+      },
+      "牛": {
+        "n": 37,
+        "hits": 34,
+        "top3": 36,
+        "falseFirst": 10,
+        "falseTop3": 182
+      },
+      "羊": {
+        "n": 11,
+        "hits": 10,
+        "top3": 11,
+        "falseFirst": 0,
+        "falseTop3": 28
+      },
+      "牢": {
+        "n": 87,
+        "hits": 87,
+        "top3": 87,
+        "falseFirst": 0,
+        "falseTop3": 72
+      },
+      "禾": {
+        "n": 17,
+        "hits": 15,
+        "top3": 16,
+        "falseFirst": 1,
+        "falseTop3": 25
+      },
+      "早": {
+        "n": 0,
+        "hits": 0,
+        "top3": 0,
+        "falseFirst": 0,
+        "falseTop3": 20
+      },
+      "日": {
+        "n": 51,
+        "hits": 50,
+        "top3": 50,
+        "falseFirst": 4,
+        "falseTop3": 175
+      },
+      "夕": {
+        "n": 26,
+        "hits": 6,
+        "top3": 26,
+        "falseFirst": 10,
+        "falseTop3": 66
+      }
+    },
+    "balance": 0.8,
+    "options": {
+      "all": {
+        "n": 11,
+        "table": {
+          "暮": {
+            "shape": {
+              "rank": 1,
+              "first": 11,
+              "top3": 11
+            },
+            "grammar": {
+              "rank": 343,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 2,
+              "first": 2,
+              "top3": 6
+            },
+            "drawing": {
+              "rank": 1,
+              "first": 11,
+              "top3": 11
+            },
+            "joint": {
+              "rank": 1,
+              "first": 3,
+              "top3": 9
+            },
+            "dual": 0,
+            "omissions": 10
+          },
+          "叀": {
+            "shape": {
+              "rank": 2,
+              "first": 0,
+              "top3": 8
+            },
+            "grammar": {
+              "rank": 9,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 1,
+              "first": 4,
+              "top3": 8
+            },
+            "drawing": {
+              "rank": 3,
+              "first": 0,
+              "top3": 7
+            },
+            "joint": {
+              "rank": 2,
+              "first": 4,
+              "top3": 9
+            },
+            "dual": 0,
+            "omissions": 1
+          },
+          "尞": {
+            "shape": {
+              "rank": 3,
+              "first": 0,
+              "top3": 6
+            },
+            "grammar": {
+              "rank": 11,
+              "first": 0,
+              "top3": 1
+            },
+            "rubbing": {
+              "rank": 4,
+              "first": 0,
+              "top3": 3
+            },
+            "drawing": {
+              "rank": 2,
+              "first": 0,
+              "top3": 6
+            },
+            "joint": {
+              "rank": 3,
+              "first": 3,
+              "top3": 8
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "南": {
+            "shape": {
+              "rank": 4,
+              "first": 0,
+              "top3": 5
+            },
+            "grammar": {
+              "rank": 45,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 3,
+              "first": 1,
+              "top3": 5
+            },
+            "drawing": {
+              "rank": 4,
+              "first": 0,
+              "top3": 4
+            },
+            "joint": {
+              "rank": 4,
+              "first": 1,
+              "top3": 4
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "禱": {
+            "shape": {
+              "rank": 8,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 25,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 7,
+              "first": 1,
+              "top3": 1
+            },
+            "drawing": {
+              "rank": 8,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 5,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "歲": {
+            "shape": {
+              "rank": 437,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 1,
+              "first": 4,
+              "top3": 4
+            },
+            "rubbing": {
+              "rank": 339,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 454,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 119,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "告": {
+            "shape": {
+              "rank": 111,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 20,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 140,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 103,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 43,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "木": {
+            "shape": {
+              "rank": 66,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 421,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 96,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 63,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 86,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "丁": {
+            "shape": {
+              "rank": 166,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 6,
+              "first": 0,
+              "top3": 2
+            },
+            "rubbing": {
+              "rank": 168,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 166,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 53,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          }
+        }
+      },
+      "registered": {
+        "n": 9,
+        "table": {
+          "暮": {
+            "shape": {
+              "rank": 1,
+              "first": 9,
+              "top3": 9
+            },
+            "grammar": {
+              "rank": 222,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 2,
+              "first": 1,
+              "top3": 5
+            },
+            "drawing": {
+              "rank": 1,
+              "first": 9,
+              "top3": 9
+            },
+            "joint": {
+              "rank": 1,
+              "first": 3,
+              "top3": 8
+            },
+            "dual": 0,
+            "omissions": 8
+          },
+          "叀": {
+            "shape": {
+              "rank": 2,
+              "first": 0,
+              "top3": 7
+            },
+            "grammar": {
+              "rank": 12,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 1,
+              "first": 3,
+              "top3": 7
+            },
+            "drawing": {
+              "rank": 2,
+              "first": 0,
+              "top3": 6
+            },
+            "joint": {
+              "rank": 2,
+              "first": 3,
+              "top3": 7
+            },
+            "dual": 0,
+            "omissions": 1
+          },
+          "尞": {
+            "shape": {
+              "rank": 3,
+              "first": 0,
+              "top3": 5
+            },
+            "grammar": {
+              "rank": 13,
+              "first": 0,
+              "top3": 1
+            },
+            "rubbing": {
+              "rank": 4,
+              "first": 0,
+              "top3": 2
+            },
+            "drawing": {
+              "rank": 3,
+              "first": 0,
+              "top3": 5
+            },
+            "joint": {
+              "rank": 3,
+              "first": 2,
+              "top3": 7
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "南": {
+            "shape": {
+              "rank": 4,
+              "first": 0,
+              "top3": 5
+            },
+            "grammar": {
+              "rank": 52,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 3,
+              "first": 1,
+              "top3": 4
+            },
+            "drawing": {
+              "rank": 4,
+              "first": 0,
+              "top3": 4
+            },
+            "joint": {
+              "rank": 4,
+              "first": 1,
+              "top3": 3
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "禱": {
+            "shape": {
+              "rank": 7,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 18,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 7,
+              "first": 1,
+              "top3": 1
+            },
+            "drawing": {
+              "rank": 7,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 5,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "歲": {
+            "shape": {
+              "rank": 439,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 1,
+              "first": 4,
+              "top3": 4
+            },
+            "rubbing": {
+              "rank": 352,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 453,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 109,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "告": {
+            "shape": {
+              "rank": 111,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 15,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 165,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 102,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 39,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "木": {
+            "shape": {
+              "rank": 63,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 390,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 94,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 58,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 78,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "丁": {
+            "shape": {
+              "rank": 168,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 11,
+              "first": 0,
+              "top3": 1
+            },
+            "rubbing": {
+              "rank": 175,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 166,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 61,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          }
+        }
+      },
+      "long": {
+        "n": 7,
+        "table": {
+          "暮": {
+            "shape": {
+              "rank": 1,
+              "first": 7,
+              "top3": 7
+            },
+            "grammar": {
+              "rank": 292,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 2,
+              "first": 1,
+              "top3": 4
+            },
+            "drawing": {
+              "rank": 1,
+              "first": 7,
+              "top3": 7
+            },
+            "joint": {
+              "rank": 2,
+              "first": 1,
+              "top3": 6
+            },
+            "dual": 0,
+            "omissions": 2
+          },
+          "叀": {
+            "shape": {
+              "rank": 2,
+              "first": 0,
+              "top3": 6
+            },
+            "grammar": {
+              "rank": 9,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 1,
+              "first": 4,
+              "top3": 6
+            },
+            "drawing": {
+              "rank": 2,
+              "first": 0,
+              "top3": 5
+            },
+            "joint": {
+              "rank": 1,
+              "first": 3,
+              "top3": 7
+            },
+            "dual": 0,
+            "omissions": 5
+          },
+          "尞": {
+            "shape": {
+              "rank": 3,
+              "first": 0,
+              "top3": 4
+            },
+            "grammar": {
+              "rank": 10,
+              "first": 0,
+              "top3": 1
+            },
+            "rubbing": {
+              "rank": 4,
+              "first": 0,
+              "top3": 3
+            },
+            "drawing": {
+              "rank": 3,
+              "first": 0,
+              "top3": 4
+            },
+            "joint": {
+              "rank": 3,
+              "first": 3,
+              "top3": 5
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "南": {
+            "shape": {
+              "rank": 4,
+              "first": 0,
+              "top3": 2
+            },
+            "grammar": {
+              "rank": 67,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 3,
+              "first": 1,
+              "top3": 4
+            },
+            "drawing": {
+              "rank": 4,
+              "first": 0,
+              "top3": 1
+            },
+            "joint": {
+              "rank": 4,
+              "first": 0,
+              "top3": 2
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "禱": {
+            "shape": {
+              "rank": 8,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 19,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 6,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 11,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 5,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "歲": {
+            "shape": {
+              "rank": 409,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 1,
+              "first": 3,
+              "top3": 3
+            },
+            "rubbing": {
+              "rank": 296,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 431,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 95,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "告": {
+            "shape": {
+              "rank": 120,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 25,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 161,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 113,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 61,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "木": {
+            "shape": {
+              "rank": 62,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 377,
+              "first": 0,
+              "top3": 0
+            },
+            "rubbing": {
+              "rank": 63,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 59,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 80,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          },
+          "丁": {
+            "shape": {
+              "rank": 192,
+              "first": 0,
+              "top3": 0
+            },
+            "grammar": {
+              "rank": 4,
+              "first": 0,
+              "top3": 2
+            },
+            "rubbing": {
+              "rank": 203,
+              "first": 0,
+              "top3": 0
+            },
+            "drawing": {
+              "rank": 193,
+              "first": 0,
+              "top3": 0
+            },
+            "joint": {
+              "rank": 66,
+              "first": 0,
+              "top3": 0
+            },
+            "dual": 0,
+            "omissions": 0
+          }
+        }
+      }
+    },
+    "observations": {
+      "registered": 9,
+      "unions": 2,
+      "hadLongFlag": 7,
+      "longRegistered": 5
+    },
+    "published": 0,
+    "passages": {
+      "n": 1293,
+      "gain": 137,
+      "loss": 35,
+      "tie": 1121,
+      "perfect": 980,
+      "one": 126,
+      "matched": 6066,
+      "tested": 6436,
+      "signGain": 149,
+      "signLoss": 40
+    },
+    "layoutVotes": {
+      "single": 7,
+      "double": 3,
+      "pair": 1
+    },
+    "topExamples": {
+      "禱": 1,
+      "尞": 6,
+      "禾": 1,
+      "木": 2,
+      "未": 1
+    },
+    "bottomExamples": {
+      "丁": 11
+    }
+  },
+  "source_bins": {
+    "columns": [
+      "positions",
+      "gained",
+      "lost",
+      "correctBoth",
+      "sources"
+    ],
+    "rows": [
+      [
+        1,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        1,
+        5
+      ],
+      [
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      [
+        2,
+        0,
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        0,
+        2,
+        26
+      ],
+      [
+        3,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        3,
+        0,
+        0,
+        2,
+        13
+      ],
+      [
+        3,
+        0,
+        0,
+        3,
+        37
+      ],
+      [
+        3,
+        0,
+        1,
+        2,
+        1
+      ],
+      [
+        3,
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        4,
+        0,
+        0,
+        2,
+        4
+      ],
+      [
+        4,
+        0,
+        0,
+        3,
+        16
+      ],
+      [
+        4,
+        0,
+        0,
+        4,
+        37
+      ],
+      [
+        4,
+        0,
+        1,
+        3,
+        2
+      ],
+      [
+        4,
+        1,
+        0,
+        2,
+        1
+      ],
+      [
+        4,
+        1,
+        0,
+        3,
+        6
+      ],
+      [
+        4,
+        2,
+        0,
+        1,
+        1
+      ],
+      [
+        5,
+        0,
+        0,
+        3,
+        4
+      ],
+      [
+        5,
+        0,
+        0,
+        4,
+        16
+      ],
+      [
+        5,
+        0,
+        0,
+        5,
+        42
+      ],
+      [
+        5,
+        0,
+        1,
+        4,
+        5
+      ],
+      [
+        5,
+        0,
+        2,
+        2,
+        1
+      ],
+      [
+        5,
+        1,
+        0,
+        3,
+        3
+      ],
+      [
+        5,
+        1,
+        3,
+        1,
+        1
+      ],
+      [
+        6,
+        0,
+        0,
+        4,
+        2
+      ],
+      [
+        6,
+        0,
+        0,
+        5,
+        11
+      ],
+      [
+        6,
+        0,
+        0,
+        6,
+        36
+      ],
+      [
+        6,
+        0,
+        1,
+        4,
+        1
+      ],
+      [
+        6,
+        0,
+        1,
+        5,
+        1
+      ],
+      [
+        6,
+        1,
+        0,
+        3,
+        1
+      ],
+      [
+        6,
+        1,
+        0,
+        4,
+        1
+      ],
+      [
+        6,
+        1,
+        0,
+        5,
+        10
+      ],
+      [
+        7,
+        0,
+        0,
+        5,
+        3
+      ],
+      [
+        7,
+        0,
+        0,
+        6,
+        12
+      ],
+      [
+        7,
+        0,
+        0,
+        7,
+        36
+      ],
+      [
+        7,
+        1,
+        0,
+        5,
+        4
+      ],
+      [
+        7,
+        1,
+        0,
+        6,
+        3
+      ],
+      [
+        8,
+        0,
+        0,
+        6,
+        1
+      ],
+      [
+        8,
+        0,
+        0,
+        7,
+        12
+      ],
+      [
+        8,
+        0,
+        0,
+        8,
+        18
+      ],
+      [
+        8,
+        0,
+        1,
+        7,
+        2
+      ],
+      [
+        8,
+        1,
+        0,
+        5,
+        1
+      ],
+      [
+        8,
+        1,
+        0,
+        6,
+        4
+      ],
+      [
+        8,
+        1,
+        0,
+        7,
+        8
+      ],
+      [
+        8,
+        3,
+        0,
+        5,
+        1
+      ],
+      [
+        9,
+        0,
+        0,
+        7,
+        2
+      ],
+      [
+        9,
+        0,
+        0,
+        8,
+        13
+      ],
+      [
+        9,
+        0,
+        0,
+        9,
+        16
+      ],
+      [
+        9,
+        0,
+        1,
+        8,
+        1
+      ],
+      [
+        9,
+        1,
+        0,
+        7,
+        2
+      ],
+      [
+        9,
+        1,
+        0,
+        8,
+        2
+      ],
+      [
+        10,
+        0,
+        0,
+        8,
+        3
+      ],
+      [
+        10,
+        0,
+        0,
+        9,
+        2
+      ],
+      [
+        10,
+        0,
+        0,
+        10,
+        5
+      ],
+      [
+        10,
+        1,
+        0,
+        9,
+        1
+      ],
+      [
+        10,
+        2,
+        0,
+        3,
+        1
+      ],
+      [
+        10,
+        2,
+        0,
+        7,
+        2
+      ],
+      [
+        10,
+        2,
+        0,
+        8,
+        1
+      ],
+      [
+        11,
+        0,
+        0,
+        9,
+        2
+      ],
+      [
+        11,
+        0,
+        0,
+        10,
+        6
+      ],
+      [
+        11,
+        0,
+        0,
+        11,
+        11
+      ],
+      [
+        11,
+        1,
+        0,
+        9,
+        2
+      ],
+      [
+        11,
+        1,
+        0,
+        10,
+        2
+      ],
+      [
+        12,
+        0,
+        0,
+        11,
+        2
+      ],
+      [
+        12,
+        0,
+        0,
+        12,
+        7
+      ],
+      [
+        12,
+        0,
+        1,
+        11,
+        1
+      ],
+      [
+        12,
+        2,
+        0,
+        10,
+        1
+      ],
+      [
+        13,
+        0,
+        0,
+        11,
+        1
+      ],
+      [
+        13,
+        0,
+        0,
+        12,
+        3
+      ],
+      [
+        13,
+        0,
+        0,
+        13,
+        3
+      ],
+      [
+        13,
+        0,
+        1,
+        12,
+        1
+      ],
+      [
+        13,
+        1,
+        0,
+        10,
+        1
+      ],
+      [
+        13,
+        1,
+        0,
+        11,
+        1
+      ],
+      [
+        13,
+        1,
+        0,
+        12,
+        2
+      ],
+      [
+        13,
+        2,
+        0,
+        9,
+        1
+      ],
+      [
+        14,
+        0,
+        0,
+        11,
+        2
+      ],
+      [
+        14,
+        0,
+        0,
+        12,
+        2
+      ],
+      [
+        14,
+        0,
+        0,
+        13,
+        1
+      ],
+      [
+        14,
+        0,
+        0,
+        14,
+        2
+      ],
+      [
+        14,
+        1,
+        0,
+        13,
+        2
+      ],
+      [
+        15,
+        0,
+        0,
+        15,
+        6
+      ],
+      [
+        15,
+        1,
+        0,
+        13,
+        4
+      ],
+      [
+        16,
+        0,
+        0,
+        13,
+        1
+      ],
+      [
+        16,
+        0,
+        0,
+        15,
+        1
+      ],
+      [
+        16,
+        0,
+        0,
+        16,
+        2
+      ],
+      [
+        16,
+        1,
+        0,
+        13,
+        1
+      ],
+      [
+        16,
+        1,
+        0,
+        15,
+        4
+      ],
+      [
+        17,
+        0,
+        0,
+        15,
+        1
+      ],
+      [
+        17,
+        0,
+        0,
+        16,
+        4
+      ],
+      [
+        17,
+        0,
+        0,
+        17,
+        2
+      ],
+      [
+        17,
+        1,
+        0,
+        14,
+        1
+      ],
+      [
+        17,
+        2,
+        1,
+        12,
+        1
+      ],
+      [
+        17,
+        5,
+        0,
+        10,
+        1
+      ],
+      [
+        18,
+        0,
+        0,
+        16,
+        1
+      ],
+      [
+        18,
+        0,
+        0,
+        17,
+        1
+      ],
+      [
+        18,
+        0,
+        0,
+        18,
+        2
+      ],
+      [
+        18,
+        0,
+        1,
+        16,
+        1
+      ],
+      [
+        18,
+        0,
+        3,
+        15,
+        1
+      ],
+      [
+        18,
+        1,
+        0,
+        17,
+        1
+      ],
+      [
+        18,
+        2,
+        0,
+        13,
+        1
+      ],
+      [
+        19,
+        0,
+        0,
+        16,
+        1
+      ],
+      [
+        19,
+        0,
+        0,
+        18,
+        1
+      ],
+      [
+        19,
+        1,
+        0,
+        15,
+        1
+      ],
+      [
+        19,
+        1,
+        0,
+        17,
+        1
+      ],
+      [
+        19,
+        1,
+        0,
+        18,
+        1
+      ],
+      [
+        20,
+        1,
+        0,
+        18,
+        1
+      ],
+      [
+        21,
+        0,
+        0,
+        21,
+        1
+      ],
+      [
+        21,
+        0,
+        1,
+        17,
+        1
+      ],
+      [
+        21,
+        1,
+        0,
+        20,
+        1
+      ],
+      [
+        22,
+        0,
+        0,
+        20,
+        1
+      ],
+      [
+        22,
+        0,
+        0,
+        21,
+        3
+      ],
+      [
+        22,
+        0,
+        0,
+        22,
+        1
+      ],
+      [
+        22,
+        0,
+        1,
+        21,
+        1
+      ],
+      [
+        22,
+        1,
+        0,
+        20,
+        2
+      ],
+      [
+        23,
+        0,
+        0,
+        23,
+        1
+      ],
+      [
+        24,
+        0,
+        0,
+        22,
+        1
+      ],
+      [
+        24,
+        0,
+        0,
+        24,
+        3
+      ],
+      [
+        24,
+        1,
+        0,
+        23,
+        1
+      ],
+      [
+        25,
+        0,
+        0,
+        24,
+        1
+      ],
+      [
+        25,
+        0,
+        0,
+        25,
+        2
+      ],
+      [
+        25,
+        1,
+        0,
+        22,
+        1
+      ],
+      [
+        27,
+        0,
+        0,
+        25,
+        1
+      ],
+      [
+        28,
+        0,
+        0,
+        27,
+        1
+      ],
+      [
+        28,
+        0,
+        0,
+        28,
+        1
+      ],
+      [
+        28,
+        1,
+        0,
+        27,
+        1
+      ],
+      [
+        28,
+        3,
+        0,
+        25,
+        1
+      ],
+      [
+        29,
+        1,
+        0,
+        27,
+        2
+      ],
+      [
+        31,
+        0,
+        0,
+        28,
+        1
+      ],
+      [
+        31,
+        0,
+        0,
+        30,
+        1
+      ],
+      [
+        31,
+        1,
+        0,
+        27,
+        1
+      ],
+      [
+        31,
+        1,
+        0,
+        29,
+        1
+      ],
+      [
+        32,
+        1,
+        0,
+        29,
+        1
+      ],
+      [
+        33,
+        0,
+        0,
+        32,
+        1
+      ],
+      [
+        35,
+        1,
+        0,
+        34,
+        1
+      ],
+      [
+        36,
+        0,
+        1,
+        33,
+        1
+      ],
+      [
+        37,
+        0,
+        0,
+        34,
+        1
+      ],
+      [
+        37,
+        0,
+        0,
+        37,
+        1
+      ],
+      [
+        38,
+        0,
+        0,
+        37,
+        1
+      ],
+      [
+        39,
+        1,
+        0,
+        37,
+        1
+      ],
+      [
+        39,
+        2,
+        0,
+        34,
+        1
+      ],
+      [
+        42,
+        1,
+        0,
+        39,
+        1
+      ],
+      [
+        45,
+        4,
+        1,
+        40,
+        1
+      ],
+      [
+        47,
+        1,
+        1,
+        44,
+        1
+      ],
+      [
+        47,
+        2,
+        1,
+        42,
+        1
+      ],
+      [
+        48,
+        1,
+        0,
+        46,
+        1
+      ],
+      [
+        51,
+        0,
+        0,
+        51,
+        1
+      ],
+      [
+        54,
+        4,
+        2,
+        41,
+        1
+      ],
+      [
+        56,
+        1,
+        0,
+        55,
+        1
+      ],
+      [
+        59,
+        3,
+        0,
+        56,
+        1
+      ],
+      [
+        65,
+        0,
+        1,
+        63,
+        1
+      ],
+      [
+        81,
+        0,
+        2,
+        72,
+        1
+      ],
+      [
+        85,
+        0,
+        0,
+        84,
+        1
+      ],
+      [
+        106,
+        2,
+        0,
+        103,
+        1
+      ],
+      [
+        142,
+        4,
+        2,
+        128,
+        1
+      ],
+      [
+        164,
+        2,
+        1,
+        153,
+        1
+      ],
+      [
+        327,
+        6,
+        0,
+        312,
+        1
+      ]
+    ]
+  },
+  "rule": {
+    "minimumLongFamilies": 8,
+    "minimumFrames": 3,
+    "minimumShare": "two thirds",
+    "allOmissions": true
+  },
+  "comparison": {
+    "side": 64,
+    "radius": 5,
+    "strictTarget": 0.85
+  },
+  "translation_rewrites": 0,
+  "new_readings": 0
+}
