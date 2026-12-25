@@ -999,7 +999,52 @@ def check_archive_notes(labels):
     study15 = json.loads((RESULTS / "V5-Patch-72.json").read_text(encoding="utf8"))
     require(study15["release"] == labels["104"]["name"], "Notebook 15")
     study16 = json.loads((RESULTS / "V5-Patch-73.json").read_text(encoding="utf8"))
-    require(len(notebooks) == 16 and study16["release"] == labels["105"]["name"], "Notebook 16")
+    require(study16["release"] == labels["105"]["name"], "Notebook 16")
+    study17 = json.loads((RESULTS / "V5-Patch-74.json").read_text(encoding="utf8"))
+    require(len(notebooks) == study17["public_notebooks"] == 17
+            and labels["106"]["name"] == study17["release"], "Notebook 17")
+    whole = study17["whole"]
+    require(sum(sum(row) for row in study17["optimization"]["steps"].values())
+            == study17["optimization"]["updates"] == 81240, "GPU training steps")
+    for key in ("n", "present", "basic", "earlier", "selected", "gained", "lost"):
+        require(sum(panel["test"][key] for panel in study17["panel"].values()) == whole[key],
+                f"Held rubbing panels, {key}")
+    bins = study17["family_bins"]["rows"]
+    require(sum(count for n, up, down, both, count in bins) == study17["interval"]["families"]
+            and sum(n * count for n, up, down, both, count in bins) == whole["n"]
+            and sum((up + both) * count for n, up, down, both, count in bins) == whole["selected"]
+            and sum((down + both) * count for n, up, down, both, count in bins) == whole["basic"],
+            "Family histogram and known signs")
+    require(whole["gained"] - whole["lost"] == whole["selected"] - whole["basic"] == 378
+            and whole["selected"] - whole["earlier"] == 8, "Net and incremental gains")
+    require(study17["new_forms"]["initial"] - study17["new_forms"]["automatic"] == 7,
+            "Unfamiliar forms remain a separate regression")
+    for kind, counts in study17["stroke_assay"].items():
+        current = counts["adjusted"]
+        selection = current["selection"]
+        require(current["initial"] == counts["initial"]["model"]
+                and current["aligned"] - current["initial"]
+                == current["delta"]["gained"] - current["delta"]["lost"]
+                and selection["correct"] + selection["wrong"] + selection["deferred"] == current["n"]
+                and sum(x["substitutions"] for x in counts["held"].values()) == current["substitutions"]
+                and counts["passed"] == (kind == "separate"), f"Component controls, {kind}")
+    for key in ("plate", "cross"):
+        panel = study17["verifier"][key]
+        trained = panel["specialist"]["all"]
+        paired = panel["paired"]["all"]
+        require(paired["n"] == trained["n"] and trained["rubbing"] == trained["bothRight"] + trained["rubbingOnly"]
+                and paired["both"] == trained["bothRight"] + trained["pairedOnly"], f"Repeat trials, {key}")
+    gallery = study17["reference"]
+    require(sum(row["absentChoice"] for row in gallery["candidates"].values()) == gallery["absent"]
+            and gallery["choice"]["correct"] + gallery["choice"]["wrongIn"] + gallery["choice"]["wrongOutside"]
+            == gallery["choice"]["answers"] and not gallery["eligible"], "Out-of-list cases")
+    for key, scores in study17["passage_tests"].items():
+        require(scores["n"] == scores["better"] + scores["worse"] + scores["same"], f"Passage scores, {key}")
+    require(study17["assisted"]["separate"]["supported"] == 67
+            and study17["passages_with_parts"] == 66 and study17["sign"]["components"]["families"] == 2
+            and sum(study17["sign"]["grammar"].values()) == study17["sign"]["frame"]["n"]
+            and study17["largest_vote"] < study17["minimum_families"]
+            and study17["translation_rewrites"] == study17["new_readings"] == 0, "No reading promoted")
     fits = study16["fits"]
     require(len(fits) == study16["folds"] + 1 and sum(x["hidden"] for x in fits.values()) == fits["all"]["classes"]
             and all(x["classes"] + x["hidden"] == fits["all"]["classes"] for x in fits.values()), "Vocabulary partitions")
@@ -1384,7 +1429,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 107 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 108 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):

@@ -37,6 +37,7 @@ These counts measure model agreement with a proposed meaning. The true word is u
 
 | Patch | Study | Data |
 | --- | --- | --- |
+| V5.11.6 | [Reading a detached stroke](../docs/V5-Patch-74.md) | [Family counts, image tests and passage scores](V5-Patch-74.json) |
 | V5.11.5 | [Learning without the right word](../docs/V5-Patch-73.md) | [Missing answers, retained words and source counts](V5-Patch-73.json) |
 | V5.11.4 | [Whole signs and missing words](../docs/V5-Patch-72.md) | [Matched visual tests, concealed words and passage turns](V5-Patch-72.json) |
 | V5.11.3 | [Recovering known words and leaving unknowns open](../docs/V5-Patch-71.md) | [Refusals, long passages and cross-family controls](V5-Patch-71.json) |

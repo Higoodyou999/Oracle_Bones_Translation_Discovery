@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 25 December 2026
 
+### 21:12 · A detached stroke on H32508 and H32113
+
+**The two images agree on a detail.** H32508 and H32113 both show a small separate stroke beside a forked figure. The sequence 佑 □ 歲 于 (*yòu … suì yú*) appears 13 times on eight source families. Six families meet the long-passage requirement. Two also pass the location and component checks. The masked sentence model returned an adjacent word on 12 of the 13 examples.
+
+**A test of the tempting reading.** Both examples came closest to 八 (*bā*, eight) on a restricted reference list. When the correct character was absent, 八 came first in 3,041 of 7,586 known cases. The other candidates also lack sufficient support. We kept the gap. [The study](V5-Patch-74.md) connects these results to the older work on the offering formula.
+
+**Rubbings.** The initial reader scored 13,257, the wider reader 13,627 and the final reader 13,635 on the same 26,111 positions. On unfamiliar shapes the final model fell from 33 correct to 26. The guided crop recovered six of the nine previous livestock mistakes and three passed the stricter location checks. Automatic recognition missed all nine.
+
+**Release.** The local reader shows 67 separate parts, 703 ranked recognition tests and the 64 regressions. [Notebook 17](../notebooks/17-rubbing-components.ipynb) rebuilds the comparisons from [aggregate measurements](../results/V5-Patch-74.json). The retest covered 1,714 unassigned positions. No new character met the eight-family rule.
+
 ### 19:00 · Reading direction, repeated signs and a missing side mark
 
 **The most useful error came from the images.** Eight 牡 (*mǔ*, male livestock) and one 牝 (*pìn*, female livestock) in the HD controls were confidently matched to 牛 (*niú*, cattle). In all nine cases the automatic box concentrated on the central shape and excluded at least part of a lateral mark. On HD181 the same failure recurred three times. Repetition can multiply the same cropping mistake. The original images and labels remain intact.

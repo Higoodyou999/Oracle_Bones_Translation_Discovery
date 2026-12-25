@@ -6,9 +6,18 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 **Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
 
-[Earlier updates](#earlier-updates) · [All 107 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [All 108 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
 ## V5.11 · Testing the evidence for each sign
+
+### V5.11.6 · Reading a detached stroke
+
+- **New words** compares H32508 with H32113. The same extra stroke appears in both rubbings. 八 (*bā*, eight) was the nearest candidate, but it also led in 3,041 comparisons where the right answer was missing. The word stays open.
+- **Reader** shows the original detector box, the drawing-guided crop and the catalogue position. A dedicated rubbing model picked the correct repeat in 954 of 1,024 same-plate comparisons.
+- **Rankings** adds 703 known passages scored by recognition and 66 with a supported component. The translation scores stay intact.
+- **Progress** shows 378 more correct first choices on 26,111 known signs, including a loss of seven on unfamiliar forms. The last adjustment added eight over the intermediate model.
+
+[Notebook 17](notebooks/17-rubbing-components.ipynb) · [Study](docs/V5-Patch-74.md) · [Results](results/V5-Patch-74.json)
 
 ### V5.11.5 · Learning without the right word
 
