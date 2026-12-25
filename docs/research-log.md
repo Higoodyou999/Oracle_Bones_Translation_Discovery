@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 25 December 2026
 
+### 16:04 · A candidate for 黃 and a test of the missing-label problem
+
+**A figure before 尹 (*yǐn*).** The local single-sign vocabulary lacks 黃 (*huáng*). Seven combined boxes carry the label 黄尹. Two share source families with reference or training material. Searching the remaining five for a match to the first member put one unlabelled figure first overall, by only 0.00003 over 艱 (*jiān*) on the averaged image score. It won on two individual boxes and lost the lead in two of five leave-one-out checks. The figure precedes 尹 on five other source families. 伊 (*yī*) has a stronger association with 尹 on context alone. We are checking a possible missing name element. This evidence cannot establish a color meaning.
+
+**Known boxes.** In 187 test boxes with the first character present in the comparison set, the best unrestricted region recovered 76. Locating the second character first recovered 119. Counting separately written pairs on other bones raised that to 132 in a follow-up analysis. Among 121 boxes with no exact first label available, the image rule still offered 22 substitutions. Eighteen paired 祖 (*zǔ*) with 且 (*qiě*). Similar written forms and different transcription conventions can produce a confident mismatch.
+
+**Unseen spellings.** We withheld whole graphic variants from the image and context models. In 124 six-source tests where another spelling of the answer remained, one example recovered 68 answers, three recovered 96 and six recovered 101. Images alone recovered 83. The experimental shortlist got 30 of 34 right and made seven false offers when the answer was deliberately removed. The calibration requirement failed. No suggestions were promoted.
+
+**Longer rubbings.** The second collection yielded 637 larger scans with 13,101 marked regions before checking for near duplicates. Only 13 of 54 test groups of eight all shared the same indexed form. Two different catalogue numbers, HB4558 and W389, appear to show the same surface. These groups locate images to inspect. They do not count as eight independent confirmations.
+
 ### 15:04 · The mark below H30270 and a disputed label on H33363
 
 **H30270.** Five of the eight passages had enough local context and an uninterrupted order. Together they ranked 奏 (*zòu*, perform or present) first by grammar and eleventh by shape. No passage on its own ranked 奏 first. Dropping H30271 moved it to nineteenth. H30270 itself has gaps in the recorded order. Its three occurrences of 風 (*fēng*, wind) help distinguish the weather clause from 雨 (*yǔ*, rain) on H30271. They give no independent votes for the missing word.
