@@ -4,6 +4,24 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 25 December 2026
+
+### 14:04 · A missing label on H33069 and a stricter test for H35903
+
+**H33069, position 52.** The drawing and rubbing each ranked 步 (*bù*, walk or set out) first among 449 labels. The result survived removing each of the six reference groups in turn. We recorded the prediction before checking two archived transcriptions. Both place 步 after 貞 (*zhēn*), although they number the passage differently. This recovers a known word for the local reader. Both catalogues describe one bone. The other 53 positions still need their reading order checked.
+
+* In a follow-up search specific to 步, the initial comparison recovered 17 of 36 labelled examples. It returned no incorrect 步 among 30,345 other labelled positions. Ten positives from eight groups survived all six omissions. We chose this particular word after the search, so these counts are exploratory.
+* In the broader test, the model saw six examples of each word. Among 5,802 held-out positions with answers outside the image encoders’ training vocabulary, the model accepted 776 and got 711 right. That is **91.6% correct among accepted answers and 12.3% of all possible recoveries**. It also guessed 15 times on 864 positions with no available answer. Coverage fell short of the 25% target.
+* Three new GPU models tested how several examples of the same written form help locate a match on other bones. With four references, the correct form appeared in the first five results on 161 of 171 trials, up from 130 with one reference. With six, the model made 118 correct selections in 137 accepted results. It still made 14 false selections in 125 trials where we removed the right form.
+
+**H35903.** The drawing favored 畢 (*bì*), while the rubbing favored 牛 (*niú*). Both views show a gap at the same height. None of 87 known 畢 pairs met that test. Only H35903 and two positions on H33012 retained the gap in the comparison set. Two source groups are too few to assign an exact word. The proposed sense of presenting an offering remains provisional.
+
+The local reader now shows the comparisons and five source sheets. Matching fragment outlines and neighboring signs corrected the drawing references for H26007, H26010 and H26015. No new decipherment entered the rankings.
+
+### 00:20 · The uncertain stroke on H35903
+
+Three printed views of the same sign showed no connection at any of 54 settings. The drawing showed one at 52 settings. In a controlled GPU test on known signs, marking a covered area helped preserve correct readings in both views across 25 placements. The count rose from 110 to 119 of 182. Results on intact signs did not improve. On H35903, the two views still pointed to different upper components.
+
 ## 24 December 2026
 
 ### 23:55 · The upper strokes on H35903 change with orientation
