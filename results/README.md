@@ -4,6 +4,10 @@
 
 Each study links to the measurements behind it. We test sign recognition, reading order and interpretation separately. A model can identify every sign in a line and still misunderstand the sentence.
 
+## Character discovery
+
+[The V6 study](../docs/V6.md) distinguishes modern spelling, cross-bone retrieval and detection of detached strokes. The revised spelling search matched 109 of 273 hidden examples. In a separate test, only four of 19 proposals repeated across six or more source families were correct. [Notebook 19](../notebooks/19-distinguishing-strokes.ipynb) recomputes these comparisons from [aggregate counts and anonymous group results](V6.json).
+
 ## Sign recovery on unfamiliar material
 
 The [notebooks](../notebooks/README.md) walk through the comparisons. These tests use different groups of positions. A correct first choice means that the proposed label matched the hidden catalogue label.

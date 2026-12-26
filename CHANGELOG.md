@@ -4,9 +4,22 @@
 
 Major findings and reader improvements appear here, newest first. The [research log](docs/research-log.md) covers work in progress.
 
-**Phase · Series · Patch** &nbsp; The three numbers in **V5.6.2** place it in the fifth research phase, the sixth series and the second patch. Patches restart at 1 when the topic changes or after nine updates.
+**Release names** &nbsp; V6 opens a research phase. A later milestone in the same phase will be V6.1. Routine training runs, checks and reader fixes share the next substantial update. Older releases keep their original names.
 
-[Earlier updates](#earlier-updates) · [All 109 patches](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+[Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+
+## V6 · Character discovery
+
+### Testing a possible word for division
+
+- **New words** compares the two side strokes of 分 (*fēn*, divide) with H32090. The sign recurs in ritual proposals. Its exact reading remains open.
+- **Reader and rankings** add 14 passage reviews for a total of 35. Compare H32670 with HD480 to see the difference between one count and several explicit shares.
+- **Known signs** give 109 correct modern spellings out of 273, up from 101. The uncertainty interval includes no change. On a separate test, only four of 19 matches repeated across six source families were correct.
+- **Further comparisons** show where the upper strokes on H35903 differ from 寧 (*níng*) and why two signs on H17248 should stay separate.
+
+[Study](docs/V6.md) · [Notebook 19](notebooks/19-distinguishing-strokes.ipynb) · [Measurements](results/V6.json)
+
+The [full guide](docs/patch-guide.md#v5) includes the last four V5 updates on source checks, offering lists, compound recognition and the knot on H30431.
 
 ## V5.11 · Testing the evidence for each sign
 

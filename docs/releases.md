@@ -2,16 +2,35 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V5.11.7** reads as phase 5, series 11, patch 7. The phase changes when the main research question changes. A series groups related work within that phase. Start a new series when the topic changes or after nine patches, whichever comes first. Each series starts at patch 1.
+**V6 · Character discovery** opens a new phase. A short label such as **V6.1** marks a later milestone in the same phase. Related tests, training runs and small reader fixes stay together until a result or a reader change warrants a release. A new phase starts when the project's main question changes.
+
+Labels through **V5.12.2** retain their original phase, series and patch numbers. For example, **V5.5.3** identifies phase 5, series 5, patch 3.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
 
+## V6 · Character discovery
+
+### Published milestones
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V6 | Testing the distinguishing strokes of recurring signs | Run 112 | 112 |
+
 ## V5 · Shang grammar and passage translation
+
+### V5.12 · Recognizing real compounds across inscriptions
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V5.12.2 | Testing modern character matches and the extra knot on H30431 | V5 Patch 79 | 111 |
+| V5.12.1 | Recognizing real compound signs and comparing the crossed vessel | V5 Patch 78 | 110 |
 
 ### V5.11 · Testing the evidence for each sign
 
 | Release | What changed | Original label | Run ID |
 | --- | --- | --- | --- |
+| V5.11.9 | Testing a word for division against offering lists and surviving strokes | V5 Patch 77 | 109 |
+| V5.11.8 | Recognizing different spellings and checking six readings against other bones | V5 Patch 76 | 108 |
 | V5.11.7 | A branching sign, two possible joins and a test of 6,436 known positions | V5 Patch 75 | 107 |
 | V5.11.6 | Recovering clipped signs and checking drawing locations on rubbings | V5 Patch 74 | 106 |
 | V5.11.5 | Withholding whole words and comparing the printed evidence for ritual readings | V5 Patch 73 | 105 |

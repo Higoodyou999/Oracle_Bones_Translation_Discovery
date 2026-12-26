@@ -1088,5 +1088,55 @@
     "series_title": "Testing the evidence for each sign",
     "patch": 7,
     "legacy_name": "V5 Patch 75"
+  },
+  "108": {
+    "name": "V5.11.8",
+    "phase": "Shang grammar and passage translation",
+    "title": "Recognizing different spellings and checking six readings against other bones",
+    "version": 5,
+    "series": 11,
+    "series_title": "Testing the evidence for each sign",
+    "patch": 8,
+    "legacy_name": "V5 Patch 76"
+  },
+  "109": {
+    "name": "V5.11.9",
+    "phase": "Shang grammar and passage translation",
+    "title": "Testing a word for division against offering lists and surviving strokes",
+    "version": 5,
+    "series": 11,
+    "series_title": "Testing the evidence for each sign",
+    "patch": 9,
+    "legacy_name": "V5 Patch 77"
+  },
+  "110": {
+    "name": "V5.12.1",
+    "phase": "Shang grammar and passage translation",
+    "title": "Recognizing real compound signs and comparing the crossed vessel",
+    "version": 5,
+    "series": 12,
+    "series_title": "Recognizing real compounds across inscriptions",
+    "patch": 1,
+    "legacy_name": "V5 Patch 78"
+  },
+  "111": {
+    "name": "V5.12.2",
+    "phase": "Shang grammar and passage translation",
+    "title": "Testing modern character matches and the extra knot on H30431",
+    "version": 5,
+    "series": 12,
+    "series_title": "Recognizing real compounds across inscriptions",
+    "patch": 2,
+    "legacy_name": "V5 Patch 79"
+  },
+  "112": {
+    "name": "V6",
+    "phase": "Character discovery",
+    "title": "Testing the distinguishing strokes of recurring signs",
+    "version": 6,
+    "series": 1,
+    "series_title": "Character discovery",
+    "patch": 0,
+    "legacy_name": "Run 112"
   }
 }

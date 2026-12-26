@@ -2,9 +2,9 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**109 patches across five versions** · From V1.1.1 through V5.11.7
+**114 releases across six phases** · From V1.1.1 through V6
 
-Read each label as **phase.series.patch**. The first number tracks the research question, the second groups related work and the third counts updates from 1 to 9. Find a previous label in the [release index](releases.md).
+V6 starts a new research phase. A later milestone in this phase will be V6.1. Research runs do not receive release numbers. Older labels retain the phase, series and patch format. Find a previous label in the [release index](releases.md).
 
 A **position** is one occurrence of a sign. A **reading** is a proposed way to interpret it. One reading can apply to many positions. Pinyin gives the modern Mandarin pronunciation. A plausible role in a sentence can still leave the exact character unknown.
 
@@ -12,7 +12,8 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V2 · Putting passages in order](patch-guide.md#v2) · 11 patches
 - [V3 · Predicting what a sign means](patch-guide.md#v3) · 7 patches
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
-- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 75 patches
+- [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 79 patches
+- [V6 · Character discovery](patch-guide.md#v6) · 1 milestone
 
 ## V1
 
@@ -222,6 +223,23 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V5.11.5** | Compare the rite 宜 (*yí*) and the ancestral use of 且 (*zǔ*). Inspect every high error from training without the right word, printed sheets and photographs under different lighting. [Evidence and tests](V5-Patch-73.md) |
 | **V5.11.6** | Trace the detached stroke on H32508 and H32113. Test clipped characters, wrong drawings and a misleading match to 八 (*bā*). [Evidence and tests](V5-Patch-74.md) |
 | **V5.11.7** | Inspect the lower box on H32742 and two possible joins. Learn how often the rubbing alone locates the same part and why the reading stays open. [Study](V5-Patch-75.md) |
+| **V5.11.8** | Review six passages against comparison plates. Removing examples with the same spelling left 753 correct matches out of 1,305 known cases. |
+| **V5.11.9** | Compare three related offering proposals on H32090. Inspect 140 occurrences and the difference between a detached stroke and a damaged surface. |
+
+### Recognizing real compounds across inscriptions
+
+| Release | Research and reader changes |
+| --- | --- |
+| **V5.12.1** | Find both parts of 83 out of 273 known signs. Review the crossed vessel on H3140 and a missing time expression on H12215. |
+| **V5.12.2** | Recover both parts on 94 examples and match 101 modern spellings in a separate test. Review 21 lines and inspect the extra knot on H30431. |
+
+## V6
+
+### Character discovery
+
+| Release | Research and reader changes |
+| --- | --- |
+| **V6** | Test a word for division, separate the top and base on H35903 and compare two shapes on H17248. Inspect 35 reviewed readings and the 109 modern matches on known signs. [Study](V6.md) · [Notebook](../notebooks/19-distinguishing-strokes.ipynb) |
 
 ## Further reading
 
@@ -233,4 +251,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V5.11.7. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V6. The project keeps full inscriptions, images, models and the working reader in the local research archive.

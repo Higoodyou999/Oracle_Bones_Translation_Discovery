@@ -29,21 +29,31 @@ def check_series(labels):
     for run, item in labels.items():
         major, series, patch = (item[k] for k in ("version", "series", "patch"))
         mv, sv, pv = prev
-        require((major, series, patch) in ((mv, sv, pv + 1), (mv, sv + 1, 1), (mv + 1, 1, 1)),
-                f"Release sequence at run {run}")
+        if major < 6:
+            allowed = ((mv, sv, pv + 1), (mv, sv + 1, 1), (mv + 1, 1, 1))
+            require(1 <= patch <= 9, f"Archive patch range at run {run}")
+            expected = f"V{major}.{series}.{patch}"
+        else:
+            allowed = [(mv + 1, 1, 0)]
+            if mv >= 6:
+                allowed.append((mv, 1, pv + 1))
+            expected = f"V{major}" + (f".{patch}" if patch else "")
+        require((major, series, patch) in allowed, f"Release sequence at run {run}")
         title = topics.setdefault((major, series), item["series_title"])
         require(title and title == item["series_title"], f"Series title at run {run}")
-        require(1 <= patch <= 9 and item["name"] == f"V{major}.{series}.{patch}", f"Release label at run {run}")
+        require(item["name"] == expected, f"Release label at run {run}")
         old = item["legacy_name"]
         require(old not in old_labels, f"Repeated archive label {old}")
         old_labels.add(old)
         counts[major] = counts.get(major, 0) + 1
-        require(old == f"V{major} Patch {counts[major]}", f"Archive mapping at run {run}")
+        mapping = f"V{major} Patch {counts[major]}" if major < 6 else f"Run {run}"
+        require(old == mapping, f"Archive mapping at run {run}")
         link = f"| {item['name']} | {item['title']} | {old} | {run} |"
         require(index.count(link) == 1, f"Release index at run {run}")
         prev = major, series, patch
     for major, count in counts.items():
-        require(f"#v{major}) · {count} patches" in guide, f"V{major} guide count")
+        unit = "patches" if major < 6 else ("milestone" if count == 1 else "milestones")
+        require(f"#v{major}) · {count} {unit}" in guide, f"V{major} guide count")
     for path in [ROOT / "CHANGELOG.md", *sorted((ROOT / "docs").glob("*.md"))]:
         if path.name == "releases.md":
             continue
@@ -1362,7 +1372,7 @@ def check_archive_notes(labels):
     require(d["reader"]["reference_slots"] == 3 * d["reader"]["comparisons"] == 207, "Image comparisons")
     require(d["screen"]["unmapped"] == 933 and d["screen"]["known_checks"] == 2, "Screen denominator")
     study18 = json.loads((RESULTS / "V5-Patch-75.json").read_text(encoding="utf8"))
-    require(len(notebooks) == 18 and labels["107"]["name"] == study18["release"], "Notebook 18")
+    require(len(notebooks) == 19 and labels["107"]["name"] == study18["release"], "Notebook 18")
     require(sum(map(sum, study18["optimization"]["steps"].values())) == study18["optimization"]["updates"]
             == 65250 and study18["optimization"]["fits"] == 15, "GPU studies for the lower enclosure")
     known18 = study18["knownAndOpen"]
@@ -1389,6 +1399,30 @@ def check_archive_notes(labels):
             and p18["matched"] == known18["measured"]["all"]["joint"]["correct"] == 6066
             and known18["observations"]["hadLongFlag"] < study18["rule"]["minimumLongFamilies"]
             and study18["new_readings"] == study18["translation_rewrites"] == 0, "Passage scores and limits")
+    v6 = json.loads((RESULTS / "V6.json").read_text(encoding="utf8"))
+    require(v6["release"] == labels["112"]["name"] == "V6" and v6["public_notebooks"] == len(notebooks),
+            "Character discovery milestone")
+    change = v6["modern"]["history"]["previous"]
+    require(change["old"] + change["gained"] - change["lost"] == change["now"] == 109
+            and change["interval"][0] < 0 < change["interval"][1], "V6 spelling comparison")
+    stroke = v6["stroke"]
+    require(sum(map(sum, stroke["held"])) == 1774 and sum(stroke["held"][3]) == 59
+            and stroke["held"][3][3] == 11 and sum(row[3] for row in stroke["held"]) == 40
+            and stroke["overlap"] == 0, "V6 stroke measurements")
+    for key, rows in v6["group_rows"].items():
+        require(len(rows) == 82 and all(len(row) == len(v6["group_fields"]) for row in rows),
+                f"Complete V6 group measurements for {key}")
+        repeated = [r for r in rows if r[4] >= 6]
+        robust = [r for r in repeated if r[6] and r[7] == 5 and r[8] == 4]
+        require(not any(r[5] >= 8 for r in robust), f"Unexpected strict V6 match in {key}")
+        if key == "periods":
+            require(len(repeated) == 19 and sum(r[3] for r in repeated) == 4 and len(robust) == 15,
+                    "V6 repeated and robust matches")
+        if key == "periods-omitted":
+            require(len(robust) == 11 and not any(r[3] for r in rows), "V6 hidden answers")
+    require(v6["case"]["dual"] == 8 and v6["case"]["bothLong"] == 5
+            and v6["ritual_frames"]["remainingLong"]["sources"] == 27 and v6["accepted_readings"] == 0,
+            "V6 source counts and decision")
     for i, path in enumerate(notebooks, 1):
         book = json.loads(path.read_text(encoding="utf8"))
         cells = book["cells"]
@@ -1457,7 +1491,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 109 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 114 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -1695,7 +1729,7 @@ def main():
     require(chart_path.read_text(encoding="utf-8") == context, "Rebuild the context chart with --render")
     ElementTree.parse(chart_path)
     guide = (ROOT / "docs/patch-guide.md").read_text(encoding="utf-8")
-    listed = re.findall(r"^\| \*\*(V\d+\.\d+\.[1-9])\*\* \|", guide, re.M)
+    listed = re.findall(r"^\| \*\*(V\d+(?:\.\d+){0,2})\*\* \|", guide, re.M)
     require(sorted(listed) == sorted(entry["name"] for entry in labels.values()), "Patch guide coverage")
     check_patch_23(labels)
     check_patch_24(labels)

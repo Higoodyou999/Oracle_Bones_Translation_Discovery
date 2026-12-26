@@ -4,6 +4,16 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 26 December 2026
+
+### V6 · Character discovery
+
+The final V5 work on offering totals and compounded signs led to a stricter test. Two rubbing models learned which short strokes occur beside a central mark. They recognized 11 of 59 two-sided controls. On H32090 the positions with apparent extra strokes in the drawings differed from those in the rubbings. Checking wider views exposed other marks and damage.
+
+A separate search ranked 分 (*fēn*) first on average across periods. The answer changed when a period or source series was omitted. We also tested how often known signs produced misleading agreement. The finding justified keeping the reading open. [Study](V6.md) · [Notebook](../notebooks/19-distinguishing-strokes.ipynb)
+
+Future entries group related work by research result. Experimental runs retain local identifiers for reproduction.
+
 ## 25 December 2026
 
 ### 23:06 · A sign, a pair and the limit of a shape match

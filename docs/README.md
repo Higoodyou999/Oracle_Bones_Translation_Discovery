@@ -4,6 +4,10 @@
 
 Follow work in progress in the [research log](research-log.md), browse the [full patch guide](patch-guide.md) or read the [notebook series](../notebooks/README.md). **H** and **HD** numbers identify catalogue records. A square (□) marks an open position in a transcription. Pinyin gives a modern Mandarin reading where one is available.
 
+## Character discovery
+
+[The H32090 study](V6.md) tests the proposal 分 (*fēn*, divide) against known strokes, different reference collections and other offering lists. [Notebook 19](../notebooks/19-distinguishing-strokes.ipynb) follows the same decision using published counts.
+
 ## From a sign to a Chinese character
 
 The [notebooks](../notebooks/README.md) give the methods and examples. These studies contain the counts behind them.
