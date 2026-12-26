@@ -27,6 +27,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [17 · Reading a detached stroke on two bones](17-rubbing-components.ipynb) | Recalculate the gain by source family, compare displaced marks with wrong rubbings and follow the two strongest examples back to their grammar. |
 | [18 · Reading a sign above an enclosure](18-lower-enclosures.ipynb) | Compare known readings on unfamiliar bones, estimate variation across families and distinguish a measured box from a proposed word. |
 | [19 · A single stroke changes the reading](19-distinguishing-strokes.ipynb) | Test the two side marks of 分 (*fēn*), compare 82 known sign groups and separate a ritual role from a word. |
+| [20 · Testing a reading against its strongest alternatives](20-testing-a-reading.ipynb) | Review the earlier transcription of H32090, count paired scans once and test the crossing on H3140 using [aggregate measurements](../results/V6-reading-review.json). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[The reading review](../docs/reading-review.md) · [Notebook 20](../notebooks/20-testing-a-reading.ipynb) uses [source counts and test matrices](V6-reading-review.json) to distinguish a missing entry from an unknown reading. Its H32090 decision supersedes the earlier study.
+
 [The V6 study](../docs/V6.md) distinguishes modern spelling, cross-bone retrieval and detection of detached strokes. The revised spelling search matched 109 of 273 hidden examples. In a separate test, only four of 19 proposals repeated across six or more source families were correct. [Notebook 19](../notebooks/19-distinguishing-strokes.ipynb) recomputes these comparisons from [aggregate counts and anonymous group results](V6.json).
 
 ## Sign recovery on unfamiliar material

@@ -237,6 +237,8 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 
 ### Character discovery
 
+[Later V6 evidence review](reading-review.md) · H32090 moved into earlier readings. [Notebook 20](../notebooks/20-testing-a-reading.ipynb) explains the change and the limits of the H3140 comparison.
+
 | Release | Research and reader changes |
 | --- | --- |
 | **V6** | Test a word for division, separate the top and base on H35903 and compare two shapes on H17248. Inspect 35 reviewed readings and the 109 modern matches on known signs. [Study](V6.md) · [Notebook](../notebooks/19-distinguishing-strokes.ipynb) |

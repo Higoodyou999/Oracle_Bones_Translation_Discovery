@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[The reading review](reading-review.md) explains why an earlier transcription of H32090 changed the discovery shortlist. [Notebook 20](../notebooks/20-testing-a-reading.ipynb) walks through the source counts, duplicate checks, reading order and vessel comparison.
+
 [The H32090 study](V6.md) tests the proposal 分 (*fēn*, divide) against known strokes, different reference collections and other offering lists. [Notebook 19](../notebooks/19-distinguishing-strokes.ipynb) follows the same decision using published counts.
 
 ## From a sign to a Chinese character

@@ -1,0 +1,365 @@
+{
+  "release": "V6",
+  "study": "Reading review",
+  "public_notebooks": 20,
+  "status": {
+    "case": "H32090",
+    "historical_proposal": "分",
+    "earlier_transcription": "升",
+    "prior_checks": [
+      2,
+      5
+    ],
+    "candidate_active": false,
+    "new_words_verified": 0,
+    "observation": "A prior transcription precludes a novelty claim. The sense in the ritual passage is still debated."
+  },
+  "coverage": {
+    "positions": 1941,
+    "eligible": 612,
+    "groups": 188,
+    "family_histogram": [
+      [
+        1,
+        133
+      ],
+      [
+        2,
+        27
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        3
+      ],
+      [
+        5,
+        3
+      ],
+      [
+        6,
+        2
+      ],
+      [
+        7,
+        3
+      ],
+      [
+        8,
+        1
+      ],
+      [
+        9,
+        2
+      ],
+      [
+        12,
+        1
+      ],
+      [
+        13,
+        1
+      ],
+      [
+        18,
+        1
+      ],
+      [
+        19,
+        1
+      ],
+      [
+        34,
+        1
+      ]
+    ],
+    "threshold": 8,
+    "dispositions": {
+      "previous transcription or proposals": 2,
+      "animal comparisons already discussed or overlapping": 3,
+      "possible person, place or office": 2,
+      "diviner position": 1
+    }
+  },
+  "localization": {
+    "held_windows": 48,
+    "vision_middle": 4,
+    "vision_complete": 2,
+    "geometry_middle": 39,
+    "geometry_complete": 35,
+    "automatic_acceptances": 0,
+    "removed_target_false_acceptances": 1,
+    "private_scans": 1398,
+    "families_original": 1308,
+    "families_reviewed": 1306
+  },
+  "repeat_review": {
+    "reference_pairs": 63,
+    "first": 63,
+    "accepted": 62,
+    "other_pairs": 3906,
+    "other_accepted": 0,
+    "wide_shortlist": 15194,
+    "wide_above": 309,
+    "already_grouped": 250,
+    "rejected_after_review": 1,
+    "reference_only_links": 1,
+    "additional_links": 59,
+    "removed_counts": 58,
+    "prior_units": 16750,
+    "updated_units": 16692,
+    "conservative_units": 16691
+  },
+  "spelling": {
+    "steps_per_model": [
+      2500,
+      2500
+    ],
+    "crops": {
+      "test": 765,
+      "dev": 288,
+      "fit": 2079
+    },
+    "families": {
+      "test": 575,
+      "dev": 224,
+      "fit": 1513
+    },
+    "class_order": [
+      "single",
+      "combined",
+      "separate"
+    ],
+    "tables": {
+      "size": [
+        [
+          38,
+          68,
+          149
+        ],
+        [
+          36,
+          70,
+          149
+        ],
+        [
+          22,
+          31,
+          202
+        ]
+      ],
+      "shape-both": [
+        [
+          197,
+          40,
+          18
+        ],
+        [
+          85,
+          61,
+          109
+        ],
+        [
+          20,
+          2,
+          233
+        ]
+      ],
+      "rows-both": [
+        [
+          186,
+          47,
+          22
+        ],
+        [
+          87,
+          73,
+          95
+        ],
+        [
+          25,
+          9,
+          221
+        ]
+      ],
+      "rubbing": [
+        [
+          182,
+          44,
+          29
+        ],
+        [
+          86,
+          67,
+          102
+        ],
+        [
+          26,
+          13,
+          216
+        ]
+      ],
+      "drawing": [
+        [
+          213,
+          26,
+          16
+        ],
+        [
+          79,
+          72,
+          104
+        ],
+        [
+          19,
+          0,
+          236
+        ]
+      ],
+      "both": [
+        [
+          213,
+          29,
+          13
+        ],
+        [
+          87,
+          58,
+          110
+        ],
+        [
+          21,
+          1,
+          233
+        ]
+      ]
+    },
+    "one_box": [
+      [
+        223,
+        32
+      ],
+      [
+        138,
+        117
+      ]
+    ],
+    "one_box_fifty": [
+      1,
+      21
+    ],
+    "cutoffs": [
+      null,
+      null
+    ],
+    "correct_interval": [
+      0.6183,
+      0.7006
+    ]
+  },
+  "stroke": {
+    "headings": [
+      "n",
+      "cap",
+      "upper_drawing",
+      "upper_rubbing",
+      "upper_both",
+      "upper_and_lower_both"
+    ],
+    "held": {
+      "不": [
+        760,
+        724,
+        14,
+        13,
+        4,
+        1
+      ],
+      "五": [
+        183,
+        182,
+        0,
+        4,
+        0,
+        0
+      ],
+      "午": [
+        228,
+        222,
+        1,
+        4,
+        0,
+        0
+      ],
+      "商": [
+        72,
+        72,
+        1,
+        2,
+        0,
+        0
+      ],
+      "帝": [
+        61,
+        61,
+        51,
+        40,
+        39,
+        18
+      ],
+      "辛": [
+        400,
+        400,
+        6,
+        19,
+        3,
+        0
+      ]
+    },
+    "previously_seen": {
+      "五": [
+        12,
+        12,
+        1,
+        1,
+        1,
+        0
+      ],
+      "五十": [
+        19,
+        19,
+        0,
+        3,
+        0,
+        0
+      ],
+      "五百": [
+        2,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "五千": [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+      ]
+    },
+    "open_vessel": [
+      4,
+      4,
+      4,
+      3,
+      3,
+      0
+    ]
+  }
+}

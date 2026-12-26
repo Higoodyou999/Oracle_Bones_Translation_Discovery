@@ -10,9 +10,18 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### A published reading changes the shortlist
+
+- H32090 moved to earlier readings. A printed transcription uses 升 (*shēng*) in the corresponding passage. The ritual sense is still open.
+- Eight frequent sign groups received a source review. None qualifies as a new ordinary word. The crossed vessel on H3140 remains an open comparison.
+- Two more pairs of scans in the recent search count together. The 1,398 scans represent at most 1,306 source groups.
+- The reader shows the extra line in the crossing alongside known signs and a broken edge that can fool the detector.
+
+[Evidence and page references](docs/reading-review.md) · [Notebook 20](notebooks/20-testing-a-reading.ipynb) · [Measurements](results/V6-reading-review.json)
+
 ### Testing a possible word for division
 
-- **New words** compares the two side strokes of 分 (*fēn*, divide) with H32090. The sign recurs in ritual proposals. Its exact reading remains open.
+- The original **New words** comparison tested two side strokes of 分 (*fēn*, divide) on H32090. The later source review above supersedes its discovery status.
 - **Reader and rankings** add 14 passage reviews for a total of 35. Compare H32670 with HD480 to see the difference between one count and several explicit shares.
 - **Known signs** give 109 correct modern spellings out of 273, up from 101. The uncertainty interval includes no change. On a separate test, only four of 19 matches repeated across six source families were correct.
 - **Further comparisons** show where the upper strokes on H35903 differ from 寧 (*níng*) and why two signs on H17248 should stay separate.

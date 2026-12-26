@@ -4,6 +4,14 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 27 December 2026
+
+### V6 · Reviewing the origin of a reading
+
+We traced an earlier reference to H32090 by the order of the ritual terms and quantities. The editor printed 升 (*shēng*). The date differs by one stem. We preserved that disagreement and retired the forked sign from the discovery queue.
+
+Adding spatial information recovered 35 of 48 complete five-position paths in a held-out comparison. The strict filter still accepted a false location when the correct sign was removed. In a separate trial, two GPU models correctly identified just one of 21 combined 五十 (*wǔshí*) spellings in single boxes. Both failures restrict what we can infer from H3140. [Source details and limits](reading-review.md) · [Notebook 20](../notebooks/20-testing-a-reading.ipynb)
+
 ## 26 December 2026
 
 ### V6 · Character discovery

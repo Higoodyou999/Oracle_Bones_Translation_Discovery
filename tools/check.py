@@ -1372,7 +1372,7 @@ def check_archive_notes(labels):
     require(d["reader"]["reference_slots"] == 3 * d["reader"]["comparisons"] == 207, "Image comparisons")
     require(d["screen"]["unmapped"] == 933 and d["screen"]["known_checks"] == 2, "Screen denominator")
     study18 = json.loads((RESULTS / "V5-Patch-75.json").read_text(encoding="utf8"))
-    require(len(notebooks) == 19 and labels["107"]["name"] == study18["release"], "Notebook 18")
+    require(len(notebooks) >= 19 and labels["107"]["name"] == study18["release"], "Notebook 18")
     require(sum(map(sum, study18["optimization"]["steps"].values())) == study18["optimization"]["updates"]
             == 65250 and study18["optimization"]["fits"] == 15, "GPU studies for the lower enclosure")
     known18 = study18["knownAndOpen"]
@@ -1400,7 +1400,7 @@ def check_archive_notes(labels):
             and known18["observations"]["hadLongFlag"] < study18["rule"]["minimumLongFamilies"]
             and study18["new_readings"] == study18["translation_rewrites"] == 0, "Passage scores and limits")
     v6 = json.loads((RESULTS / "V6.json").read_text(encoding="utf8"))
-    require(v6["release"] == labels["112"]["name"] == "V6" and v6["public_notebooks"] == len(notebooks),
+    require(v6["release"] == labels["112"]["name"] == "V6" and v6["public_notebooks"] == 19,
             "Character discovery milestone")
     change = v6["modern"]["history"]["previous"]
     require(change["old"] + change["gained"] - change["lost"] == change["now"] == 109
@@ -1423,6 +1423,37 @@ def check_archive_notes(labels):
     require(v6["case"]["dual"] == 8 and v6["case"]["bothLong"] == 5
             and v6["ritual_frames"]["remainingLong"]["sources"] == 27 and v6["accepted_readings"] == 0,
             "V6 source counts and decision")
+    review = json.loads((RESULTS / "V6-reading-review.json").read_text(encoding="utf8"))
+    require(review["release"] == "V6" and review["public_notebooks"] == len(notebooks) == 20,
+            "Reading review notebook")
+    decision = review["status"]
+    require(decision["prior_checks"] == [v6["checked"], v6["required"]]
+            and decision["earlier_transcription"] == "升" and not decision["candidate_active"]
+            and decision["new_words_verified"] == 0, "Published reading status")
+    scope = review["coverage"]
+    histogram = dict(scope["family_histogram"])
+    require(sum(histogram.values()) == scope["groups"] == 188
+            and sum(n for k, n in histogram.items() if k >= scope["threshold"])
+            == sum(scope["dispositions"].values()) == 8, "Screened families")
+    copies = review["repeat_review"]
+    require(copies["wide_above"] - copies["already_grouped"] - copies["rejected_after_review"]
+            + copies["reference_only_links"] == copies["additional_links"] == 59
+            and copies["prior_units"] - copies["updated_units"] == copies["removed_counts"] == 58,
+            "Links and distinct physical groups")
+    paths = review["localization"]
+    require(paths["geometry_complete"] == 35 and paths["geometry_middle"] == 39
+            and paths["families_original"] - paths["families_reviewed"] == 2
+            and paths["removed_target_false_acceptances"] == 1, "Localization controls")
+    shape = review["spelling"]
+    for name, matrix in shape["tables"].items():
+        require([sum(row) for row in matrix] == [255] * 3, f"Matched controls for {name}")
+    require(sum(row[j] for j, row in enumerate(shape["tables"]["both"])) == 504
+            and shape["one_box_fifty"] == [1, 21] and shape["cutoffs"] == [None, None],
+            "Boundary test and withheld spelling")
+    stroke_test = review["stroke"]
+    require(sum(row[0] for row in stroke_test["held"].values()) == 1704
+            and stroke_test["held"]["五"][4] == 0 and stroke_test["held"]["帝"][4] == 39
+            and stroke_test["open_vessel"][4:] == [3, 0], "Paired stroke comparison")
     for i, path in enumerate(notebooks, 1):
         book = json.loads(path.read_text(encoding="utf8"))
         cells = book["cells"]
