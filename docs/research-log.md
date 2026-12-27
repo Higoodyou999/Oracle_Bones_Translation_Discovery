@@ -4,6 +4,18 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 28 December 2026
+
+### V6 · Rare signs on incomplete lines
+
+The expanded inventory covers 841 spellings. Rare recovery on the original held-out comparison rose from 270 of 363 with 496 labels to 292 of 363. After correcting a masking difference on H35459 and H35536, no unresolved position passed the strict screen. The apparent five-sign gain in Huayuanzhuang East came from one set connected through shared images.
+
+The next check hid known signs on lines containing real gaps. The cross-bone model recovered 270 of 371 rare examples, up from 269. Across all 8,171 positions it made 157 wrong rare calls, up from 145. A model trained with extra weight for rare answers recovered 283 of 371 but made 200 wrong rare calls. No replacement qualified.
+
+The H4493 and H8032 drawings found one another first. A possible gap reverses the grammatical preference between 宜 (*yí*) and 燎 (*liáo*). All 26 known 宜 and all 57 known 尞 used as visual controls matched their own references more closely than H4493 did. A name remains possible. The two ordinary-word priorities are H32742 and H3140. Neither has a confirmed modern translation.
+
+[Study](rare-readings.md) · [Notebook 25](../notebooks/25-rare-readings.ipynb) · [Measurements](../results/V6-rare-readings.json)
+
 ## 27 December 2026
 
 ### V6 · Components, uncertain training labels and meanings

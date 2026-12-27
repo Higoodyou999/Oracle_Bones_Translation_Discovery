@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Rare signs in passages with real gaps](rare-readings.md) follows the competing readings of H4493. [Notebook 25](../notebooks/25-rare-readings.ipynb) tests 8,171 known positions beside unresolved signs and measures how much evidence the same images contribute to different answers.
+
 [One sign, two meanings](meaning-checks.md) follows 祀 (*sì*) from an offering to a king’s year count. [Notebook 24](../notebooks/24-meaning-checks.ipynb) tests the effect of one ambiguous training label, missing answers, surface damage and repeated wording.
 
 [The risk of counting the same evidence twice](repeated-references.md) traces a proposed verb on H9055, the repeated use of a reference image and a date that entered a ritual training set. [Notebook 23](../notebooks/23-repeated-references.ipynb) works through the tests and the cost of stricter evidence.

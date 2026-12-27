@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Rare signs in passages with real gaps
+
+- Added a separate test of 8,171 known positions from lines with unresolved signs. The joint model recovered 7,500. One extra rare answer came with 12 more incorrect rare guesses.
+- Found that H35459 and H35536 repeat one sentence. Updating the comparison rule removed two apparent successes. H4493 remains unresolved between 宜 (*yí*), 燎 (*liáo*) and other possibilities.
+- Reorganized the local reader around two research priorities, with a plate ranking for each proposed reading, paired images, context checks and documented findspots where available.
+
+[Study notes](docs/rare-readings.md) · [Notebook 25](notebooks/25-rare-readings.ipynb) · [Measurements](results/V6-rare-readings.json)
+
 ### A year count mistaken for a ritual
 
 - Revised 18 passage explanations, including the reading of 祀 (*sì*) on H35368 and the ending of the hunt on HD259. The local reader now shows the proposed parts of 19 images and adds warnings on 93 passages near uncertain edges.

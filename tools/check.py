@@ -1795,6 +1795,11 @@ def main():
     else:
         from meaning_checks import check as check_meanings
     check_meanings()
+    if __package__:
+        from .rare_readings import check as check_rare_readings
+    else:
+        from rare_readings import check as check_rare_readings
+    check_rare_readings()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

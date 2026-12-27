@@ -1,0 +1,1516 @@
+{
+  "release": "V6",
+  "public_notebooks": 25,
+  "new_translations": 0,
+  "rank_promotions": 0,
+  "interpretation": "Masked sign recovery and conditional comparisons. Both proposed readings remain unverified. No raw images or transcriptions.",
+  "vocabulary": {
+    "previous": 496,
+    "added": 345,
+    "current": 841
+  },
+  "splits": {
+    "fit": [
+      35447,
+      5107
+    ],
+    "development": [
+      5527,
+      792
+    ],
+    "secondStageFit": [
+      3864,
+      554
+    ],
+    "secondStageSelection": [
+      1663,
+      238
+    ]
+  },
+  "main": {
+    "positions": 8082,
+    "sourceGroups": 1175,
+    "rare": 363,
+    "rareTypes": 163,
+    "rareNoRepeat": 360,
+    "form": 66,
+    "extra": 96,
+    "models": {
+      "base": {
+        "top1": 7646,
+        "rare": 291,
+        "rareFive": 332,
+        "rareIncorrect": 70,
+        "rareTypes": 140,
+        "repeatFree": 289,
+        "form": 28,
+        "extra": 38,
+        "extraIncorrect": 60,
+        "scoreAtLeast095": 5438,
+        "wrongAtLeast095": 13,
+        "yi": 10,
+        "liao": 41
+      },
+      "solo": {
+        "top1": 7651,
+        "rare": 287,
+        "rareFive": 336,
+        "rareIncorrect": 71,
+        "rareTypes": 139,
+        "repeatFree": 285,
+        "form": 28,
+        "extra": 42,
+        "extraIncorrect": 66
+      },
+      "quiet": {
+        "top1": 7648,
+        "rare": 290,
+        "rareFive": 337,
+        "rareIncorrect": 76,
+        "rareTypes": 139,
+        "repeatFree": 288,
+        "form": 28,
+        "extra": 43,
+        "extraIncorrect": 64
+      },
+      "together": {
+        "top1": 7655,
+        "rare": 292,
+        "rareFive": 337,
+        "rareIncorrect": 70,
+        "rareTypes": 139,
+        "repeatFree": 290,
+        "form": 28,
+        "extra": 43,
+        "extraIncorrect": 64,
+        "scoreAtLeast095": 6468,
+        "wrongAtLeast095": 37,
+        "yi": 10,
+        "liao": 40
+      }
+    },
+    "rareChange": {
+      "n": 363,
+      "groups": 280,
+      "gains": 3,
+      "losses": 2,
+      "delta": 0.002755,
+      "range": [
+        -0.008523,
+        0.014535
+      ],
+      "groupDelta": 0.003571
+    },
+    "rareGroupHistogram": [
+      {
+        "size": 1,
+        "gain": 0,
+        "loss": 0,
+        "groups": 223
+      },
+      {
+        "size": 1,
+        "gain": 0,
+        "loss": 1,
+        "groups": 2
+      },
+      {
+        "size": 1,
+        "gain": 1,
+        "loss": 0,
+        "groups": 3
+      },
+      {
+        "size": 2,
+        "gain": 0,
+        "loss": 0,
+        "groups": 37
+      },
+      {
+        "size": 3,
+        "gain": 0,
+        "loss": 0,
+        "groups": 10
+      },
+      {
+        "size": 4,
+        "gain": 0,
+        "loss": 0,
+        "groups": 2
+      },
+      {
+        "size": 5,
+        "gain": 0,
+        "loss": 0,
+        "groups": 1
+      },
+      {
+        "size": 7,
+        "gain": 0,
+        "loss": 0,
+        "groups": 1
+      },
+      {
+        "size": 11,
+        "gain": 0,
+        "loss": 0,
+        "groups": 1
+      }
+    ],
+    "eligibleLinks": {
+      "n": 363,
+      "correct": 167,
+      "usable": 273,
+      "usableCorrect": 117,
+      "high": 39,
+      "highCorrect": 35
+    },
+    "strictAccepted": 653,
+    "strictIncorrect": 0,
+    "strictRare": 2,
+    "strictUnfamiliar": 0,
+    "reuse": {
+      "all": {
+        "links": 6826,
+        "rareLinks": 273,
+        "top": 7655,
+        "rare": 292,
+        "rareWrong": 70,
+        "blocks": 129,
+        "largest": 52,
+        "changed": 5,
+        "withOldFallback": 292
+      },
+      "onePartner": {
+        "links": 584,
+        "rareLinks": 16,
+        "top": 7650,
+        "rare": 290,
+        "rareWrong": 75,
+        "blocks": 270,
+        "largest": 11,
+        "changed": 7,
+        "withOldFallback": 291
+      },
+      "oneUse": {
+        "links": 467,
+        "rareLinks": 8,
+        "top": 7650,
+        "rare": 290,
+        "rareWrong": 75,
+        "blocks": 273,
+        "largest": 11,
+        "changed": 7,
+        "withOldFallback": 291
+      },
+      "mutualOne": {
+        "links": 252,
+        "rareLinks": 13,
+        "top": 7648,
+        "rare": 290,
+        "rareWrong": 76,
+        "blocks": 268,
+        "largest": 11,
+        "changed": 7,
+        "withOldFallback": 292
+      },
+      "opposite": {
+        "links": 7423,
+        "rareLinks": 309,
+        "top": 7646,
+        "rare": 289,
+        "rareWrong": 74,
+        "blocks": 44,
+        "largest": 309,
+        "changed": 2,
+        "rarePeers": 28,
+        "rareSame": 19
+      }
+    },
+    "linkedHistogram": [
+      {
+        "sourceGroups": 1,
+        "size": 1,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 74
+      },
+      {
+        "sourceGroups": 1,
+        "size": 2,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 8
+      },
+      {
+        "sourceGroups": 2,
+        "size": 2,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 18
+      },
+      {
+        "sourceGroups": 2,
+        "size": 2,
+        "gain": 1,
+        "loss": 0,
+        "blocks": 2
+      },
+      {
+        "sourceGroups": 2,
+        "size": 3,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 4
+      },
+      {
+        "sourceGroups": 3,
+        "size": 3,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 3
+      },
+      {
+        "sourceGroups": 3,
+        "size": 4,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 2
+      },
+      {
+        "sourceGroups": 3,
+        "size": 6,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 4,
+        "size": 4,
+        "gain": 0,
+        "loss": 1,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 4,
+        "size": 5,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 4,
+        "size": 5,
+        "gain": 1,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 4,
+        "size": 7,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 5,
+        "size": 5,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 5,
+        "size": 6,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 2
+      },
+      {
+        "sourceGroups": 6,
+        "size": 6,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 2
+      },
+      {
+        "sourceGroups": 7,
+        "size": 9,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 8,
+        "size": 12,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 9,
+        "size": 12,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 10,
+        "size": 14,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 10,
+        "size": 16,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 11,
+        "size": 16,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 11,
+        "size": 17,
+        "gain": 0,
+        "loss": 1,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 23,
+        "size": 52,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      }
+    ],
+    "trainingReferences": {
+      "weighted": {
+        "all": 7623,
+        "recovered": 294,
+        "five": 333,
+        "wrongRare": 102,
+        "newHits": 26
+      },
+      "adjusted": {
+        "all": 7612,
+        "recovered": 252,
+        "five": 324,
+        "wrongRare": 21,
+        "newHits": 24
+      },
+      "natural": {
+        "all": 7665,
+        "recovered": 282,
+        "five": 333,
+        "wrongRare": 54,
+        "newHits": 28
+      }
+    },
+    "twoSided": {
+      "n": 576,
+      "wrong": 3,
+      "rare": 2,
+      "rareWrong": 0,
+      "unfamiliar": 0,
+      "absent": 0,
+      "pairs": 288,
+      "wrongPairs": 3
+    }
+  },
+  "transfer": {
+    "positions": 652,
+    "sourceGroups": 30,
+    "rare": 43,
+    "rareTypes": 17,
+    "rareNoRepeat": 41,
+    "form": 40,
+    "extra": 18,
+    "models": {
+      "base": {
+        "top1": 565,
+        "rare": 30,
+        "rareFive": 40,
+        "rareIncorrect": 16,
+        "rareTypes": 15,
+        "repeatFree": 28,
+        "form": 16,
+        "extra": 6,
+        "extraIncorrect": 11,
+        "scoreAtLeast095": 205,
+        "wrongAtLeast095": 0,
+        "yi": 0,
+        "liao": 0
+      },
+      "solo": {
+        "top1": 567,
+        "rare": 33,
+        "rareFive": 41,
+        "rareIncorrect": 21,
+        "rareTypes": 15,
+        "repeatFree": 31,
+        "form": 16,
+        "extra": 5,
+        "extraIncorrect": 12
+      },
+      "quiet": {
+        "top1": 567,
+        "rare": 33,
+        "rareFive": 41,
+        "rareIncorrect": 19,
+        "rareTypes": 15,
+        "repeatFree": 31,
+        "form": 17,
+        "extra": 6,
+        "extraIncorrect": 12
+      },
+      "together": {
+        "top1": 572,
+        "rare": 35,
+        "rareFive": 41,
+        "rareIncorrect": 16,
+        "rareTypes": 15,
+        "repeatFree": 33,
+        "form": 17,
+        "extra": 6,
+        "extraIncorrect": 11,
+        "scoreAtLeast095": 342,
+        "wrongAtLeast095": 2,
+        "yi": 0,
+        "liao": 0
+      }
+    },
+    "rareChange": {
+      "n": 43,
+      "groups": 15,
+      "gains": 5,
+      "losses": 0,
+      "delta": 0.116279,
+      "range": [
+        0.038949,
+        0.241379
+      ],
+      "groupDelta": 0.147222
+    },
+    "rareGroupHistogram": [
+      {
+        "size": 1,
+        "gain": 0,
+        "loss": 0,
+        "groups": 6
+      },
+      {
+        "size": 1,
+        "gain": 1,
+        "loss": 0,
+        "groups": 1
+      },
+      {
+        "size": 2,
+        "gain": 0,
+        "loss": 0,
+        "groups": 2
+      },
+      {
+        "size": 2,
+        "gain": 1,
+        "loss": 0,
+        "groups": 1
+      },
+      {
+        "size": 3,
+        "gain": 0,
+        "loss": 0,
+        "groups": 1
+      },
+      {
+        "size": 3,
+        "gain": 1,
+        "loss": 0,
+        "groups": 1
+      },
+      {
+        "size": 4,
+        "gain": 1,
+        "loss": 0,
+        "groups": 1
+      },
+      {
+        "size": 8,
+        "gain": 1,
+        "loss": 0,
+        "groups": 1
+      },
+      {
+        "size": 12,
+        "gain": 0,
+        "loss": 0,
+        "groups": 1
+      }
+    ],
+    "eligibleLinks": {
+      "n": 43,
+      "correct": 17,
+      "usable": 40,
+      "usableCorrect": 16,
+      "high": 0,
+      "highCorrect": 0
+    },
+    "strictAccepted": 39,
+    "strictIncorrect": 0,
+    "strictRare": 0,
+    "strictUnfamiliar": 0,
+    "reuse": {
+      "all": {
+        "links": 611,
+        "rareLinks": 40,
+        "top": 572,
+        "rare": 35,
+        "rareWrong": 16,
+        "blocks": 2,
+        "largest": 42,
+        "changed": 1,
+        "withOldFallback": 34
+      },
+      "onePartner": {
+        "links": 60,
+        "rareLinks": 1,
+        "top": 566,
+        "rare": 33,
+        "rareWrong": 19,
+        "blocks": 14,
+        "largest": 12,
+        "changed": 3,
+        "withOldFallback": 30
+      },
+      "oneUse": {
+        "links": 12,
+        "rareLinks": 0,
+        "top": 567,
+        "rare": 33,
+        "rareWrong": 19,
+        "blocks": 15,
+        "largest": 12,
+        "changed": 3,
+        "withOldFallback": 30
+      },
+      "mutualOne": {
+        "links": 10,
+        "rareLinks": 0,
+        "top": 567,
+        "rare": 33,
+        "rareWrong": 19,
+        "blocks": 15,
+        "largest": 12,
+        "changed": 3,
+        "withOldFallback": 30
+      },
+      "opposite": {
+        "links": 607,
+        "rareLinks": 41,
+        "top": 566,
+        "rare": 32,
+        "rareWrong": 18,
+        "blocks": 8,
+        "largest": 19,
+        "changed": 2,
+        "rarePeers": 28,
+        "rareSame": 14
+      }
+    },
+    "linkedHistogram": [
+      {
+        "sourceGroups": 1,
+        "size": 1,
+        "gain": 0,
+        "loss": 0,
+        "blocks": 1
+      },
+      {
+        "sourceGroups": 14,
+        "size": 42,
+        "gain": 5,
+        "loss": 0,
+        "blocks": 1
+      }
+    ],
+    "trainingReferences": {
+      "weighted": {
+        "all": 545,
+        "recovered": 32,
+        "five": 41,
+        "wrongRare": 32,
+        "newHits": 15
+      },
+      "adjusted": {
+        "all": 547,
+        "recovered": 25,
+        "five": 38,
+        "wrongRare": 8,
+        "newHits": 15
+      },
+      "natural": {
+        "all": 556,
+        "recovered": 28,
+        "five": 41,
+        "wrongRare": 17,
+        "newHits": 15
+      }
+    },
+    "twoSided": {
+      "n": 34,
+      "wrong": 0,
+      "rare": 0,
+      "rareWrong": 0,
+      "unfamiliar": 0,
+      "absent": 0,
+      "pairs": 17,
+      "wrongPairs": 0
+    }
+  },
+  "method": "Base uses one plate. Solo recalibrates that plate. Quiet disables the second source in the paired fit. Together is the revised joint model. Repeat-free counts exclude visible answers in either input.",
+  "initialRare": [
+    270,
+    284,
+    291
+  ],
+  "short": {
+    "n": 988,
+    "rare": 70,
+    "base": 44,
+    "together": 43
+  },
+  "absent": {
+    "positions": 224,
+    "high": 3,
+    "wrong": 3,
+    "strict": 0
+  },
+  "grammar": {
+    "initial": 3293,
+    "qualified": 2826,
+    "rare": 87,
+    "contexts": {
+      "first": {
+        "first": 1212,
+        "rare": 8
+      },
+      "last": {
+        "first": 1175,
+        "rare": 12
+      },
+      "mean": {
+        "first": 1514,
+        "rare": 16
+      },
+      "geo": {
+        "first": 1697,
+        "rare": 12
+      },
+      "pooled": {
+        "first": 1712,
+        "rare": 14
+      },
+      "tampered": {
+        "first": 696,
+        "rare": 3
+      }
+    },
+    "moves": {
+      "n": 87,
+      "gains": 11,
+      "losses": 5,
+      "bothMiss": 2,
+      "allHit": 0
+    },
+    "yi": [
+      0,
+      4,
+      3
+    ],
+    "liao": [
+      7,
+      14,
+      13
+    ]
+  },
+  "h4493": {
+    "yi": {
+      "text": 9,
+      "drawing": 560,
+      "rubbing": 714,
+      "joint": 505
+    },
+    "liao": {
+      "text": 13,
+      "drawing": 607,
+      "rubbing": 592,
+      "joint": 646
+    },
+    "pairedGrammar": {
+      "single": {
+        "yi": 90,
+        "liao": 77
+      },
+      "other": {
+        "yi": 2,
+        "liao": 1
+      },
+      "paired": {
+        "yi": 5,
+        "liao": 1
+      },
+      "nameGap": {
+        "yi": 2,
+        "liao": 3
+      },
+      "local": {
+        "yi": 2,
+        "liao": 1
+      },
+      "noYu": {
+        "yi": 5,
+        "liao": 7
+      },
+      "noCattle": {
+        "yi": 7,
+        "liao": 8
+      },
+      "third": {
+        "yi": 2,
+        "liao": 1
+      }
+    },
+    "trainingGroups": {
+      "yi": 29,
+      "liao": 127
+    },
+    "variants": {
+      "base": {
+        "yi": 5,
+        "liao": 1,
+        "yiFirst": 0,
+        "liaoFirst": 7
+      },
+      "equal": {
+        "yi": 5,
+        "liao": 1,
+        "yiFirst": 0,
+        "liaoFirst": 8
+      },
+      "omit": {
+        "yi": 10,
+        "liao": 1,
+        "yiFirst": 0,
+        "liaoFirst": 8
+      },
+      "both": {
+        "yi": 15,
+        "liao": 3,
+        "yiFirst": 0,
+        "liaoFirst": 8
+      }
+    },
+    "positions": 51764,
+    "ranks": {
+      "drawing": [
+        1,
+        1
+      ],
+      "rubbing": [
+        26,
+        31
+      ],
+      "drawingTrim": [
+        1,
+        1
+      ],
+      "rubbingTrim": [
+        57,
+        103
+      ]
+    }
+  },
+  "search": {
+    "gaps": 1914,
+    "families": 608,
+    "atLeastSix": 47,
+    "long": 4,
+    "eligible": 1273,
+    "preliminary": 9,
+    "strict": 0,
+    "priorStrict": 2,
+    "priorSameFormula": 2
+  },
+  "gapTest": {
+    "test": "Known positions in passages containing genuine catalogue gaps. Additional withheld source groups. Each target masked separately. Reported controls can come from reviewed plates.",
+    "trainingReferences": [
+      35427,
+      5106
+    ],
+    "positions": 8171,
+    "groups": 1153,
+    "designLockedBeforeScores": true,
+    "panels": {
+      "main": {
+        "groups": 1073,
+        "rareGroups": 219,
+        "n": 6684,
+        "rare": 265,
+        "new": 104,
+        "extra": 102,
+        "absent": 52,
+        "models": {
+          "base": {
+            "all": 6180,
+            "recovered": 190,
+            "five": 236,
+            "wrongRare": 105,
+            "newHits": 45,
+            "extraHits": 42,
+            "high": 3909,
+            "wrongHigh": 15,
+            "pairHits": 15
+          },
+          "quiet": {
+            "all": 6191,
+            "recovered": 193,
+            "five": 236,
+            "wrongRare": 109,
+            "newHits": 50,
+            "extraHits": 44,
+            "high": 3305,
+            "wrongHigh": 14,
+            "pairHits": 15
+          },
+          "together": {
+            "all": 6199,
+            "recovered": 191,
+            "five": 238,
+            "wrongRare": 108,
+            "newHits": 50,
+            "extraHits": 45,
+            "high": 4865,
+            "wrongHigh": 35,
+            "pairHits": 15
+          },
+          "weighted": {
+            "all": 6172,
+            "recovered": 202,
+            "five": 243,
+            "wrongRare": 143,
+            "newHits": 45,
+            "extraHits": 43,
+            "high": 4661,
+            "wrongHigh": 26,
+            "pairHits": 14
+          },
+          "adjusted": {
+            "all": 6175,
+            "recovered": 160,
+            "five": 226,
+            "wrongRare": 37,
+            "newHits": 45,
+            "extraHits": 28,
+            "high": 5182,
+            "wrongHigh": 33,
+            "pairHits": 14
+          },
+          "natural": {
+            "all": 6202,
+            "recovered": 184,
+            "five": 241,
+            "wrongRare": 93,
+            "newHits": 53,
+            "extraHits": 39,
+            "high": 5498,
+            "wrongHigh": 37,
+            "pairHits": 14
+          },
+          "nocal": {
+            "all": 6192,
+            "recovered": 182,
+            "five": 240,
+            "wrongRare": 93,
+            "newHits": 45,
+            "extraHits": 34,
+            "high": 5539,
+            "wrongHigh": 43,
+            "pairHits": 15
+          },
+          "noct": {
+            "all": 6200,
+            "recovered": 184,
+            "five": 240,
+            "wrongRare": 95,
+            "newHits": 53,
+            "extraHits": 38,
+            "high": 5510,
+            "wrongHigh": 38,
+            "pairHits": 15
+          },
+          "drawing": {
+            "all": 6008,
+            "recovered": 171,
+            "five": 231,
+            "wrongRare": 78,
+            "newHits": 22,
+            "extraHits": 26,
+            "high": 4340,
+            "wrongHigh": 25,
+            "pairHits": 14
+          },
+          "rubbing": {
+            "all": 5376,
+            "recovered": 122,
+            "five": 188,
+            "wrongRare": 80,
+            "newHits": 11,
+            "extraHits": 14,
+            "high": 2614,
+            "wrongHigh": 12,
+            "pairHits": 13
+          },
+          "grammar": {
+            "all": 2412,
+            "recovered": 6,
+            "five": 20,
+            "wrongRare": 107,
+            "newHits": 31,
+            "extraHits": 1,
+            "high": 0,
+            "wrongHigh": 0,
+            "pairHits": 2
+          }
+        },
+        "subsets": {
+          "adjacent": {
+            "n": 1715,
+            "rare": 92,
+            "single": 75,
+            "combined": 74
+          },
+          "repeatFree": {
+            "n": 6449,
+            "rare": 263,
+            "single": 188,
+            "combined": 189
+          },
+          "long": {
+            "n": 1749,
+            "rare": 41,
+            "single": 25,
+            "combined": 24
+          }
+        },
+        "focus": {
+          "base": {
+            "yi": {
+              "n": 1,
+              "groups": 1,
+              "hits": 1,
+              "wrong": 0,
+              "five": 1
+            },
+            "liao": {
+              "n": 15,
+              "groups": 13,
+              "hits": 14,
+              "wrong": 0,
+              "five": 14
+            }
+          },
+          "together": {
+            "yi": {
+              "n": 1,
+              "groups": 1,
+              "hits": 1,
+              "wrong": 0,
+              "five": 1
+            },
+            "liao": {
+              "n": 15,
+              "groups": 13,
+              "hits": 14,
+              "wrong": 0,
+              "five": 14
+            }
+          },
+          "grammar": {
+            "yi": {
+              "n": 1,
+              "groups": 1,
+              "hits": 0,
+              "wrong": 0,
+              "five": 0
+            },
+            "liao": {
+              "n": 15,
+              "groups": 13,
+              "hits": 2,
+              "wrong": 7,
+              "five": 10
+            }
+          }
+        },
+        "strict": {
+          "all": {
+            "n": 455,
+            "wrong": 0
+          },
+          "rare": {
+            "n": 0,
+            "wrong": 0
+          },
+          "new": {
+            "n": 0,
+            "wrong": 0
+          },
+          "missing": {
+            "n": 0,
+            "wrong": 0
+          }
+        },
+        "twoSided": {
+          "n": 394,
+          "wrong": 0,
+          "rare": 0,
+          "rareWrong": 0,
+          "unfamiliar": 0,
+          "absent": 0,
+          "pairs": 197,
+          "wrongPairs": 0
+        },
+        "rareChanges": {
+          "gains": 4,
+          "losses": 3
+        }
+      },
+      "east": {
+        "groups": 80,
+        "rareGroups": 44,
+        "n": 1487,
+        "rare": 106,
+        "new": 72,
+        "extra": 55,
+        "absent": 37,
+        "models": {
+          "base": {
+            "all": 1299,
+            "recovered": 79,
+            "five": 96,
+            "wrongRare": 40,
+            "newHits": 30,
+            "extraHits": 20,
+            "high": 565,
+            "wrongHigh": 2,
+            "pairHits": 13
+          },
+          "quiet": {
+            "all": 1294,
+            "recovered": 78,
+            "five": 97,
+            "wrongRare": 54,
+            "newHits": 29,
+            "extraHits": 19,
+            "high": 470,
+            "wrongHigh": 2,
+            "pairHits": 13
+          },
+          "together": {
+            "all": 1301,
+            "recovered": 79,
+            "five": 97,
+            "wrongRare": 49,
+            "newHits": 29,
+            "extraHits": 18,
+            "high": 955,
+            "wrongHigh": 13,
+            "pairHits": 13
+          },
+          "weighted": {
+            "all": 1281,
+            "recovered": 81,
+            "five": 99,
+            "wrongRare": 57,
+            "newHits": 30,
+            "extraHits": 27,
+            "high": 753,
+            "wrongHigh": 3,
+            "pairHits": 13
+          },
+          "adjusted": {
+            "all": 1264,
+            "recovered": 64,
+            "five": 90,
+            "wrongRare": 16,
+            "newHits": 26,
+            "extraHits": 6,
+            "high": 898,
+            "wrongHigh": 7,
+            "pairHits": 13
+          },
+          "natural": {
+            "all": 1290,
+            "recovered": 78,
+            "five": 98,
+            "wrongRare": 37,
+            "newHits": 29,
+            "extraHits": 16,
+            "high": 1014,
+            "wrongHigh": 9,
+            "pairHits": 13
+          },
+          "nocal": {
+            "all": 1290,
+            "recovered": 77,
+            "five": 95,
+            "wrongRare": 41,
+            "newHits": 28,
+            "extraHits": 14,
+            "high": 1006,
+            "wrongHigh": 13,
+            "pairHits": 13
+          },
+          "noct": {
+            "all": 1298,
+            "recovered": 78,
+            "five": 99,
+            "wrongRare": 38,
+            "newHits": 29,
+            "extraHits": 16,
+            "high": 1014,
+            "wrongHigh": 9,
+            "pairHits": 13
+          },
+          "drawing": {
+            "all": 1271,
+            "recovered": 71,
+            "five": 95,
+            "wrongRare": 32,
+            "newHits": 20,
+            "extraHits": 9,
+            "high": 803,
+            "wrongHigh": 7,
+            "pairHits": 13
+          },
+          "rubbing": {
+            "all": 994,
+            "recovered": 37,
+            "five": 64,
+            "wrongRare": 33,
+            "newHits": 8,
+            "extraHits": 2,
+            "high": 309,
+            "wrongHigh": 1,
+            "pairHits": 10
+          },
+          "grammar": {
+            "all": 144,
+            "recovered": 0,
+            "five": 2,
+            "wrongRare": 33,
+            "newHits": 7,
+            "extraHits": 0,
+            "high": 0,
+            "wrongHigh": 0,
+            "pairHits": 0
+          }
+        },
+        "subsets": {
+          "adjacent": {
+            "n": 346,
+            "rare": 36,
+            "single": 30,
+            "combined": 31
+          },
+          "repeatFree": {
+            "n": 1390,
+            "rare": 96,
+            "single": 73,
+            "combined": 71
+          },
+          "long": {
+            "n": 1035,
+            "rare": 71,
+            "single": 50,
+            "combined": 50
+          }
+        },
+        "focus": {
+          "base": {
+            "yi": {
+              "n": 13,
+              "groups": 7,
+              "hits": 13,
+              "wrong": 0,
+              "five": 13
+            },
+            "liao": {
+              "n": 0,
+              "groups": 0,
+              "hits": 0,
+              "wrong": 0,
+              "five": 0
+            }
+          },
+          "together": {
+            "yi": {
+              "n": 13,
+              "groups": 7,
+              "hits": 13,
+              "wrong": 0,
+              "five": 13
+            },
+            "liao": {
+              "n": 0,
+              "groups": 0,
+              "hits": 0,
+              "wrong": 0,
+              "five": 0
+            }
+          },
+          "grammar": {
+            "yi": {
+              "n": 13,
+              "groups": 7,
+              "hits": 0,
+              "wrong": 0,
+              "five": 0
+            },
+            "liao": {
+              "n": 0,
+              "groups": 0,
+              "hits": 0,
+              "wrong": 5,
+              "five": 0
+            }
+          }
+        },
+        "strict": {
+          "all": {
+            "n": 78,
+            "wrong": 0
+          },
+          "rare": {
+            "n": 0,
+            "wrong": 0
+          },
+          "new": {
+            "n": 0,
+            "wrong": 0
+          },
+          "missing": {
+            "n": 0,
+            "wrong": 0
+          }
+        },
+        "twoSided": {
+          "n": 70,
+          "wrong": 0,
+          "rare": 0,
+          "rareWrong": 0,
+          "unfamiliar": 1,
+          "absent": 0,
+          "pairs": 35,
+          "wrongPairs": 0
+        },
+        "rareChanges": {
+          "gains": 3,
+          "losses": 3
+        }
+      }
+    },
+    "predefinedGate": {
+      "together": {
+        "criteria": {
+          "rare": true,
+          "overall": true,
+          "errors": false,
+          "novel": true,
+          "individual": true
+        },
+        "passed": false
+      },
+      "natural": {
+        "criteria": {
+          "rare": false,
+          "overall": true,
+          "errors": true,
+          "novel": true,
+          "individual": false
+        },
+        "passed": false
+      },
+      "adjusted": {
+        "criteria": {
+          "rare": false,
+          "overall": false,
+          "errors": true,
+          "novel": false,
+          "individual": false
+        },
+        "passed": false
+      },
+      "weighted": {
+        "criteria": {
+          "rare": true,
+          "overall": false,
+          "errors": false,
+          "novel": true,
+          "individual": true
+        },
+        "passed": false
+      }
+    },
+    "replacement": false,
+    "testedSignsOnReaderPages": 69,
+    "focalGroups": 21
+  },
+  "screenAudit": {
+    "n": 9,
+    "objects": 8,
+    "forms": 6,
+    "long": 1,
+    "reciprocal": 6,
+    "sameTop": 7,
+    "high": 0,
+    "sameForm": 7,
+    "partnersPass": 0
+  },
+  "referenceChecks": {
+    "H4493": {
+      "comparisons": {
+        "yi": {
+          "strongerMain": [
+            12,
+            12
+          ],
+          "strongerWithGaps": [
+            14,
+            14
+          ],
+          "imageRank": 196,
+          "grammar": 9,
+          "drawing": 560,
+          "rubbing": 714,
+          "joint": 505,
+          "weighted": 321,
+          "natural": 237
+        },
+        "liao": {
+          "strongerMain": [
+            42,
+            42
+          ],
+          "strongerWithGaps": [
+            15,
+            15
+          ],
+          "imageRank": 631,
+          "grammar": 13,
+          "drawing": 607,
+          "rubbing": 592,
+          "joint": 646,
+          "weighted": 695,
+          "natural": 636
+        }
+      },
+      "knownOnLine": 4,
+      "rightOnLine": 4
+    },
+    "H8032": {
+      "comparisons": {
+        "yi": {
+          "strongerMain": [
+            12,
+            12
+          ],
+          "strongerWithGaps": [
+            14,
+            14
+          ],
+          "imageRank": 75,
+          "grammar": 8,
+          "drawing": 270,
+          "rubbing": 412,
+          "joint": 162,
+          "weighted": 85,
+          "natural": 50
+        },
+        "liao": {
+          "strongerMain": [
+            42,
+            42
+          ],
+          "strongerWithGaps": [
+            15,
+            15
+          ],
+          "imageRank": 617,
+          "grammar": 1,
+          "drawing": 544,
+          "rubbing": 532,
+          "joint": 337,
+          "weighted": 413,
+          "natural": 197
+        }
+      },
+      "knownOnLine": 6,
+      "rightOnLine": 6
+    },
+    "H32742": {
+      "comparisons": {
+        "liao": {
+          "strongerMain": [
+            41,
+            42
+          ],
+          "strongerWithGaps": [
+            14,
+            15
+          ],
+          "imageRank": 2,
+          "grammar": 2,
+          "drawing": 4,
+          "rubbing": 9,
+          "joint": 3,
+          "weighted": 2,
+          "natural": 2
+        }
+      },
+      "knownOnLine": 6,
+      "rightOnLine": 6
+    },
+    "H3140": {
+      "comparisons": {
+        "guan": {
+          "strongerMain": [
+            23,
+            24
+          ],
+          "strongerWithGaps": [
+            9,
+            9
+          ],
+          "imageRank": 5,
+          "grammar": 405,
+          "drawing": 2,
+          "rubbing": 4,
+          "joint": 6,
+          "weighted": 6,
+          "natural": 4
+        }
+      },
+      "knownOnLine": 4,
+      "rightOnLine": 3
+    }
+  },
+  "counting": "Counts denote positions unless marked groups, blocks or pairs. Wrong rare calls are counted across the full panel. Reference strength counts compare each query and held-out example with its nearest labelled training occurrence for that label. No scores are probabilities of translation."
+}

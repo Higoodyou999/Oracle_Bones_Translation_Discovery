@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Rare sign controls](V6-rare-readings.json) · [Study notes](../docs/rare-readings.md) · [Notebook 25](../notebooks/25-rare-readings.ipynb) compares an expanded vocabulary, shared reference images and 8,171 hidden signs on lines with real gaps. The histograms support resampling by source group or by groups linked through image retrieval.
+
 [Image and meaning checks](V6-meaning-checks.json) · [Study notes](../docs/meaning-checks.md) · [Notebook 24](../notebooks/24-meaning-checks.ipynb) compares full labels in 20,774 examples, two matched training sets, 1,826 dictionary roles and 39 readings checked in context. The calculation of source support for the open positions is separate.
 
 [Repeated references](V6-repeated-references.json) · [Study notes](../docs/repeated-references.md) · [Notebook 23](../notebooks/23-repeated-references.ipynb) recomputes exact-label mismatches across 256 allocations of the same reference images, along with checks on day labels and possible names.
