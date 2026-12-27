@@ -1,0 +1,1017 @@
+{
+  "release": "V6",
+  "public_notebooks": 24,
+  "assessment": "Existing modern Chinese readings corrected in context. No new translation verified.",
+  "new_translations": 0,
+  "rank_promotions": 0,
+  "reader": {
+    "primary_passages": 17150,
+    "positions": 115319,
+    "primary_positions": 109154,
+    "regular": 84431,
+    "prior_warnings": 390,
+    "added_warnings": 99,
+    "newly_flagged_passages": 93,
+    "example_passages": 42,
+    "image_overlays": 19,
+    "editorial_updates": 18,
+    "si_uses": 14,
+    "si_plates": 13,
+    "si_corrections": 13,
+    "plates": 10077
+  },
+  "images": {
+    "open": {
+      "n": 1841,
+      "both": 18,
+      "earlier_only": 9,
+      "screened_only": 31,
+      "neither": 1783,
+      "whole_agreements": 412
+    },
+    "vocabulary": 329,
+    "initial_labels": 24998,
+    "multiple": 504,
+    "real_pairs": 11500,
+    "transfer": {
+      "all": {
+        "n": 2072,
+        "groups": 117,
+        "before": 1825,
+        "after": 1829,
+        "gained": 4,
+        "lost": 0,
+        "change": 12
+      },
+      "positive": {
+        "n": 7,
+        "groups": 6,
+        "before": 0,
+        "after": 2,
+        "gained": 2,
+        "lost": 0,
+        "change": 2
+      },
+      "standalone": {
+        "n": 8,
+        "groups": 8,
+        "before": 6,
+        "after": 6,
+        "gained": 0,
+        "lost": 0,
+        "change": 0
+      },
+      "contrast": {
+        "n": 15,
+        "groups": 3,
+        "before": 0,
+        "after": 1,
+        "gained": 1,
+        "lost": 0,
+        "change": 2
+      }
+    },
+    "panel": {
+      "all": {
+        "n": 20774,
+        "groups": 2693,
+        "prior": 9562,
+        "before": 17426,
+        "after": 17466,
+        "change": 88,
+        "gained": 44,
+        "lost": 4,
+        "stableWhole": 15797
+      },
+      "alone": {
+        "n": 20015,
+        "groups": 2688,
+        "prior": 8867,
+        "before": 17163,
+        "after": 17159,
+        "change": 24,
+        "gained": 0,
+        "lost": 4,
+        "stableWhole": 15440
+      },
+      "doubles": {
+        "n": 665,
+        "groups": 529,
+        "prior": 605,
+        "before": 235,
+        "after": 279,
+        "change": 60,
+        "gained": 44,
+        "lost": 0,
+        "stableWhole": 317
+      },
+      "outsideSingles": {
+        "n": 1143,
+        "groups": 720,
+        "prior": 0,
+        "before": 0,
+        "after": 0,
+        "change": 15,
+        "gained": 0,
+        "lost": 0,
+        "stableWhole": 418
+      },
+      "fifty": {
+        "n": 18,
+        "groups": 18,
+        "prior": 17,
+        "before": 0,
+        "after": 1,
+        "change": 1,
+        "gained": 1,
+        "lost": 0,
+        "stableWhole": 5
+      },
+      "triples": {
+        "n": 94,
+        "before": 28,
+        "after": 28,
+        "change": 4,
+        "gained": 0,
+        "lost": 0,
+        "prior": 90
+      }
+    },
+    "note": "Rows for the same label in a source group are counted once. The complete set and length must match. Agreement in stableWhole means agreement of drawing, rubbing and their average. The positive transfer examples carry the title Father Ding."
+  },
+  "margins": {
+    "exclusions": {
+      "fitOne": {
+        "before": 24998,
+        "after": 24553,
+        "removed": 445,
+        "retainedWarnings": 424,
+        "same": 24129
+      },
+      "fitTwo": {
+        "before": 11500,
+        "after": 11162,
+        "removed": 338,
+        "retainedWarnings": 263,
+        "same": 10899
+      },
+      "devOne": {
+        "before": 3043,
+        "after": 3005,
+        "removed": 38,
+        "retainedWarnings": 0,
+        "same": 3005
+      },
+      "devTwo": {
+        "before": 1460,
+        "after": 1433,
+        "removed": 27,
+        "retainedWarnings": 0,
+        "same": 1433
+      }
+    },
+    "runs": {
+      "historic": {
+        "primary": {
+          "n": 20462,
+          "whole": 17234,
+          "exact": 17274,
+          "wins": 44,
+          "losses": 4,
+          "edits": 88
+        },
+        "single": {
+          "n": 19710,
+          "whole": 16971,
+          "exact": 16967,
+          "wins": 0,
+          "losses": 4,
+          "edits": 24
+        },
+        "pairs": {
+          "n": 659,
+          "whole": 235,
+          "exact": 279,
+          "wins": 44,
+          "losses": 0,
+          "edits": 60
+        },
+        "triples": {
+          "n": 93,
+          "whole": 28,
+          "exact": 28,
+          "wins": 0,
+          "losses": 0,
+          "edits": 4
+        },
+        "heldPairs": {
+          "n": 264,
+          "whole": 2,
+          "exact": 40,
+          "wins": 38,
+          "losses": 0,
+          "edits": 46
+        },
+        "unseenLiteral": {
+          "n": 303,
+          "whole": 4,
+          "exact": 47,
+          "wins": 43,
+          "losses": 0,
+          "edits": 53
+        }
+      },
+      "matched": {
+        "primary": {
+          "n": 20462,
+          "whole": 17235,
+          "exact": 17267,
+          "wins": 35,
+          "losses": 3,
+          "edits": 66
+        },
+        "single": {
+          "n": 19710,
+          "whole": 16973,
+          "exact": 16970,
+          "wins": 0,
+          "losses": 3,
+          "edits": 19
+        },
+        "pairs": {
+          "n": 659,
+          "whole": 240,
+          "exact": 275,
+          "wins": 35,
+          "losses": 0,
+          "edits": 44
+        },
+        "triples": {
+          "n": 93,
+          "whole": 22,
+          "exact": 22,
+          "wins": 0,
+          "losses": 0,
+          "edits": 3
+        },
+        "heldPairs": {
+          "n": 264,
+          "whole": 7,
+          "exact": 35,
+          "wins": 28,
+          "losses": 0,
+          "edits": 33
+        },
+        "unseenLiteral": {
+          "n": 303,
+          "whole": 9,
+          "exact": 43,
+          "wins": 34,
+          "losses": 0,
+          "edits": 40
+        }
+      },
+      "broad": {
+        "primary": {
+          "n": 20462,
+          "whole": 17201,
+          "exact": 17246,
+          "wins": 51,
+          "losses": 6,
+          "edits": 113
+        },
+        "single": {
+          "n": 19710,
+          "whole": 16935,
+          "exact": 16929,
+          "wins": 0,
+          "losses": 6,
+          "edits": 35
+        },
+        "pairs": {
+          "n": 659,
+          "whole": 244,
+          "exact": 295,
+          "wins": 51,
+          "losses": 0,
+          "edits": 73
+        },
+        "triples": {
+          "n": 93,
+          "whole": 22,
+          "exact": 22,
+          "wins": 0,
+          "losses": 0,
+          "edits": 5
+        },
+        "heldPairs": {
+          "n": 264,
+          "whole": 4,
+          "exact": 48,
+          "wins": 44,
+          "losses": 0,
+          "edits": 53
+        },
+        "unseenLiteral": {
+          "n": 303,
+          "whole": 5,
+          "exact": 55,
+          "wins": 50,
+          "losses": 0,
+          "edits": 63
+        }
+      }
+    },
+    "differences": {
+      "historic": {
+        "primary": {
+          "n": 20462,
+          "groups": 2693,
+          "wins": 229,
+          "losses": 257,
+          "gain": -28,
+          "pts": -0.1368,
+          "interval": [
+            -0.3479,
+            0.0643
+          ]
+        },
+        "single": {
+          "n": 19710,
+          "groups": 2688,
+          "wins": 201,
+          "losses": 239,
+          "gain": -38,
+          "pts": -0.1928,
+          "interval": [
+            -0.3984,
+            0.0155
+          ]
+        },
+        "pairs": {
+          "n": 659,
+          "groups": 527,
+          "wins": 26,
+          "losses": 10,
+          "gain": 16,
+          "pts": 2.4279,
+          "interval": [
+            0.7598,
+            4.1925
+          ]
+        },
+        "triples": {
+          "n": 93,
+          "groups": 91,
+          "wins": 2,
+          "losses": 8,
+          "gain": -6,
+          "pts": -6.4516,
+          "interval": [
+            -13.0435,
+            0
+          ]
+        },
+        "heldPairs": {
+          "n": 264,
+          "groups": 254,
+          "wins": 12,
+          "losses": 4,
+          "gain": 8,
+          "pts": 3.0303,
+          "interval": [
+            0,
+            6.0612
+          ]
+        },
+        "unseenLiteral": {
+          "n": 303,
+          "groups": 281,
+          "wins": 13,
+          "losses": 5,
+          "gain": 8,
+          "pts": 2.6403,
+          "interval": [
+            0,
+            5.3512
+          ]
+        }
+      },
+      "matched": {
+        "primary": {
+          "n": 20462,
+          "groups": 2693,
+          "wins": 197,
+          "losses": 218,
+          "gain": -21,
+          "pts": -0.1026,
+          "interval": [
+            -0.2976,
+            0.088
+          ]
+        },
+        "single": {
+          "n": 19710,
+          "groups": 2688,
+          "wins": 163,
+          "losses": 204,
+          "gain": -41,
+          "pts": -0.208,
+          "interval": [
+            -0.4002,
+            -0.0202
+          ]
+        },
+        "pairs": {
+          "n": 659,
+          "groups": 527,
+          "wins": 33,
+          "losses": 13,
+          "gain": 20,
+          "pts": 3.0349,
+          "interval": [
+            1.0308,
+            5.1485
+          ]
+        },
+        "triples": {
+          "n": 93,
+          "groups": 91,
+          "wins": 1,
+          "losses": 1,
+          "gain": 0,
+          "pts": 0,
+          "interval": [
+            -3.2258,
+            3.1915
+          ]
+        },
+        "heldPairs": {
+          "n": 264,
+          "groups": 254,
+          "wins": 18,
+          "losses": 5,
+          "gain": 13,
+          "pts": 4.9242,
+          "interval": [
+            1.4813,
+            8.6792
+          ]
+        },
+        "unseenLiteral": {
+          "n": 303,
+          "groups": 281,
+          "wins": 19,
+          "losses": 7,
+          "gain": 12,
+          "pts": 3.9604,
+          "interval": [
+            0.6645,
+            7.309
+          ]
+        }
+      }
+    },
+    "note": "The broad arm omits possible margin labels. The matched arm removes the same number at random for each label. Each difference compares broad with one alternative on the same sources. 4,000 paired resamples of groups give descriptive 95% intervals in percentage points."
+  },
+  "grammar": {
+    "roles": 13,
+    "proxy_spellings": 38,
+    "unscored": 308,
+    "si_targets": 1,
+    "final_fit": 1935,
+    "masked_final": 30,
+    "rows": {
+      "original": {
+        "proxy": {
+          "n": 1826,
+          "groups": 532,
+          "correct": 608,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 347,
+          "rightStable": 204,
+          "rites": 184,
+          "riteWrong": 89
+        },
+        "edition": {
+          "n": 39,
+          "groups": 13,
+          "correct": 9,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 7,
+          "rightStable": 1,
+          "rites": 2,
+          "riteWrong": 0
+        },
+        "actions": {
+          "n": 15,
+          "groups": 9,
+          "correct": 2,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 4,
+          "rightStable": 1,
+          "rites": 2,
+          "riteWrong": 0
+        },
+        "pursuit": {
+          "n": 2,
+          "groups": 1,
+          "correct": 2,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        },
+        "motion": {
+          "n": 5,
+          "groups": 3,
+          "correct": 2,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        },
+        "date": {
+          "n": 7,
+          "groups": 4,
+          "correct": 3,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 1,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        }
+      },
+      "withoutSi": {
+        "proxy": {
+          "n": 1826,
+          "groups": 532,
+          "correct": 609,
+          "changed": 26,
+          "wins": 3,
+          "losses": 2,
+          "stable": 336,
+          "rightStable": 202,
+          "rites": 179,
+          "riteWrong": 84
+        },
+        "edition": {
+          "n": 39,
+          "groups": 13,
+          "correct": 9,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 7,
+          "rightStable": 1,
+          "rites": 2,
+          "riteWrong": 0
+        },
+        "actions": {
+          "n": 15,
+          "groups": 9,
+          "correct": 2,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 4,
+          "rightStable": 1,
+          "rites": 2,
+          "riteWrong": 0
+        },
+        "pursuit": {
+          "n": 2,
+          "groups": 1,
+          "correct": 2,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        },
+        "motion": {
+          "n": 5,
+          "groups": 3,
+          "correct": 2,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        },
+        "date": {
+          "n": 7,
+          "groups": 4,
+          "correct": 3,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 1,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        }
+      },
+      "withoutEdges": {
+        "proxy": {
+          "n": 1826,
+          "groups": 532,
+          "correct": 595,
+          "changed": 161,
+          "wins": 14,
+          "losses": 27,
+          "stable": 347,
+          "rightStable": 205,
+          "rites": 175,
+          "riteWrong": 88
+        },
+        "edition": {
+          "n": 39,
+          "groups": 13,
+          "correct": 7,
+          "changed": 3,
+          "wins": 0,
+          "losses": 2,
+          "stable": 6,
+          "rightStable": 1,
+          "rites": 2,
+          "riteWrong": 0
+        },
+        "actions": {
+          "n": 15,
+          "groups": 9,
+          "correct": 2,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 4,
+          "rightStable": 1,
+          "rites": 2,
+          "riteWrong": 0
+        },
+        "pursuit": {
+          "n": 2,
+          "groups": 1,
+          "correct": 0,
+          "changed": 2,
+          "wins": 0,
+          "losses": 2,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        },
+        "motion": {
+          "n": 5,
+          "groups": 3,
+          "correct": 2,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        },
+        "date": {
+          "n": 7,
+          "groups": 4,
+          "correct": 3,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        }
+      },
+      "both": {
+        "proxy": {
+          "n": 1826,
+          "groups": 532,
+          "correct": 595,
+          "changed": 173,
+          "wins": 15,
+          "losses": 28,
+          "stable": 353,
+          "rightStable": 209,
+          "rites": 171,
+          "riteWrong": 84
+        },
+        "edition": {
+          "n": 39,
+          "groups": 13,
+          "correct": 7,
+          "changed": 3,
+          "wins": 0,
+          "losses": 2,
+          "stable": 6,
+          "rightStable": 1,
+          "rites": 2,
+          "riteWrong": 0
+        },
+        "actions": {
+          "n": 15,
+          "groups": 9,
+          "correct": 2,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 4,
+          "rightStable": 1,
+          "rites": 2,
+          "riteWrong": 0
+        },
+        "pursuit": {
+          "n": 2,
+          "groups": 1,
+          "correct": 0,
+          "changed": 2,
+          "wins": 0,
+          "losses": 2,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        },
+        "motion": {
+          "n": 5,
+          "groups": 3,
+          "correct": 2,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        },
+        "date": {
+          "n": 7,
+          "groups": 4,
+          "correct": 3,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        }
+      },
+      "noRoleHints": {
+        "proxy": {
+          "n": 1826,
+          "groups": 532,
+          "correct": 588,
+          "changed": 527,
+          "wins": 85,
+          "losses": 105,
+          "stable": 328,
+          "rightStable": 193,
+          "rites": 139,
+          "riteWrong": 55
+        },
+        "edition": {
+          "n": 39,
+          "groups": 13,
+          "correct": 9,
+          "changed": 15,
+          "wins": 2,
+          "losses": 2,
+          "stable": 7,
+          "rightStable": 1,
+          "rites": 4,
+          "riteWrong": 1
+        },
+        "actions": {
+          "n": 15,
+          "groups": 9,
+          "correct": 3,
+          "changed": 3,
+          "wins": 1,
+          "losses": 0,
+          "stable": 4,
+          "rightStable": 0,
+          "rites": 3,
+          "riteWrong": 0
+        },
+        "pursuit": {
+          "n": 2,
+          "groups": 1,
+          "correct": 1,
+          "changed": 1,
+          "wins": 0,
+          "losses": 1,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        },
+        "motion": {
+          "n": 5,
+          "groups": 3,
+          "correct": 1,
+          "changed": 3,
+          "wins": 0,
+          "losses": 1,
+          "stable": 0,
+          "rightStable": 0,
+          "rites": 0,
+          "riteWrong": 0
+        },
+        "date": {
+          "n": 7,
+          "groups": 4,
+          "correct": 4,
+          "changed": 2,
+          "wins": 1,
+          "losses": 0,
+          "stable": 1,
+          "rightStable": 1,
+          "rites": 1,
+          "riteWrong": 1
+        }
+      }
+    },
+    "comparison": {
+      "rows": {
+        "original_original": {
+          "correct": 608,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "original_both": {
+          "correct": 604,
+          "changed": 27,
+          "wins": 3,
+          "losses": 7
+        },
+        "both_original": {
+          "correct": 600,
+          "changed": 152,
+          "wins": 15,
+          "losses": 23
+        },
+        "both_both": {
+          "correct": 595,
+          "changed": 173,
+          "wins": 15,
+          "losses": 28
+        }
+      },
+      "edition": {
+        "original_original": {
+          "correct": 9,
+          "changed": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "original_both": {
+          "correct": 8,
+          "changed": 2,
+          "wins": 0,
+          "losses": 1
+        },
+        "both_original": {
+          "correct": 8,
+          "changed": 1,
+          "wins": 0,
+          "losses": 1
+        },
+        "both_both": {
+          "correct": 7,
+          "changed": 3,
+          "wins": 0,
+          "losses": 2
+        }
+      }
+    },
+    "first_replay_differences": 0,
+    "additional_replay_differences": 1,
+    "note": "The two parts of each comparison key describe training and evaluation inputs, in that order. Proxy labels are lookup categories. The 39 editorial readings belong to 13 groups and are scored separately. The 308 other positions have no proxy category and supply no accuracy estimate. The model used three networks and masked the target. The first replay reproduced the archived top predictions. One further replay differed on one proxy, retained in the audit."
+  },
+  "search": {
+    "units": [
+      "positions",
+      "plates",
+      "base_groups",
+      "linked_groups",
+      "catalogue_codes",
+      "shape_types"
+    ],
+    "all": [
+      1914,
+      1405,
+      1332,
+      1326,
+      523,
+      608
+    ],
+    "long": [
+      459,
+      238,
+      209,
+      206,
+      153,
+      171
+    ],
+    "kept": [
+      343,
+      194,
+      173,
+      171,
+      124,
+      133
+    ],
+    "stables": [
+      57,
+      42,
+      31,
+      30,
+      25,
+      26
+    ],
+    "excluded": {
+      "roleCue": 50,
+      "shortAfterMask": 16,
+      "linkUncertain": 42,
+      "rubbingEdge": 5,
+      "header": 3
+    },
+    "changes": {
+      "touched": 40,
+      "direct": 5,
+      "retrained": 32,
+      "noSi": 6,
+      "noRoleHints": 88
+    },
+    "distinct_code_role": 29,
+    "distinct_code_role_group": 34,
+    "groups_per_pattern": [
+      3,
+      2,
+      2,
+      2,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "longest_recurrence": [
+      20,
+      12,
+      3,
+      3,
+      1,
+      1
+    ],
+    "offering": {
+      "positions": 42,
+      "groups": 31,
+      "consistent": 0
+    },
+    "note": "A position can be unassigned in one catalogue and understood in another source. The word search is diagnostic. A group count is an upper bound on support and does not establish distinct uses."
+  }
+}

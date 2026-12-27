@@ -1790,6 +1790,11 @@ def main():
     else:
         from repeated_references import check as check_repeated_references
     check_repeated_references()
+    if __package__:
+        from .meaning_checks import check as check_meanings
+    else:
+        from meaning_checks import check as check_meanings
+    check_meanings()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

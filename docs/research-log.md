@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 27 December 2026
 
+### V6 · Components, uncertain training labels and meanings
+
+The sign 祀 (*sì*) on H35368 belongs to a year count. A different ambiguous occurrence of 祀 on H29714 supplied the only target for this spelling in the final grammar fit. Withholding it and hiding the corresponding clues changed 26 dictionary predictions, including three gains and two losses. Two campaign readings lost under the wider screen come from a single source group.
+
+Screening the fitting images improved recognition for some pairs and hurt single labels. On 20,462 shared evaluation examples the net difference was 21 fewer complete labels against a matched random exclusion. Of 343 unassigned positions with sufficient context, 57 kept a consistent role. No combination of catalogue code and role had more than three source groups. The new reader explanations distinguish established meanings from open translations.
+
+[Study notes](meaning-checks.md) · [Notebook 24](../notebooks/24-meaning-checks.ipynb) · [Measurements](../results/V6-meaning-checks.json)
+
 ### V6 · Repeated agreement and source selection
 
 We found that eight agreeing sources could rely heavily on a single reference. We compared each of 176 known groups with two separately sourced sets of examples, removed the right answer and repeated the comparison with the same references divided 256 different ways. The original grouping let no wrong answer through the full-group comparison. Altering that grouping exposed recurring errors in 199 runs. Stronger conditions caught those errors but retained very few known examples.

@@ -125,3 +125,5 @@
 !/notebooks/23-repeated-references.ipynb
 !/results/V6-repeated-references.json
 !/results/V6-catalogue-controls.json
+!/results/V6-meaning-checks.json
+!/notebooks/24-meaning-checks.ipynb

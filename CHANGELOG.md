@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### A year count mistaken for a ritual
+
+- Revised 18 passage explanations, including the reading of 祀 (*sì*) on H35368 and the ending of the hunt on HD259. The local reader now shows the proposed parts of 19 images and adds warnings on 93 passages near uncertain edges.
+- Tested how one ambiguous training label influenced the grammar model. The original model agreed with the editor on only nine of 39 known uses. A separate image test found 418 unanimous errors when the true response was missing.
+- Checked the strongest recurring forecast against its sources. Twenty matching roles on 12 plates reduce to three groups. No new translation was accepted.
+
+[Study notes](docs/meaning-checks.md) · [Notebook 24](notebooks/24-meaning-checks.ipynb) · [Results](results/V6-meaning-checks.json)
+
 ### Repeated references and unreliable training labels
 
 - Changing which references were compared produced an exact-label mismatch in 199 of 256 allocations. On review, 292 of 325 mismatches involved 月 (*yuè*) and 夕 (*xī*), which the catalogue lists together. The number of actual errors in meaning is unknown.
