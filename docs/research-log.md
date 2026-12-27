@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 27 December 2026
 
+### V6 · Eight examples and the risk of grouping by sight
+
+We compared the pictures and the neighboring signs on eight different bone families per word. The two vision models trained on 24,657 pairs and the two sentence models on 27,299 masked positions. Earlier tests on later Chinese texts gained nine first choices over images alone on a 187-word panel. The advantage over a simple frequency adjustment was only two words. The new experiment allows the sentence models to learn a word on other Shang inscriptions.
+
+On the hardest 24-word comparison, adding the actual sentence evidence recovered seven more first choices. Shuffling those sentence scores among the words reduced the mean to roughly 14 of 24. Removing the correct answer produced no accepted replacements among 136 covered words. Without supplied group membership, 46 of 88 high-scoring sets mixed recorded labels. We did not merge their codes.
+
+One of eleven recurrent groups passed the first review. The model recovered 畢 (*Bì*) in a name, already printed for H33114. Several of the thirteen long examples share a command formula. We also compared day names with similar ritual forms, recovered a missing label by repetition on H32216 and recorded forty additional passage reviews. [Study](eight-bones.md) · [Notebook 21](../notebooks/21-eight-bones.ipynb)
+
 ### V6 · Reviewing the origin of a reading
 
 We traced an earlier reference to H32090 by the order of the ritual terms and quantities. The editor printed 升 (*shēng*). The date differs by one stem. We preserved that disagreement and retired the forked sign from the discovery queue.

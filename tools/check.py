@@ -1424,7 +1424,7 @@ def check_archive_notes(labels):
             and v6["ritual_frames"]["remainingLong"]["sources"] == 27 and v6["accepted_readings"] == 0,
             "V6 source counts and decision")
     review = json.loads((RESULTS / "V6-reading-review.json").read_text(encoding="utf8"))
-    require(review["release"] == "V6" and review["public_notebooks"] == len(notebooks) == 20,
+    require(review["release"] == "V6" and review["public_notebooks"] == 20,
             "Reading review notebook")
     decision = review["status"]
     require(decision["prior_checks"] == [v6["checked"], v6["required"]]
@@ -1454,6 +1454,8 @@ def check_archive_notes(labels):
     require(sum(row[0] for row in stroke_test["held"].values()) == 1704
             and stroke_test["held"]["五"][4] == 0 and stroke_test["held"]["帝"][4] == 39
             and stroke_test["open_vessel"][4:] == [3, 0], "Paired stroke comparison")
+    require(len(notebooks) >= 21 and notebooks[20].name == "21-eight-bones.ipynb",
+            "Eight-family study notebook")
     for i, path in enumerate(notebooks, 1):
         book = json.loads(path.read_text(encoding="utf8"))
         cells = book["cells"]
@@ -1773,6 +1775,11 @@ def main():
     check_patch_31(labels)
     check_readings(labels)
     check_archive_notes(labels)
+    if __package__:
+        from .eight_bones import check as check_eight_bones
+    else:
+        from eight_bones import check as check_eight_bones
+    check_eight_bones(render=args.render)
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

@@ -28,6 +28,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [18 · Reading a sign above an enclosure](18-lower-enclosures.ipynb) | Compare known readings on unfamiliar bones, estimate variation across families and distinguish a measured box from a proposed word. |
 | [19 · A single stroke changes the reading](19-distinguishing-strokes.ipynb) | Test the two side marks of 分 (*fēn*), compare 82 known sign groups and separate a ritual role from a word. |
 | [20 · Testing a reading against its strongest alternatives](20-testing-a-reading.ipynb) | Review the earlier transcription of H32090, count paired scans once and test the crossing on H3140 using [aggregate measurements](../results/V6-reading-review.json). |
+| [21 · Eight bones per word](21-eight-bones.ipynb) | Recompute ranks for [137 known words](../results/V6-eight-bones.json), test the effect of additional inscriptions and examine a personal name that already has a published reading. |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

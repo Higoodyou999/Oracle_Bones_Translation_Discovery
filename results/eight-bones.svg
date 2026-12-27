@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 454" width="920" height="454" role="img" aria-labelledby="title desc">
+<title id="title">Recovering known signs on different bones</title>
+<desc id="desc">Correct first choices out of 24 at one, two, four and eight families. Images [13, 15, 16, 15]. Images and surrounding text [18, 18, 19, 22].</desc>
+<rect width="920" height="454" rx="18" fill="#faf9f5"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#193e39">
+<text x="39" y="50" font-size="27" font-weight="700">A different spelling on another bone</text>
+<text x="40" y="81" font-size="17">Correct first choices out of 24 words withheld from image training</text>
+<rect x="39" y="106" width="17" height="17" rx="3" fill="#657782"/>
+<text x="64" y="121" font-size="16">Images only</text>
+<rect x="209" y="106" width="17" height="17" rx="3" fill="#006d60"/>
+<text x="234" y="121" font-size="16">Images and context</text>
+<text x="40" y="182" font-size="18" font-weight="700">1 family</text>
+<rect x="170" y="157" width="657" height="17" rx="3" fill="#e7eae5"/>
+<rect x="170" y="157" width="355.88" height="17" rx="3" fill="#657782"/>
+<text x="850" y="172" font-size="18" font-weight="700">13</text>
+<rect x="170" y="180" width="657" height="17" rx="3" fill="#e7eae5"/>
+<rect x="170" y="180" width="492.75" height="17" rx="3" fill="#006d60"/>
+<text x="850" y="195" font-size="18" font-weight="700">18</text>
+<text x="40" y="244" font-size="18" font-weight="700">2 families</text>
+<rect x="170" y="219" width="657" height="17" rx="3" fill="#e7eae5"/>
+<rect x="170" y="219" width="410.62" height="17" rx="3" fill="#657782"/>
+<text x="850" y="234" font-size="18" font-weight="700">15</text>
+<rect x="170" y="242" width="657" height="17" rx="3" fill="#e7eae5"/>
+<rect x="170" y="242" width="492.75" height="17" rx="3" fill="#006d60"/>
+<text x="850" y="257" font-size="18" font-weight="700">18</text>
+<text x="40" y="306" font-size="18" font-weight="700">4 families</text>
+<rect x="170" y="281" width="657" height="17" rx="3" fill="#e7eae5"/>
+<rect x="170" y="281" width="438.00" height="17" rx="3" fill="#657782"/>
+<text x="850" y="296" font-size="18" font-weight="700">16</text>
+<rect x="170" y="304" width="657" height="17" rx="3" fill="#e7eae5"/>
+<rect x="170" y="304" width="520.12" height="17" rx="3" fill="#006d60"/>
+<text x="850" y="319" font-size="18" font-weight="700">19</text>
+<text x="40" y="368" font-size="18" font-weight="700">8 families</text>
+<rect x="170" y="343" width="657" height="17" rx="3" fill="#e7eae5"/>
+<rect x="170" y="343" width="410.62" height="17" rx="3" fill="#657782"/>
+<text x="850" y="358" font-size="18" font-weight="700">15</text>
+<rect x="170" y="366" width="657" height="17" rx="3" fill="#e7eae5"/>
+<rect x="170" y="366" width="602.25" height="17" rx="3" fill="#006d60"/>
+<text x="850" y="381" font-size="18" font-weight="700">22</text>
+<text x="40" y="428" font-size="16">The language models could see these words in other inscriptions. Two passed every check.</text>
+</g>
+</svg>

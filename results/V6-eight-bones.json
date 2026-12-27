@@ -1,0 +1,774 @@
+{
+  "release": "V6",
+  "study": "Eight bones per word",
+  "public_notebooks": 21,
+  "decision": {
+    "verified_new_words": 0,
+    "initial_screen": "畢",
+    "prior_reading": true,
+    "ordinary_word": false,
+    "role": "probable personal designation",
+    "reader_reviewed": 338
+  },
+  "scope": {
+    "unit": "One recorded word across eight distinct merged bone families. Different words may share a source. No raw images, image identifiers, source transcripts, translations or external readings were used as inputs to the cloze models.",
+    "image_pairs": 24657,
+    "image_families": 6254,
+    "compound_pairs": 3272,
+    "image_labels": 816,
+    "language_positions": 27299,
+    "language_families": 4663,
+    "language_validation": 2508,
+    "validation_families": 423,
+    "language_choices": 371,
+    "query_families": 383,
+    "query_positions": 1096,
+    "query_plate_identifiers": 432,
+    "other_occurrences_hidden": 32,
+    "new_windows": 1083,
+    "image_choices": 314,
+    "covered_words": 136,
+    "omitted": [
+      "豭"
+    ],
+    "unseen_visual": "The image encoders did not train on the recorded word or its broad aliases. The language models could train on that word in other families.",
+    "different_form": "The eight queries share one written subtype. The reference spelling has a different subtype.",
+    "formula": "Assignment similarity + 0.045 * mean over contexts of (two-network mean logit - 0.5 * log training count). No score is a probability."
+  },
+  "earlier": {
+    "four_images": {
+      "words": 48,
+      "choices": 413,
+      "top": 35,
+      "top5": 45,
+      "accepted": 10,
+      "correct": 7,
+      "wrong": 3,
+      "accepted_after_removal": 4
+    },
+    "later_chinese": {
+      "total": 187,
+      "real": [
+        34,
+        78,
+        0.292053
+      ],
+      "images": [
+        25,
+        76,
+        0.257999
+      ],
+      "frequency": [
+        32,
+        71,
+        0.269012
+      ],
+      "swap": {
+        "center": [
+          27.6016,
+          72.5676,
+          0.261427
+        ],
+        "interval": [
+          [
+            23,
+            33
+          ],
+          [
+            69,
+            76
+          ],
+          [
+            0.245017,
+            0.277863
+          ]
+        ]
+      },
+      "shifted": {
+        "center": [
+          27.5005,
+          72.44625,
+          0.260823
+        ],
+        "interval": [
+          [
+            23,
+            32
+          ],
+          [
+            68,
+            76
+          ],
+          [
+            0.245965,
+            0.275357
+          ]
+        ]
+      },
+      "exceed": [
+        0.0093,
+        0.0052,
+        0.00035
+      ],
+      "deltaImage": {
+        "center": [
+          9.0092,
+          2.0133,
+          0.034128
+        ],
+        "interval": [
+          [
+            3,
+            16
+          ],
+          [
+            -3,
+            7
+          ],
+          [
+            0.011974,
+            0.058191
+          ]
+        ]
+      },
+      "deltaFrequency": {
+        "center": [
+          1.98875,
+          7.00785,
+          0.02305
+        ],
+        "interval": [
+          [
+            -6,
+            10
+          ],
+          [
+            2,
+            13
+          ],
+          [
+            -0.00528,
+            0.051318
+          ]
+        ]
+      }
+    },
+    "four_sentences": {
+      "labels": 64,
+      "positions": 256,
+      "neighbors_first": 14,
+      "networks_first": 30,
+      "corrected_first": 38
+    }
+  },
+  "trials": {
+    "size": [
+      1,
+      2,
+      4,
+      8
+    ],
+    "fields": [
+      "word",
+      "different_form",
+      "unseen_visual",
+      "image_ranks",
+      "combined_ranks",
+      "sentence_ranks_before_prior_correction",
+      "sentence_ranks_after_prior_correction",
+      "image_winner",
+      "combined_winner",
+      "screens_passed",
+      "accepted_with_answer_removed"
+    ],
+    "notes": "Ranks are one-based. A null rank array denotes missing gallery coverage. Only the last stage is tested for agreement. For the absent word the two forced choices are displayed for diagnosis. Each row summarizes eight images and their paired views without publishing any source positions.",
+    "rows": [
+      ["㘡",false,true,[1,1,1,1],[1,1,1,1],[1,2,1,1],[1,1,1,1],"㘡","㘡",true,false],
+      ["㞢",false,false,[1,1,1,1],[1,1,1,1],[68,4,1,1],[194,44,6,1],"㞢","㞢",true,false],
+      ["一",false,false,[1,1,1,1],[1,1,1,1],[105,54,11,2],[137,90,16,2],"一","一",false,false],
+      ["丁",false,true,[1,1,1,1],[1,1,1,1],[5,3,2,3],[5,5,3,6],"丁","丁",false,false],
+      ["七",false,false,[2,2,2,2],[1,1,1,1],[6,8,9,9],[4,7,7,7],"甲","七",false,false],
+      ["三",false,false,[2,1,1,1],[1,1,1,1],[4,2,3,2],[6,5,3,3],"三","三",false,false],
+      ["不",false,true,[1,1,1,1],[1,1,1,1],[8,1,1,1],[50,1,1,1],"不","不",true,false],
+      ["丑",false,false,[1,2,1,1],[1,1,1,1],[2,1,2,2],[1,1,1,2],"丑","丑",false,false],
+      ["且",false,false,[1,1,1,1],[1,1,1,1],[165,1,1,1],[263,4,1,2],"且","且",false,false],
+      ["丙",false,true,[1,1,1,1],[1,1,1,1],[3,2,1,1],[2,1,1,1],"丙","丙",true,false],
+      ["之",false,false,[1,1,1,1],[1,1,1,1],[45,35,77,23],[50,43,92,35],"之","之",false,false],
+      ["乍",false,true,[2,1,1,1],[1,1,1,1],[15,20,9,16],[14,10,2,5],"乍","乍",false,false],
+      ["乎",false,false,[8,1,1,1],[2,1,1,1],[3,6,5,3],[7,7,2,1],"乎","乎",true,false],
+      ["乙",false,true,[1,1,1,1],[1,1,1,1],[13,2,3,4],[32,3,4,5],"乙","乙",false,false],
+      ["九",false,false,[43,1,1,1],[2,1,1,1],[9,6,7,6],[5,2,6,4],"九","九",false,false],
+      ["二",false,false,[1,1,1,1],[1,1,1,1],[40,6,14,2],[52,8,12,2],"二","二",false,false],
+      ["于",false,false,[1,1,1,1],[1,1,1,1],[2,1,1,1],[3,3,3,1],"于","于",true,false],
+      ["五",false,false,[1,1,1,1],[1,1,1,1],[4,10,5,4],[5,11,5,3],"五","五",false,false],
+      ["亘",false,true,[1,1,1,1],[1,1,1,1],[4,3,4,3],[4,3,2,1],"亘","亘",true,false],
+      ["亡",false,true,[1,1,2,1],[1,1,1,1],[33,1,1,1],[80,1,1,1],"亡","亡",true,false],
+      ["亥",false,true,[1,1,1,1],[1,1,1,1],[6,6,6,6],[6,6,6,6],"亥","亥",false,false],
+      ["人",false,false,[1,1,1,1],[1,1,1,1],[103,49,43,24],[130,41,43,13],"人","人",false,false],
+      ["今",false,true,[1,1,1,1],[1,1,1,1],[26,5,8,3],[81,38,35,2],"今","今",false,false],
+      ["从",false,false,[1,1,1,1],[1,1,1,1],[1,5,19,11],[1,1,5,1],"从","从",true,false],
+      ["令",false,false,[1,1,1,1],[1,1,1,1],[16,2,2,1],[48,4,2,2],"令","令",false,false],
+      ["以",true,true,[13,19,21,20],[5,5,3,1],[9,9,2,1],[14,10,3,1],"旬","以",false,false],
+      ["伐",true,true,[2,2,2,3],[3,3,1,1],[65,65,51,48],[82,82,71,59],"戊","伐",false,false],
+      ["伯",false,false,[1,1,1,1],[1,1,1,1],[1,19,25,8],[1,7,8,2],"伯","伯",false,false],
+      ["佑",false,false,[1,1,1,1],[1,1,1,1],[41,10,3,4],[92,29,4,2],"佑","佑",false,false],
+      ["侃",true,false,[1,1,1,1],[1,1,1,1],[244,143,208,171],[234,121,193,158],"侃","侃",false,false],
+      ["來",true,true,[1,1,1,1],[1,1,1,1],[15,6,4,4],[19,8,4,2],"來","來",false,false],
+      ["允",false,false,[3,2,1,1],[2,1,1,1],[40,13,7,2],[67,18,6,1],"允","允",true,false],
+      ["入",false,false,[1,1,1,1],[1,1,1,1],[4,14,41,22],[4,13,37,17],"入","入",false,false],
+      ["六",false,false,[2,1,1,1],[1,1,1,1],[15,14,8,9],[15,9,8,9],"六","六",false,false],
+      ["其",true,false,[1,1,1,1],[1,1,1,1],[7,2,1,1],[20,3,1,1],"其","其",true,false],
+      ["冓",false,false,[1,1,1,1],[1,1,1,1],[1,4,2,4],[1,3,1,2],"冓","冓",false,false],
+      ["出",false,false,[1,1,1,1],[1,1,1,1],[11,1,1,1],[20,1,1,1],"出","出",true,false],
+      ["勿",false,true,[1,1,1,1],[1,1,1,1],[3,1,1,1],[3,1,1,1],"勿","勿",true,false],
+      ["匕",true,true,[2,1,1,1],[1,1,1,1],[12,6,5,4],[12,4,2,2],"匕","匕",false,false],
+      ["十",false,false,[1,1,1,1],[1,1,1,1],[3,3,3,2],[5,3,2,1],"十","十",true,false],
+      ["午",true,false,[1,1,1,1],[1,1,1,1],[5,5,6,6],[3,5,5,5],"午","午",false,false],
+      ["南",false,false,[2,1,1,1],[3,1,1,1],[142,117,4,62],[156,121,2,54],"南","南",false,false],
+      ["卜",false,false,[1,1,1,1],[1,1,1,1],[5,1,1,1],[20,1,1,1],"卜","卜",true,false],
+      ["占",true,false,[5,10,7,6],[1,1,1,1],[1,1,1,1],[1,1,1,1],"祸","占",false,false],
+      ["卯",false,false,[1,1,1,1],[1,1,1,1],[4,3,1,1],[6,7,1,1],"卯","卯",true,false],
+      ["叀",true,true,[1,1,1,2],[1,1,1,1],[9,5,2,2],[10,7,1,1],"東","叀",false,false],
+      ["受",false,false,[1,1,1,1],[1,1,1,1],[1,1,1,1],[1,1,1,1],"受","受",true,false],
+      ["史",false,true,[1,1,1,1],[1,1,1,1],[182,23,2,5],[217,35,1,1],"史","史",true,false],
+      ["吉",false,false,[1,1,1,1],[1,1,1,1],[35,46,28,30],[45,39,19,13],"吉","吉",false,false],
+      ["告",true,true,[1,1,1,1],[1,1,1,1],[53,55,19,10],[82,87,16,2],"告","告",false,false],
+      ["商",false,true,[1,1,1,1],[1,1,1,1],[79,13,8,1],[65,11,4,1],"商","商",true,false],
+      ["在",true,true,[1,1,1,1],[1,1,1,1],[33,4,8,13],[53,3,6,9],"在","在",false,false],
+      ["壬",false,false,[1,1,1,1],[1,1,1,1],[1,3,2,5],[1,2,2,3],"壬","壬",false,false],
+      ["夕",true,true,[3,1,1,1],[1,2,2,1],[8,2,3,2],[7,2,3,2],"夕","夕",false,false],
+      ["多",false,false,[1,1,1,1],[1,1,1,1],[10,26,16,2],[11,18,5,2],"多","多",false,false],
+      ["大",true,true,[2,1,1,1],[2,1,1,1],[12,4,1,1],[16,4,2,1],"大","大",true,false],
+      ["好",false,false,[1,1,1,1],[1,1,1,1],[1,1,1,1],[1,1,1,1],"好","好",true,false],
+      ["子",true,true,[17,2,1,1],[1,1,1,1],[3,1,1,1],[3,2,3,3],"子","子",false,false],
+      ["宗",false,false,[1,1,1,1],[1,1,1,1],[104,115,153,99],[69,93,135,60],"宗","宗",false,false],
+      ["宜",false,true,[8,2,1,1],[5,1,1,1],[42,107,18,29],[46,105,10,9],"宜","宜",false,false],
+      ["寅",true,true,[1,2,4,5],[1,1,1,1],[4,3,2,3],[5,3,3,4],"朿","寅",false,false],
+      ["小",false,false,[1,1,1,1],[1,1,1,1],[9,4,3,2],[6,3,2,1],"小","小",true,false],
+      ["尞",false,true,[1,1,1,1],[1,1,1,1],[9,21,3,1],[9,25,3,1],"尞","尞",true,false],
+      ["尤",false,false,[1,1,1,1],[1,1,1,1],[1,1,1,1],[1,1,1,1],"尤","尤",true,false],
+      ["尹",false,false,[1,1,1,1],[1,1,1,1],[4,3,1,1],[5,4,1,1],"尹","尹",true,false],
+      ["岳",true,true,[3,1,1,2],[1,1,1,1],[8,8,3,3],[8,8,2,2],"羊","岳",false,false],
+      ["己",false,false,[1,1,1,1],[1,1,1,1],[1,3,2,2],[1,3,1,2],"己","己",false,false],
+      ["巳",false,true,[1,1,1,1],[1,1,1,1],[88,4,3,3],[191,3,3,3],"巳","巳",false,false],
+      ["帚",false,false,[1,1,1,1],[1,1,1,1],[7,1,1,1],[7,1,1,1],"帚","帚",true,false],
+      ["年",false,false,[5,1,1,1],[1,1,1,1],[1,1,1,1],[1,1,1,2],"年","年",false,false],
+      ["庚",true,true,[1,1,1,1],[1,1,1,1],[6,2,3,4],[7,4,5,5],"庚","庚",false,false],
+      ["延",false,false,[1,1,1,1],[1,1,1,1],[107,20,15,9],[151,25,13,6],"延","延",false,false],
+      ["廼",false,false,[1,1,1,1],[1,1,1,1],[20,19,9,11],[11,3,1,1],"廼","廼",true,false],
+      ["弗",false,true,[2,2,1,1],[1,1,1,1],[21,8,2,1],[25,8,1,1],"弗","弗",true,false],
+      ["弜",false,true,[2,1,1,1],[2,1,1,1],[64,12,3,8],[87,9,3,3],"弜","弜",false,false],
+      ["彡",false,true,[1,2,1,1],[1,1,1,1],[165,112,2,12],[192,109,2,6],"彡","彡",false,false],
+      ["往",false,false,[1,1,1,1],[1,1,1,1],[95,72,2,1],[154,115,1,1],"往","往",true,false],
+      ["御",true,true,[1,1,1,1],[1,1,1,1],[97,37,28,17],[145,49,30,11],"御","御",false,false],
+      ["戊",true,false,[1,1,1,1],[1,1,1,1],[4,4,4,3],[4,4,3,3],"戊","戊",false,false],
+      ["戌",false,true,[1,1,1,1],[1,1,1,1],[4,3,3,3],[5,3,3,3],"戌","戌",false,false],
+      ["我",false,true,[1,1,1,1],[1,1,1,1],[109,152,50,6],[175,255,82,6],"我","我",false,false],
+      ["方",false,false,[1,1,1,1],[1,1,1,1],[15,2,1,3],[28,7,3,7],"方","方",false,false],
+      ["日",true,false,[2,1,2,2],[2,1,1,1],[34,1,1,1],[111,1,1,1],"丁","日",false,false],
+      ["旬",false,false,[1,1,1,1],[1,1,1,1],[8,1,1,1],[11,1,1,1],"旬","旬",true,false],
+      ["晦",false,true,[2,1,2,2],[2,2,1,1],[98,66,1,2],[130,82,1,1],"女","晦",false,false],
+      ["曰",false,false,[1,1,1,1],[1,1,1,1],[1,1,1,1],[1,1,1,1],"曰","曰",true,false],
+      ["月",true,true,[7,8,2,1],[2,3,2,1],[2,2,2,3],[2,4,2,2],"月","月",false,false],
+      ["未",true,true,[1,1,1,1],[1,1,1,1],[16,3,2,3],[19,4,3,3],"未","未",false,false],
+      ["東",false,false,[1,1,1,1],[1,1,1,1],[27,23,16,38],[22,10,5,6],"東","東",false,false],
+      ["正",false,false,[1,1,1,1],[1,1,1,1],[277,46,11,16],[315,39,3,5],"正","正",false,false],
+      ["步",false,false,[1,1,1,1],[1,1,1,1],[1,2,22,18],[1,2,3,3],"步","步",false,false],
+      ["歲",false,true,[1,1,1,1],[1,1,1,1],[1,3,1,7],[1,1,1,5],"歲","歲",false,false],
+      ["殺",true,true,[1,7,4,2],[2,12,4,1],[85,180,158,148],[59,138,109,89],"般","殺",false,false],
+      ["殻",false,false,[1,1,1,1],[1,1,1,1],[3,2,2,2],[3,3,4,3],"殻","殻",false,false],
+      ["爭",false,false,[1,1,1,1],[1,1,1,1],[7,2,2,1],[5,2,2,2],"爭","爭",false,false],
+      ["父",false,false,[1,1,1,1],[1,1,1,1],[2,2,2,2],[2,1,1,1],"父","父",true,false],
+      ["牛",false,true,[1,1,1,1],[1,1,1,1],[2,11,1,2],[2,15,2,2],"牛","牛",false,false],
+      ["牝",false,false,[1,1,1,1],[1,1,1,1],[58,67,107,41],[26,21,36,4],"牝","牝",false,false],
+      ["牡",false,false,[1,1,1,1],[1,1,1,1],[106,58,52,69],[64,24,16,17],"牡","牡",false,false],
+      ["牢",true,true,[1,1,1,1],[1,1,1,1],[1,1,1,1],[2,1,1,1],"牢","牢",true,false],
+      ["王",true,false,[1,1,1,1],[1,1,1,1],[15,1,1,1],[35,1,1,1],"王","王",true,false],
+      ["用",false,true,[1,1,1,1],[1,1,1,1],[58,19,10,1],[83,32,12,1],"用","用",true,false],
+      ["田",false,false,[1,1,1,1],[1,1,1,1],[19,1,3,2],[24,1,1,1],"田","田",true,false],
+      ["甲",false,false,[2,2,1,1],[1,1,1,1],[1,1,2,2],[1,1,1,2],"甲","甲",false,false],
+      ["申",false,false,[1,1,1,1],[1,1,1,1],[4,4,4,3],[4,4,4,3],"申","申",false,false],
+      ["癸",false,false,[1,1,1,1],[1,1,1,1],[1,1,1,2],[1,2,2,2],"癸","癸",false,false],
+      ["眔",false,false,[1,1,1,1],[1,1,1,1],[141,86,74,78],[121,37,24,26],"眔","眔",false,false],
+      ["眾",false,false,[1,1,1,1],[1,1,1,1],[9,1,1,2],[4,1,1,1],"眾","眾",true,false],
+      ["示",false,true,[1,1,1,1],[1,1,1,1],[7,21,16,11],[5,8,6,2],"示","示",false,false],
+      ["祝",false,true,[2,2,2,1],[2,1,1,1],[82,112,132,92],[74,96,132,66],"祝","祝",false,false],
+      ["祭",false,true,[2,1,1,1],[73,1,1,1],[370,364,72,51],[370,367,35,13],"祭","祭",false,false],
+      ["祸",false,false,[1,1,1,1],[1,1,1,1],[1,1,1,1],[1,1,1,1],"祸","祸",true,false],
+      ["祼",false,true,[3,3,1,1],[4,3,1,1],[103,79,4,1],[155,123,1,2],"祼","祼",false,false],
+      ["禱",false,false,[1,1,1,1],[1,1,1,1],[1,1,1,1],[1,1,1,1],"禱","禱",true,false],
+      ["禾",false,false,[1,1,1,1],[1,1,1,1],[3,1,1,1],[3,1,1,1],"禾","禾",true,false],
+      ["羊",false,true,[1,1,1,1],[1,1,1,1],[18,6,2,9],[15,3,1,4],"羊","羊",false,false],
+      ["羌",true,false,[1,1,1,1],[1,1,1,1],[66,15,2,1],[98,22,3,1],"羌","羌",true,false],
+      ["翌",true,true,[6,9,14,8],[1,1,1,1],[1,1,1,1],[1,2,1,1],"好","翌",false,false],
+      ["臣",false,false,[1,1,1,1],[1,1,1,1],[327,242,163,113],[313,185,91,36],"臣","臣",false,false],
+      ["自",true,true,[1,1,1,1],[1,1,1,1],[37,81,29,5],[51,118,35,2],"自","自",false,false],
+      ["至",false,false,[1,1,1,1],[1,1,1,1],[129,51,53,33],[189,69,70,39],"至","至",false,false],
+      ["艱",true,false,[1,1,1,1],[3,2,2,1],[310,303,278,259],[340,336,326,310],"艱","艱",false,false],
+      ["若",false,false,[1,1,1,1],[1,1,1,1],[10,18,30,23],[13,24,36,19],"若","若",false,false],
+      ["茲",false,false,[1,1,1,1],[1,1,1,1],[1,1,1,1],[1,1,1,1],"茲","茲",true,false],
+      ["見",false,false,[1,1,1,1],[1,1,1,1],[201,138,146,87],[157,87,91,29],"見","見",false,false],
+      ["豕",false,true,[2,2,1,2],[1,1,1,1],[57,5,25,3],[57,5,14,1],"豖","豕",false,false],
+      ["豭",false,true,null,null,[209,70,50,104],[149,24,16,35],"豖","豖",false,false],
+      ["貞",false,true,[1,1,1,1],[1,1,1,1],[1,1,1,1],[3,1,1,1],"貞","貞",true,false],
+      ["貯",false,false,[1,1,1,1],[1,1,1,1],[277,27,59,15],[257,5,24,1],"貯","貯",true,false],
+      ["賓",true,true,[4,7,5,4],[2,2,2,2],[9,3,4,4],[21,7,6,8],"宗","宗",false,false],
+      ["辛",true,true,[1,1,1,1],[1,1,1,1],[5,5,3,3],[5,5,3,3],"辛","辛",false,false],
+      ["辰",true,false,[1,1,1,1],[1,1,1,1],[6,5,6,6],[6,6,6,6],"辰","辰",false,false],
+      ["酉",true,false,[1,1,1,1],[1,1,1,1],[1,1,1,1],[1,2,2,1],"酉","酉",true,false],
+      ["隹",false,false,[2,1,1,1],[2,1,1,1],[115,8,12,4],[206,6,9,2],"隹","隹",false,false],
+      ["雨",true,true,[1,1,1,1],[1,1,1,1],[16,1,1,1],[47,7,5,2],"雨","雨",false,false],
+      ["馬",false,false,[1,1,1,1],[1,1,1,1],[146,82,77,141],[124,58,34,118],"馬","馬",false,false],
+      ["鬯",true,true,[2,3,3,3],[1,1,1,3],[58,27,49,35],[29,10,13,13],"畢","擒",false,false]
+    ]
+  },
+  "known": {
+    "recorded": {
+      "language": {
+        "balanced": [
+          137,
+          44,
+          78,
+          90,
+          103,
+          117
+        ],
+        "uniform": [
+          137,
+          52,
+          92,
+          102,
+          115,
+          123
+        ]
+      },
+      "newLabels": {
+        "balanced": [
+          70,
+          20,
+          28,
+          34,
+          41,
+          53
+        ],
+        "uniform": [
+          70,
+          25,
+          42,
+          46,
+          53,
+          57
+        ]
+      },
+      "noDate": {
+        "balanced": [
+          114,
+          39,
+          61,
+          70,
+          80,
+          94
+        ],
+        "uniform": [
+          114,
+          48,
+          76,
+          82,
+          92,
+          100
+        ]
+      },
+      "unseenWindow": {
+        "balanced": [
+          130,
+          41,
+          73,
+          85,
+          97,
+          111
+        ],
+        "uniform": [
+          130,
+          48,
+          87,
+          97,
+          109,
+          117
+        ]
+      },
+      "paired": {
+        "balanced": [
+          136,
+          44,
+          78,
+          90,
+          103,
+          117
+        ],
+        "uniform": [
+          136,
+          52,
+          92,
+          102,
+          115,
+          123
+        ],
+        "shape": [
+          136,
+          122,
+          131,
+          133,
+          135,
+          136
+        ],
+        "combined": [
+          136,
+          134,
+          136,
+          136,
+          136,
+          136
+        ]
+      },
+      "same": {
+        "balanced": [
+          101,
+          32,
+          58,
+          65,
+          75,
+          87
+        ],
+        "uniform": [
+          101,
+          41,
+          69,
+          76,
+          86,
+          92
+        ],
+        "shape": [
+          101,
+          98,
+          101,
+          101,
+          101,
+          101
+        ],
+        "combined": [
+          101,
+          101,
+          101,
+          101,
+          101,
+          101
+        ]
+      },
+      "different": {
+        "balanced": [
+          35,
+          12,
+          20,
+          25,
+          28,
+          30
+        ],
+        "uniform": [
+          35,
+          11,
+          23,
+          26,
+          29,
+          31
+        ],
+        "shape": [
+          35,
+          24,
+          30,
+          32,
+          34,
+          35
+        ],
+        "combined": [
+          35,
+          33,
+          35,
+          35,
+          35,
+          35
+        ]
+      },
+      "hidden": {
+        "balanced": [
+          56,
+          17,
+          32,
+          39,
+          45,
+          50
+        ],
+        "uniform": [
+          56,
+          19,
+          37,
+          43,
+          50,
+          53
+        ],
+        "shape": [
+          56,
+          45,
+          52,
+          54,
+          55,
+          56
+        ],
+        "combined": [
+          56,
+          54,
+          56,
+          56,
+          56,
+          56
+        ]
+      },
+      "hard": {
+        "balanced": [
+          24,
+          6,
+          13,
+          18,
+          19,
+          21
+        ],
+        "uniform": [
+          24,
+          5,
+          16,
+          18,
+          20,
+          22
+        ],
+        "shape": [
+          24,
+          15,
+          20,
+          22,
+          23,
+          24
+        ],
+        "combined": [
+          24,
+          22,
+          24,
+          24,
+          24,
+          24
+        ]
+      },
+      "hardNoDate": {
+        "balanced": [
+          19,
+          5,
+          9,
+          13,
+          14,
+          16
+        ],
+        "uniform": [
+          19,
+          5,
+          13,
+          13,
+          15,
+          17
+        ],
+        "shape": [
+          19,
+          11,
+          16,
+          17,
+          18,
+          19
+        ],
+        "combined": [
+          19,
+          17,
+          19,
+          19,
+          19,
+          19
+        ]
+      }
+    },
+    "subsets_overlap": true,
+    "counts": "Arrays give trials and cumulative hits in the first 1, 3, 5, 10 and 25 places in that order. The equal-class sentence score is called uniform. Hard requires unseen visual and a different reference form. HardNoDate also omits calendar stems, branches and the divination sign.",
+    "disruptions": {
+      "all": {
+        "n": 136,
+        "image": 122,
+        "final": 134,
+        "won": [
+          "七",
+          "以",
+          "伐",
+          "占",
+          "叀",
+          "寅",
+          "岳",
+          "日",
+          "晦",
+          "殺",
+          "翌",
+          "豕"
+        ],
+        "lost": [],
+        "draws": 20000,
+        "average": 115.8218,
+        "range": [
+          110,
+          121
+        ],
+        "atLeast": 0
+      },
+      "hard": {
+        "n": 24,
+        "image": 15,
+        "final": 22,
+        "won": [
+          "以",
+          "伐",
+          "叀",
+          "寅",
+          "岳",
+          "殺",
+          "翌"
+        ],
+        "lost": [],
+        "draws": 20000,
+        "average": 13.9666,
+        "range": [
+          11,
+          17
+        ],
+        "atLeast": 0
+      },
+      "ordinary": {
+        "n": 19,
+        "image": 11,
+        "final": 17,
+        "won": [
+          "以",
+          "伐",
+          "叀",
+          "岳",
+          "殺",
+          "翌"
+        ],
+        "lost": [],
+        "draws": 20000,
+        "average": 11.8318,
+        "range": [
+          9,
+          14
+        ],
+        "atLeast": 0
+      }
+    }
+  },
+  "language_cases": {
+    "early": {
+      "n": 31,
+      "long": 12,
+      "groups": 31,
+      "branch": 31,
+      "top5": 31,
+      "mid": 1
+    },
+    "other": {
+      "n": 30,
+      "long": 4,
+      "groups": 30,
+      "branch": 27,
+      "top5": 29,
+      "mid": 1
+    },
+    "adjacentFirst": {
+      "n": 13,
+      "long": 5,
+      "groups": 13,
+      "branch": 13,
+      "top5": 13,
+      "mid": 1
+    },
+    "adjacentSecond": {
+      "n": 13,
+      "long": 5,
+      "groups": 13,
+      "branch": 0,
+      "top5": 1,
+      "mid": 57
+    }
+  },
+  "open": {
+    "groups": 11,
+    "initial_pass": 1,
+    "long_positions": 236,
+    "case": "H33114",
+    "families": 13,
+    "sentence_top_five": 4,
+    "first_eight_rank": 1,
+    "remaining_five_rank": 2,
+    "all_rank": 1,
+    "blank_order_rank": 1,
+    "without_order_positions": 7,
+    "without_order_rank": 21
+  },
+  "regrouping": {
+    "calibration_labels": 65,
+    "fit_labels": 211,
+    "full": {
+      "pool": 137,
+      "eligible": 137,
+      "positions": 1096,
+      "enough": 1096,
+      "nearest": 936,
+      "pure": 218,
+      "found": 53,
+      "strict": 88,
+      "wrong": 46,
+      "good": 8,
+      "scarce": 0,
+      "shortAlert": 0
+    },
+    "mixed": {
+      "pool": 137,
+      "eligible": 68,
+      "positions": 783,
+      "enough": 544,
+      "nearest": 638,
+      "pure": 124,
+      "found": 29,
+      "strict": 51,
+      "wrong": 32,
+      "good": 5,
+      "scarce": 239,
+      "shortAlert": 0
+    },
+    "baseline": {
+      "pool": 137,
+      "eligible": 137,
+      "positions": 1096,
+      "enough": 1096,
+      "nearest": 975,
+      "pure": 346,
+      "found": 64,
+      "strict": 202,
+      "wrong": 103,
+      "good": 15,
+      "scarce": 0,
+      "shortAlert": 0
+    },
+    "notes": "Each eligible label has at least eight examples. A candidate pool has one proposed neighborhood per center and neighborhoods overlap. Wrong counts a single different label as a failure. This test hides membership itself. The earlier word comparison used known membership."
+  }
+}

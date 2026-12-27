@@ -10,6 +10,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Eight bones per word
+
+- Combined images and sentences placed 22 of 24 difficult known words first, up from 15 with images alone. Two passed every agreement check.
+- The leading open group matched 畢 (*Bì*), a name already published on H33114. It stays out of the ordinary-word shortlist.
+- The reader now includes 338 reviewed passages. It compares repeated dates, different recipients of the same command and a missing vessel label on H32216.
+- A separate test found 46 mixed groups among 88 high-scoring image groupings. Suggested relatives still require a manual check.
+
+[Research note](docs/eight-bones.md) · [Notebook 21](notebooks/21-eight-bones.ipynb) · [Per-word results](results/V6-eight-bones.json)
+
 ### A published reading changes the shortlist
 
 - H32090 moved to earlier readings. A printed transcription uses 升 (*shēng*) in the corresponding passage. The ritual sense is still open.
