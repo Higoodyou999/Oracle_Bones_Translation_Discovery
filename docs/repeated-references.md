@@ -1,6 +1,6 @@
 # The risk of counting the same evidence twice
 
-[Run Notebook 23](../notebooks/23-repeated-references.ipynb) · [Aggregate measurements](../results/V6-repeated-references.json) · [Reading audit](reading-audit.md) · [Source policy](sources.md)
+[Run Notebook 23](../notebooks/23-repeated-references.ipynb) · [Aggregate measurements](../results/V6-repeated-references.json) · [Catalogue controls](../results/V6-catalogue-controls.json) · [Reading audit](reading-audit.md) · [Source policy](sources.md)
 
 ## The finding
 
@@ -31,20 +31,60 @@ For the last step we measure differences in drawing, rubbing and context feature
 | At least one agreeing source with strong grammar as well | 39 | 0 |
 | Three such sources and separate support from both image types on six examples | 4 | 0 |
 
-The original allocation rejected all 25 wrong majorities. We then changed only the allocation of each label's sixteen references. The same 52 families contributing to multiple labels stayed together. The allocation procedure does not make every valid partition equally likely. The results are a sensitivity check on this archive.
+The original allocation rejected all 25 majorities that differed from the withheld label. We then changed only the allocation of each label's sixteen references. The same 52 families contributing to multiple labels stayed together. The allocation procedure does not make every valid partition equally likely. The results are a sensitivity check on this archive.
 
-| Wrong matches surviving the two full-group checks in one allocation | Number of allocations |
+| Exact-label mismatches surviving the two full-group checks in one allocation | Number of allocations |
 |---|---:|
 | 0 | 57 |
 | 1 | 94 |
 | 2 | 84 |
 | 3 | 21 |
 
-**199 of 256 allocations had at least one wrong match.** The 325 wrong decisions came from just six recurring panel and label combinations. They included 270 reassignments of 月 (*yuè*, moon or month) to 夕 (*xī*, evening), 22 in the opposite direction and 33 of 人 (*rén*, person) to 匕 (*bǐ*, catalogue form). Recurrence across the same test cases cannot stand in for independent evidence.
+**199 of 256 allocations had at least one mismatch to the recorded label.** The 325 decisions came from six recurring panel and label combinations. In 270 cases the models chose 夕 (*xī*, evening) for 月 (*yuè*, moon or month). In 22 they did the reverse. **The catalogue lists both transcriptions for each of those two entries.** The number of semantic errors among those 292 choices is unknown. The remaining 33 substituted 匕 (*bǐ*, catalogue form) for 人 (*rén*, person) in one recurring group. Earlier wording treated all mismatches as errors without this distinction.
 
-Requiring three informative phrases and one supporting context still left errors in 189 allocations. The strictest condition let no wrong groups through in this test. With the right answer present it retained only one to nine of 176 groups per allocation. None passed it in all 256. The group check uses examples already involved in candidate selection. The study cannot yield a calibrated probability of decipherment.
+Requiring three informative phrases and one supporting context still left label mismatches in 189 allocations. The strictest condition let no mismatching groups through in this test. With the right answer present it retained only one to nine of 176 groups per allocation. None passed it in all 256. The group check uses examples already involved in candidate selection. The study cannot yield a calibrated probability of decipherment.
 
 A separate implementation recalculated votes and all 66,278 recorded group contrasts using the same learned features. The calculations matched. Repeating the arithmetic checks implementation consistency. New observations are needed to test generalization.
+
+## Catalogue controls
+
+The [OBIMD metadata description](https://huggingface.co/datasets/KLOBIP/OBIMD#hierarchical-character-metadata-supplement) distinguishes parent labels, subtypes and individual font references. Of 84,431 main-line positions with regular labels, 28,979 had more than one listed transcription before normalization. A stronger check removes the answer and its listed competitor together. Groups without a pair lose an extra neutral choice. The comparison then has 78 choices.
+
+The earlier description also overstated how well the fitting data excluded related spellings. The target vocabulary excluded 88 reserved labels, but 54 of 6,293 fitting positions and two of 812 validation positions had potential transcription links. A shared spelling may represent a different use. We repeated training after removing whole families with direct links, then extended the exclusions to related written forms.
+
+| First training run | Original | Direct exclusions | Wider exclusions |
+|---|---:|---:|---:|
+| Fitting positions | 6,293 | 5,879 | 5,381 |
+| Exact matches on 589 individual queries with the answer offered | 480 | 472 | 470 |
+| Accepted choices on 589 individual queries with the answer absent | 4 | 6 | 9 |
+| Allocations with a group mismatch, 79 choices | 199 | 232 | 155 |
+| Allocations with a group mismatch, 78 choices | 33 | 0 | 32 |
+
+Individual queries use 40 choices and a cutoff set on 552 calibration examples. The separate group test uses 176 groups across 256 allocations. A second implementation checked 370,756 group comparisons including the earlier calculations. All three settings rejected all 28 groups of unmapped signs after both group comparisons.
+
+### Repetition within one inscription
+
+We also ran five additional training seeds in five conditions on the same individual queries. Two conditions remove other families to match the number of positions and families removed by each spelling check while retaining possible spelling links. These comparisons cannot control all changes in vocabulary or in the examples remaining.
+
+| Training condition | Mean exact matches with answer offered, out of 589 | Mean selections when answer absent, out of 589 |
+|---|---:|---:|
+| Original | 471.8 | 1.2 |
+| Direct exclusions | 470.4 | 8.6 |
+| Same size as direct | 473.0 | 2.6 |
+| Wider exclusions | 467.2 | 9.0 |
+| Same size as wider | 459.2 | 4.0 |
+
+On H32346 all ten reruns under the two spelling exclusions selected 田 (*tián*, field or hunt) when the catalogue label 㘡 (*xiá*) was unavailable. The position may refer to an ancestor. In the three initial runs, this substitution occurred 13 times at six distinct positions. Hiding the preceding 于 (*yú*) removed acceptance in all 13 decisions. Hiding the following word removed none. These tests were prompted by the failures and use the same passages.
+
+## A test of repeated ritual wording
+
+In a separate grammar experiment we tested what happens when training inscriptions share wording with the passages under review. Three models saw a blank with up to nine positions on each side and a second passage from the same artifact. Their leading roles matched 608 of 1,826 approximate labels. With both adjacent positions hidden, the count fell to 384. Shuffling companion passages produced 605 matches. Among 39 scorable uses checked against an edition the models matched nine, including only two of 15 ritual actions.
+
+One group had stable support for a ritual role from 14 of 19 families. A stable vote required agreement across models and resistance to hiding either adjacent sign or the other passage separately. Of 91 pairs of those 14 contexts, just 13 differed visibly two or three signs away after excluding dates, quantities, introductions and uncertain marks. All 13 included the same source.
+
+Removing 59 training families that shared a wider form of the repeated phrase reduced training from 1,935 positions to 1,774. Retraining on that subset left one stable vote among 19. Hiding four formula words on the original models also left one. The formula may identify a ritual setting. These tests give little basis for inferring its exact procedure.
+
+[Catalogue measurements and controls](../results/V6-catalogue-controls.json) include the original splits, the size comparisons, the repeated wording test and the individual role results in aggregate.
 
 ## A date and a ritual on the same bone
 

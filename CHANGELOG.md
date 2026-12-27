@@ -12,11 +12,12 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ### Repeated references and unreliable training labels
 
-- Changing which references were compared let a false answer through in 199 of 256 allocations. Most errors confused 月 (*yuè*, moon or month) and 夕 (*xī*, evening).
+- Changing which references were compared produced an exact-label mismatch in 199 of 256 allocations. On review, 292 of 325 mismatches involved 月 (*yuè*) and 夕 (*xī*), which the catalogue lists together. The number of actual errors in meaning is unknown.
+- Retested 589 positions after excluding possible spelling overlaps. In a separate grammar test, removing training families with repeated wording reduced stable support for one ritual interpretation from 14 of 19 families to one.
 - Separated likely dates and diviner positions from ritual and action labels. The new comparison on H9055 did not establish the meaning 前往 (*qiánwǎng*, to go).
 - Added sign-level comparisons to the reader. Sixteen paraphrases now distinguish proposed readings from unresolved names and dates. No new translation was accepted.
 
-[Study notes](docs/repeated-references.md) · [Notebook 23](notebooks/23-repeated-references.ipynb) · [Results](results/V6-repeated-references.json)
+[Study notes](docs/repeated-references.md) · [Notebook 23](notebooks/23-repeated-references.ipynb) · [Results](results/V6-repeated-references.json) · [Catalogue controls](results/V6-catalogue-controls.json)
 
 ### Evidence for a modern translation
 

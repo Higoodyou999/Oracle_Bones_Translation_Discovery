@@ -6,7 +6,9 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
-[Repeated references](V6-repeated-references.json) · [Study notes](../docs/repeated-references.md) · [Notebook 23](../notebooks/23-repeated-references.ipynb) recomputes errors across 256 allocations of the same reference images, along with checks on day labels and possible names.
+[Repeated references](V6-repeated-references.json) · [Study notes](../docs/repeated-references.md) · [Notebook 23](../notebooks/23-repeated-references.ipynb) recomputes exact-label mismatches across 256 allocations of the same reference images, along with checks on day labels and possible names.
+
+[Catalogue controls](V6-catalogue-controls.json) separate alternative transcriptions from other mismatches. The report includes five matched training runs in each of five conditions and a test of repeated ritual phrases. The original measurements above are preserved.
 
 [Translation audit](../docs/reading-audit.md) · [Notebook 22](../notebooks/22-reading-audit.ipynb) checks the [aggregate results](V6-reading-audit.json) for whole signs, infrequent labels and alternative spellings.
 

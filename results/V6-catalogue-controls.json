@@ -1,0 +1,1168 @@
+{
+ "title": "V6 · Catalogue labels, uses and repeated wording",
+ "scope": "A retrospective check. Decisions recur on identical questions. No field estimates the probability of a translation.",
+ "inventory": {
+  "main": 84431,
+  "storedAlternatives": 28979,
+  "normalizedAlternatives": 28984,
+  "missing": 1914,
+  "checks": {
+   "other": [
+    1792,
+    25
+   ],
+   "font": [
+    40,
+    1
+   ],
+   "canonical": [
+    8,
+    0
+   ],
+   "noEntry": [
+    3,
+    0
+   ],
+   "partial": [
+    47,
+    2
+   ],
+   "relative": [
+    24,
+    0
+   ]
+  },
+  "flagged": [
+   122,
+   120,
+   88
+  ],
+  "entryGaps": 7,
+  "unassignedWithMissingEntry": 67
+ },
+ "fitted": {
+  "reserved": 88,
+  "validationOverlap": 2,
+  "indirect": 3,
+  "before": 54,
+  "spellings": {
+   "original": {
+    "identity": [
+     589,
+     480,
+     25,
+     4
+    ],
+    "single": {
+     "choices": 79,
+     "mismatches": 325,
+     "inRuns": 199,
+     "coListed": 292,
+     "unrelated": 33,
+     "afterContext": 189,
+     "afterStrict": 0,
+     "wrongInitial": 0,
+     "strictRange": [
+      1,
+      6.0,
+      9
+     ],
+     "rows": 6
+    },
+    "double": {
+     "choices": 78,
+     "mismatches": 33,
+     "inRuns": 33,
+     "coListed": 0,
+     "unrelated": 33,
+     "afterContext": 0,
+     "afterStrict": 0,
+     "wrongInitial": 0,
+     "strictRange": [
+      1,
+      6.0,
+      9
+     ],
+     "rows": 1
+    },
+    "mask": {
+     "reference": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "before": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "after": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "yu": [
+      4,
+      2,
+      0,
+      0
+     ],
+     "where": [
+      4,
+      0,
+      4,
+      0
+     ],
+     "adjacent": [
+      4,
+      2,
+      0,
+      0
+     ]
+    },
+    "unmapped": 0,
+    "verified": 131622
+   },
+   "direct": {
+    "identity": [
+     589,
+     472,
+     43,
+     6
+    ],
+    "single": {
+     "choices": 79,
+     "mismatches": 534,
+     "inRuns": 232,
+     "coListed": 534,
+     "unrelated": 0,
+     "afterContext": 197,
+     "afterStrict": 0,
+     "wrongInitial": 4,
+     "strictRange": [
+      3,
+      5.0,
+      10
+     ],
+     "rows": 7
+    },
+    "double": {
+     "choices": 78,
+     "mismatches": 0,
+     "inRuns": 0,
+     "coListed": 0,
+     "unrelated": 0,
+     "afterContext": 0,
+     "afterStrict": 0,
+     "wrongInitial": 0,
+     "strictRange": [
+      3,
+      5.0,
+      10
+     ],
+     "rows": 0
+    },
+    "mask": {
+     "reference": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "before": [
+      4,
+      3,
+      1,
+      0
+     ],
+     "after": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "yu": [
+      4,
+      3,
+      1,
+      0
+     ],
+     "where": [
+      4,
+      0,
+      4,
+      0
+     ],
+     "adjacent": [
+      4,
+      3,
+      1,
+      0
+     ]
+    },
+    "unmapped": 0,
+    "verified": 119820
+   },
+   "expanded": {
+    "identity": [
+     589,
+     470,
+     28,
+     9
+    ],
+    "single": {
+     "choices": 79,
+     "mismatches": 237,
+     "inRuns": 155,
+     "coListed": 205,
+     "unrelated": 32,
+     "afterContext": 137,
+     "afterStrict": 0,
+     "wrongInitial": 0,
+     "strictRange": [
+      2,
+      5.0,
+      8
+     ],
+     "rows": 8
+    },
+    "double": {
+     "choices": 78,
+     "mismatches": 32,
+     "inRuns": 32,
+     "coListed": 0,
+     "unrelated": 32,
+     "afterContext": 0,
+     "afterStrict": 0,
+     "wrongInitial": 0,
+     "strictRange": [
+      2,
+      5.0,
+      8
+     ],
+     "rows": 1
+    },
+    "mask": {
+     "reference": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "before": [
+      5,
+      3,
+      0,
+      0
+     ],
+     "after": [
+      5,
+      5,
+      5,
+      5
+     ],
+     "yu": [
+      5,
+      3,
+      0,
+      0
+     ],
+     "where": [
+      5,
+      0,
+      5,
+      0
+     ],
+     "adjacent": [
+      5,
+      3,
+      0,
+      0
+     ]
+    },
+    "unmapped": 0,
+    "verified": 119314
+   }
+  },
+  "cycles": {
+   "original": {
+    "fit": [
+     6293,
+     1360,
+     54
+    ],
+    "vocabulary": [
+     467,
+     467,
+     467,
+     467,
+     467
+    ],
+    "evaluation": {
+     "recognized": [
+      469,
+      477,
+      467,
+      466,
+      480
+     ],
+     "accepted": [
+      18,
+      26,
+      14,
+      16,
+      28
+     ],
+     "errors": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "whenMissing": [
+      1,
+      3,
+      0,
+      0,
+      2
+     ],
+     "missingOldCut": [
+      2,
+      3,
+      2,
+      5,
+      2
+     ],
+     "acceptedOldCut": [
+      21,
+      26,
+      23,
+      34,
+      27
+     ],
+     "visibleThreshold": [
+      0.207367,
+      0.177194,
+      0.231614,
+      0.251065,
+      0.170138
+     ],
+     "direct": [
+      25,
+      24,
+      24,
+      25,
+      24
+     ],
+     "shared": [
+      24,
+      24,
+      24,
+      24,
+      24
+     ],
+     "rest": [
+      420,
+      429,
+      419,
+      417,
+      432
+     ]
+    },
+    "repeatedErrors": {
+     "correctAll": 412,
+     "none": 69,
+     "sameChoice": 442,
+     "strictWrongSpots": 6,
+     "strictWrongAlways": 0
+    },
+    "challenge": {
+     "recognized": [
+      86,
+      87,
+      94,
+      93,
+      88
+     ],
+     "accepted": [
+      0,
+      6,
+      0,
+      0,
+      6
+     ],
+     "errors": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "whenMissing": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "time": [
+      18,
+      23,
+      25,
+      22,
+      21
+     ],
+     "direct": [
+      19,
+      17,
+      21,
+      22,
+      21
+     ],
+     "rest": [
+      67,
+      70,
+      73,
+      71,
+      67
+     ]
+    }
+   },
+   "direct": {
+    "fit": [
+     5879,
+     1281,
+     0
+    ],
+    "vocabulary": [
+     453,
+     453,
+     453,
+     453,
+     453
+    ],
+    "evaluation": {
+     "recognized": [
+      464,
+      465,
+      469,
+      474,
+      480
+     ],
+     "accepted": [
+      17,
+      30,
+      37,
+      39,
+      62
+     ],
+     "errors": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "whenMissing": [
+      2,
+      12,
+      7,
+      7,
+      15
+     ],
+     "missingOldCut": [
+      4,
+      9,
+      5,
+      5,
+      5
+     ],
+     "acceptedOldCut": [
+      24,
+      20,
+      26,
+      22,
+      28
+     ],
+     "visibleThreshold": [
+      0.215131,
+      0.150146,
+      0.139184,
+      0.130527,
+      0.103856
+     ],
+     "direct": [
+      20,
+      17,
+      22,
+      22,
+      25
+     ],
+     "shared": [
+      23,
+      22,
+      23,
+      24,
+      24
+     ],
+     "rest": [
+      421,
+      426,
+      424,
+      428,
+      431
+     ]
+    },
+    "repeatedErrors": {
+     "correctAll": 403,
+     "none": 69,
+     "sameChoice": 435,
+     "strictWrongSpots": 20,
+     "strictWrongAlways": 2
+    },
+    "challenge": {
+     "recognized": [
+      82,
+      87,
+      87,
+      89,
+      88
+     ],
+     "accepted": [
+      0,
+      6,
+      6,
+      5,
+      11
+     ],
+     "errors": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "whenMissing": [
+      0,
+      0,
+      0,
+      0,
+      5
+     ],
+     "time": [
+      17,
+      22,
+      22,
+      20,
+      22
+     ],
+     "direct": [
+      18,
+      20,
+      18,
+      19,
+      19
+     ],
+     "rest": [
+      64,
+      67,
+      69,
+      70,
+      69
+     ]
+    }
+   },
+   "expanded": {
+    "fit": [
+     5381,
+     1189,
+     0
+    ],
+    "vocabulary": [
+     439,
+     439,
+     439,
+     439,
+     439
+    ],
+    "evaluation": {
+     "recognized": [
+      471,
+      470,
+      460,
+      471,
+      464
+     ],
+     "accepted": [
+      29,
+      42,
+      29,
+      31,
+      45
+     ],
+     "errors": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "whenMissing": [
+      6,
+      13,
+      6,
+      6,
+      14
+     ],
+     "missingOldCut": [
+      6,
+      7,
+      5,
+      5,
+      4
+     ],
+     "acceptedOldCut": [
+      30,
+      31,
+      23,
+      30,
+      22
+     ],
+     "visibleThreshold": [
+      0.177555,
+      0.127158,
+      0.156378,
+      0.169714,
+      0.106744
+     ],
+     "direct": [
+      26,
+      20,
+      22,
+      20,
+      18
+     ],
+     "shared": [
+      22,
+      24,
+      24,
+      24,
+      23
+     ],
+     "rest": [
+      423,
+      426,
+      414,
+      427,
+      423
+     ]
+    },
+    "repeatedErrors": {
+     "correctAll": 401,
+     "none": 62,
+     "sameChoice": 428,
+     "strictWrongSpots": 19,
+     "strictWrongAlways": 3
+    },
+    "challenge": {
+     "recognized": [
+      90,
+      92,
+      87,
+      86,
+      91
+     ],
+     "accepted": [
+      3,
+      5,
+      8,
+      4,
+      10
+     ],
+     "errors": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "whenMissing": [
+      0,
+      1,
+      0,
+      0,
+      3
+     ],
+     "time": [
+      20,
+      23,
+      21,
+      19,
+      25
+     ],
+     "direct": [
+      20,
+      19,
+      18,
+      19,
+      19
+     ],
+     "rest": [
+      70,
+      73,
+      69,
+      67,
+      72
+     ]
+    }
+   },
+   "directSize": {
+    "fit": [
+     5879,
+     1281,
+     54
+    ],
+    "vocabulary": [
+     461,
+     455,
+     460,
+     453,
+     457
+    ],
+    "evaluation": {
+     "recognized": [
+      482,
+      463,
+      476,
+      478,
+      466
+     ],
+     "accepted": [
+      36,
+      16,
+      33,
+      27,
+      27
+     ],
+     "errors": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "whenMissing": [
+      3,
+      2,
+      2,
+      3,
+      3
+     ],
+     "missingOldCut": [
+      0,
+      6,
+      2,
+      3,
+      4
+     ],
+     "acceptedOldCut": [
+      31,
+      22,
+      28,
+      28,
+      30
+     ],
+     "visibleThreshold": [
+      0.150377,
+      0.205602,
+      0.161677,
+      0.1833,
+      0.194842
+     ],
+     "direct": [
+      23,
+      20,
+      23,
+      24,
+      22
+     ],
+     "shared": [
+      24,
+      23,
+      24,
+      24,
+      23
+     ],
+     "rest": [
+      435,
+      420,
+      429,
+      430,
+      421
+     ]
+    },
+    "repeatedErrors": {
+     "correctAll": 400,
+     "none": 61,
+     "sameChoice": 431,
+     "strictWrongSpots": 9,
+     "strictWrongAlways": 0
+    },
+    "challenge": {
+     "recognized": [
+      92,
+      86,
+      89,
+      92,
+      95
+     ],
+     "accepted": [
+      5,
+      0,
+      5,
+      4,
+      3
+     ],
+     "errors": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "whenMissing": [
+      0,
+      0,
+      0,
+      0,
+      1
+     ],
+     "time": [
+      21,
+      20,
+      22,
+      22,
+      22
+     ],
+     "direct": [
+      19,
+      19,
+      20,
+      18,
+      20
+     ],
+     "rest": [
+      73,
+      67,
+      69,
+      74,
+      75
+     ]
+    }
+   },
+   "expandedSize": {
+    "fit": [
+     5381,
+     1189,
+     54
+    ],
+    "vocabulary": [
+     438,
+     446,
+     438,
+     440,
+     440
+    ],
+    "evaluation": {
+     "recognized": [
+      459,
+      461,
+      455,
+      461,
+      460
+     ],
+     "accepted": [
+      11,
+      22,
+      42,
+      16,
+      28
+     ],
+     "errors": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "whenMissing": [
+      3,
+      1,
+      10,
+      0,
+      6
+     ],
+     "missingOldCut": [
+      6,
+      2,
+      7,
+      2,
+      4
+     ],
+     "acceptedOldCut": [
+      22,
+      29,
+      23,
+      20,
+      25
+     ],
+     "visibleThreshold": [
+      0.229092,
+      0.218124,
+      0.114622,
+      0.200202,
+      0.160691
+     ],
+     "direct": [
+      17,
+      20,
+      22,
+      19,
+      17
+     ],
+     "shared": [
+      23,
+      22,
+      23,
+      23,
+      23
+     ],
+     "rest": [
+      419,
+      419,
+      410,
+      419,
+      420
+     ]
+    },
+    "repeatedErrors": {
+     "correctAll": 391,
+     "none": 75,
+     "sameChoice": 415,
+     "strictWrongSpots": 10,
+     "strictWrongAlways": 0
+    },
+    "challenge": {
+     "recognized": [
+      88,
+      86,
+      90,
+      85,
+      88
+     ],
+     "accepted": [
+      0,
+      1,
+      5,
+      0,
+      5
+     ],
+     "errors": [
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "whenMissing": [
+      0,
+      0,
+      1,
+      0,
+      0
+     ],
+     "time": [
+      22,
+      20,
+      24,
+      17,
+      23
+     ],
+     "direct": [
+      20,
+      18,
+      19,
+      19,
+      19
+     ],
+     "rest": [
+      68,
+      68,
+      71,
+      66,
+      69
+     ]
+    }
+   }
+  },
+  "automaticPromotion": false,
+  "models": 100,
+  "reruns": 25,
+  "repeatedWrong": {
+   "original": {
+    "alwaysWrong": 0,
+    "sameCase": 1
+   },
+   "direct": {
+    "alwaysWrong": 2,
+    "sameCase": 5
+   },
+   "expanded": {
+    "alwaysWrong": 3,
+    "sameCase": 5
+   }
+  },
+  "affectedSites": 6,
+  "particleDecisions": 13
+ },
+ "roles": {
+  "earlier": 422,
+  "corrected": 424,
+  "n": 1375,
+  "changed": 400,
+  "gained": 64,
+  "lost": 62,
+  "trainingLinks": 198,
+  "unfiltered": {
+   "n": 1826,
+   "hits": {
+    "observed": 608,
+    "before": 503,
+    "after": 519,
+    "adjacent": 384,
+    "alone": 596,
+    "shuffled": 605,
+    "onlyNeighbor": 317,
+    "layout": 304,
+    "withoutParticle": 578,
+    "noLexical": 452,
+    "common": 0,
+    "lexicalAssociation": 556
+   },
+   "robust": 346,
+   "robustCorrect": 203
+  },
+  "edition": {
+   "n": 39,
+   "hits": {
+    "observed": 9,
+    "before": 7,
+    "after": 10,
+    "adjacent": 7,
+    "alone": 9,
+    "shuffled": 8,
+    "onlyNeighbor": 1,
+    "layout": 2,
+    "withoutParticle": 10,
+    "noLexical": 2,
+    "common": 0,
+    "lexicalAssociation": 4
+   },
+   "robust": 7,
+   "robustCorrect": 1
+  },
+  "actions": {
+   "n": 15,
+   "hits": {
+    "observed": 2,
+    "before": 1,
+    "after": 5,
+    "adjacent": 3,
+    "alone": 2,
+    "shuffled": 1,
+    "onlyNeighbor": 0,
+    "layout": 0,
+    "withoutParticle": 3,
+    "noLexical": 1,
+    "common": 0,
+    "lexicalAssociation": 0
+   },
+   "robust": 4,
+   "robustCorrect": 1
+  },
+  "contextOnly": {
+   "held": [
+    590,
+    8,
+    3
+   ],
+   "heldHidden": [
+    583,
+    8,
+    3
+   ]
+  }
+ },
+ "formulas": {
+  "repeated": [
+   6,
+   91,
+   13,
+   0
+  ],
+  "donors": [
+   1935,
+   1774,
+   59
+  ],
+  "results": {
+   "baseline": [
+    19,
+    17,
+    14,
+    false
+   ],
+   "originalHidden": [
+    19,
+    10,
+    1,
+    false
+   ],
+   "held": [
+    19,
+    6,
+    1,
+    false
+   ],
+   "heldHidden": [
+    19,
+    1,
+    1,
+    false
+   ]
+  },
+  "previousGroups": {
+   "present": [
+    96,
+    89,
+    60,
+    44,
+    4,
+    4
+   ],
+   "absent": [
+    25,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "confirmedTranslations": 0
+}
