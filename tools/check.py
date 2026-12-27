@@ -1785,6 +1785,11 @@ def main():
     else:
         from reading_audit import check as check_reading_audit
     check_reading_audit()
+    if __package__:
+        from .repeated_references import check as check_repeated_references
+    else:
+        from repeated_references import check as check_repeated_references
+    check_repeated_references()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

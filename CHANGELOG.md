@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Repeated references and unreliable training labels
+
+- Changing which references were compared let a false answer through in 199 of 256 allocations. Most errors confused 月 (*yuè*, moon or month) and 夕 (*xī*, evening).
+- Separated likely dates and diviner positions from ritual and action labels. The new comparison on H9055 did not establish the meaning 前往 (*qiánwǎng*, to go).
+- Added sign-level comparisons to the reader. Sixteen paraphrases now distinguish proposed readings from unresolved names and dates. No new translation was accepted.
+
+[Study notes](docs/repeated-references.md) · [Notebook 23](notebooks/23-repeated-references.ipynb) · [Results](results/V6-repeated-references.json)
+
 ### Evidence for a modern translation
 
 - The reader distinguishes formula summaries and general notes from more specific interpretations. It keeps the original passage ranks and shows differing source numbers.

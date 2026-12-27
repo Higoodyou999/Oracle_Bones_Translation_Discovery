@@ -1,0 +1,545 @@
+{
+ "release": "V6",
+ "public_notebooks": 23,
+ "scope": "Retrospective controls. Catalogue prediction is distinct from meaning. Only aggregate measurements are included.",
+ "training": {
+  "gallery": [
+   704,
+   629,
+   88
+  ],
+  "cal": [
+   552,
+   490,
+   30
+  ],
+  "eval": [
+   589,
+   503,
+   30
+  ],
+  "challenge": [
+   133,
+   126,
+   6
+  ],
+  "fit": [
+   6293,
+   1360,
+   467
+  ],
+  "dev": [
+   812,
+   170,
+   170
+  ]
+ },
+ "identity": {
+  "n": 589,
+  "families": 503,
+  "draw": 474,
+  "rubbing": 366,
+  "vision": 472,
+  "language": 116,
+  "local": 129,
+  "context": 123,
+  "joint": 480,
+  "shifted": 466,
+  "gained": 12,
+  "lost": 4,
+  "top3": 541
+ },
+ "split": {
+  "repeats": 256,
+  "sharedReferences": 52,
+  "referenceFamilies": [
+   581,
+   640
+  ],
+  "labels": 80,
+  "panels": {
+   "A": [
+    80,
+    42,
+    39,
+    25,
+    16,
+    2,
+    9
+   ],
+   "B": [
+    46,
+    27,
+    26,
+    15,
+    9,
+    1,
+    8
+   ],
+   "C": [
+    32,
+    18,
+    17,
+    15,
+    10,
+    1,
+    6
+   ],
+   "D": [
+    18,
+    9,
+    7,
+    5,
+    4,
+    0,
+    2
+   ]
+  },
+  "replayedContrasts": 66278,
+  "present": [
+   {
+    "stage": "same",
+    "initial": [
+     96,
+     0
+    ],
+    "histogram": {
+     "90": 1,
+     "91": 2,
+     "92": 3,
+     "93": 7,
+     "94": 9,
+     "95": 8,
+     "96": 15,
+     "97": 28,
+     "98": 27,
+     "99": 28,
+     "100": 26,
+     "101": 26,
+     "102": 31,
+     "103": 11,
+     "104": 14,
+     "105": 12,
+     "106": 5,
+     "107": 2,
+     "109": 1
+    },
+    "anyPanels": 127,
+    "everyPanel": 45
+   },
+   {
+    "stage": "both",
+    "initial": [
+     89,
+     0
+    ],
+    "histogram": {
+     "80": 1,
+     "81": 3,
+     "82": 3,
+     "83": 6,
+     "84": 12,
+     "85": 6,
+     "86": 9,
+     "87": 19,
+     "88": 26,
+     "89": 12,
+     "90": 22,
+     "91": 23,
+     "92": 27,
+     "93": 29,
+     "94": 21,
+     "95": 11,
+     "96": 9,
+     "97": 6,
+     "98": 6,
+     "99": 3,
+     "100": 2
+    },
+    "anyPanels": 126,
+    "everyPanel": 18
+   },
+   {
+    "stage": "variety",
+    "initial": [
+     60,
+     0
+    ],
+    "histogram": {
+     "51": 2,
+     "53": 7,
+     "54": 9,
+     "55": 11,
+     "56": 16,
+     "57": 22,
+     "58": 20,
+     "59": 22,
+     "60": 31,
+     "61": 28,
+     "62": 28,
+     "63": 26,
+     "64": 12,
+     "65": 11,
+     "66": 4,
+     "67": 3,
+     "68": 2,
+     "69": 2
+    },
+    "anyPanels": 87,
+    "everyPanel": 12
+   },
+   {
+    "stage": "otherWords",
+    "initial": [
+     39,
+     0
+    ],
+    "histogram": {
+     "32": 1,
+     "34": 2,
+     "35": 6,
+     "36": 7,
+     "37": 6,
+     "38": 10,
+     "39": 16,
+     "40": 13,
+     "41": 27,
+     "42": 24,
+     "43": 44,
+     "44": 26,
+     "45": 15,
+     "46": 17,
+     "47": 18,
+     "48": 12,
+     "49": 3,
+     "50": 4,
+     "51": 2,
+     "52": 1,
+     "53": 2
+    },
+    "anyPanels": 77,
+    "everyPanel": 3
+   },
+   {
+    "stage": "independent",
+    "initial": [
+     4,
+     0
+    ],
+    "histogram": {
+     "1": 1,
+     "2": 5,
+     "3": 12,
+     "4": 30,
+     "5": 61,
+     "6": 63,
+     "7": 61,
+     "8": 19,
+     "9": 4
+    },
+    "anyPanels": 16,
+    "everyPanel": 0
+   }
+  ],
+  "absent": [
+   {
+    "stage": "same",
+    "initial": [
+     0,
+     25
+    ],
+    "histogram": {
+     "19": 1,
+     "22": 2,
+     "23": 4,
+     "24": 8,
+     "25": 23,
+     "26": 35,
+     "27": 51,
+     "28": 51,
+     "29": 42,
+     "30": 26,
+     "31": 11,
+     "32": 1,
+     "34": 1
+    },
+    "anyPanels": 45,
+    "everyPanel": 11
+   },
+   {
+    "stage": "both",
+    "initial": [
+     0,
+     0
+    ],
+    "histogram": {
+     "0": 57,
+     "1": 94,
+     "2": 84,
+     "3": 21
+    },
+    "anyPanels": 6,
+    "everyPanel": 0
+   },
+   {
+    "stage": "variety",
+    "initial": [
+     0,
+     0
+    ],
+    "histogram": {
+     "0": 67,
+     "1": 99,
+     "2": 84,
+     "3": 6
+    },
+    "anyPanels": 4,
+    "everyPanel": 0
+   },
+   {
+    "stage": "otherWords",
+    "initial": [
+     0,
+     0
+    ],
+    "histogram": {
+     "0": 67,
+     "1": 99,
+     "2": 84,
+     "3": 6
+    },
+    "anyPanels": 4,
+    "everyPanel": 0
+   },
+   {
+    "stage": "independent",
+    "initial": [
+     0,
+     0
+    ],
+    "histogram": {
+     "0": 256
+    },
+    "anyPanels": 0,
+    "everyPanel": 0
+   }
+  ],
+  "errorTypes": {
+   "monthAsEvening": 270,
+   "eveningAsMonth": 22,
+   "personAsBi": 33
+  },
+  "survey": {
+   "total": 28,
+   "sites": 224,
+   "lines": 222,
+   "plates": 213,
+   "families": 208,
+   "allLong": 2,
+   "initial": 1,
+   "anyAgreement": 5,
+   "passed": 0,
+   "example": {
+    "votes": 8,
+    "image": 6,
+    "context": 0,
+    "complete": 2,
+    "references": 5,
+    "mostUsed": 7
+   }
+  }
+ },
+ "dates": {
+  "thirdMarker": {
+   "totalThird": 4616,
+   "fullyLabelled": 3331,
+   "consistent": 3246,
+   "outside": 85,
+   "invalidCycle": 9,
+   "outOfClass": 76
+  },
+  "comparisons": {
+   "1": [
+    63,
+    63,
+    56
+   ],
+   "2": [
+    15,
+    13,
+    14
+   ],
+   "3": [
+    5,
+    4,
+    5
+   ]
+  },
+  "catalogue": [
+   37,
+   30,
+   32,
+   26
+  ],
+  "oneDay": 6,
+  "dateTest": {
+   "n": 364,
+   "families": 329,
+   "drawing": 353,
+   "rubbing": 328,
+   "joint": 353,
+   "top3": 362,
+   "forced": 362,
+   "strict": 295,
+   "wrong": 1,
+   "yesBranch": 295,
+   "wrongBranch": 1,
+   "eligible": 294,
+   "wrongEligible": 0
+  },
+  "otherBranchCalls": [
+   2,
+   48
+  ],
+  "otherPositions": 4211,
+  "riteTarget": [
+   [
+    172,
+    22
+   ],
+   [
+    221,
+    26
+   ]
+  ],
+  "motionTarget": [
+   100,
+   83
+  ]
+ },
+ "roles": {
+  "pairedTrials": [
+   {
+    "old": [
+     347,
+     336,
+     277
+    ],
+    "clean": [
+     347,
+     339,
+     276
+    ],
+    "gained": [
+     5,
+     6
+    ],
+    "lost": [
+     2,
+     7
+    ]
+   },
+   {
+    "old": [
+     347,
+     341,
+     271
+    ],
+    "clean": [
+     347,
+     340,
+     269
+    ],
+    "gained": [
+     2,
+     4
+    ],
+    "lost": [
+     3,
+     6
+    ]
+   },
+   {
+    "old": [
+     347,
+     342,
+     277
+    ],
+    "clean": [
+     347,
+     341,
+     276
+    ],
+    "gained": [
+     0,
+     5
+    ],
+    "lost": [
+     1,
+     6
+    ]
+   }
+  ],
+  "training": [
+   [
+    35964,
+    34345
+   ],
+   [
+    48569,
+    46593
+   ]
+  ],
+  "outline": {
+   "roles": {
+    "old": [
+     1375,
+     415,
+     41,
+     23,
+     3,
+     1
+    ],
+    "clean": [
+     1375,
+     422,
+     41,
+     25,
+     4,
+     1
+    ],
+    "screen": [
+     1312,
+     422,
+     41,
+     25,
+     5,
+     1
+    ],
+    "oldScreen": [
+     1312,
+     415,
+     41,
+     23,
+     4,
+     1
+    ]
+   },
+   "gains": 46,
+   "losses": 39,
+   "votes": [
+    5,
+    6
+   ],
+   "families": 8,
+   "incorrectNumber": [
+    12,
+    15
+   ]
+  }
+ },
+ "decision": {
+  "confirmedTranslations": 0,
+  "automaticPromotion": false
+ }
+}

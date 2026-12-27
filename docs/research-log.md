@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 27 December 2026
 
+### V6 · Repeated agreement and source selection
+
+We found that eight agreeing sources could rely heavily on a single reference. We compared each of 176 known groups with two separately sourced sets of examples, removed the right answer and repeated the comparison with the same references divided 256 different ways. The original grouping let no wrong answer through the full-group comparison. Altering that grouping exposed recurring errors in 199 runs. Stronger conditions caught those errors but retained very few known examples.
+
+The reader now distinguishes two uses of 御 (*yù*) on H177, where the opening uses 午 (*wǔ*) as a date. Training without suspect dates and names had mixed results. On H9055, the visual resemblance to 行 (*xíng*) remains insufficient evidence for the verb 前往 (*qiánwǎng*, to go). No modern translation was established for a previously untranslated sign.
+
+[Study notes](repeated-references.md) · [Notebook 23](../notebooks/23-repeated-references.ipynb) · [Aggregate checks](../results/V6-repeated-references.json)
+
 ### V6 · Reading a sign and translating its use
 
 We checked the earlier eight-family comparison against the label inventories. The language models had seen all 24 labels in the difficult panel on other bones. The original 22 correct first choices stand as a recovery test. A separate fixed-model test recovered only four of 975 rare signs when the entire catalogue position was hidden.

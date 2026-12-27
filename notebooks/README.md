@@ -30,6 +30,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [20 · Testing a reading against its strongest alternatives](20-testing-a-reading.ipynb) | Review the earlier transcription of H32090, count paired scans once and test the crossing on H3140 using [aggregate measurements](../results/V6-reading-review.json). |
 | [21 · Eight bones per word](21-eight-bones.ipynb) | Recompute ranks for [137 known words](../results/V6-eight-bones.json), test the effect of additional inscriptions and examine a personal name that already has a published reading. |
 | [22 · Evidence for a modern translation](22-reading-audit.ipynb) | Recheck [whole signs and rare labels](../results/V6-reading-audit.json), remove familiar spellings and trace a rank back to its evidence. |
+| [23 · Repeated evidence and the risk of a false reading](23-repeated-references.ipynb) | Recompute the effects of [256 reference allocations](../results/V6-repeated-references.json), separate a date from a rite and test grammar after excluding possible names. |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 
