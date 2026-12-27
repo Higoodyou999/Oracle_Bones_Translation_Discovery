@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 27 December 2026
 
+### V6 · Reading a sign and translating its use
+
+We checked the earlier eight-family comparison against the label inventories. The language models had seen all 24 labels in the difficult panel on other bones. The original 22 correct first choices stand as a recovery test. A separate fixed-model test recovered only four of 975 rare signs when the entire catalogue position was hidden.
+
+We then removed reference images that shared a catalogue subtype with a query. The answer remained available in another form for 36 of 74 words. On those 36 the drawing model lost 18 correct first choices and gained none. We kept earlier rankings for comparison and labelled template text in the reader. No proposed translation was promoted. [Analysis](reading-audit.md) · [Notebook 22](../notebooks/22-reading-audit.ipynb)
+
 ### V6 · Eight examples and the risk of grouping by sight
 
 We compared the pictures and the neighboring signs on eight different bone families per word. The two vision models trained on 24,657 pairs and the two sentence models on 27,299 masked positions. Earlier tests on later Chinese texts gained nine first choices over images alone on a 187-word panel. The advantage over a simple frequency adjustment was only two words. The new experiment allows the sentence models to learn a word on other Shang inscriptions.

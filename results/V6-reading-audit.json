@@ -1,0 +1,394 @@
+{
+  "phase": "V6",
+  "notebook": 22,
+  "scope": "Aggregate diagnostic checks on existing evaluations. No translation accepted by this audit.",
+  "reader": {
+    "rows": 17150,
+    "groups": {
+      "other": 1927,
+      "formula": 6802,
+      "wordOnly": 1334,
+      "dateOnly": 969,
+      "general": 5914,
+      "external": 12,
+      "order": 192
+    },
+    "stock": 13877,
+    "noStandard": 226,
+    "allMapped": {
+      "other": 885,
+      "formula": 3193,
+      "wordOnly": 1334,
+      "dateOnly": 410,
+      "general": 191,
+      "order": 24
+    },
+    "top100": {
+      "n": 100,
+      "stock": 61,
+      "byKind": {
+        "other": 39,
+        "formula": 61
+      },
+      "catalogueBlank": 12
+    },
+    "numbering": {
+      "different": 1187,
+      "distinctPlates": 445,
+      "unclear": 1
+    },
+    "fiveOrMore": {
+      "richOld": 8476,
+      "richByPosition": 8197,
+      "richIncludesShort": 279
+    }
+  },
+  "eight": {
+    "n": 24,
+    "vision": 15,
+    "context": 5,
+    "joint": 22,
+    "accepted": 2,
+    "heldPlateFamilies": 135,
+    "inLanguageFit": 24
+  },
+  "vision": {
+    "full": {
+      "n": 74,
+      "image": 57,
+      "pixel": 15,
+      "rub": 42,
+      "rubPixel": 2,
+      "allFive": 36,
+      "enough": 63,
+      "correctPictures": 254
+    },
+    "otherForm": {
+      "sameWordsAllForms": {
+        "n": 36,
+        "image": 30,
+        "pixel": 9,
+        "rub": 25,
+        "rubPixel": 2,
+        "allFive": 21,
+        "enough": 35,
+        "correctPictures": 141
+      },
+      "restricted": {
+        "n": 36,
+        "image": 12,
+        "pixel": 3,
+        "rub": 4,
+        "rubPixel": 1,
+        "allFive": 1,
+        "enough": 22,
+        "correctPictures": 37
+      },
+      "lost": 18,
+      "gained": 0
+    },
+    "otherFormNewPool": {
+      "sameWordsAllForms": {
+        "n": 29,
+        "image": 25,
+        "pixel": 9,
+        "rub": 22,
+        "rubPixel": 2,
+        "allFive": 20,
+        "enough": 29,
+        "correctPictures": 126
+      },
+      "restricted": {
+        "n": 29,
+        "image": 8,
+        "pixel": 1,
+        "rub": 5,
+        "rubPixel": 1,
+        "allFive": 1,
+        "enough": 18,
+        "correctPictures": 31
+      },
+      "lost": 17,
+      "gained": 0
+    },
+    "otherSources": {
+      "sameWordsAllForms": {
+        "n": 69,
+        "image": 55,
+        "pixel": 15,
+        "rub": 42,
+        "rubPixel": 2,
+        "allFive": 36,
+        "enough": 61,
+        "correctPictures": 246
+      },
+      "restricted": {
+        "n": 69,
+        "image": 54,
+        "pixel": 13,
+        "rub": 40,
+        "rubPixel": 3,
+        "allFive": 31,
+        "enough": 53,
+        "correctPictures": 230
+      },
+      "lost": 6,
+      "gained": 5
+    },
+    "sameSubtype": 53,
+    "rare": {
+      "n": 20,
+      "image": 11,
+      "pixel": 1,
+      "rub": 2,
+      "rubPixel": 0,
+      "allFive": 0,
+      "enough": 9,
+      "correctPictures": 28
+    },
+    "newToPriorFit": {
+      "n": 38,
+      "image": 35,
+      "pixel": 8,
+      "rub": 28,
+      "rubPixel": 0,
+      "allFive": 26,
+      "enough": 38,
+      "correctPictures": 162
+    },
+    "oldPositions": 23,
+    "seeds": 222,
+    "gallery": 92474,
+    "kept": 1,
+    "absentKept": 0
+  },
+  "lowerPart": {
+    "facsimile": {
+      "n": 284,
+      "correct": 283
+    },
+    "rubbing": {
+      "n": 284,
+      "correct": 255
+    },
+    "average": {
+      "n": 284,
+      "correct": 280
+    }
+  },
+  "grammar": {
+    "everyToken": {
+      "n": 21781,
+      "first": 7802,
+      "top5": 14008,
+      "labels": 690,
+      "families": 1634,
+      "absent": 145,
+      "lookup": 6233,
+      "lookupTop5": 10099,
+      "agreement": 11359,
+      "agreedRight": 5982,
+      "gains": 2792,
+      "losses": 1223
+    },
+    "compoundPart": {
+      "n": 1311,
+      "first": 650,
+      "top5": 1143,
+      "labels": 68,
+      "families": 315,
+      "absent": 0,
+      "lookup": 460,
+      "lookupTop5": 702,
+      "agreement": 723,
+      "agreedRight": 429,
+      "gains": 269,
+      "losses": 79
+    },
+    "single": {
+      "n": 20470,
+      "first": 7152,
+      "top5": 12865,
+      "labels": 677,
+      "families": 1634,
+      "absent": 145,
+      "lookup": 5773,
+      "lookupTop5": 9397,
+      "agreement": 10636,
+      "agreedRight": 5553,
+      "gains": 2523,
+      "losses": 1144
+    },
+    "singleRare": {
+      "n": 975,
+      "first": 4,
+      "top5": 20,
+      "labels": 306,
+      "families": 491,
+      "absent": 0,
+      "lookup": 14,
+      "lookupTop5": 24,
+      "agreement": 331,
+      "agreedRight": 3,
+      "gains": 3,
+      "losses": 13
+    },
+    "hard": {
+      "n": 6721,
+      "first": 1997,
+      "top5": 3583,
+      "labels": 491,
+      "families": 422,
+      "absent": 86,
+      "lookup": 1393,
+      "lookupTop5": 2558,
+      "agreement": 3240,
+      "agreedRight": 1510,
+      "gains": 886,
+      "losses": 282
+    },
+    "hardRare": {
+      "n": 447,
+      "first": 2,
+      "top5": 7,
+      "labels": 176,
+      "families": 136,
+      "absent": 0,
+      "lookup": 3,
+      "lookupTop5": 8,
+      "agreement": 128,
+      "agreedRight": 1,
+      "gains": 2,
+      "losses": 3
+    },
+    "hardFrequent": {
+      "n": 4832,
+      "first": 1770,
+      "top5": 3148,
+      "labels": 84,
+      "families": 417,
+      "absent": 0,
+      "lookup": 1195,
+      "lookupTop5": 2264,
+      "agreement": 2539,
+      "agreedRight": 1359,
+      "gains": 805,
+      "losses": 230
+    },
+    "hardMissing": {
+      "n": 86,
+      "first": 0,
+      "top5": 0,
+      "labels": 57,
+      "families": 55,
+      "absent": 86,
+      "lookup": 0,
+      "lookupTop5": 0,
+      "agreement": 31,
+      "agreedRight": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "hardCommon": {
+      "n": 1356,
+      "first": 225,
+      "top5": 428,
+      "labels": 174,
+      "families": 284,
+      "absent": 0,
+      "lookup": 195,
+      "lookupTop5": 286,
+      "agreement": 542,
+      "agreedRight": 150,
+      "gains": 79,
+      "losses": 49
+    },
+    "HDHard": {
+      "n": 3041,
+      "first": 473,
+      "top5": 1044,
+      "labels": 314,
+      "families": 65,
+      "absent": 55,
+      "lookup": 222,
+      "lookupTop5": 694,
+      "agreement": 1217,
+      "agreedRight": 317,
+      "gains": 323,
+      "losses": 72
+    },
+    "HHard": {
+      "n": 3680,
+      "first": 1524,
+      "top5": 2539,
+      "labels": 359,
+      "families": 357,
+      "absent": 31,
+      "lookup": 1171,
+      "lookupTop5": 1864,
+      "agreement": 2023,
+      "agreedRight": 1193,
+      "gains": 563,
+      "losses": 210
+    },
+    "allRare": {
+      "n": 1001,
+      "first": 14,
+      "top5": 36
+    }
+  },
+  "calendar": {
+    "known": {
+      "n": 1436,
+      "correct": 672,
+      "sameForAll": 890,
+      "correctForAll": 606
+    },
+    "families": 483,
+    "hypothetical": {
+      "H32742": {
+        "individual": [
+          "貞",
+          "歲"
+        ],
+        "combined": "尞",
+        "acrossDates": {
+          "尞": 35,
+          "歲": 25
+        },
+        "sameStem": {
+          "歲": 5,
+          "尞": 1
+        }
+      },
+      "H32673": {
+        "individual": [
+          "歲",
+          "歲"
+        ],
+        "combined": "歲",
+        "acrossDates": {
+          "歲": 60
+        },
+        "sameStem": {
+          "歲": 6
+        }
+      }
+    }
+  },
+  "unresolved": {
+    "positions": 1914,
+    "long": 612,
+    "broad": 188,
+    "fine": 211,
+    "broadEight": 8,
+    "fineEight": 5,
+    "withoutOpener": 2,
+    "queries": 135,
+    "sameGroup": 13,
+    "unlabelled": 10,
+    "labelled": 3,
+    "longEnough": 0,
+    "accepted": 0
+  }
+}

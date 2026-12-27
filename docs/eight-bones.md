@@ -4,6 +4,8 @@
 
 **The shape and the surrounding language together recovered 22 of 24 difficult known words.** Only two of those words met every requirement for close review. Among eleven unresolved groups with enough long examples, the strongest match was a name that already had a published reading. No new ordinary word passed the evidence checks.
 
+**Scope of the 24-word comparison.** The answer labels were withheld from the visual fit. We checked the training inventory and found all 24 in the language fit on other bones. The result measures recovery of familiar labels. See the [translation audit](reading-audit.md) for a separate test of rare whole signs.
+
 ## A clue that identifies a role
 
 On H33113, the king considers whom to send to attack. Two adjacent charges give different possibilities. On H33237 a similar pair of alternatives appears in a question about a granary inspection. The task is written 省㐭, also read 省廩 (*xǐng lǐn*, inspect a granary). A [study of the Shang economy, example 4](https://journal.kci.go.kr/ksclc/archive/articlePdf?artiId=ART001245231#page=3) gives this expression on the same bone.

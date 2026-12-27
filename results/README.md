@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Translation audit](../docs/reading-audit.md) · [Notebook 22](../notebooks/22-reading-audit.ipynb) checks the [aggregate results](V6-reading-audit.json) for whole signs, infrequent labels and alternative spellings.
+
 [Eight bones per word](../docs/eight-bones.md) · [Notebook 21](../notebooks/21-eight-bones.ipynb) recomputes [137 per-word comparisons](V6-eight-bones.json). The [figure](eight-bones.svg) separates image evidence from the contribution of the surrounding signs. Run `python tools/eight_bones.py` from the repository root to verify it.
 
 [The reading review](../docs/reading-review.md) · [Notebook 20](../notebooks/20-testing-a-reading.ipynb) uses [source counts and test matrices](V6-reading-review.json) to distinguish a missing entry from an unknown reading. Its H32090 decision supersedes the earlier study.

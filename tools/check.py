@@ -1780,6 +1780,11 @@ def main():
     else:
         from eight_bones import check as check_eight_bones
     check_eight_bones(render=args.render)
+    if __package__:
+        from .reading_audit import check as check_reading_audit
+    else:
+        from reading_audit import check as check_reading_audit
+    check_reading_audit()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

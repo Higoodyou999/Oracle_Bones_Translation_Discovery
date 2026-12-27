@@ -4,7 +4,7 @@
 
 Project Oracle is an AI research project exploring how to read the inscriptions carved into animal bones and turtle shells during China’s Shang dynasty. This early form of Chinese writing is known as **甲骨文** (*jiǎgǔwén*).
 
-Our goal is to connect an undeciphered sign to a word and, where the evidence allows, to a Chinese character still in use. We start with the parts of an inscription that scholars can already read.
+Our goal is to translate signs already present in oracle-bone inscriptions that still lack an established meaning in modern Chinese. We look for an existing Chinese character or expression that explains how a sign was used. We start with the parts of the inscription scholars can already read.
 
 ## Whole inscriptions
 
@@ -16,7 +16,7 @@ A sign’s shape offers one clue. Its place in a sentence offers another. When a
 2. **Interpret the text.** Language models use Shang grammar and recurring expressions to suggest meanings and compare them across bones.
 3. **Test the ideas.** We hide known signs to measure what the models can recover. We then check new proposals against other inscriptions and published scholarship, keeping competing readings visible.
 
-The project’s interactive reader brings the images, Traditional Chinese, Mandarin pinyin and English interpretations together. It distinguishes established readings from AI proposals.
+The project’s interactive reader brings the images, Traditional Chinese, Mandarin pinyin and English interpretations together. It separates catalogue labels, earlier interpretations and unverified proposals. The [evidence guide](docs/reading-audit.md) explains how we tell them apart.
 
 ## Research notebooks
 

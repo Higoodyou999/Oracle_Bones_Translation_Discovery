@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Evidence for a modern translation](reading-audit.md) separates picture matching, catalogue recovery and interpretation. [Notebook 22](../notebooks/22-reading-audit.ipynb) reconstructs the comparisons and shows why rare signs need separate tests.
+
 [Eight bones per word](eight-bones.md) compares pictures with surrounding language. [Notebook 21](../notebooks/21-eight-bones.ipynb) follows 137 known words through the test and explains how a likely personal name emerged from a group of unresolved examples.
 
 [The reading review](reading-review.md) explains why an earlier transcription of H32090 changed the discovery shortlist. [Notebook 20](../notebooks/20-testing-a-reading.ipynb) walks through the source counts, duplicate checks, reading order and vessel comparison.

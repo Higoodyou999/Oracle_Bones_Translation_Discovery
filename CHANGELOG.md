@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Evidence for a modern translation
+
+- The reader distinguishes formula summaries and general notes from more specific interpretations. It keeps the original passage ranks and shows differing source numbers.
+- The rare-label test now separates full signs from parts of a compound transcription. The grammar models recovered 4 of 975 rare whole signs. A frequency lookup recovered 14.
+- With only different written forms available, image recovery dropped from 30 to 12 of the same 36 known labels on drawings, and from 25 to 4 on rubbings. The audit established no new translation.
+
+[Research note](docs/reading-audit.md) · [Notebook 22](notebooks/22-reading-audit.ipynb) · [Results](results/V6-reading-audit.json)
+
 ### Eight bones per word
 
 - Combined images and sentences placed 22 of 24 difficult known words first, up from 15 with images alone. Two passed every agreement check.
