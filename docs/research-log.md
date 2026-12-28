@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 28 December 2026
 
+### V6 · How accurately the model separates two signs
+
+When a rubbing shows two shapes close together, the archive can record them as one entry or two. Recognizing two neighboring labels gave a much better result than reading a two-character entry. The automatic cropping test used 1,950 pairs. Supplying their marked boxes recovered 128 missed readings and lost 37 that were right before.
+
+**New words** — An apparent 羊牛 (*yáng niú*) sequence on H36003 has an earlier published interpretation. The comparison around H35903 suggests two visible components on four positions in three source groups. Its meaning remains unresolved.
+
+[Read the study](joined-signs.md) · [Run the numerical checks](../notebooks/26-joined-signs.ipynb)
+
 ### V6 · Rare signs on incomplete lines
 
 The expanded inventory covers 841 spellings. Rare recovery on the original held-out comparison rose from 270 of 363 with 496 labels to 292 of 363. After correcting a masking difference on H35459 and H35536, no unresolved position passed the strict screen. The apparent five-sign gain in Huayuanzhuang East came from one set connected through shared images.

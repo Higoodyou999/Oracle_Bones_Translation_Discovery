@@ -1800,6 +1800,11 @@ def main():
     else:
         from rare_readings import check as check_rare_readings
     check_rare_readings()
+    if __package__:
+        from .joined_signs import check as check_joined_signs
+    else:
+        from joined_signs import check as check_joined_signs
+    check_joined_signs()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

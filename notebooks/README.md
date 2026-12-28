@@ -33,6 +33,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [23 · Repeated evidence and the risk of a false reading](23-repeated-references.ipynb) | Recompute the effects of [256 reference allocations](../results/V6-repeated-references.json), check [alternative spellings](../results/V6-catalogue-controls.json) and test how dates, names and repeated phrasing affect interpretation. |
 | [24 · One sign, two meanings](24-meaning-checks.ipynb) | Trace a year count mistaken for a ritual, compare [image and grammar tests](../results/V6-meaning-checks.json) and count the separate sources behind a repeated phrase. |
 | [25 · Rare signs in passages with real gaps](25-rare-readings.ipynb) | Compare [two readings of H4493](../docs/rare-readings.md), measure the effect of repeated evidence and reproduce the [test on 8,171 known signs](../results/V6-rare-readings.json). |
+| [26 · Reading two characters in one sign](26-joined-signs.ipynb) | Compare automatic crops with marked boxes and check [the proposed components of H36003 and H35903](../docs/joined-signs.md) using [grouped measurements](../results/V6-joined-signs.json). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Reading two characters in one sign
+
+- Tested the model on 1,950 pairs of known neighbors and 252 joined entries. It recovered both labels in order for 1,547 neighboring pairs and 66 joined entries.
+- Excluded a classifier that mistook 14 high-scoring livestock examples for joined writing. The new checks keep the count of visible parts separate from the proposed meaning.
+- Identified prior work on H36003 and narrowed the H35903 comparison to three source groups with strong two-part matches. Neither case qualifies as a new translation.
+
+[Study notes](docs/joined-signs.md) · [Notebook 26](notebooks/26-joined-signs.ipynb) · [Measurements](results/V6-joined-signs.json)
+
 ### Rare signs in passages with real gaps
 
 - Added a separate test of 8,171 known positions from lines with unresolved signs. The joint model recovered 7,500. One extra rare answer came with 12 more incorrect rare guesses.
