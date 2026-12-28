@@ -2,6 +2,8 @@
 
 [Research guide](README.md) · [Notebook 28](../notebooks/28-form-and-context.ipynb) · [Aggregate results](../results/V6-form-and-context.json)
 
+> **Follow-up on 𠬝.** With more than actions to choose from, support for 伐 fell from seven to three of the same 15 sources. [Revised comparison and published uses](source-agreement.md#an-earlier-action-analogy-revised)
+
 **An image boundary can change the proposed word.** At the edge of H32318, one box contains the outline of 羊 (*yáng*, sheep). Another box contains a small mark that could belong to it. The original and wider views led to different results. This case exposed a weakness that we could measure on known signs before considering a translation.
 
 ## One animal, two boxes

@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Agreement across sources](source-agreement.md) follows the failure on H32300 and the image checks on H32241. [Notebook 29](../notebooks/29-source-agreement.ipynb) measures how often a known rare sign survives.
+
 [Form and context in unfamiliar signs](form-and-context.md) compares the two H32318 windows and tests grammar without the right answer. [Notebook 28](../notebooks/28-form-and-context.ipynb) reconstructs the changes from grouped observations.
 
 [Repeated matches when a reading is missing](missing-labels.md) follows 月 and 夕 across bones. [Notebook 27](../notebooks/27-missing-labels.ipynb) measures the cost of requiring eight confirmations.

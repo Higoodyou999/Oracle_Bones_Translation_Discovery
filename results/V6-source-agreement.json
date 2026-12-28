@@ -1,0 +1,901 @@
+{
+  "title": "Agreement across reference sources",
+  "unit": "One masked position per connected source group and catalogue code for the known evaluation. Image views and model runs do not increase the count.",
+  "visual": {
+    "encoders": {
+      "n": 7637,
+      "groups": 2980,
+      "parents": 211,
+      "long": 2793,
+      "four": 4608,
+      "subtypes": 455
+    },
+    "firstGallery": {
+      "rows": 2118,
+      "groups": 922,
+      "parents": 703
+    },
+    "scoring": {
+      "rows": 392,
+      "groups": 293,
+      "parents": 116,
+      "missing": 35,
+      "rare": 104,
+      "long": 119
+    },
+    "calibration": {
+      "rows": 455,
+      "groups": 364,
+      "parents": 121,
+      "missing": 42,
+      "rare": 129,
+      "long": 158
+    },
+    "regular": {
+      "rows": 1506,
+      "groups": 1026,
+      "parents": 50,
+      "first": 1226,
+      "agree": 841,
+      "rightPair": 792,
+      "flags": 192,
+      "correct": 191,
+      "errors": 1,
+      "top5": 1406,
+      "drawing": 1215,
+      "rubbing": 855,
+      "fixed": 1199,
+      "plain": 1211
+    },
+    "singleExample": {
+      "rows": 1506,
+      "groups": 1026,
+      "parents": 50,
+      "first": 688,
+      "agree": 293,
+      "rightPair": 188,
+      "flags": 65,
+      "correct": 52,
+      "errors": 13,
+      "top5": 1027,
+      "drawing": 673,
+      "rubbing": 265,
+      "fixed": 551,
+      "plain": 607
+    },
+    "paired": {
+      "gain": 63,
+      "lost": 52,
+      "change": 11,
+      "interval": {
+        "family": [
+          -0.005883956091042254,
+          -0.009262724056915077,
+          0.022075677513638873
+        ],
+        "g": [
+          0.005815464587394412,
+          -0.006081289299346831,
+          0.02196935483870968
+        ]
+      }
+    },
+    "replace": {
+      "intact": {
+        "before": [
+          192,
+          191,
+          1
+        ],
+        "atLeastTwo": [
+          192,
+          191,
+          1
+        ],
+        "agreed": [
+          174,
+          174,
+          0
+        ],
+        "after": [
+          87,
+          87,
+          0
+        ],
+        "groups": 85,
+        "parents": 20
+      },
+      "absent": {
+        "before": [
+          8,
+          0,
+          8
+        ],
+        "atLeastTwo": [
+          7,
+          0,
+          7
+        ],
+        "agreed": [
+          2,
+          0,
+          2
+        ],
+        "after": [
+          2,
+          0,
+          2
+        ],
+        "groups": 2,
+        "parents": 1
+      },
+      "exchanged": {
+        "before": [
+          1,
+          0,
+          1
+        ],
+        "atLeastTwo": [
+          1,
+          0,
+          1
+        ],
+        "agreed": [
+          0,
+          0,
+          0
+        ],
+        "after": [
+          0,
+          0,
+          0
+        ],
+        "groups": 0,
+        "parents": 0
+      }
+    },
+    "enlarged": {
+      "rows": 3623,
+      "groups": 1995,
+      "parents": 1413
+    },
+    "unmapped": {
+      "rows": 1118,
+      "groups": 949,
+      "parents": 523
+    }
+  },
+  "language": {
+    "vocab": 474,
+    "unnamed": 38,
+    "classPrior": 0.45,
+    "fits": {
+      "train": {
+        "n": 27782,
+        "groups": 4902,
+        "long": 12148,
+        "words": 474,
+        "regular": 27394,
+        "present": 27782,
+        "visual": 0,
+        "marker": 67,
+        "rare": 1210
+      },
+      "cal": {
+        "n": 4339,
+        "groups": 650,
+        "long": 1956,
+        "words": 436,
+        "regular": 4339,
+        "present": 4232,
+        "visual": 0,
+        "marker": 0,
+        "rare": 142
+      },
+      "test": {
+        "n": 11480,
+        "groups": 1837,
+        "long": 4839,
+        "words": 674,
+        "regular": 11480,
+        "present": 10939,
+        "visual": 2685,
+        "marker": 0,
+        "rare": 363
+      }
+    },
+    "models": [
+      19,
+      17,
+      19
+    ],
+    "conditions": [
+      "full",
+      "noRight",
+      "noLeft",
+      "pair",
+      "right",
+      "noDay",
+      "reverse",
+      "blank"
+    ],
+    "counts": {
+      "all": {
+        "n": 11480,
+        "groups": 1837,
+        "hits": [
+          4318,
+          3435,
+          3512,
+          3296,
+          1700,
+          4262,
+          75,
+          137
+        ],
+        "raw": 4146
+      },
+      "available": {
+        "n": 10939,
+        "groups": 1837,
+        "hits": [
+          4318,
+          3435,
+          3512,
+          3296,
+          1700,
+          4262,
+          75,
+          137
+        ],
+        "raw": 4146
+      },
+      "rare": {
+        "n": 363,
+        "groups": 329,
+        "hits": [
+          17,
+          7,
+          8,
+          2,
+          0,
+          18,
+          0,
+          0
+        ],
+        "raw": 21
+      },
+      "missing": {
+        "n": 541,
+        "groups": 469,
+        "hits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "raw": 0
+      },
+      "repeated": {
+        "n": 751,
+        "groups": 367,
+        "hits": [
+          367,
+          314,
+          283,
+          266,
+          136,
+          354,
+          3,
+          3
+        ],
+        "raw": 338
+      },
+      "distinct": {
+        "n": 10188,
+        "groups": 1776,
+        "hits": [
+          3951,
+          3121,
+          3229,
+          3030,
+          1564,
+          3908,
+          72,
+          134
+        ],
+        "raw": 3808
+      },
+      "substantial": {
+        "n": 4592,
+        "groups": 822,
+        "hits": [
+          2050,
+          1620,
+          1753,
+          1687,
+          898,
+          2035,
+          26,
+          96
+        ],
+        "raw": 1989
+      }
+    }
+  },
+  "agreement": {
+    "columns": [
+      "evaluated or kept",
+      "correct",
+      "incorrect"
+    ],
+    "panels": {
+      "intact": {
+        "all": {
+          "image": [
+            11480,
+            8719,
+            2761
+          ],
+          "text": [
+            11480,
+            4318,
+            7162
+          ],
+          "same": [
+            3645,
+            3623,
+            22
+          ],
+          "pair": [
+            2474,
+            2469,
+            5
+          ],
+          "single": [
+            831,
+            831,
+            0
+          ],
+          "twice": [
+            474,
+            474,
+            0
+          ]
+        },
+        "rare": {
+          "image": [
+            363,
+            204,
+            159
+          ],
+          "text": [
+            363,
+            17,
+            346
+          ],
+          "same": [
+            11,
+            10,
+            1
+          ],
+          "pair": [
+            5,
+            5,
+            0
+          ],
+          "single": [
+            2,
+            2,
+            0
+          ],
+          "twice": [
+            0,
+            0,
+            0
+          ]
+        },
+        "long": {
+          "image": [
+            4839,
+            3810,
+            1029
+          ],
+          "text": [
+            4839,
+            2089,
+            2750
+          ],
+          "same": [
+            1790,
+            1781,
+            9
+          ],
+          "pair": [
+            1161,
+            1161,
+            0
+          ],
+          "single": [
+            374,
+            374,
+            0
+          ],
+          "twice": [
+            192,
+            192,
+            0
+          ]
+        },
+        "unseen": {
+          "image": [
+            6869,
+            5316,
+            1553
+          ],
+          "text": [
+            6869,
+            2460,
+            4409
+          ],
+          "same": [
+            2138,
+            2124,
+            14
+          ],
+          "pair": [
+            1344,
+            1341,
+            3
+          ],
+          "single": [
+            311,
+            311,
+            0
+          ],
+          "twice": [
+            131,
+            131,
+            0
+          ]
+        }
+      },
+      "absent": {
+        "all": {
+          "image": [
+            11480,
+            0,
+            11480
+          ],
+          "text": [
+            11480,
+            0,
+            11480
+          ],
+          "same": [
+            34,
+            0,
+            34
+          ],
+          "pair": [
+            13,
+            0,
+            13
+          ],
+          "single": [
+            1,
+            0,
+            1
+          ],
+          "twice": [
+            0,
+            0,
+            0
+          ]
+        },
+        "rare": {
+          "image": [
+            363,
+            0,
+            363
+          ],
+          "text": [
+            363,
+            0,
+            363
+          ],
+          "same": [
+            1,
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            0,
+            0
+          ],
+          "single": [
+            0,
+            0,
+            0
+          ],
+          "twice": [
+            0,
+            0,
+            0
+          ]
+        },
+        "long": {
+          "image": [
+            4839,
+            0,
+            4839
+          ],
+          "text": [
+            4839,
+            0,
+            4839
+          ],
+          "same": [
+            19,
+            0,
+            19
+          ],
+          "pair": [
+            5,
+            0,
+            5
+          ],
+          "single": [
+            0,
+            0,
+            0
+          ],
+          "twice": [
+            0,
+            0,
+            0
+          ]
+        },
+        "unseen": {
+          "image": [
+            6869,
+            0,
+            6869
+          ],
+          "text": [
+            6869,
+            0,
+            6869
+          ],
+          "same": [
+            27,
+            0,
+            27
+          ],
+          "pair": [
+            11,
+            0,
+            11
+          ],
+          "single": [
+            1,
+            0,
+            1
+          ],
+          "twice": [
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "retained": {
+      "sources": 405,
+      "labels": 42,
+      "long": 192
+    },
+    "frequent": [
+      {
+        "sign": "貞",
+        "n": 240
+      },
+      {
+        "sign": "亡",
+        "n": 31
+      },
+      {
+        "sign": "卯",
+        "n": 24
+      },
+      {
+        "sign": "卜",
+        "n": 22
+      },
+      {
+        "sign": "雨",
+        "n": 19
+      }
+    ]
+  },
+  "rare": {
+    "order": [
+      "text",
+      "vision",
+      "both",
+      "pairedVision",
+      "textAndPair",
+      "visionAboveCut",
+      "textAndCut",
+      "visionRecheck",
+      "textAndRecheck"
+    ],
+    "buckets": {
+      "1": {
+        "positions": 23,
+        "classes": 10,
+        "correct": [
+          0,
+          8,
+          0,
+          2,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "2": {
+        "positions": 41,
+        "classes": 18,
+        "correct": [
+          3,
+          20,
+          1,
+          9,
+          1,
+          3,
+          1,
+          0,
+          0
+        ]
+      },
+      "3": {
+        "positions": 107,
+        "classes": 42,
+        "correct": [
+          4,
+          49,
+          4,
+          24,
+          1,
+          3,
+          0,
+          1,
+          0
+        ]
+      },
+      "4+": {
+        "positions": 192,
+        "classes": 25,
+        "correct": [
+          10,
+          127,
+          5,
+          62,
+          3,
+          12,
+          1,
+          0,
+          0
+        ]
+      }
+    },
+    "total": {
+      "positions": 363,
+      "classes": 95,
+      "correct": [
+        17,
+        204,
+        10,
+        97,
+        5,
+        19,
+        2,
+        1,
+        0
+      ]
+    },
+    "examples": {
+      "H32718": {
+        "recorded": "門",
+        "text": "門",
+        "first": [
+          "H30292",
+          "門"
+        ],
+        "next": [
+          "H30291",
+          "門"
+        ],
+        "bothAgain": false,
+        "kept": false
+      },
+      "H32300": {
+        "recorded": "焚",
+        "text": "焚",
+        "first": [
+          "H30791",
+          "焚"
+        ],
+        "next": [
+          "H15679",
+          "赤"
+        ],
+        "bothAgain": false,
+        "kept": false
+      },
+      "H3858": {
+        "recorded": "韋",
+        "text": "王",
+        "first": [
+          "H1876",
+          "韋"
+        ],
+        "next": [
+          "H3857",
+          "韋"
+        ],
+        "bothAgain": true,
+        "kept": true
+      }
+    }
+  },
+  "research": {
+    "positions": {
+      "disputed": [
+        311,
+        308
+      ],
+      "unmapped": [
+        1914,
+        1906
+      ],
+      "unlabelled": [
+        679,
+        490
+      ]
+    },
+    "reserved": 1991,
+    "columns": [
+      "positions",
+      "same",
+      "pair",
+      "single",
+      "twice"
+    ],
+    "allExtra": [
+      798,
+      53,
+      41,
+      11,
+      6
+    ],
+    "longExtra": [
+      171,
+      22,
+      19,
+      6,
+      4
+    ],
+    "repeatedMark": [
+      13,
+      11,
+      10,
+      3,
+      1
+    ],
+    "earlier": 11,
+    "noOrder": 2,
+    "priorNote": 4,
+    "comparisons": {
+      "H32241": {
+        "textRank": 1,
+        "sources": [
+          "H32099",
+          "H32090"
+        ]
+      },
+      "H32421": {
+        "textRank": 2,
+        "sources": [
+          "H32480",
+          "H32090"
+        ]
+      },
+      "H32248": {
+        "textRank": 58,
+        "sources": [
+          "H32480",
+          "H32670"
+        ]
+      },
+      "H15360": {
+        "textRank": null,
+        "sources": [
+          "H32480",
+          "H32099"
+        ]
+      }
+    },
+    "textRanks": {
+      "H32742": {
+        "尞": 1,
+        "宜": 56,
+        "歲": 2
+      },
+      "H32673": {
+        "尞": 9,
+        "宜": 81,
+        "歲": 1
+      },
+      "H4493": {
+        "尞": 16,
+        "宜": 39,
+        "歲": 24
+      }
+    },
+    "branching": [
+      9,
+      4,
+      0
+    ]
+  },
+  "roles": {
+    "order": [
+      "event",
+      "human",
+      "thing"
+    ],
+    "matrix": [
+      [
+        1039,
+        362,
+        183
+      ],
+      [
+        186,
+        159,
+        108
+      ],
+      [
+        307,
+        93,
+        334
+      ]
+    ],
+    "observations": {
+      "𠬝": [
+        15,
+        7,
+        3
+      ],
+      "㚔": [
+        15,
+        4,
+        4
+      ]
+    },
+    "sourceNotes": {
+      "fu": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%F0%A0%AC%9D&sub=1",
+      "zhi": "https://humanum.arts.cuhk.edu.hk/Lexis/lexi-mf/oraclePiece.php?piece=%E3%9A%94&sub=1"
+    }
+  },
+  "confirmed": 0
+}

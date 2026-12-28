@@ -10,6 +10,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Replacing the closest image source
+
+- Tested 11,480 known positions. Replacing the best image source left 474 correct joint matches from 42 sign groups. None of 363 rare positions passed.
+- Traced the failures to individual sources. H32300 changed from 焚 to 赤. On H32718 the views disagreed on a second example of 門.
+- Added nine comparisons to the reader. H32241 matches the same ritual group after replacement. Its Chinese equivalent remains open.
+- Revised the earlier action comparison for 𠬝 and separated published readings from new proposals.
+
+[Study notes](docs/source-agreement.md) · [Notebook 29](notebooks/29-source-agreement.ipynb) · [Measurements](results/V6-source-agreement.json)
+
 ### Form and context in unfamiliar signs
 
 - Measured how a missing side mark affects a reading. The model identified 14 of 16 complete cattle signs and only one after cropping. The reader now compares both windows for H32318.

@@ -1815,6 +1815,11 @@ def main():
     else:
         from form_context import check as check_form_context
     check_form_context()
+    if __package__:
+        from .source_agreement import check as check_source_agreement
+    else:
+        from source_agreement import check as check_source_agreement
+    check_source_agreement()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

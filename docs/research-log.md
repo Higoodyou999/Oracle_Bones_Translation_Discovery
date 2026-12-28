@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 28 December 2026
 
+### V6 · Agreement across reference sources
+
+The image models and the sentence model chose the same group 3,645 times on 11,480 known positions. Twenty-two of those agreements were wrong. With both views, a score cutoff and a second reference, 474 passed. 貞 alone accounted for 240. The strict rule missed all 363 rare positions, even though 340 had at least two available source groups.
+
+**New words** — H32241 matched the same group before 伐 (*fá*) as H32099 and H32090. The alternative setting before 歲 (*suì*) on H32421 placed that group second. The overlap in sources limits the evidence. No new Chinese equivalent was established.
+
+[Study notes](source-agreement.md) · [Notebook 29](../notebooks/29-source-agreement.ipynb)
+
 ### V6 · Comparing written forms and checking the crop
 
 A search on 1,906 usable positions without a local mapping found ten matches for review. Six led to the same example in a probable name slot. H32318 led to a question about the boundary of a sign. The original box looks like 羊 (*yáng*, sheep). When the neighboring mark is included the two images disagree. Both crop errors proved risky on known signs, so we kept the original annotation.
