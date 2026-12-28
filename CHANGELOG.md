@@ -10,6 +10,12 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Keeping single signs intact
+
+- Cut false splits from 70 to 2 on 5,214 additional single signs. The extra check also dropped four correct pairs among 342 double spellings.
+- Added 12 local reader comparisons. H30940 is missing context, while H32673 has conflicting upper shapes. Neither supplies a new translation.
+- [Study notes](docs/written-units.md) · [Notebook 32](notebooks/32-written-units.ipynb) · [Counts](results/V6-written-units.json)
+
 ### Testing an offering list against earlier prints
 
 - Compared ten plates in the local reader. Both columns add up on H32090. A repeated pair on H32087 shows why numbers alone cannot identify an action.

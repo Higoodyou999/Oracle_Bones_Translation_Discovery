@@ -1,0 +1,338 @@
+{
+  "title": "When one sign looks like two",
+  "training": {
+    "source": 4569,
+    "positions": 17395,
+    "labels": 499,
+    "detector": {
+      "fit": {
+        "n": 15505,
+        "group": 3778,
+        "whole": 553,
+        "cats": {
+          "one": 14494,
+          "graph": 744,
+          "two": 267
+        },
+        "double": 31,
+        "unseen": 0
+      },
+      "tune": {
+        "n": 3332,
+        "group": 833,
+        "whole": 437,
+        "cats": {
+          "one": 3089,
+          "two": 55,
+          "graph": 188
+        },
+        "double": 17,
+        "unseen": 0
+      },
+      "fresh": {
+        "n": 5214,
+        "group": 2254,
+        "whole": 609,
+        "cats": {
+          "one": 5214
+        },
+        "double": 0,
+        "unseen": 272
+      }
+    },
+    "calibration": {
+      "one": [
+        8,
+        3089
+      ],
+      "graph": [
+        0,
+        188
+      ],
+      "two": [
+        41,
+        55
+      ]
+    },
+    "consensus": "Weaker mean view logit must exceed the higher 99.75th percentile of single-label tuning controls. Require both this and the earlier two-view separation check."
+  },
+  "known": {
+    "single": {
+      "n": 3591,
+      "available": 3587,
+      "forced": 0,
+      "pre": 105,
+      "preCorrect": 0,
+      "gate": 15,
+      "gateCorrect": 0,
+      "post": 2,
+      "postCorrect": 0,
+      "groups": 1704,
+      "types": 121,
+      "uniform": 3177,
+      "local": 3142,
+      "localMissing": 2,
+      "vertical": 0,
+      "geometric": 0,
+      "picked": 0,
+      "intact": 3180,
+      "gained": 138,
+      "lost": 100
+    },
+    "phrase": {
+      "n": 195,
+      "available": 185,
+      "forced": 71,
+      "pre": 46,
+      "preCorrect": 31,
+      "gate": 141,
+      "gateCorrect": 58,
+      "post": 45,
+      "postCorrect": 31,
+      "groups": 185,
+      "types": 32,
+      "uniform": 136,
+      "local": 143,
+      "localMissing": 0,
+      "vertical": 23,
+      "geometric": 70,
+      "picked": 71,
+      "intact": 0,
+      "gained": 15,
+      "lost": 87
+    },
+    "graph": {
+      "n": 482,
+      "available": 479,
+      "forced": 0,
+      "pre": 10,
+      "preCorrect": 0,
+      "gate": 1,
+      "gateCorrect": 0,
+      "post": 0,
+      "postCorrect": 0,
+      "groups": 421,
+      "types": 27,
+      "uniform": 407,
+      "local": 412,
+      "localMissing": 0,
+      "vertical": 8,
+      "geometric": 13,
+      "picked": 10,
+      "intact": 134,
+      "gained": 1,
+      "lost": 403
+    },
+    "newGraph": {
+      "n": 108,
+      "available": 75,
+      "forced": 0,
+      "pre": 10,
+      "preCorrect": 0,
+      "gate": 8,
+      "gateCorrect": 0,
+      "post": 1,
+      "postCorrect": 0,
+      "groups": 105,
+      "types": 12,
+      "uniform": 12,
+      "local": 13,
+      "localMissing": 3,
+      "vertical": 0,
+      "geometric": 11,
+      "picked": 13,
+      "intact": 0,
+      "gained": 6,
+      "lost": 6
+    },
+    "newPhrase": {
+      "n": 84,
+      "available": 84,
+      "forced": 28,
+      "pre": 14,
+      "preCorrect": 9,
+      "gate": 44,
+      "gateCorrect": 17,
+      "post": 11,
+      "postCorrect": 7,
+      "groups": 82,
+      "types": 18,
+      "uniform": 4,
+      "local": 1,
+      "localMissing": 7,
+      "vertical": 3,
+      "geometric": 28,
+      "picked": 28,
+      "intact": 0,
+      "gained": 28,
+      "lost": 1
+    },
+    "extra": {
+      "n": 63,
+      "available": 16,
+      "forced": 7,
+      "pre": 11,
+      "preCorrect": 3,
+      "gate": 10,
+      "gateCorrect": 2,
+      "post": 1,
+      "postCorrect": 1,
+      "groups": 60,
+      "types": 28,
+      "vertical": 6,
+      "geometric": 8,
+      "picked": 7,
+      "intact": 0
+    },
+    "fresh": {
+      "n": 5214,
+      "available": 4942,
+      "forced": 0,
+      "pre": 70,
+      "preCorrect": 0,
+      "gate": 14,
+      "gateCorrect": 0,
+      "post": 2,
+      "postCorrect": 0,
+      "groups": 2254,
+      "types": 609
+    }
+  },
+  "doubleLabels": {
+    "n": 342,
+    "pre": 71,
+    "preCorrect": 43,
+    "post": 57,
+    "postCorrect": 39
+  },
+  "concentration": {
+    "ancestorXin": {
+      "total": 16,
+      "raw": 13,
+      "accepted": 5,
+      "exact": 5
+    },
+    "elderBrotherGeng": {
+      "total": 5,
+      "raw": 4,
+      "accepted": 2,
+      "exact": 2
+    },
+    "others": {
+      "total": 63,
+      "raw": 11,
+      "accepted": 4,
+      "exact": 0
+    },
+    "types": 18
+  },
+  "open": {
+    "pools": {
+      "all": {
+        "n": 1914,
+        "proposed": 32,
+        "unit": 28,
+        "kept": 1
+      },
+      "position": {
+        "n": 475,
+        "proposed": 9,
+        "unit": 9,
+        "kept": 0
+      },
+      "adjacent": {
+        "n": 377,
+        "proposed": 8,
+        "unit": 7,
+        "kept": 0
+      },
+      "deep": {
+        "n": 124,
+        "proposed": 3,
+        "unit": 1,
+        "kept": 0
+      }
+    },
+    "family": {
+      "all": 9,
+      "image": 5,
+      "adjacent": 1,
+      "deep": 0
+    },
+    "imageOnly": "H30940",
+    "adjacentOnly": "H32673"
+  },
+  "grammar": {
+    "all": {
+      "n": 3093,
+      "groups": 1618,
+      "words": 83,
+      "category": 1143,
+      "joint": 1135,
+      "withoutLeft": 904,
+      "withoutRight": 1085,
+      "withoutBoth": 809,
+      "gains": 131,
+      "losses": 139
+    },
+    "rare": {
+      "n": 313,
+      "groups": 283,
+      "words": 38,
+      "category": 89,
+      "joint": 98,
+      "withoutLeft": 70,
+      "withoutRight": 80,
+      "withoutBoth": 54,
+      "gains": 15,
+      "losses": 6
+    },
+    "two": {
+      "n": 341,
+      "groups": 139,
+      "words": 65,
+      "category": 117,
+      "joint": 121,
+      "withoutLeft": 113,
+      "withoutRight": 106,
+      "withoutBoth": 107,
+      "gains": 19,
+      "losses": 15
+    },
+    "afterSmall": {
+      "n": 16,
+      "groups": 16,
+      "words": 5,
+      "category": 4,
+      "joint": 4,
+      "withoutLeft": 4,
+      "withoutRight": 3,
+      "withoutBoth": 4,
+      "gains": 0,
+      "losses": 0
+    },
+    "beforeOld": {
+      "n": 0,
+      "groups": 0,
+      "words": 0,
+      "category": 0,
+      "joint": 0,
+      "withoutLeft": 0,
+      "withoutRight": 0,
+      "withoutBoth": 0,
+      "gains": 0,
+      "losses": 0
+    },
+    "repeatEligible": 7,
+    "stable": 0,
+    "stableKnown": 0
+  },
+  "exclusions": {
+    "considered": 7,
+    "checks": 3,
+    "listed": 19,
+    "priorTranslation": true
+  },
+  "confirmed": 0,
+  "scope": "Local regression and transfer checks. A correct unordered pair or grammatical class does not establish a spelling, a reading order, or a translation."
+}

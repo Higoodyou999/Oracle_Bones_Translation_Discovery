@@ -6,6 +6,10 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Testing a sign before splitting it
+
+The detector retained 39 correct pairs from 57 accepted across 342 known expressions. All seven surviving successes in the unfamiliar subset came from two expressions. H30940 has a possible visual split without enough neighboring text. H32673 supplies text without a reliable split. [Study](written-units.md) · [Notebook 32](../notebooks/32-written-units.ipynb) · [Measurements](../results/V6-written-units.json)
+
 ### V6 · Offering lists and early printings
 
 Two numerical patterns on H32090 and H32099 survive an arithmetic check. Alternative proposals and different recipient groups still fit the wording. H32087 fails the same check. Additional parallels corrected 33 known positions and lost 38. The separate printings of H32107 also caution against transferring context across a join.

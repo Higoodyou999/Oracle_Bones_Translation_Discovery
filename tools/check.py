@@ -1830,6 +1830,11 @@ def main():
     else:
         from offering_lists import check as check_offering_lists
     check_offering_lists()
+    if __package__:
+        from .written_units import check as check_written_units
+    else:
+        from written_units import check as check_written_units
+    check_written_units()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

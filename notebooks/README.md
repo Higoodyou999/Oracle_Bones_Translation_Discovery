@@ -39,6 +39,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [29 · Agreement across sources](29-source-agreement.ipynb) | Follow [three lost rare signs](../docs/source-agreement.md) and reproduce [the coverage and error counts](../results/V6-source-agreement.json). |
 | [30 · Source coverage](30-source-coverage.ipynb) | Audit [drawing and rubbing pairs](../docs/source-coverage.md) and reconstruct [all four-source comparisons](../results/V6-source-coverage.json). |
 | [31 · Offering lists](31-offering-lists.ipynb) | Inspect [three numerical patterns](../docs/offering-lists.md) and recalculate [the grammar and fragment checks](../results/V6-offering-lists.json). |
+| [32 · Joined signs](32-written-units.ipynb) | Compare [whole signs and proposed splits](../docs/written-units.md) and audit [all seven control sets](../results/V6-written-units.json). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 
