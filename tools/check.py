@@ -1825,6 +1825,11 @@ def main():
     else:
         from source_coverage import check as check_source_coverage
     check_source_coverage()
+    if __package__:
+        from .offering_lists import check as check_offering_lists
+    else:
+        from offering_lists import check as check_offering_lists
+    check_offering_lists()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Offering lists](V6-offering-lists.json) · [Study](../docs/offering-lists.md) · [Notebook 31](../notebooks/31-offering-lists.ipynb) checks paired amounts, role categories and the local detail in early printings.
+
 [Source coverage](V6-source-coverage.json) · [Study notes](../docs/source-coverage.md) · [Notebook 30](../notebooks/30-source-coverage.ipynb) reconstructs the accuracy of one to four sources from the complete subset histograms.
 
 [Source agreement](V6-source-agreement.json) · [Study notes](../docs/source-agreement.md) · [Notebook 29](../notebooks/29-source-agreement.ipynb) covers the image and text comparison, reference replacement and rare signs.

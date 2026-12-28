@@ -1,0 +1,308 @@
+{
+  "title": "Offering lists and early printings",
+  "model": {
+    "pools": {
+      "fit": 4718,
+      "known": 2663,
+      "protected": 2006
+    },
+    "fit": 3970,
+    "networks": 8,
+    "fitByFold": [
+      2567,
+      3097,
+      2995,
+      3251
+    ],
+    "epochs": 13,
+    "roles": [
+      "rite",
+      "other",
+      "modal",
+      "link",
+      "inventory",
+      "number",
+      "time",
+      "kin"
+    ],
+    "controls": {
+      "all": {
+        "text": 855,
+        "counts": 850,
+        "noLeft": 714,
+        "noRight": 643,
+        "neither": 517,
+        "n": 2209,
+        "types": 72,
+        "groups": 1209,
+        "gained": 33,
+        "lost": 38
+      },
+      "two": {
+        "text": 134,
+        "counts": 126,
+        "noLeft": 112,
+        "noRight": 84,
+        "neither": 70,
+        "n": 390,
+        "types": 65,
+        "groups": 132,
+        "gained": 2,
+        "lost": 10
+      },
+      "before歲": {
+        "text": 1,
+        "counts": 1,
+        "noLeft": 1,
+        "noRight": 1,
+        "neither": 2,
+        "n": 8,
+        "types": 7,
+        "groups": 8,
+        "gained": 0,
+        "lost": 0
+      },
+      "before伐": {
+        "text": 0,
+        "counts": 0,
+        "noLeft": 0,
+        "noRight": 2,
+        "neither": 2,
+        "n": 4,
+        "types": 3,
+        "groups": 4,
+        "gained": 0,
+        "lost": 0
+      },
+      "before于": {
+        "text": 36,
+        "counts": 38,
+        "noLeft": 34,
+        "noRight": 20,
+        "neither": 19,
+        "n": 108,
+        "types": 28,
+        "groups": 102,
+        "gained": 3,
+        "lost": 1
+      }
+    },
+    "pooled": {
+      "n": 56,
+      "text": 31,
+      "balancedtext": 32,
+      "counts": 31,
+      "balancedcounts": 33,
+      "noLeft": 26,
+      "balancednoLeft": 28,
+      "noRight": 29,
+      "balancednoRight": 27,
+      "neither": 16,
+      "balancedneither": 16
+    },
+    "H32090": {
+      "adjacent": {
+        "sources": 41,
+        "text": "rite",
+        "counts": "rite",
+        "balancedcounts": "rite"
+      },
+      "deep": {
+        "sources": 13,
+        "text": "rite",
+        "counts": "number",
+        "balancedcounts": "number"
+      },
+      "varied": {
+        "sources": 11,
+        "text": "number",
+        "counts": "number",
+        "balancedcounts": "rite"
+      }
+    }
+  },
+  "amounts": {
+    "lines": 16121,
+    "narrow": {
+      "vectors": 23,
+      "lines": 19,
+      "plates": 15,
+      "sources": 15,
+      "three": 3,
+      "aligned": 2
+    },
+    "wider": {
+      "vectors": 55,
+      "lines": 49,
+      "plates": 42,
+      "sources": 41,
+      "three": 3,
+      "aligned": 2
+    },
+    "pairs": 20,
+    "caseGroups": 33,
+    "contacts": {
+      "adjacent": {
+        "both": 5,
+        "case": 4,
+        "control": 3,
+        "neither": 8
+      },
+      "strict": {
+        "control": 4,
+        "neither": 9,
+        "case": 3,
+        "both": 4
+      }
+    },
+    "lists": [
+      {
+        "plate": "H32087",
+        "items": "羌牛",
+        "lines": 1,
+        "vectors": [
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            3
+          ]
+        ],
+        "sumIndex": null
+      },
+      {
+        "plate": "H32090",
+        "items": "羌牢",
+        "lines": 3,
+        "vectors": [
+          [
+            5,
+            3
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ]
+        ],
+        "sumIndex": 0
+      },
+      {
+        "plate": "H32099",
+        "items": "羌牛",
+        "lines": 1,
+        "vectors": [
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "sumIndex": 0
+      }
+    ]
+  },
+  "images": {
+    "registration": {
+      "whole": {
+        "expected": 75,
+        "right": 72,
+        "off": 0,
+        "other": 225,
+        "false": 0
+      },
+      "part": {
+        "expected": 75,
+        "right": 59,
+        "off": 0,
+        "other": 225,
+        "false": 0
+      }
+    },
+    "detail": {
+      "n": 282,
+      "plates": 62,
+      "aligned": 279,
+      "false": 9,
+      "onlyTrue": 270
+    },
+    "search": {
+      "queryPlates": 1877,
+      "pages": 116,
+      "locations": 11,
+      "pagesWithHits": 10
+    },
+    "examples": {
+      "H32639": {
+        "II24": {
+          "points": 13,
+          "surface": [
+            true
+          ]
+        }
+      },
+      "H32674": {
+        "II24": {
+          "points": 39,
+          "surface": [
+            true
+          ]
+        }
+      },
+      "H5458": {
+        "II31": {
+          "points": 14,
+          "surface": [
+            false
+          ]
+        }
+      },
+      "H32090": {
+        "II44": {
+          "points": 146,
+          "surface": [
+            true,
+            true,
+            true
+          ]
+        }
+      },
+      "H32107": {
+        "U56": {
+          "points": 20,
+          "surface": [
+            false,
+            true,
+            true
+          ]
+        },
+        "L69": {
+          "points": 31,
+          "surface": [
+            true,
+            false,
+            false
+          ]
+        }
+      }
+    }
+  },
+  "confirmed": 0,
+  "note": "The equalities were selected after inspection. The reference roles are proxies. Reprints do not add independent texts. This check does not raise the rank of any modern translation."
+}

@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Testing an offering list against earlier prints
+
+- Compared ten plates in the local reader. Both columns add up on H32090. A repeated pair on H32087 shows why numbers alone cannot identify an action.
+- Located the two quantity lines and the command on H32107 in separate early figures. The reader now shows the corresponding positions.
+- Kept all translation scores after the extra context reduced correct classifications from 855 to 850 out of 2,209.
+
+[Study](docs/offering-lists.md) · [Notebook 31](notebooks/31-offering-lists.ipynb) · [Measurements](results/V6-offering-lists.json)
+
 ### Checking the source behind a reading
 
 - Separated image evidence from text evidence. H32742 keeps its lookalike warning. Five image pairs remain in the group, with only one usable two-sided passage.

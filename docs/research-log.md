@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Offering lists and early printings
+
+Two numerical patterns on H32090 and H32099 survive an arithmetic check. Alternative proposals and different recipient groups still fit the wording. H32087 fails the same check. Additional parallels corrected 33 known positions and lost 38. The separate printings of H32107 also caution against transferring context across a join.
+
+[Study](offering-lists.md) · [Notebook 31](../notebooks/31-offering-lists.ipynb) · [Measurements](../results/V6-offering-lists.json)
+
 ### V6 · Testing source selection and correcting evidence counts
 
 On 90 held-out labels, using all available images recovered 80 first choices by the combined method. Averaging each source's best match recovered 82. Only five of ten labels with entirely different writing subtypes were recovered by the combined method. We tested every one- to four-source subset so that the choice of a convenient example could not determine the reported average.

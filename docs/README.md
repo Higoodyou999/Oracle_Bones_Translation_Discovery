@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Offering lists and early printings](offering-lists.md) compares H32090 with two other lists. [Notebook 31](../notebooks/31-offering-lists.ipynb) also tests whether a matched fragment includes the target.
+
 [Source coverage](source-coverage.md) checks the five retained image pairs in the H32742 group. [Notebook 30](../notebooks/30-source-coverage.ipynb) measures the effect of choosing different sources on 90 known signs.
 
 [Agreement across sources](source-agreement.md) follows the failure on H32300 and the image checks on H32241. [Notebook 29](../notebooks/29-source-agreement.ipynb) measures how often a known rare sign survives.
