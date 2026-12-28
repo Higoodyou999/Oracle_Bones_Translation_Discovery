@@ -6,6 +6,10 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Comparing the same shape across different sentence positions
+
+H1439 matched a visual neighbor group above the cutoff in 26 of 31 reference draws. Eleven of the 14 comparison marks precede 貞 (*zhēn*) in catalogue order, whereas H1439 follows it. A text model recovered only two of seven known signs between 貞 and 禱 (*dǎo*, pray). The surviving phrase is readable. Its missing word remains open. [Study](prayer-check.md) · [Notebook 35](../notebooks/35-prayer-check.ipynb) · [Measurements](../results/V6-prayer-check.json)
+
 ### V6 · Keeping component evidence on the same bone
 
 H30031 passed the graphic parts test and H30029 passed the layout test. Neither passed both. Two known single signs still split incorrectly, including 步 (*bù*) on H32941. In a separate dictionary transfer experiment, the 216,386 donor comparisons showed a stronger image effect under equal spelling weights than under equal position weights. No new translation was accepted. [Study](rain-check.md) · [Notebook 34](../notebooks/34-rain-check.ipynb) · [Measurements](../results/V6-rain-check.json)

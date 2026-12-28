@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### A missing word before prayer
+
+- Cut persistent false matches from 21 to 9 on 680 signs with the correct family removed. The new method retained 205 stable correct choices with the answer present, up from 182.
+- Traced the nine remaining mistakes to 大 (*dà*) and 亦 (*yì*). The follow-up withheld 29 of 171 cases and still missed one accepted sign.
+- Added 15 passage comparisons and five earlier prints to the local reader. H1439 remains open. The nearest image and the closest sentence disagree.
+
+[Study](docs/prayer-check.md) · [Notebook 35](notebooks/35-prayer-check.ipynb) · [Counts](results/V6-prayer-check.json)
+
 ### Rain, dance and false splits
 
 - Reduced false splits from 45 to 2 on 1,000 single signs. Requiring layout agreement kept 234 of the 293 correctly read pairs.

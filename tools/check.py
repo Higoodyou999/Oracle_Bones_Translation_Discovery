@@ -1845,6 +1845,11 @@ def main():
     else:
         from rain_check import check as check_rain
     check_rain()
+    if __package__:
+        from .prayer_check import check as check_prayer
+    else:
+        from prayer_check import check as check_prayer
+    check_prayer()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

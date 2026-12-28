@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[The missing word on H1439](prayer-check.md) compares prayer formulas with a visually similar mark in a possible diviner position. [Notebook 35](../notebooks/35-prayer-check.ipynb)
+
 [Rain, dance and false splits](rain-check.md) compares H30031 with known positions, seven repetitions of one rain formula, and the effects of withholding whole sound families. [Notebook 34](../notebooks/34-rain-check.ipynb)
 
 [A sound clue still needs a reading](sound-clues.md) follows H22996, the eight withheld 召 (*zhào*) matches and the published interpretation of H10307. [Notebook 33](../notebooks/33-sound-clues.ipynb)
