@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[A sound clue still needs a reading](sound-clues.md) follows H22996, the eight withheld 召 (*zhào*) matches and the published interpretation of H10307. [Notebook 33](../notebooks/33-sound-clues.ipynb)
+
 [When one sign looks like two](written-units.md) examines H30940 and H32673. [Notebook 32](../notebooks/32-written-units.ipynb) measures the price of avoiding false splits.
 
 [Offering lists and early printings](offering-lists.md) compares H32090 with two other lists. [Notebook 31](../notebooks/31-offering-lists.ipynb) also tests whether a matched fragment includes the target.

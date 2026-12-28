@@ -10,6 +10,12 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Sound clues and earlier readings
+
+- Tested context on 1,479 known spellings from held-out sources. With a sound family supplied, the primary model chose 1,385 correctly, compared with 1,278 for frequency. On 80 rare examples it reached 37.
+- Withheld eight apparent 召 (*zhào*) matches after the images failed. Documented the earlier proposal of 麂 (*jǐ*, muntjac) on H10307 and added 13 local reader comparisons.
+- [Study](docs/sound-clues.md) · [Notebook 33](notebooks/33-sound-clues.ipynb) · [Counts](results/V6-sound-clues.json)
+
 ### Keeping single signs intact
 
 - Cut false splits from 70 to 2 on 5,214 additional single signs. The extra check also dropped four correct pairs among 342 double spellings.

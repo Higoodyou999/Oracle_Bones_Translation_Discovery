@@ -6,6 +6,10 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Testing a sound clue on unfamiliar bones
+
+Across 1,032 held-out source groups, context gained 146 choices and lost 39 against frequency. The extra loss for competing spellings failed to outperform the simpler networks. Eight apparent changes from 刀 (*dāo*) to 召 (*zhào*) failed image checks. The same contrast had one correct control in four. An earlier source already suggests 麂 (*jǐ*) for the hunt on H10307. [Study](sound-clues.md) · [Notebook 33](../notebooks/33-sound-clues.ipynb) · [Measurements](../results/V6-sound-clues.json)
+
 ### V6 · Testing a sign before splitting it
 
 The detector retained 39 correct pairs from 57 accepted across 342 known expressions. All seven surviving successes in the unfamiliar subset came from two expressions. H30940 has a possible visual split without enough neighboring text. H32673 supplies text without a reliable split. [Study](written-units.md) · [Notebook 32](../notebooks/32-written-units.ipynb) · [Measurements](../results/V6-written-units.json)

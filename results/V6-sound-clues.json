@@ -1,0 +1,613 @@
+{
+  "title": "A sound clue still needs a reading",
+  "scope": "Known recorded choices on held sources with a later sound component supplied. The correct spelling can have appeared on training sources. No discovery rate or reconstructed pronunciation is estimated.",
+  "catalogue": {
+    "entries": 9833,
+    "headwords": 9815,
+    "parsed": 7619,
+    "edges": 7614,
+    "sounds": 1646,
+    "multiple": 1004,
+    "inLabels": 227,
+    "inAlternatives": 17,
+    "types": 227
+  },
+  "train": {
+    "n": 18274,
+    "groups": 3974,
+    "terms": 803
+  },
+  "networks": 6,
+  "test": {
+    "total": {
+      "n": 2349,
+      "groups": 1378,
+      "families": 63,
+      "labels": 111,
+      "top": {
+        "frequent": 2129,
+        "unchanged": 2051,
+        "sample": 2229,
+        "balanced": 2234,
+        "compete": 2233,
+        "arch0": 2220,
+        "arch1": 2223
+      },
+      "macro": {
+        "frequent": 0.6275132275132275,
+        "unchanged": 0.5560846560846561,
+        "sample": 0.7157813487324616,
+        "balanced": 0.7194314658965646,
+        "compete": 0.6828253704883162,
+        "arch0": 0.6942413378938995,
+        "arch1": 0.6752486125177841
+      },
+      "left": 2015,
+      "wrongExpansion": 53,
+      "wrongRetention": 54
+    },
+    "present": {
+      "n": 2338,
+      "groups": 1371,
+      "families": 63,
+      "labels": 104,
+      "top": {
+        "frequent": 2129,
+        "unchanged": 2051,
+        "sample": 2229,
+        "balanced": 2234,
+        "compete": 2233,
+        "arch0": 2220,
+        "arch1": 2223
+      },
+      "macro": {
+        "frequent": 0.6494708994708994,
+        "unchanged": 0.5780423280423281,
+        "sample": 0.7469381548892676,
+        "balanced": 0.752764799229898,
+        "compete": 0.7153650530279987,
+        "arch0": 0.7266417834522397,
+        "arch1": 0.694530719299891
+      },
+      "left": 2012,
+      "wrongExpansion": 50,
+      "wrongRetention": 49
+    },
+    "absent": {
+      "n": 11,
+      "groups": 11,
+      "families": 6,
+      "labels": 7,
+      "top": {
+        "frequent": 0,
+        "unchanged": 0,
+        "sample": 0,
+        "balanced": 0,
+        "compete": 0,
+        "arch0": 0,
+        "arch1": 0
+      },
+      "macro": {
+        "frequent": 0.0,
+        "unchanged": 0.0,
+        "sample": 0.0,
+        "balanced": 0.0,
+        "compete": 0.0,
+        "arch0": 0.0,
+        "arch1": 0.0
+      },
+      "left": 3,
+      "wrongExpansion": 3,
+      "wrongRetention": 5
+    },
+    "ambiguous": {
+      "n": 1517,
+      "groups": 1063,
+      "families": 37,
+      "labels": 78,
+      "top": {
+        "frequent": 1313,
+        "unchanged": 1244,
+        "sample": 1422,
+        "balanced": 1423,
+        "compete": 1423,
+        "arch0": 1412,
+        "arch1": 1417
+      },
+      "macro": {
+        "frequent": 0.4842342342342342,
+        "unchanged": 0.47072072072072063,
+        "sample": 0.6668867101548211,
+        "balanced": 0.6893117474326109,
+        "compete": 0.6204119370250804,
+        "arch0": 0.6193475252754912,
+        "arch1": 0.6221200478600085
+      },
+      "left": 1244,
+      "wrongExpansion": 44,
+      "wrongRetention": 45
+    },
+    "noRepeat": {
+      "n": 2292,
+      "groups": 1336,
+      "families": 63,
+      "labels": 111,
+      "top": {
+        "frequent": 2074,
+        "unchanged": 1995,
+        "sample": 2172,
+        "balanced": 2177,
+        "compete": 2176,
+        "arch0": 2163,
+        "arch1": 2166
+      },
+      "macro": {
+        "frequent": 0.6275132275132275,
+        "unchanged": 0.5560846560846561,
+        "sample": 0.715096654401644,
+        "balanced": 0.7188360733034094,
+        "compete": 0.6822333444501207,
+        "arch0": 0.6936953898833739,
+        "arch1": 0.6746817932727585
+      },
+      "left": 1960,
+      "wrongExpansion": 53,
+      "wrongRetention": 54
+    },
+    "held": {
+      "n": 1479,
+      "groups": 1032,
+      "families": 37,
+      "labels": 78,
+      "top": {
+        "frequent": 1278,
+        "unchanged": 1208,
+        "sample": 1385,
+        "balanced": 1386,
+        "compete": 1385,
+        "arch0": 1376,
+        "arch1": 1379
+      },
+      "macro": {
+        "frequent": 0.4842342342342342,
+        "unchanged": 0.47072072072072063,
+        "sample": 0.6592801445523047,
+        "balanced": 0.6884279084850141,
+        "compete": 0.6194784358564234,
+        "arch0": 0.6253360404352734,
+        "arch1": 0.6212081021320484
+      },
+      "left": 1208,
+      "wrongExpansion": 44,
+      "wrongRetention": 45
+    },
+    "retained": {
+      "n": 1208,
+      "groups": 890,
+      "families": 36,
+      "labels": 36,
+      "top": {
+        "frequent": 1183,
+        "unchanged": 1208,
+        "sample": 1165,
+        "balanced": 1164,
+        "compete": 1164,
+        "arch0": 1156,
+        "arch1": 1159
+      },
+      "macro": {
+        "frequent": 0.75,
+        "unchanged": 1.0,
+        "sample": 0.7418074566730881,
+        "balanced": 0.7987275697576277,
+        "compete": 0.7303469396955921,
+        "arch0": 0.6543246305014673,
+        "arch1": 0.7192014188305269
+      },
+      "left": 1208,
+      "wrongExpansion": 44,
+      "wrongRetention": 0
+    },
+    "expanded": {
+      "n": 271,
+      "groups": 257,
+      "families": 37,
+      "labels": 42,
+      "top": {
+        "frequent": 95,
+        "unchanged": 0,
+        "sample": 220,
+        "balanced": 222,
+        "compete": 221,
+        "arch0": 220,
+        "arch1": 220
+      },
+      "macro": {
+        "frequent": 0.24324324324324326,
+        "unchanged": 0.0,
+        "sample": 0.5768379440793233,
+        "balanced": 0.5908985676227055,
+        "compete": 0.5242307914721708,
+        "arch0": 0.6098339270753064,
+        "arch1": 0.5413323758151344
+      },
+      "left": 0,
+      "wrongExpansion": 0,
+      "wrongRetention": 45
+    },
+    "uncommon": {
+      "n": 201,
+      "groups": 190,
+      "families": 37,
+      "labels": 41,
+      "top": {
+        "frequent": 0,
+        "unchanged": 25,
+        "sample": 150,
+        "balanced": 147,
+        "compete": 146,
+        "arch0": 144,
+        "arch1": 151
+      },
+      "macro": {
+        "frequent": 0.0,
+        "unchanged": 0.22972972972972974,
+        "sample": 0.4901310401310402,
+        "balanced": 0.47979115479115475,
+        "compete": 0.41905541905541904,
+        "arch0": 0.46943761943761947,
+        "arch1": 0.4686049686049686
+      },
+      "left": 25,
+      "wrongExpansion": 15,
+      "wrongRetention": 37
+    },
+    "rare": {
+      "n": 100,
+      "groups": 95,
+      "families": 38,
+      "labels": 52,
+      "top": {
+        "frequent": 30,
+        "unchanged": 30,
+        "sample": 57,
+        "balanced": 56,
+        "compete": 51,
+        "arch0": 54,
+        "arch1": 48
+      },
+      "macro": {
+        "frequent": 0.28508771929824556,
+        "unchanged": 0.3114035087719298,
+        "sample": 0.5289473684210526,
+        "balanced": 0.5008771929824561,
+        "compete": 0.4383771929824561,
+        "arch0": 0.4907894736842105,
+        "arch1": 0.425219298245614
+      },
+      "left": 30,
+      "wrongExpansion": 10,
+      "wrongRetention": 35
+    },
+    "rareHeld": {
+      "n": 80,
+      "groups": 75,
+      "families": 29,
+      "labels": 43,
+      "top": {
+        "frequent": 16,
+        "unchanged": 21,
+        "sample": 42,
+        "balanced": 42,
+        "compete": 37,
+        "arch0": 40,
+        "arch1": 36
+      },
+      "macro": {
+        "frequent": 0.16666666666666666,
+        "unchanged": 0.30459770114942525,
+        "sample": 0.4689655172413793,
+        "balanced": 0.4724137931034483,
+        "compete": 0.3905172413793104,
+        "arch0": 0.4362068965517242,
+        "arch1": 0.4077586206896551
+      },
+      "left": 21,
+      "wrongExpansion": 8,
+      "wrongRetention": 31
+    },
+    "deep": {
+      "n": 162,
+      "groups": 91,
+      "families": 27,
+      "labels": 32,
+      "top": {
+        "frequent": 141,
+        "unchanged": 135,
+        "sample": 155,
+        "balanced": 155,
+        "compete": 152,
+        "arch0": 152,
+        "arch1": 155
+      },
+      "macro": {
+        "frequent": 0.7222222222222222,
+        "unchanged": 0.6481481481481481,
+        "sample": 0.8461934156378601,
+        "balanced": 0.8985155790711347,
+        "compete": 0.7559523809523809,
+        "arch0": 0.7524250440917107,
+        "arch1": 0.8794091710758378
+      },
+      "left": 135,
+      "wrongExpansion": 6,
+      "wrongRetention": 4
+    },
+    "consistent": {
+      "n": 1355,
+      "groups": 960,
+      "families": 34,
+      "labels": 61,
+      "top": {
+        "frequent": 1200,
+        "unchanged": 1142,
+        "sample": 1312,
+        "balanced": 1312,
+        "compete": 1312,
+        "arch0": 1312,
+        "arch1": 1312
+      },
+      "macro": {
+        "frequent": 0.4656862745098039,
+        "unchanged": 0.4509803921568627,
+        "sample": 0.7171247648986774,
+        "balanced": 0.7171247648986774,
+        "compete": 0.7171247648986774,
+        "arch0": 0.7171247648986774,
+        "arch1": 0.7171247648986774
+      },
+      "left": 1142,
+      "wrongExpansion": 20,
+      "wrongRetention": 21
+    },
+    "amongAnimals": {
+      "n": 24,
+      "groups": 22,
+      "families": 5,
+      "labels": 5,
+      "top": {
+        "frequent": 6,
+        "unchanged": 0,
+        "sample": 19,
+        "balanced": 18,
+        "compete": 17,
+        "arch0": 19,
+        "arch1": 17
+      },
+      "macro": {
+        "frequent": 0.2,
+        "unchanged": 0.0,
+        "sample": 0.6866666666666668,
+        "balanced": 0.6399999999999999,
+        "compete": 0.6066666666666667,
+        "arch0": 0.7466666666666668,
+        "arch1": 0.6066666666666667
+      },
+      "left": 0,
+      "wrongExpansion": 0,
+      "wrongRetention": 7
+    }
+  },
+  "delta": {
+    "held": {
+      "n": 1479,
+      "groups": 1032,
+      "won": 146,
+      "lost": 39,
+      "interval": [
+        0.05430683969770365,
+        0.09112445865126831
+      ]
+    },
+    "total": {
+      "n": 2349,
+      "groups": 1378,
+      "won": 151,
+      "lost": 47,
+      "interval": [
+        0.03262643324950324,
+        0.05633206268530284
+      ]
+    },
+    "retained": {
+      "n": 1208,
+      "groups": 890,
+      "won": 10,
+      "lost": 29,
+      "interval": [
+        -0.025827409944409067,
+        -0.005809128630705394
+      ]
+    },
+    "expanded": {
+      "n": 271,
+      "groups": 257,
+      "won": 136,
+      "lost": 10,
+      "interval": [
+        0.39338235294117646,
+        0.5317227768263648
+      ]
+    },
+    "rare": {
+      "n": 100,
+      "groups": 95,
+      "won": 28,
+      "lost": 7,
+      "interval": [
+        0.09900990099009901,
+        0.3235294117647059
+      ]
+    },
+    "rareHeld": {
+      "n": 80,
+      "groups": 75,
+      "won": 25,
+      "lost": 4,
+      "interval": [
+        0.1375,
+        0.3892898134863704
+      ]
+    },
+    "balance": {
+      "n": 1479,
+      "groups": 1032,
+      "won": 18,
+      "lost": 19,
+      "interval": [
+        -0.008834673709839506,
+        0.006897040469993761
+      ]
+    },
+    "sample": {
+      "n": 1479,
+      "groups": 1032,
+      "won": 31,
+      "lost": 31,
+      "interval": [
+        -0.010742041187951015,
+        0.0102573168451073
+      ]
+    }
+  },
+  "pair": {
+    "n": 4,
+    "right": 1,
+    "unchanged": 2
+  },
+  "application": {
+    "n": 1914,
+    "counts": {
+      "n": 377,
+      "agree": 85,
+      "clue": 18,
+      "base": 17,
+      "supported": 1
+    },
+    "outcome": {
+      "n": 17,
+      "selected": 14,
+      "stable": 8,
+      "eligible": 0
+    },
+    "independent": 8,
+    "frames": 6,
+    "sameComponent": 8,
+    "replacement": 0
+  },
+  "images": {
+    "all": {
+      "n": 1102,
+      "shape": 496,
+      "context": 498
+    },
+    "answer": {
+      "n": 962,
+      "shape": 496,
+      "context": 498
+    },
+    "subtype": {
+      "n": 304,
+      "shape": 92,
+      "context": 99
+    },
+    "rare": {
+      "n": 472,
+      "shape": 217,
+      "context": 213
+    },
+    "rivals": {
+      "n": 198,
+      "shape": 120,
+      "context": 125
+    }
+  },
+  "slots": {
+    "full": {
+      "n": 3456,
+      "literal": 1136,
+      "amount": 1155,
+      "parallel": 1144,
+      "removed": 1151
+    },
+    "near": {
+      "n": 416,
+      "literal": 137,
+      "amount": 125,
+      "parallel": 126,
+      "removed": 129
+    },
+    "both": {
+      "n": 19,
+      "literal": 7,
+      "amount": 8,
+      "parallel": 6,
+      "removed": 7
+    },
+    "aligned": {
+      "n": 259,
+      "literal": 88,
+      "amount": 89,
+      "parallel": 81,
+      "removed": 88
+    },
+    "nearPeople": {
+      "n": 37,
+      "literal": 3,
+      "amount": 2,
+      "parallel": 2,
+      "removed": 2
+    },
+    "nearAnimal": {
+      "n": 139,
+      "literal": 86,
+      "amount": 77,
+      "parallel": 76,
+      "removed": 74
+    }
+  },
+  "volumes": {
+    "yiCun": {
+      "questions": 1868,
+      "plates": 40,
+      "pages": 38,
+      "unassigned": 49,
+      "centered": 32,
+      "added": 53,
+      "reused": 0,
+      "bytesAdded": 9050603,
+      "known": 25,
+      "hits": 21,
+      "sheets": 215
+    },
+    "houBianLower": {
+      "questions": 1868,
+      "plates": 64,
+      "pages": 47,
+      "unassigned": 86,
+      "centered": 70,
+      "added": 19,
+      "reused": 28,
+      "bytesAdded": 4844364,
+      "known": 14,
+      "hits": 14,
+      "sheets": 88
+    }
+  },
+  "union": {
+    "plates": 104,
+    "marks": 135,
+    "centered": 102
+  },
+  "confirmed": 0
+}

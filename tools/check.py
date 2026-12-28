@@ -1835,6 +1835,11 @@ def main():
     else:
         from written_units import check as check_written_units
     check_written_units()
+    if __package__:
+        from .sound_clues import check as check_sound_clues
+    else:
+        from sound_clues import check as check_sound_clues
+    check_sound_clues()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 
