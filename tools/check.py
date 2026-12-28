@@ -1855,6 +1855,11 @@ def main():
     else:
         from same_words import check as check_words
     check_words()
+    if __package__:
+        from .words_around import check as check_surrounding
+    else:
+        from words_around import check as check_surrounding
+    check_surrounding()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

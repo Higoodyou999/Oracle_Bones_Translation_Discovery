@@ -1,0 +1,918 @@
+{
+  "title": "The words around a gap",
+  "confirmed": 0,
+  "fit": {
+    "test": {
+      "n": 12188,
+      "groups": 1750,
+      "words": 577
+    },
+    "cal": {
+      "n": 3655,
+      "groups": 543,
+      "words": 392
+    },
+    "fit": {
+      "n": 23326,
+      "groups": 4049,
+      "words": 806
+    }
+  },
+  "profiles": {
+    "all": {
+      "n": 12188,
+      "groups": 1750,
+      "kinds": 577,
+      "profiles": {
+        "direct": {
+          "top": 4673,
+          "five": 8116,
+          "accurate": 926,
+          "passed": 957,
+          "missing": 121,
+          "either": 121
+        },
+        "joint": {
+          "top": 5167,
+          "five": 8541,
+          "accurate": 1186,
+          "passed": 1205,
+          "missing": 112,
+          "either": 112,
+          "change": {
+            "won": 973,
+            "lost": 479,
+            "net": 494,
+            "ci": [
+              3.4374,
+              4.6612
+            ]
+          }
+        },
+        "macro": {
+          "top": 4826,
+          "five": 8250,
+          "accurate": 1190,
+          "passed": 1228,
+          "missing": 108,
+          "either": 108,
+          "change": {
+            "won": 714,
+            "lost": 561,
+            "net": 153,
+            "ci": [
+              0.6837,
+              1.8747
+            ]
+          }
+        },
+        "flat": {
+          "top": 4109,
+          "five": 7218,
+          "accurate": 919,
+          "passed": 968,
+          "missing": 125,
+          "either": 125,
+          "change": {
+            "won": 835,
+            "lost": 1399,
+            "net": -564,
+            "ci": [
+              -5.4112,
+              -3.8347
+            ]
+          }
+        }
+      }
+    },
+    "rare": {
+      "n": 841,
+      "groups": 614,
+      "kinds": 314,
+      "profiles": {
+        "direct": {
+          "top": 64,
+          "five": 126,
+          "accurate": 11,
+          "passed": 13,
+          "missing": 4,
+          "either": 4
+        },
+        "joint": {
+          "top": 56,
+          "five": 115,
+          "accurate": 8,
+          "passed": 9,
+          "missing": 1,
+          "either": 1,
+          "change": {
+            "won": 11,
+            "lost": 19,
+            "net": -8,
+            "ci": [
+              -2.2596,
+              0.243
+            ]
+          }
+        },
+        "macro": {
+          "top": 96,
+          "five": 175,
+          "accurate": 16,
+          "passed": 19,
+          "missing": 5,
+          "either": 5,
+          "change": {
+            "won": 37,
+            "lost": 5,
+            "net": 32,
+            "ci": [
+              2.331,
+              5.3427
+            ]
+          }
+        },
+        "flat": {
+          "top": 108,
+          "five": 208,
+          "accurate": 20,
+          "passed": 23,
+          "missing": 4,
+          "either": 4,
+          "change": {
+            "won": 56,
+            "lost": 12,
+            "net": 44,
+            "ci": [
+              3.1689,
+              7.2855
+            ]
+          }
+        }
+      }
+    },
+    "rareWord": {
+      "n": 764,
+      "groups": 556,
+      "kinds": 297,
+      "profiles": {
+        "direct": {
+          "top": 51,
+          "five": 106,
+          "accurate": 6,
+          "passed": 6,
+          "missing": 2,
+          "either": 2
+        },
+        "joint": {
+          "top": 44,
+          "five": 96,
+          "accurate": 7,
+          "passed": 7,
+          "missing": 0,
+          "either": 0,
+          "change": {
+            "won": 10,
+            "lost": 17,
+            "net": -7,
+            "ci": [
+              -2.3138,
+              0.3947
+            ]
+          }
+        },
+        "macro": {
+          "top": 81,
+          "five": 153,
+          "accurate": 12,
+          "passed": 13,
+          "missing": 3,
+          "either": 3,
+          "change": {
+            "won": 34,
+            "lost": 4,
+            "net": 30,
+            "ci": [
+              2.3777,
+              5.5336
+            ]
+          }
+        },
+        "flat": {
+          "top": 89,
+          "five": 175,
+          "accurate": 17,
+          "passed": 19,
+          "missing": 3,
+          "either": 3,
+          "change": {
+            "won": 49,
+            "lost": 11,
+            "net": 38,
+            "ci": [
+              3.0263,
+              7.0243
+            ]
+          }
+        }
+      }
+    },
+    "strict": {
+      "n": 6580,
+      "groups": 1569,
+      "kinds": 520,
+      "profiles": {
+        "direct": {
+          "top": 2206,
+          "five": 3674,
+          "accurate": 282,
+          "passed": 291,
+          "missing": 41,
+          "either": 41
+        },
+        "joint": {
+          "top": 2508,
+          "five": 3951,
+          "accurate": 411,
+          "passed": 420,
+          "missing": 38,
+          "either": 38,
+          "change": {
+            "won": 522,
+            "lost": 220,
+            "net": 302,
+            "ci": [
+              3.7704,
+              5.4559
+            ]
+          }
+        },
+        "macro": {
+          "top": 2366,
+          "five": 3812,
+          "accurate": 448,
+          "passed": 469,
+          "missing": 56,
+          "either": 56,
+          "change": {
+            "won": 413,
+            "lost": 253,
+            "net": 160,
+            "ci": [
+              1.6456,
+              3.2288
+            ]
+          }
+        },
+        "flat": {
+          "top": 2004,
+          "five": 3239,
+          "accurate": 375,
+          "passed": 411,
+          "missing": 67,
+          "either": 67,
+          "change": {
+            "won": 471,
+            "lost": 673,
+            "net": -202,
+            "ci": [
+              -4.0817,
+              -2.0363
+            ]
+          }
+        }
+      }
+    },
+    "missing": {
+      "n": 76,
+      "groups": 74,
+      "kinds": 64,
+      "profiles": {
+        "direct": {
+          "top": 0,
+          "five": 0,
+          "accurate": 0,
+          "passed": 1,
+          "missing": 1,
+          "either": 1
+        },
+        "joint": {
+          "top": 0,
+          "five": 0,
+          "accurate": 0,
+          "passed": 0,
+          "missing": 0,
+          "either": 0
+        },
+        "macro": {
+          "top": 0,
+          "five": 0,
+          "accurate": 0,
+          "passed": 1,
+          "missing": 1,
+          "either": 1
+        },
+        "flat": {
+          "top": 0,
+          "five": 0,
+          "accurate": 0,
+          "passed": 0,
+          "missing": 0,
+          "either": 0
+        }
+      }
+    }
+  },
+  "methods": {
+    "joint": [
+      1.4,
+      1.15
+    ],
+    "macro": [
+      1,
+      0
+    ],
+    "generation": 1.15
+  },
+  "families": {
+    "all": {
+      "n": 112,
+      "results": {
+        "direct": {
+          "top": 62,
+          "five": 96,
+          "accepted": 37,
+          "right": 28,
+          "stable": 67,
+          "falseRemoved": 26
+        },
+        "flat": {
+          "top": 78,
+          "five": 99,
+          "accepted": 23,
+          "right": 19,
+          "stable": 65,
+          "falseRemoved": 12
+        },
+        "joint": {
+          "top": 68,
+          "five": 100,
+          "accepted": 44,
+          "right": 36,
+          "stable": 76,
+          "falseRemoved": 23
+        },
+        "macro": {
+          "top": 81,
+          "five": 107,
+          "accepted": 39,
+          "right": 34,
+          "stable": 73,
+          "falseRemoved": 17
+        },
+        "macroRatio": {
+          "top": 86,
+          "five": 103,
+          "accepted": 17,
+          "right": 15,
+          "stable": 73,
+          "falseRemoved": 6
+        }
+      }
+    },
+    "lexical": {
+      "n": 78,
+      "results": {
+        "direct": {
+          "top": 50,
+          "five": 68,
+          "accepted": 24,
+          "right": 22,
+          "stable": 48,
+          "falseRemoved": 11
+        },
+        "flat": {
+          "top": 63,
+          "five": 72,
+          "accepted": 13,
+          "right": 13,
+          "stable": 49,
+          "falseRemoved": 3
+        },
+        "joint": {
+          "top": 54,
+          "five": 71,
+          "accepted": 32,
+          "right": 29,
+          "stable": 57,
+          "falseRemoved": 10
+        },
+        "macro": {
+          "top": 67,
+          "five": 77,
+          "accepted": 28,
+          "right": 28,
+          "stable": 54,
+          "falseRemoved": 9
+        },
+        "macroRatio": {
+          "top": 67,
+          "five": 72,
+          "accepted": 11,
+          "right": 9,
+          "stable": 59,
+          "falseRemoved": 2
+        }
+      }
+    },
+    "low": {
+      "n": 19,
+      "results": {
+        "direct": {
+          "top": 5,
+          "five": 8,
+          "accepted": 4,
+          "right": 1,
+          "stable": 10,
+          "falseRemoved": 4
+        },
+        "flat": {
+          "top": 11,
+          "five": 16,
+          "accepted": 3,
+          "right": 2,
+          "stable": 9,
+          "falseRemoved": 2
+        },
+        "joint": {
+          "top": 5,
+          "five": 11,
+          "accepted": 4,
+          "right": 1,
+          "stable": 11,
+          "falseRemoved": 5
+        },
+        "macro": {
+          "top": 9,
+          "five": 17,
+          "accepted": 2,
+          "right": 1,
+          "stable": 9,
+          "falseRemoved": 2
+        },
+        "macroRatio": {
+          "top": 12,
+          "five": 15,
+          "accepted": 1,
+          "right": 1,
+          "stable": 9,
+          "falseRemoved": 0
+        }
+      }
+    },
+    "rare": {
+      "n": 1,
+      "results": {
+        "direct": {
+          "top": 0,
+          "five": 0,
+          "accepted": 1,
+          "right": 0,
+          "stable": 1,
+          "falseRemoved": 1
+        },
+        "flat": {
+          "top": 0,
+          "five": 1,
+          "accepted": 1,
+          "right": 0,
+          "stable": 1,
+          "falseRemoved": 1
+        },
+        "joint": {
+          "top": 0,
+          "five": 0,
+          "accepted": 0,
+          "right": 0,
+          "stable": 0,
+          "falseRemoved": 0
+        },
+        "macro": {
+          "top": 0,
+          "five": 0,
+          "accepted": 0,
+          "right": 0,
+          "stable": 1,
+          "falseRemoved": 0
+        },
+        "macroRatio": {
+          "top": 0,
+          "five": 0,
+          "accepted": 0,
+          "right": 0,
+          "stable": 1,
+          "falseRemoved": 0
+        }
+      }
+    },
+    "half": {
+      "n": 112,
+      "results": {
+        "direct": {
+          "top": 0,
+          "five": 0,
+          "accepted": 1,
+          "right": 0,
+          "stable": 35,
+          "falseRemoved": null
+        },
+        "flat": {
+          "top": 0,
+          "five": 0,
+          "accepted": 0,
+          "right": 0,
+          "stable": 12,
+          "falseRemoved": null
+        },
+        "joint": {
+          "top": 0,
+          "five": 0,
+          "accepted": 0,
+          "right": 0,
+          "stable": 25,
+          "falseRemoved": null
+        },
+        "macro": {
+          "top": 0,
+          "five": 0,
+          "accepted": 0,
+          "right": 0,
+          "stable": 23,
+          "falseRemoved": null
+        },
+        "macroRatio": {
+          "top": 0,
+          "five": 0,
+          "accepted": 1,
+          "right": 0,
+          "stable": 19,
+          "falseRemoved": null
+        }
+      }
+    }
+  },
+  "local": {
+    "joint": {
+      "n": 6854,
+      "groups": 676,
+      "labels": 443,
+      "available": 2329,
+      "top": 2273,
+      "tiers": [
+        {
+          "take": 1724,
+          "right": 1694,
+          "absent": 29,
+          "without": 26,
+          "union": 39,
+          "groups": 321,
+          "labels": 149
+        },
+        {
+          "take": 635,
+          "right": 631,
+          "absent": 4,
+          "without": 2,
+          "union": 4,
+          "groups": 138,
+          "labels": 91
+        }
+      ]
+    },
+    "pictures": {
+      "n": 6854,
+      "groups": 676,
+      "labels": 443,
+      "available": 2329,
+      "top": 2238,
+      "tiers": [
+        {
+          "take": 1603,
+          "right": 1576,
+          "absent": 25,
+          "without": 23,
+          "union": 36,
+          "groups": 321,
+          "labels": 142
+        },
+        {
+          "take": 713,
+          "right": 711,
+          "absent": 2,
+          "without": 0,
+          "union": 2,
+          "groups": 195,
+          "labels": 80
+        }
+      ]
+    },
+    "text": {
+      "n": 6854,
+      "groups": 676,
+      "labels": 443,
+      "available": 2329,
+      "top": 1693,
+      "tiers": [
+        {
+          "take": 323,
+          "right": 293,
+          "absent": 27,
+          "without": 35,
+          "union": 36,
+          "groups": 54,
+          "labels": 69
+        },
+        {
+          "take": 32,
+          "right": 32,
+          "absent": 0,
+          "without": 0,
+          "union": 0,
+          "groups": 9,
+          "labels": 13
+        }
+      ]
+    },
+    "unseen": {
+      "n": 47,
+      "groups": 42,
+      "labels": 37,
+      "available": 6,
+      "top": 6,
+      "tiers": [
+        {
+          "take": 1,
+          "right": 0,
+          "absent": 1,
+          "without": 1,
+          "union": 1,
+          "groups": 0,
+          "labels": 0
+        },
+        {
+          "take": 0,
+          "right": 0,
+          "absent": 0,
+          "without": 0,
+          "union": 0,
+          "groups": 0,
+          "labels": 0
+        }
+      ]
+    },
+    "jointAbsence": 4525,
+    "consensus": {
+      "all": [
+        [
+          6854,
+          1540,
+          1518,
+          14
+        ],
+        [
+          6854,
+          483,
+          481,
+          0
+        ]
+      ],
+      "rare": [
+        [
+          496,
+          70,
+          66,
+          2
+        ],
+        [
+          496,
+          20,
+          20,
+          0
+        ]
+      ],
+      "unseen": [
+        [
+          47,
+          0,
+          0,
+          0
+        ],
+        [
+          47,
+          0,
+          0,
+          0
+        ]
+      ],
+      "conflict": [
+        [
+          51,
+          12,
+          11,
+          0
+        ],
+        [
+          51,
+          1,
+          1,
+          0
+        ]
+      ],
+      "unfamiliar": [
+        [
+          3512,
+          755,
+          746,
+          6
+        ],
+        [
+          3512,
+          205,
+          203,
+          0
+        ]
+      ]
+    }
+  },
+  "calendar": {
+    "h": {
+      "n": 2231,
+      "groups": 479,
+      "future": 75,
+      "dayHits": 0,
+      "ordinary": {
+        "take": 94,
+        "right": 82,
+        "strong": 8,
+        "strongRight": 4
+      },
+      "calendar": {
+        "take": [
+          22,
+          14.24,
+          27,
+          4
+        ],
+        "right": [
+          15,
+          9.0,
+          22,
+          10
+        ]
+      }
+    },
+    "hd": {
+      "n": 88,
+      "groups": 5,
+      "future": 12,
+      "dayHits": 0,
+      "ordinary": {
+        "take": 0,
+        "right": 0,
+        "strong": 0,
+        "strongRight": 0
+      },
+      "calendar": {
+        "take": [
+          0,
+          0.0,
+          0,
+          59
+        ],
+        "right": [
+          0,
+          0.0,
+          0,
+          59
+        ]
+      }
+    },
+    "secondary": {
+      "n": 1173,
+      "groups": 58,
+      "future": 31,
+      "dayHits": 0,
+      "ordinary": {
+        "take": 2,
+        "right": 0,
+        "strong": 0,
+        "strongRight": 0
+      },
+      "calendar": {
+        "take": [
+          0,
+          0.34,
+          2,
+          59
+        ],
+        "right": [
+          0,
+          0.0,
+          0,
+          59
+        ]
+      }
+    },
+    "search": {
+      "sample": 1415,
+      "groups": 63,
+      "alternatives": 1
+    }
+  },
+  "open": {
+    "entries": 1914,
+    "prior": 4,
+    "scope": 406,
+    "remaining": 403,
+    "codes": 177,
+    "six": 9,
+    "sixLong": 6,
+    "long": 294,
+    "any": 4,
+    "sources": 3,
+    "sets": {
+      "eligible": {
+        "six": 9,
+        "eight": 7,
+        "diverse": 6,
+        "survived": 0
+      },
+      "long": {
+        "six": 6,
+        "eight": 5,
+        "diverse": 5,
+        "survived": 0
+      }
+    },
+    "ending": {
+      "n": 6,
+      "frames": 2
+    },
+    "checks": {
+      "H1464": {
+        "first": 8,
+        "view": 0,
+        "eligible": true,
+        "qualification": 2
+      },
+      "H6734": {
+        "first": 3,
+        "view": 0,
+        "eligible": true,
+        "qualification": 0
+      },
+      "H32742": {
+        "first": 6,
+        "view": 0,
+        "eligible": false,
+        "qualification": 0
+      },
+      "H32645": {
+        "first": 8,
+        "view": 0,
+        "eligible": true,
+        "qualification": 0
+      },
+      "H32673": {
+        "first": 8,
+        "view": 0,
+        "eligible": true,
+        "qualification": 0
+      },
+      "H32865": {
+        "first": 8,
+        "view": 0,
+        "eligible": true,
+        "qualification": 7
+      },
+      "H35414": {
+        "first": 8,
+        "view": 0,
+        "eligible": true,
+        "qualification": 1
+      },
+      "H35886": {
+        "first": 8,
+        "view": 0,
+        "eligible": true,
+        "qualification": 1
+      },
+      "H4493": {
+        "first": 8,
+        "view": 0,
+        "eligible": false,
+        "qualification": 0
+      }
+    }
+  }
+}

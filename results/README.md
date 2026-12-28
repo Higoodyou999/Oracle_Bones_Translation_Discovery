@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[The words around a gap](V6-words-around.json) · [Study](../docs/words-around.md) · [Notebook 37](../notebooks/37-words-around.ipynb). Neighbor prediction, rare labels, repeated settings and source checks.
+
 [Same words, different signs](V6-same-words.json) · [Study](../docs/same-words.md) · [Notebook 36](../notebooks/36-same-words.ipynb). Full text labels, paired image comparisons, four reference checks and missing answers.
 
 [Prayer and visual comparisons](V6-prayer-check.json) · [Study](../docs/prayer-check.md) · [Notebook 35](../notebooks/35-prayer-check.ipynb). Known contexts, repeated reference draws, missing-family tests and the separate stroke check.

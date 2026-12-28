@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[The words around a gap](words-around.md) tests proposed insertions against the words on both sides. [Notebook 37](../notebooks/37-words-around.ipynb) separates gains for rare labels from errors when the intended word is absent.
+
 [Identical wording, different signs](same-words.md) follows one formula through three inscriptions and tests a damaged reference. [Notebook 36](../notebooks/36-same-words.ipynb)
 
 [The missing word on H1439](prayer-check.md) compares prayer formulas with a visually similar mark in a possible diviner position. [Notebook 35](../notebooks/35-prayer-check.ipynb)

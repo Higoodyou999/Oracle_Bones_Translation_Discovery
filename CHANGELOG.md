@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### The words around a gap
+
+- Added an outward prediction test for the words on either side of a missing sign. Combining it with the original model recovered 494 more of 12,188 held-out positions. Balancing the fit across labels recovered 32 more of 841 rare signs.
+- Tested repeated answers across eight source groups. The model could still select an incorrect substitute when the right spelling was missing.
+- Separated the established weather use on H13132 from H35361. The reader now shows 26 comparison passages with 65 image pairs. No new translation was confirmed.
+
+[Study](docs/words-around.md) · [Notebook 37](notebooks/37-words-around.ipynb) · [Counts](results/V6-words-around.json)
+
 ### Identical wording, different signs
 
 - Preserved full neighboring labels and brought 406 gaps into review, up from 377. The new reader compares 19 passages and 42 image pairs.

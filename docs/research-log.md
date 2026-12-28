@@ -6,6 +6,10 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Testing what a proposed sign explains
+
+H1464 illustrates why eight text scores cannot substitute for independent visual witnesses. All favored 害 (*hài*, harm). Neither image model put that answer first. The new comparison also separates the weather use on H13132, 放晴 (*fàngqíng*, for the sky to clear), from an earlier transcription on H35361. Those plates no longer contribute evidence to each other. [Study](words-around.md) · [Notebook 37](../notebooks/37-words-around.ipynb) · [Measurements](../results/V6-words-around.json)
+
 ### V6 · Separating shared wording from shared meaning
 
 The wording around 旬 (*xún*, ten days) on H16852 also surrounds 畫 (*huà*) on H32772. The text model repeated 旬, but its low image ranks prevented acceptance. Across 12,087 known positions the combined model corrected 1,044 image choices and lost 138. The unresolved signs on H13132, H14049 and H32057 deserve review for different reasons. None passed. [Study](same-words.md) · [Notebook 36](../notebooks/36-same-words.ipynb) · [Measurements](../results/V6-same-words.json)
