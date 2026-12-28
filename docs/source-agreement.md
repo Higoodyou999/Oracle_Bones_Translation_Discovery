@@ -2,6 +2,8 @@
 
 [Research guide](README.md) · [Notebook 29](../notebooks/29-source-agreement.ipynb) · [Aggregate results](../results/V6-source-agreement.json)
 
+> **Follow-up.** A [source-by-source audit](source-coverage.md) now separates usable image pairs from passages with two-sided text. It excludes H32742 from the evidence for its group. The earlier comparisons below remain diagnostic.
+
 **On H32300 the first image match and the sentence both gave 焚 (*fén*, burn).** We then removed the closest source, H30791. The image model switched to 赤 (*chì*, red) on H15679. The recorded answer was right the first time. This is one way a conservative review rule loses a valid reading.
 
 ## The cost of asking for a second source

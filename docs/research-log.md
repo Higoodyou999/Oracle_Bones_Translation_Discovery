@@ -4,6 +4,16 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 29 December 2026
+
+### V6 · Testing source selection and correcting evidence counts
+
+On 90 held-out labels, using all available images recovered 80 first choices by the combined method. Averaging each source's best match recovered 82. Only five of ten labels with entirely different writing subtypes were recovered by the combined method. We tested every one- to four-source subset so that the choice of a convenient example could not determine the reported average.
+
+The new pairing check removed only one of 1,014 positions that passed the earlier screens. Restoring those earlier exclusions to the group comparisons mattered more. H32742, H4493 and H3140 now lack enough usable text for a group rank. The one group with eight or more varied long contexts has a prior transcription as 升 (*shēng*). The specific ritual action remains open.
+
+[Study notes](source-coverage.md) · [Notebook 30](../notebooks/30-source-coverage.ipynb) · [Earlier transcription](reading-review.md)
+
 ## 28 December 2026
 
 ### V6 · Agreement across reference sources

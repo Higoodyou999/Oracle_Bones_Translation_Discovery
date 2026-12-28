@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Checking the source behind a reading
+
+- Separated image evidence from text evidence. H32742 keeps its lookalike warning. Five image pairs remain in the group, with only one usable two-sided passage.
+- Matched 866 of 896 drawings to the recorded rubbing in a three-way test. The strict cutoff still accepted 64 same-sign substitutions on those trials.
+- Compared every four-source selection for 90 known signs. The result changed with the selection for 29 signs. The reader now identifies exclusions and distinguishes earlier readings from open proposals.
+
+[Study notes](docs/source-coverage.md) · [Notebook 30](notebooks/30-source-coverage.ipynb) · [Measurements](results/V6-source-coverage.json)
+
 ### Replacing the closest image source
 
 - Tested 11,480 known positions. Replacing the best image source left 474 correct joint matches from 42 sign groups. None of 363 rare positions passed.

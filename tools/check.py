@@ -1820,6 +1820,11 @@ def main():
     else:
         from source_agreement import check as check_source_agreement
     check_source_agreement()
+    if __package__:
+        from .source_coverage import check as check_source_coverage
+    else:
+        from source_coverage import check as check_source_coverage
+    check_source_coverage()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

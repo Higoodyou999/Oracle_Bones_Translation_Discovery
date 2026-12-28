@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Source coverage](source-coverage.md) checks the five retained image pairs in the H32742 group. [Notebook 30](../notebooks/30-source-coverage.ipynb) measures the effect of choosing different sources on 90 known signs.
+
 [Agreement across sources](source-agreement.md) follows the failure on H32300 and the image checks on H32241. [Notebook 29](../notebooks/29-source-agreement.ipynb) measures how often a known rare sign survives.
 
 [Form and context in unfamiliar signs](form-and-context.md) compares the two H32318 windows and tests grammar without the right answer. [Notebook 28](../notebooks/28-form-and-context.ipynb) reconstructs the changes from grouped observations.

@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Source coverage](V6-source-coverage.json) · [Study notes](../docs/source-coverage.md) · [Notebook 30](../notebooks/30-source-coverage.ipynb) reconstructs the accuracy of one to four sources from the complete subset histograms.
+
 [Source agreement](V6-source-agreement.json) · [Study notes](../docs/source-agreement.md) · [Notebook 29](../notebooks/29-source-agreement.ipynb) covers the image and text comparison, reference replacement and rare signs.
 
 [Form and context](V6-form-and-context.json) · [Study notes](../docs/form-and-context.md) · [Notebook 28](../notebooks/28-form-and-context.ipynb) covers subtype comparisons, masked grammar, crop controls and the correction to the earlier missing-answer test.
