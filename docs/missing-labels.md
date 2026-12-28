@@ -2,6 +2,8 @@
 
 [Research guide](README.md) · [Notebook 27](../notebooks/27-missing-labels.ipynb) · [Aggregate measurements](../results/V6-missing-labels.json)
 
+> **Correction to the interpretation.** This experiment removed the primary key. The catalogue lists five of the nine recurring alternatives, including 夕 for 月. Removing directly listed spellings as well left four repeated matches among 73 targets. The original observations remain below. [Follow-up study and counts](form-and-context.md#correction-to-the-missing-answer-study)
+
 **A model can repeat the same mistake across many bones.** We deliberately removed 月 (*yuè*, month) from four reference lists. On 13 of 16 source groups, both the drawing and the rubbing favored 夕 (*xī*, evening) in the selected list. The 13 matches led back to just eight reference images. In several examples a number immediately precedes the sign, a reason to consider a month even when the outline resembles 夕.
 
 This is a test of catalogue labels. A different label may represent an alternative spelling, a historical relationship or an error. It takes a separate argument to decide which word fits a particular inscription.

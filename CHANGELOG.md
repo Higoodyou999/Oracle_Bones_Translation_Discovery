@@ -10,6 +10,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Form and context in unfamiliar signs
+
+- Measured how a missing side mark affects a reading. The model identified 14 of 16 complete cattle signs and only one after cropping. The reader now compares both windows for H32318.
+- Compared 531 held-out signs against 873 spellings. Adding the sentence gained 28 correct matches and lost 14. H32742 and H4493 now show ranks for each image and for the sentence.
+- Corrected the missing-answer interpretation. Five of nine repeated alternatives were listed in the catalogue. Four remained after excluding them.
+- Found that one ritual term still passed the grammar test when the right answer was absent. No new translation passed review.
+
+[Study notes](docs/form-and-context.md) · [Notebook 28](notebooks/28-form-and-context.ipynb) · [Measurements](results/V6-form-and-context.json)
+
 ### When the correct reading is missing
 
 - Tested 73 known spellings on 1,086 additional positions. After removing the correct labels, nine spellings still produced the same alternative in both images on eight or more source groups.

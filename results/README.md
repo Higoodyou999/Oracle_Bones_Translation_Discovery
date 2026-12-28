@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Form and context](V6-form-and-context.json) · [Study notes](../docs/form-and-context.md) · [Notebook 28](../notebooks/28-form-and-context.ipynb) covers subtype comparisons, masked grammar, crop controls and the correction to the earlier missing-answer test.
+
 [Missing labels and repeated votes](V6-missing-labels.json) · [Study notes](../docs/missing-labels.md) · [Notebook 27](../notebooks/27-missing-labels.ipynb) compares source counts, repeated alternatives and decisions left blank.
 
 [Character pairs and joined entries](V6-joined-signs.json) · [Study notes](../docs/joined-signs.md) · [Notebook 26](../notebooks/26-joined-signs.ipynb) reports ordered recovery and paired differences between automatic and marked boxes.

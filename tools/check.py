@@ -1810,6 +1810,11 @@ def main():
     else:
         from missing_labels import check as check_missing_labels
     check_missing_labels()
+    if __package__:
+        from .form_context import check as check_form_context
+    else:
+        from form_context import check as check_form_context
+    check_form_context()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

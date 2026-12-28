@@ -1,0 +1,3285 @@
+{
+  "title": "Form and context",
+  "units": "Positions match exact catalogue spellings. Votes count source groups per target. Paired views, shifted crops and model runs never add source groups.",
+  "corrections": {
+    "prior": [
+      {
+        "mark": "一",
+        "original": "下",
+        "count": 8,
+        "n": 16,
+        "direct": false,
+        "views": 2
+      },
+      {
+        "mark": "且",
+        "original": "祖",
+        "count": 11,
+        "n": 16,
+        "direct": true,
+        "views": 6
+      },
+      {
+        "mark": "佑",
+        "original": "又",
+        "count": 13,
+        "n": 16,
+        "direct": true,
+        "views": 10
+      },
+      {
+        "mark": "其",
+        "original": "箕",
+        "count": 10,
+        "n": 16,
+        "direct": false,
+        "views": 8
+      },
+      {
+        "mark": "巳",
+        "original": "子",
+        "count": 11,
+        "n": 16,
+        "direct": true,
+        "views": 8
+      },
+      {
+        "mark": "帝",
+        "original": "禘",
+        "count": 8,
+        "n": 16,
+        "direct": false,
+        "views": 4
+      },
+      {
+        "mark": "月",
+        "original": "夕",
+        "count": 13,
+        "n": 16,
+        "direct": true,
+        "views": 8
+      },
+      {
+        "mark": "示",
+        "original": "主",
+        "count": 9,
+        "n": 14,
+        "direct": false,
+        "views": 6
+      },
+      {
+        "mark": "禱",
+        "original": "𠦪",
+        "count": 8,
+        "n": 16,
+        "direct": true,
+        "views": 7
+      }
+    ],
+    "missing": {
+      "primary": {
+        "n": 1222,
+        "named": 910,
+        "paired": 450,
+        "accepted": 6,
+        "recalibrated": 6,
+        "outOfFit": [
+          1222,
+          6
+        ],
+        "outOfBoth": [
+          1222,
+          6
+        ]
+      },
+      "direct": {
+        "n": 1222,
+        "named": 884,
+        "paired": 426,
+        "accepted": 3,
+        "recalibrated": 3,
+        "outOfFit": [
+          1178,
+          3
+        ],
+        "outOfBoth": [
+          1172,
+          3
+        ]
+      },
+      "connected": {
+        "n": 1222,
+        "named": 884,
+        "paired": 426,
+        "accepted": 3,
+        "recalibrated": 3,
+        "outOfFit": [
+          1178,
+          3
+        ],
+        "outOfBoth": [
+          1172,
+          3
+        ]
+      }
+    },
+    "votes": {
+      "primary": {
+        "all": {
+          "n": 73,
+          "groups": 624,
+          "positions": 1086,
+          "first": [
+            0,
+            6,
+            8,
+            11,
+            11,
+            8,
+            6,
+            4,
+            3,
+            6,
+            1,
+            0,
+            3,
+            1,
+            2,
+            2,
+            1
+          ],
+          "paired": [
+            2,
+            13,
+            16,
+            13,
+            11,
+            4,
+            3,
+            2,
+            3,
+            1,
+            1,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            69,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "main": {
+          "n": 63,
+          "groups": 558,
+          "positions": 936,
+          "first": [
+            0,
+            6,
+            7,
+            9,
+            9,
+            6,
+            6,
+            3,
+            3,
+            6,
+            1,
+            0,
+            2,
+            1,
+            2,
+            1,
+            1
+          ],
+          "paired": [
+            2,
+            13,
+            12,
+            11,
+            10,
+            3,
+            3,
+            2,
+            3,
+            0,
+            1,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            60,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "challenge": {
+          "n": 10,
+          "groups": 142,
+          "positions": 150,
+          "first": [
+            0,
+            0,
+            1,
+            2,
+            2,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            0
+          ],
+          "paired": [
+            0,
+            0,
+            4,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            9,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "firstEight": {
+          "n": 73,
+          "groups": 354,
+          "positions": 584,
+          "first": [
+            0,
+            15,
+            17,
+            15,
+            9,
+            7,
+            2,
+            4,
+            4,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "paired": [
+            7,
+            29,
+            15,
+            9,
+            4,
+            5,
+            1,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            70,
+            2,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "long": {
+          "n": 38,
+          "groups": 291,
+          "positions": 535,
+          "first": [
+            0,
+            3,
+            8,
+            3,
+            6,
+            3,
+            4,
+            1,
+            2,
+            1,
+            1,
+            0,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "paired": [
+            2,
+            7,
+            7,
+            7,
+            6,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            35,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "noOverlap": {
+          "n": 73,
+          "groups": 624,
+          "positions": 1086,
+          "first": [
+            0,
+            6,
+            8,
+            11,
+            11,
+            8,
+            6,
+            4,
+            3,
+            6,
+            1,
+            0,
+            3,
+            1,
+            2,
+            2,
+            1
+          ],
+          "paired": [
+            2,
+            13,
+            16,
+            13,
+            11,
+            4,
+            3,
+            2,
+            3,
+            1,
+            1,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            69,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "longNoOverlap": {
+          "n": 38,
+          "groups": 291,
+          "positions": 535,
+          "first": [
+            0,
+            3,
+            8,
+            3,
+            6,
+            3,
+            4,
+            1,
+            2,
+            1,
+            1,
+            0,
+            2,
+            1,
+            1,
+            2,
+            0
+          ],
+          "paired": [
+            2,
+            7,
+            7,
+            7,
+            6,
+            1,
+            2,
+            1,
+            0,
+            0,
+            1,
+            2,
+            0,
+            2,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            35,
+            3,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "direct": {
+        "all": {
+          "n": 73,
+          "groups": 624,
+          "positions": 1086,
+          "first": [
+            0,
+            7,
+            8,
+            14,
+            13,
+            8,
+            6,
+            4,
+            3,
+            5,
+            1,
+            0,
+            3,
+            0,
+            0,
+            0,
+            1
+          ],
+          "paired": [
+            2,
+            17,
+            17,
+            14,
+            13,
+            1,
+            3,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            72,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "main": {
+          "n": 63,
+          "groups": 558,
+          "positions": 936,
+          "first": [
+            0,
+            7,
+            7,
+            10,
+            10,
+            7,
+            6,
+            4,
+            3,
+            5,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          "paired": [
+            2,
+            15,
+            12,
+            12,
+            13,
+            1,
+            3,
+            2,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            62,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "challenge": {
+          "n": 10,
+          "groups": 142,
+          "positions": 150,
+          "first": [
+            0,
+            0,
+            1,
+            4,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "paired": [
+            0,
+            2,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "firstEight": {
+          "n": 73,
+          "groups": 354,
+          "positions": 584,
+          "first": [
+            0,
+            17,
+            19,
+            17,
+            9,
+            6,
+            2,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "paired": [
+            8,
+            33,
+            17,
+            8,
+            2,
+            4,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            72,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "long": {
+          "n": 38,
+          "groups": 291,
+          "positions": 535,
+          "first": [
+            0,
+            3,
+            8,
+            7,
+            5,
+            3,
+            5,
+            2,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "paired": [
+            2,
+            10,
+            7,
+            8,
+            7,
+            0,
+            2,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            38,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "noOverlap": {
+          "n": 66,
+          "groups": 592,
+          "positions": 974,
+          "first": [
+            0,
+            6,
+            8,
+            11,
+            12,
+            8,
+            5,
+            3,
+            3,
+            5,
+            1,
+            0,
+            3,
+            0,
+            0,
+            0,
+            1
+          ],
+          "paired": [
+            2,
+            15,
+            16,
+            13,
+            10,
+            1,
+            3,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            65,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "longNoOverlap": {
+          "n": 33,
+          "groups": 277,
+          "positions": 460,
+          "first": [
+            0,
+            3,
+            8,
+            4,
+            5,
+            3,
+            4,
+            1,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "paired": [
+            2,
+            9,
+            7,
+            6,
+            5,
+            0,
+            2,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            33,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "connected": {
+        "all": {
+          "n": 73,
+          "groups": 624,
+          "positions": 1086,
+          "first": [
+            0,
+            7,
+            8,
+            14,
+            13,
+            8,
+            6,
+            4,
+            3,
+            5,
+            1,
+            0,
+            3,
+            0,
+            0,
+            0,
+            1
+          ],
+          "paired": [
+            2,
+            17,
+            17,
+            14,
+            13,
+            1,
+            3,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            72,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "main": {
+          "n": 63,
+          "groups": 558,
+          "positions": 936,
+          "first": [
+            0,
+            7,
+            7,
+            10,
+            10,
+            7,
+            6,
+            4,
+            3,
+            5,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            1
+          ],
+          "paired": [
+            2,
+            15,
+            12,
+            12,
+            13,
+            1,
+            3,
+            2,
+            2,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            62,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "challenge": {
+          "n": 10,
+          "groups": 142,
+          "positions": 150,
+          "first": [
+            0,
+            0,
+            1,
+            4,
+            3,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "paired": [
+            0,
+            2,
+            5,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            10,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "firstEight": {
+          "n": 73,
+          "groups": 354,
+          "positions": 584,
+          "first": [
+            0,
+            17,
+            19,
+            17,
+            9,
+            6,
+            2,
+            1,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "paired": [
+            8,
+            33,
+            17,
+            8,
+            2,
+            4,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            72,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "long": {
+          "n": 38,
+          "groups": 291,
+          "positions": 535,
+          "first": [
+            0,
+            3,
+            8,
+            7,
+            5,
+            3,
+            5,
+            2,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "paired": [
+            2,
+            10,
+            7,
+            8,
+            7,
+            0,
+            2,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            38,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "noOverlap": {
+          "n": 66,
+          "groups": 592,
+          "positions": 974,
+          "first": [
+            0,
+            6,
+            8,
+            11,
+            12,
+            8,
+            5,
+            3,
+            3,
+            5,
+            1,
+            0,
+            3,
+            0,
+            0,
+            0,
+            1
+          ],
+          "paired": [
+            2,
+            15,
+            16,
+            13,
+            10,
+            1,
+            3,
+            2,
+            2,
+            1,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            65,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "longNoOverlap": {
+          "n": 33,
+          "groups": 277,
+          "positions": 460,
+          "first": [
+            0,
+            3,
+            8,
+            4,
+            5,
+            3,
+            4,
+            1,
+            2,
+            0,
+            1,
+            0,
+            2,
+            0,
+            0,
+            0,
+            0
+          ],
+          "paired": [
+            2,
+            9,
+            7,
+            6,
+            5,
+            0,
+            2,
+            1,
+            0,
+            0,
+            1,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "accepted": [
+            33,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    "frames": {
+      "不其雨": {
+        "n": 56,
+        "plates": 54,
+        "groups": 51,
+        "long": 33,
+        "longGroups": 31
+      },
+      "不其獲": {
+        "n": 38,
+        "plates": 35,
+        "groups": 34,
+        "long": 14,
+        "longGroups": 13
+      },
+      "不其來": {
+        "n": 5,
+        "plates": 5,
+        "groups": 5,
+        "long": 1,
+        "longGroups": 1
+      }
+    }
+  },
+  "transfer": {
+    "setup": {
+      "fit": {
+        "n": 6796,
+        "classes": 208,
+        "groups": 3599
+      },
+      "dev": {
+        "n": 312,
+        "classes": 95,
+        "groups": 288
+      },
+      "test": {
+        "n": 531,
+        "classes": 170,
+        "groups": 481
+      },
+      "challenge": {
+        "n": 241,
+        "classes": 26,
+        "groups": 200
+      },
+      "ref": {
+        "n": 2516,
+        "classes": 873,
+        "groups": 1345
+      },
+      "alt": {
+        "n": 229,
+        "classes": 91,
+        "groups": 197
+      },
+      "text": {
+        "n": 8340,
+        "classes": 202,
+        "groups": 2520,
+        "plates": 2567,
+        "lines": 2970
+      },
+      "tuning": {
+        "tune": 228,
+        "tuneSpellings": 67,
+        "reserve": 84,
+        "reserveSpellings": 28
+      },
+      "epochs": [
+        31,
+        31,
+        31,
+        18,
+        18
+      ]
+    },
+    "panels": {
+      "all": {
+        "n": 531,
+        "types": 170,
+        "groups": 481,
+        "first": {
+          "image": 233,
+          "fused": 247,
+          "noSentence": 233,
+          "noNet": 252,
+          "noLiteral": 230,
+          "reversed": 226,
+          "drawing": 228,
+          "rubbing": 133,
+          "pair": 220,
+          "net0": 206,
+          "net1": 194,
+          "net2": 202
+        },
+        "scores": {
+          "image": {
+            "accepted": 1,
+            "right": 1,
+            "top5": 331,
+            "missing": 0
+          },
+          "fused": {
+            "accepted": 20,
+            "right": 18,
+            "top5": 345,
+            "missing": 3
+          }
+        },
+        "changes": {
+          "net1_net0": {
+            "gain": 36,
+            "loss": 48,
+            "interval": [
+              -0.06173,
+              0.019484
+            ]
+          },
+          "fused_image": {
+            "gain": 28,
+            "loss": 14,
+            "interval": [
+              0.003944,
+              0.049464
+            ]
+          },
+          "fused_reversed": {
+            "gain": 37,
+            "loss": 16,
+            "interval": [
+              0.015063,
+              0.066132
+            ]
+          },
+          "fused_noSentence": {
+            "gain": 28,
+            "loss": 14,
+            "interval": [
+              0.003944,
+              0.049464
+            ]
+          },
+          "fused_noNet": {
+            "gain": 3,
+            "loss": 8,
+            "interval": [
+              -0.023257,
+              0.001923
+            ]
+          },
+          "fused_noLiteral": {
+            "gain": 27,
+            "loss": 10,
+            "interval": [
+              0.010615,
+              0.055259
+            ]
+          }
+        }
+      },
+      "variant": {
+        "n": 413,
+        "types": 108,
+        "groups": 383,
+        "first": {
+          "image": 198,
+          "fused": 206,
+          "noSentence": 198,
+          "noNet": 210,
+          "noLiteral": 195,
+          "reversed": 194,
+          "drawing": 191,
+          "rubbing": 118,
+          "pair": 189,
+          "net0": 179,
+          "net1": 168,
+          "net2": 180
+        },
+        "scores": {
+          "image": {
+            "accepted": 1,
+            "right": 1,
+            "top5": 271,
+            "missing": 0
+          },
+          "fused": {
+            "accepted": 16,
+            "right": 16,
+            "top5": 281,
+            "missing": 1
+          }
+        },
+        "changes": {
+          "net1_net0": {
+            "gain": 26,
+            "loss": 37,
+            "interval": [
+              -0.070295,
+              0.021449
+            ]
+          },
+          "fused_image": {
+            "gain": 20,
+            "loss": 12,
+            "interval": [
+              -0.00565,
+              0.044602
+            ]
+          },
+          "fused_reversed": {
+            "gain": 27,
+            "loss": 15,
+            "interval": [
+              0.0,
+              0.060155
+            ]
+          },
+          "fused_noSentence": {
+            "gain": 20,
+            "loss": 12,
+            "interval": [
+              -0.00565,
+              0.044602
+            ]
+          },
+          "fused_noNet": {
+            "gain": 3,
+            "loss": 7,
+            "interval": [
+              -0.025822,
+              0.004386
+            ]
+          },
+          "fused_noLiteral": {
+            "gain": 20,
+            "loss": 9,
+            "interval": [
+              0.002551,
+              0.055027
+            ]
+          }
+        }
+      },
+      "few": {
+        "n": 118,
+        "types": 62,
+        "groups": 117,
+        "first": {
+          "image": 35,
+          "fused": 41,
+          "noSentence": 35,
+          "noNet": 42,
+          "noLiteral": 35,
+          "reversed": 32,
+          "drawing": 37,
+          "rubbing": 15,
+          "pair": 31,
+          "net0": 27,
+          "net1": 26,
+          "net2": 22
+        },
+        "scores": {
+          "image": {
+            "accepted": 0,
+            "right": 0,
+            "top5": 60,
+            "missing": 0
+          },
+          "fused": {
+            "accepted": 4,
+            "right": 2,
+            "top5": 64,
+            "missing": 2
+          }
+        },
+        "changes": {
+          "net1_net0": {
+            "gain": 10,
+            "loss": 11,
+            "interval": [
+              -0.099101,
+              0.080645
+            ]
+          },
+          "fused_image": {
+            "gain": 8,
+            "loss": 2,
+            "interval": [
+              0.0,
+              0.102564
+            ]
+          },
+          "fused_reversed": {
+            "gain": 10,
+            "loss": 1,
+            "interval": [
+              0.033333,
+              0.123967
+            ]
+          },
+          "fused_noSentence": {
+            "gain": 8,
+            "loss": 2,
+            "interval": [
+              0.0,
+              0.102564
+            ]
+          },
+          "fused_noNet": {
+            "gain": 0,
+            "loss": 1,
+            "interval": [
+              -0.027273,
+              0.0
+            ]
+          },
+          "fused_noLiteral": {
+            "gain": 7,
+            "loss": 1,
+            "interval": [
+              0.008264,
+              0.098361
+            ]
+          }
+        }
+      },
+      "long": {
+        "n": 246,
+        "types": 110,
+        "groups": 217,
+        "first": {
+          "image": 118,
+          "fused": 125,
+          "noSentence": 118,
+          "noNet": 125,
+          "noLiteral": 119,
+          "reversed": 117,
+          "drawing": 117,
+          "rubbing": 70,
+          "pair": 115,
+          "net0": 105,
+          "net1": 104,
+          "net2": 103
+        },
+        "scores": {
+          "image": {
+            "accepted": 1,
+            "right": 1,
+            "top5": 161,
+            "missing": 0
+          },
+          "fused": {
+            "accepted": 17,
+            "right": 15,
+            "top5": 169,
+            "missing": 2
+          }
+        },
+        "changes": {
+          "net1_net0": {
+            "gain": 19,
+            "loss": 20,
+            "interval": [
+              -0.049182,
+              0.048889
+            ]
+          },
+          "fused_image": {
+            "gain": 12,
+            "loss": 5,
+            "interval": [
+              -0.008232,
+              0.0625
+            ]
+          },
+          "fused_reversed": {
+            "gain": 15,
+            "loss": 7,
+            "interval": [
+              -0.007357,
+              0.070592
+            ]
+          },
+          "fused_noSentence": {
+            "gain": 12,
+            "loss": 5,
+            "interval": [
+              -0.008232,
+              0.0625
+            ]
+          },
+          "fused_noNet": {
+            "gain": 3,
+            "loss": 3,
+            "interval": [
+              -0.022727,
+              0.016951
+            ]
+          },
+          "fused_noLiteral": {
+            "gain": 10,
+            "loss": 4,
+            "interval": [
+              -0.008333,
+              0.054798
+            ]
+          }
+        }
+      },
+      "newCrop": {
+        "n": 304,
+        "types": 97,
+        "groups": 273,
+        "first": {
+          "image": 143,
+          "fused": 154,
+          "noSentence": 143,
+          "noNet": 154,
+          "noLiteral": 143,
+          "reversed": 139,
+          "drawing": 138,
+          "rubbing": 80,
+          "pair": 141,
+          "net0": 137,
+          "net1": 119,
+          "net2": 133
+        },
+        "scores": {
+          "image": {
+            "accepted": 1,
+            "right": 1,
+            "top5": 197,
+            "missing": 0
+          },
+          "fused": {
+            "accepted": 15,
+            "right": 14,
+            "top5": 204,
+            "missing": 2
+          }
+        },
+        "changes": {
+          "net1_net0": {
+            "gain": 15,
+            "loss": 33,
+            "interval": [
+              -0.106062,
+              -0.007905
+            ]
+          },
+          "fused_image": {
+            "gain": 15,
+            "loss": 4,
+            "interval": [
+              0.007379,
+              0.065575
+            ]
+          },
+          "fused_reversed": {
+            "gain": 19,
+            "loss": 4,
+            "interval": [
+              0.022121,
+              0.080193
+            ]
+          },
+          "fused_noSentence": {
+            "gain": 15,
+            "loss": 4,
+            "interval": [
+              0.007379,
+              0.065575
+            ]
+          },
+          "fused_noNet": {
+            "gain": 2,
+            "loss": 2,
+            "interval": [
+              -0.013196,
+              0.01254
+            ]
+          },
+          "fused_noLiteral": {
+            "gain": 13,
+            "loss": 2,
+            "interval": [
+              0.010169,
+              0.069404
+            ]
+          }
+        }
+      },
+      "newGroup": {
+        "n": 21,
+        "types": 11,
+        "groups": 21,
+        "first": {
+          "image": 12,
+          "fused": 11,
+          "noSentence": 12,
+          "noNet": 12,
+          "noLiteral": 12,
+          "reversed": 11,
+          "drawing": 12,
+          "rubbing": 7,
+          "pair": 11,
+          "net0": 12,
+          "net1": 9,
+          "net2": 11
+        },
+        "scores": {
+          "image": {
+            "accepted": 0,
+            "right": 0,
+            "top5": 18,
+            "missing": 0
+          },
+          "fused": {
+            "accepted": 0,
+            "right": 0,
+            "top5": 17,
+            "missing": 1
+          }
+        },
+        "changes": {
+          "net1_net0": {
+            "gain": 1,
+            "loss": 4,
+            "interval": [
+              -0.347826,
+              0.055556
+            ]
+          },
+          "fused_image": {
+            "gain": 1,
+            "loss": 2,
+            "interval": [
+              -0.25,
+              0.100086
+            ]
+          },
+          "fused_reversed": {
+            "gain": 2,
+            "loss": 2,
+            "interval": [
+              -0.210526,
+              0.1875
+            ]
+          },
+          "fused_noSentence": {
+            "gain": 1,
+            "loss": 2,
+            "interval": [
+              -0.25,
+              0.100086
+            ]
+          },
+          "fused_noNet": {
+            "gain": 0,
+            "loss": 1,
+            "interval": [
+              -0.166667,
+              0.0
+            ]
+          },
+          "fused_noLiteral": {
+            "gain": 1,
+            "loss": 2,
+            "interval": [
+              -0.25,
+              0.100086
+            ]
+          }
+        }
+      },
+      "novelFrame": {
+        "n": 508,
+        "types": 165,
+        "groups": 459,
+        "first": {
+          "image": 226,
+          "fused": 238,
+          "noSentence": 226,
+          "noNet": 243,
+          "noLiteral": 223,
+          "reversed": 219,
+          "drawing": 221,
+          "rubbing": 130,
+          "pair": 214,
+          "net0": 202,
+          "net1": 190,
+          "net2": 195
+        },
+        "scores": {
+          "image": {
+            "accepted": 1,
+            "right": 1,
+            "top5": 319,
+            "missing": 0
+          },
+          "fused": {
+            "accepted": 20,
+            "right": 18,
+            "top5": 332,
+            "missing": 3
+          }
+        },
+        "changes": {
+          "net1_net0": {
+            "gain": 35,
+            "loss": 47,
+            "interval": [
+              -0.064835,
+              0.021178
+            ]
+          },
+          "fused_image": {
+            "gain": 25,
+            "loss": 13,
+            "interval": [
+              0.00211,
+              0.045775
+            ]
+          },
+          "fused_reversed": {
+            "gain": 34,
+            "loss": 15,
+            "interval": [
+              0.013303,
+              0.063029
+            ]
+          },
+          "fused_noSentence": {
+            "gain": 25,
+            "loss": 13,
+            "interval": [
+              0.00211,
+              0.045775
+            ]
+          },
+          "fused_noNet": {
+            "gain": 3,
+            "loss": 8,
+            "interval": [
+              -0.023555,
+              0.00198
+            ]
+          },
+          "fused_noLiteral": {
+            "gain": 24,
+            "loss": 9,
+            "interval": [
+              0.00969,
+              0.051455
+            ]
+          }
+        }
+      },
+      "novelTokens": {
+        "n": 343,
+        "types": 132,
+        "groups": 312,
+        "first": {
+          "image": 156,
+          "fused": 163,
+          "noSentence": 156,
+          "noNet": 165,
+          "noLiteral": 156,
+          "reversed": 150,
+          "drawing": 150,
+          "rubbing": 90,
+          "pair": 150,
+          "net0": 140,
+          "net1": 129,
+          "net2": 131
+        },
+        "scores": {
+          "image": {
+            "accepted": 0,
+            "right": 0,
+            "top5": 211,
+            "missing": 0
+          },
+          "fused": {
+            "accepted": 16,
+            "right": 14,
+            "top5": 224,
+            "missing": 2
+          }
+        },
+        "changes": {
+          "net1_net0": {
+            "gain": 22,
+            "loss": 33,
+            "interval": [
+              -0.075215,
+              0.019418
+            ]
+          },
+          "fused_image": {
+            "gain": 15,
+            "loss": 8,
+            "interval": [
+              -0.003489,
+              0.046017
+            ]
+          },
+          "fused_reversed": {
+            "gain": 22,
+            "loss": 9,
+            "interval": [
+              0.010308,
+              0.070743
+            ]
+          },
+          "fused_noSentence": {
+            "gain": 15,
+            "loss": 8,
+            "interval": [
+              -0.003489,
+              0.046017
+            ]
+          },
+          "fused_noNet": {
+            "gain": 3,
+            "loss": 5,
+            "interval": [
+              -0.021084,
+              0.007814
+            ]
+          },
+          "fused_noLiteral": {
+            "gain": 12,
+            "loss": 5,
+            "interval": [
+              0.002338,
+              0.043478
+            ]
+          }
+        }
+      }
+    },
+    "challenge": {
+      "n": 241,
+      "types": 26,
+      "groups": 200,
+      "first": {
+        "image": 162,
+        "fused": 176,
+        "noSentence": 162,
+        "noNet": 176,
+        "noLiteral": 169,
+        "reversed": 166,
+        "drawing": 157,
+        "rubbing": 111,
+        "pair": 160,
+        "net0": 149,
+        "net1": 152,
+        "net2": 156
+      },
+      "scores": {
+        "image": {
+          "accepted": 7,
+          "right": 7,
+          "top5": 203,
+          "missing": 0
+        },
+        "fused": {
+          "accepted": 20,
+          "right": 20,
+          "top5": 211,
+          "missing": 0
+        }
+      },
+      "changes": {
+        "net1_net0": {
+          "gain": 15,
+          "loss": 12,
+          "interval": [
+            -0.03209,
+            0.060202
+          ]
+        },
+        "fused_image": {
+          "gain": 23,
+          "loss": 9,
+          "interval": [
+            -0.01399,
+            0.130272
+          ]
+        },
+        "fused_reversed": {
+          "gain": 20,
+          "loss": 10,
+          "interval": [
+            -0.023171,
+            0.105729
+          ]
+        },
+        "fused_noSentence": {
+          "gain": 23,
+          "loss": 9,
+          "interval": [
+            -0.01399,
+            0.130272
+          ]
+        },
+        "fused_noNet": {
+          "gain": 3,
+          "loss": 3,
+          "interval": [
+            -0.021553,
+            0.01992
+          ]
+        },
+        "fused_noLiteral": {
+          "gain": 16,
+          "loss": 9,
+          "interval": [
+            -0.028993,
+            0.08
+          ]
+        }
+      }
+    },
+    "matched": {
+      "n": 329,
+      "types": 44,
+      "groups": 309,
+      "counts": [
+        0,
+        49,
+        13,
+        43,
+        224
+      ],
+      "methods": {
+        "image": {
+          "different": 140,
+          "same": 200,
+          "gain": 87,
+          "loss": 27
+        },
+        "fused": {
+          "different": 153,
+          "same": 214,
+          "gain": 89,
+          "loss": 28
+        },
+        "drawing": {
+          "different": 142,
+          "same": 200,
+          "gain": 84,
+          "loss": 26
+        },
+        "rubbing": {
+          "different": 65,
+          "same": 118,
+          "gain": 77,
+          "loss": 24
+        }
+      }
+    },
+    "checks": {
+      "overall": {
+        "n": 531,
+        "labels": 170,
+        "groups": 481,
+        "rare": 118,
+        "variants": 413,
+        "accepted": 20,
+        "right": 18,
+        "absent": 3,
+        "image": 233,
+        "fused": 247,
+        "noNet": 252,
+        "reversed": 226
+      },
+      "withoutTarget": {
+        "n": 529,
+        "labels": 169,
+        "groups": 479,
+        "rare": 116,
+        "variants": 413,
+        "accepted": 19,
+        "right": 18,
+        "absent": 2,
+        "image": 233,
+        "fused": 247,
+        "noNet": 252,
+        "reversed": 226
+      },
+      "withoutLinkedCrop": {
+        "n": 528,
+        "labels": 169,
+        "groups": 478,
+        "rare": 116,
+        "variants": 412,
+        "accepted": 19,
+        "right": 18,
+        "absent": 2,
+        "image": 233,
+        "fused": 247,
+        "noNet": 252,
+        "reversed": 226
+      },
+      "withoutCitedGroup": {
+        "n": 509,
+        "labels": 166,
+        "groups": 462,
+        "rare": 112,
+        "variants": 397,
+        "accepted": 18,
+        "right": 17,
+        "absent": 2,
+        "image": 225,
+        "fused": 237,
+        "noNet": 242,
+        "reversed": 221
+      },
+      "withoutNamedGroup": {
+        "n": 469,
+        "labels": 160,
+        "groups": 430,
+        "rare": 105,
+        "variants": 364,
+        "accepted": 17,
+        "right": 16,
+        "absent": 2,
+        "image": 208,
+        "fused": 218,
+        "noNet": 224,
+        "reversed": 205
+      },
+      "withoutLinkedSign": {
+        "n": 374,
+        "labels": 154,
+        "groups": 349,
+        "rare": 116,
+        "variants": 258,
+        "accepted": 7,
+        "right": 6,
+        "absent": 2,
+        "image": 136,
+        "fused": 141,
+        "noNet": 146,
+        "reversed": 127
+      },
+      "withoutEither": {
+        "n": 334,
+        "labels": 145,
+        "groups": 315,
+        "rare": 105,
+        "variants": 229,
+        "accepted": 7,
+        "right": 6,
+        "absent": 2,
+        "image": 121,
+        "fused": 124,
+        "noNet": 129,
+        "reversed": 116
+      },
+      "withoutPriorStudy": {
+        "n": 21,
+        "labels": 11,
+        "groups": 21,
+        "rare": 1,
+        "variants": 20,
+        "accepted": 0,
+        "right": 0,
+        "absent": 1,
+        "image": 12,
+        "fused": 11,
+        "noNet": 12,
+        "reversed": 11
+      },
+      "withoutPreviousPixels": {
+        "n": 304,
+        "labels": 97,
+        "groups": 273,
+        "rare": 45,
+        "variants": 259,
+        "accepted": 15,
+        "right": 14,
+        "absent": 2,
+        "image": 143,
+        "fused": 154,
+        "noNet": 154,
+        "reversed": 139
+      },
+      "withoutReusedFrame": {
+        "n": 508,
+        "labels": 165,
+        "groups": 459,
+        "rare": 109,
+        "variants": 399,
+        "accepted": 20,
+        "right": 18,
+        "absent": 3,
+        "image": 226,
+        "fused": 238,
+        "noNet": 243,
+        "reversed": 219
+      },
+      "withoutKnownTokens": {
+        "n": 343,
+        "labels": 132,
+        "groups": 312,
+        "rare": 68,
+        "variants": 275,
+        "accepted": 16,
+        "right": 14,
+        "absent": 2,
+        "image": 156,
+        "fused": 163,
+        "noNet": 165,
+        "reversed": 150
+      },
+      "longNever": {
+        "n": 206,
+        "labels": 96,
+        "groups": 185,
+        "rare": 35,
+        "variants": 171,
+        "accepted": 14,
+        "right": 13,
+        "absent": 1,
+        "image": 100,
+        "fused": 105,
+        "noNet": 106,
+        "reversed": 101
+      }
+    },
+    "bootstrap": 4000
+  },
+  "context": {
+    "actions": {
+      "all": {
+        "n": 2558,
+        "groups": 2202,
+        "classes": 25,
+        "first": {
+          "prior": 256,
+          "literal": 1066,
+          "classes": 899,
+          "combined": 1093,
+          "count": 1066,
+          "average": 1128,
+          "noRight": 704,
+          "noLeft": 611,
+          "noModal": 1020
+        }
+      },
+      "long": {
+        "n": 1180,
+        "groups": 1025,
+        "classes": 25,
+        "first": {
+          "prior": 149,
+          "literal": 587,
+          "classes": 505,
+          "combined": 600,
+          "count": 573,
+          "average": 619,
+          "noRight": 339,
+          "noLeft": 389,
+          "noModal": 570
+        }
+      },
+      "unseen": {
+        "n": 2402,
+        "groups": 2066,
+        "classes": 25,
+        "first": {
+          "prior": 243,
+          "literal": 966,
+          "classes": 810,
+          "combined": 995,
+          "count": 961,
+          "average": 1023,
+          "noRight": 626,
+          "noLeft": 578,
+          "noModal": 925
+        }
+      },
+      "hunting": {
+        "n": 767,
+        "groups": 684,
+        "classes": 13,
+        "first": {
+          "prior": 0,
+          "literal": 236,
+          "classes": 195,
+          "combined": 245,
+          "count": 272,
+          "average": 267,
+          "noRight": 193,
+          "noLeft": 154,
+          "noModal": 212
+        }
+      },
+      "huntingLong": {
+        "n": 302,
+        "groups": 276,
+        "classes": 13,
+        "first": {
+          "prior": 0,
+          "literal": 107,
+          "classes": 93,
+          "combined": 114,
+          "count": 121,
+          "average": 121,
+          "noRight": 77,
+          "noLeft": 76,
+          "noModal": 104
+        }
+      },
+      "rare": {
+        "n": 75,
+        "groups": 74,
+        "classes": 4,
+        "first": {
+          "prior": 0,
+          "literal": 9,
+          "classes": 11,
+          "combined": 8,
+          "count": 19,
+          "average": 10,
+          "noRight": 3,
+          "noLeft": 8,
+          "noModal": 8
+        }
+      },
+      "rareLong": {
+        "n": 31,
+        "groups": 30,
+        "classes": 4,
+        "first": {
+          "prior": 0,
+          "literal": 4,
+          "classes": 7,
+          "combined": 4,
+          "count": 12,
+          "average": 5,
+          "noRight": 1,
+          "noLeft": 5,
+          "noModal": 4
+        }
+      }
+    },
+    "pooled": {
+      "cal": {
+        "outside": {
+          "any": {
+            "n": 7,
+            "accepted": 7,
+            "correct": 0
+          },
+          "votes": {
+            "n": 7,
+            "accepted": 0,
+            "correct": 0
+          },
+          "joint": {
+            "n": 7,
+            "accepted": 0,
+            "correct": 0
+          },
+          "guarded": {
+            "n": 7,
+            "accepted": 0,
+            "correct": 0
+          }
+        },
+        "present": {
+          "any": {
+            "n": 8,
+            "accepted": 8,
+            "correct": 6
+          },
+          "votes": {
+            "n": 8,
+            "accepted": 4,
+            "correct": 4
+          },
+          "joint": {
+            "n": 8,
+            "accepted": 4,
+            "correct": 4
+          },
+          "guarded": {
+            "n": 8,
+            "accepted": 3,
+            "correct": 3
+          }
+        },
+        "absent": {
+          "any": {
+            "n": 8,
+            "accepted": 8,
+            "correct": 0
+          },
+          "votes": {
+            "n": 8,
+            "accepted": 1,
+            "correct": 0
+          },
+          "joint": {
+            "n": 8,
+            "accepted": 1,
+            "correct": 0
+          },
+          "guarded": {
+            "n": 8,
+            "accepted": 0,
+            "correct": 0
+          }
+        }
+      },
+      "audit": {
+        "outside": {
+          "any": {
+            "n": 6,
+            "accepted": 6,
+            "correct": 0
+          },
+          "votes": {
+            "n": 6,
+            "accepted": 1,
+            "correct": 0
+          },
+          "joint": {
+            "n": 6,
+            "accepted": 1,
+            "correct": 0
+          },
+          "guarded": {
+            "n": 6,
+            "accepted": 0,
+            "correct": 0
+          }
+        },
+        "present": {
+          "any": {
+            "n": 15,
+            "accepted": 15,
+            "correct": 14
+          },
+          "votes": {
+            "n": 15,
+            "accepted": 7,
+            "correct": 7
+          },
+          "joint": {
+            "n": 15,
+            "accepted": 7,
+            "correct": 7
+          },
+          "guarded": {
+            "n": 15,
+            "accepted": 6,
+            "correct": 6
+          }
+        },
+        "absent": {
+          "any": {
+            "n": 15,
+            "accepted": 15,
+            "correct": 0
+          },
+          "votes": {
+            "n": 15,
+            "accepted": 4,
+            "correct": 0
+          },
+          "joint": {
+            "n": 15,
+            "accepted": 4,
+            "correct": 0
+          },
+          "guarded": {
+            "n": 15,
+            "accepted": 1,
+            "correct": 0
+          }
+        }
+      },
+      "all": {
+        "outside": {
+          "any": {
+            "n": 13,
+            "accepted": 13,
+            "correct": 0
+          },
+          "votes": {
+            "n": 13,
+            "accepted": 1,
+            "correct": 0
+          },
+          "joint": {
+            "n": 13,
+            "accepted": 1,
+            "correct": 0
+          },
+          "guarded": {
+            "n": 13,
+            "accepted": 0,
+            "correct": 0
+          }
+        },
+        "present": {
+          "any": {
+            "n": 23,
+            "accepted": 23,
+            "correct": 20
+          },
+          "votes": {
+            "n": 23,
+            "accepted": 11,
+            "correct": 11
+          },
+          "joint": {
+            "n": 23,
+            "accepted": 11,
+            "correct": 11
+          },
+          "guarded": {
+            "n": 23,
+            "accepted": 9,
+            "correct": 9
+          }
+        },
+        "absent": {
+          "any": {
+            "n": 23,
+            "accepted": 23,
+            "correct": 0
+          },
+          "votes": {
+            "n": 23,
+            "accepted": 5,
+            "correct": 0
+          },
+          "joint": {
+            "n": 23,
+            "accepted": 5,
+            "correct": 0
+          },
+          "guarded": {
+            "n": 23,
+            "accepted": 1,
+            "correct": 0
+          }
+        }
+      }
+    },
+    "maximum": 16,
+    "minimum": 8,
+    "frames": 3,
+    "threshold": 2.547233,
+    "residual": [
+      "祼",
+      "祭"
+    ]
+  },
+  "markers": {
+    "groups": 521,
+    "reserved": 37,
+    "folds": 5,
+    "threshold": 0.8,
+    "full": {
+      "牛": {
+        "n": 383,
+        "correct": 380,
+        "width": 246,
+        "draw": 377,
+        "rub": 372,
+        "decisions": [
+          380,
+          1,
+          2
+        ],
+        "retained": 360,
+        "retainedWrong": 0
+      },
+      "牡": {
+        "n": 24,
+        "correct": 18,
+        "width": 15,
+        "draw": 21,
+        "rub": 15,
+        "decisions": [
+          3,
+          18,
+          3
+        ],
+        "retained": 12,
+        "retainedWrong": 0
+      },
+      "牝": {
+        "n": 32,
+        "correct": 24,
+        "width": 20,
+        "draw": 26,
+        "rub": 21,
+        "decisions": [
+          5,
+          3,
+          24
+        ],
+        "retained": 18,
+        "retainedWrong": 1
+      },
+      "羊": {
+        "n": 114,
+        "correct": 111,
+        "width": 32,
+        "draw": 110,
+        "rub": 104,
+        "decisions": [
+          111,
+          0,
+          3
+        ],
+        "retained": 89,
+        "retainedWrong": 0
+      }
+    },
+    "tight": {
+      "before": {
+        "牛": {
+          "n": 2,
+          "correct": 2,
+          "width": 1,
+          "draw": 2,
+          "rub": 1,
+          "decisions": [
+            2,
+            0,
+            0
+          ],
+          "retained": 1,
+          "retainedWrong": 0
+        },
+        "牡": {
+          "n": 10,
+          "correct": 9,
+          "width": 8,
+          "draw": 9,
+          "rub": 7,
+          "decisions": [
+            0,
+            9,
+            1
+          ],
+          "retained": 4,
+          "retainedWrong": 0
+        },
+        "牝": {
+          "n": 6,
+          "correct": 5,
+          "width": 4,
+          "draw": 4,
+          "rub": 4,
+          "decisions": [
+            0,
+            1,
+            5
+          ],
+          "retained": 3,
+          "retainedWrong": 0
+        },
+        "羊": {
+          "n": 1,
+          "correct": 1,
+          "width": 0,
+          "draw": 1,
+          "rub": 0,
+          "decisions": [
+            1,
+            0,
+            0
+          ],
+          "retained": 0,
+          "retainedWrong": 0
+        }
+      },
+      "after": {
+        "牛": {
+          "n": 2,
+          "correct": 2,
+          "width": 1,
+          "draw": 2,
+          "rub": 2,
+          "decisions": [
+            2,
+            0,
+            0
+          ],
+          "retained": 2,
+          "retainedWrong": 0
+        },
+        "牡": {
+          "n": 10,
+          "correct": 0,
+          "width": 0,
+          "draw": 0,
+          "rub": 0,
+          "decisions": [
+            10,
+            0,
+            0
+          ],
+          "retained": 9,
+          "retainedWrong": 9
+        },
+        "牝": {
+          "n": 6,
+          "correct": 1,
+          "width": 1,
+          "draw": 1,
+          "rub": 0,
+          "decisions": [
+            5,
+            0,
+            1
+          ],
+          "retained": 5,
+          "retainedWrong": 5
+        },
+        "羊": {
+          "n": 1,
+          "correct": 1,
+          "width": 1,
+          "draw": 1,
+          "rub": 1,
+          "decisions": [
+            1,
+            0,
+            0
+          ],
+          "retained": 1,
+          "retainedWrong": 0
+        }
+      },
+      "changes": 15
+    },
+    "neighbor": {
+      "before": {
+        "牛": {
+          "n": 266,
+          "correct": 264,
+          "width": 178,
+          "draw": 262,
+          "rub": 259,
+          "decisions": [
+            264,
+            0,
+            2
+          ],
+          "retained": 252,
+          "retainedWrong": 0
+        },
+        "牡": {
+          "n": 14,
+          "correct": 11,
+          "width": 9,
+          "draw": 12,
+          "rub": 10,
+          "decisions": [
+            1,
+            11,
+            2
+          ],
+          "retained": 8,
+          "retainedWrong": 0
+        },
+        "牝": {
+          "n": 18,
+          "correct": 12,
+          "width": 10,
+          "draw": 13,
+          "rub": 9,
+          "decisions": [
+            4,
+            2,
+            12
+          ],
+          "retained": 7,
+          "retainedWrong": 1
+        },
+        "羊": {
+          "n": 82,
+          "correct": 81,
+          "width": 24,
+          "draw": 79,
+          "rub": 75,
+          "decisions": [
+            81,
+            0,
+            1
+          ],
+          "retained": 65,
+          "retainedWrong": 0
+        }
+      },
+      "after": {
+        "牛": {
+          "n": 266,
+          "correct": 101,
+          "width": 1,
+          "draw": 88,
+          "rub": 106,
+          "decisions": [
+            101,
+            82,
+            83
+          ],
+          "retained": 64,
+          "retainedWrong": 41
+        },
+        "牡": {
+          "n": 14,
+          "correct": 11,
+          "width": 13,
+          "draw": 12,
+          "rub": 7,
+          "decisions": [
+            1,
+            11,
+            2
+          ],
+          "retained": 4,
+          "retainedWrong": 0
+        },
+        "牝": {
+          "n": 18,
+          "correct": 9,
+          "width": 0,
+          "draw": 11,
+          "rub": 6,
+          "decisions": [
+            1,
+            8,
+            9
+          ],
+          "retained": 3,
+          "retainedWrong": 1
+        },
+        "羊": {
+          "n": 82,
+          "correct": 25,
+          "width": 0,
+          "draw": 28,
+          "rub": 33,
+          "decisions": [
+            25,
+            22,
+            35
+          ],
+          "retained": 12,
+          "retainedWrong": 6
+        }
+      },
+      "changes": 232
+    },
+    "H32318": [
+      {
+        "crop": "original",
+        "main": 0,
+        "both": [
+          0,
+          0
+        ],
+        "shifts": [
+          7,
+          0,
+          0
+        ],
+        "retained": 7
+      },
+      {
+        "crop": "side",
+        "main": 1,
+        "both": [
+          1,
+          0
+        ],
+        "shifts": [
+          1,
+          6,
+          0
+        ],
+        "retained": 0
+      },
+      {
+        "crop": "otherA",
+        "main": 0,
+        "both": [
+          0,
+          0
+        ],
+        "shifts": [
+          7,
+          0,
+          0
+        ],
+        "retained": 0
+      },
+      {
+        "crop": "otherB",
+        "main": 0,
+        "both": [
+          0,
+          0
+        ],
+        "shifts": [
+          7,
+          0,
+          0
+        ],
+        "retained": 7
+      },
+      {
+        "crop": "otherC",
+        "main": 0,
+        "both": [
+          0,
+          0
+        ],
+        "shifts": [
+          7,
+          0,
+          0
+        ],
+        "retained": 7
+      }
+    ]
+  },
+  "screen": {
+    "all": {
+      "n": 2284,
+      "groups": 1562,
+      "parents": 538,
+      "paired": 386,
+      "selected": 11
+    },
+    "blank": {
+      "n": 1906,
+      "groups": 1326,
+      "parents": 523,
+      "paired": 324,
+      "selected": 10
+    },
+    "diagnostic": {
+      "n": 378,
+      "groups": 290,
+      "parents": 15,
+      "paired": 62,
+      "selected": 1
+    },
+    "longBlank": {
+      "n": 849,
+      "groups": 549,
+      "parents": 265,
+      "paired": 121,
+      "selected": 5
+    },
+    "actions": {
+      "n": 15,
+      "selected": 0
+    }
+  },
+  "comparisons": {
+    "H32742": {
+      "ranks": {
+        "旬": [
+          30,
+          12,
+          28,
+          15
+        ],
+        "暮": [
+          79,
+          49,
+          65,
+          86
+        ]
+      },
+      "accepted": false,
+      "action": {
+        "count": 5,
+        "pick": "歲",
+        "votes": 3,
+        "distinct": 3,
+        "screen": false
+      }
+    },
+    "H4493": {
+      "ranks": {
+        "宜": [
+          227,
+          163,
+          194,
+          62
+        ],
+        "尞": [
+          621,
+          590,
+          652,
+          345
+        ]
+      },
+      "accepted": false,
+      "action": {
+        "count": 3,
+        "pick": "尞",
+        "votes": 1,
+        "distinct": 1,
+        "screen": false
+      }
+    },
+    "㚔": {
+      "action": {
+        "count": 15,
+        "pick": "獲",
+        "votes": 4,
+        "distinct": 3,
+        "screen": false
+      }
+    },
+    "𠬝": {
+      "action": {
+        "count": 15,
+        "pick": "伐",
+        "votes": 7,
+        "distinct": 6,
+        "screen": false
+      }
+    }
+  },
+  "ranking": [
+    "drawing",
+    "rubbing",
+    "combined images",
+    "images with context"
+  ],
+  "confirmed": 0
+}

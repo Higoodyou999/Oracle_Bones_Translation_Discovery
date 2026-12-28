@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Form and context in unfamiliar signs](form-and-context.md) compares the two H32318 windows and tests grammar without the right answer. [Notebook 28](../notebooks/28-form-and-context.ipynb) reconstructs the changes from grouped observations.
+
 [Repeated matches when a reading is missing](missing-labels.md) follows 月 and 夕 across bones. [Notebook 27](../notebooks/27-missing-labels.ipynb) measures the cost of requiring eight confirmations.
 
 [Reading two characters in one sign](joined-signs.md) follows the evidence for H36003 and H35903. [Notebook 26](../notebooks/26-joined-signs.ipynb) tests automatic crops and failures on joined writing.

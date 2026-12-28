@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 28 December 2026
 
+### V6 · Comparing written forms and checking the crop
+
+A search on 1,906 usable positions without a local mapping found ten matches for review. Six led to the same example in a probable name slot. H32318 led to a question about the boundary of a sign. The original box looks like 羊 (*yáng*, sheep). When the neighboring mark is included the two images disagree. Both crop errors proved risky on known signs, so we kept the original annotation.
+
+On the known test the sentence improved first choices from 233/531 to 247/531. On a separate matched subset, changing the true reference to the same catalogue subtype improved 153/329 to 214/329. Only two of four accepted sparse matches agreed with the raw transcription.
+
+**New words** — The action comparison suggests 伐 (*fá*) for 𠬝 on seven of 15 sources. Verbs alone cannot rule out a word for a person. H32742 and H4493 remain unresolved. Five earlier repeated alternatives were recorded catalogue spellings, so the new report corrects the interpretation of those results.
+
+[Study notes](form-and-context.md) · [Notebook 28](../notebooks/28-form-and-context.ipynb)
+
 ### V6 · Testing a repeated match against a missing answer
 
 We compared 1,222 known positions with three outside lists, then added 939 archive examples. The combined model kept 31 matches with the archive included. Of these, 28 matched the scoring key. Removing the answer produced six false calls on 1,166 positions where the correct key had been available.

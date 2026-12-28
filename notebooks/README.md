@@ -35,6 +35,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [25 · Rare signs in passages with real gaps](25-rare-readings.ipynb) | Compare [two readings of H4493](../docs/rare-readings.md), measure the effect of repeated evidence and reproduce the [test on 8,171 known signs](../results/V6-rare-readings.json). |
 | [26 · Reading two characters in one sign](26-joined-signs.ipynb) | Compare automatic crops with marked boxes and check [the proposed components of H36003 and H35903](../docs/joined-signs.md) using [grouped measurements](../results/V6-joined-signs.json). |
 | [27 · When the answer is missing](27-missing-labels.ipynb) | Reconstruct [the eight-source test](../docs/missing-labels.md) on 73 spellings from the [vote counts](../results/V6-missing-labels.json). |
+| [28 · Form and context](28-form-and-context.ipynb) | Compare [the crop on H32318 and unfamiliar spellings](../docs/form-and-context.md) using [matched retrieval, missing labels and action votes](../results/V6-form-and-context.json). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 
