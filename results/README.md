@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Same words, different signs](V6-same-words.json) · [Study](../docs/same-words.md) · [Notebook 36](../notebooks/36-same-words.ipynb). Full text labels, paired image comparisons, four reference checks and missing answers.
+
 [Prayer and visual comparisons](V6-prayer-check.json) · [Study](../docs/prayer-check.md) · [Notebook 35](../notebooks/35-prayer-check.ipynb). Known contexts, repeated reference draws, missing-family tests and the separate stroke check.
 
 [Rain and boundaries](V6-rain-check.json) · [Study](../docs/rain-check.md) · [Notebook 34](../notebooks/34-rain-check.ipynb). Layout matrices, paired spelling errors, context tests and other-source substitutions.

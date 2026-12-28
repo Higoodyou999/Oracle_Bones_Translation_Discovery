@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Identical wording, different signs](same-words.md) follows one formula through three inscriptions and tests a damaged reference. [Notebook 36](../notebooks/36-same-words.ipynb)
+
 [The missing word on H1439](prayer-check.md) compares prayer formulas with a visually similar mark in a possible diviner position. [Notebook 35](../notebooks/35-prayer-check.ipynb)
 
 [Rain, dance and false splits](rain-check.md) compares H30031 with known positions, seven repetitions of one rain formula, and the effects of withholding whole sound families. [Notebook 34](../notebooks/34-rain-check.ipynb)

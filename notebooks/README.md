@@ -43,6 +43,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [33 · Sound clues](33-sound-clues.ipynb) | Recalculate [choices on held-out sources](../results/V6-sound-clues.json) and audit [the eight withheld matches](../docs/sound-clues.md). |
 | [34 · One sign, two shapes](34-rain-check.ipynb) | Reconcile [false splits and correct pairs](../results/V6-rain-check.json) and compare [unfamiliar spellings](../docs/rain-check.md) under two weighting schemes. |
 | [35 · A missing word before prayer](35-prayer-check.ipynb) | Compare [seven known prayer examples](../docs/prayer-check.md) and measure [false visual matches](../results/V6-prayer-check.json) when the correct choice is missing. |
+| [36 · Identical wording, different signs](36-same-words.ipynb) | Compare [three readings of a recurring formula](../docs/same-words.md), reproduce [known-sign gains](../results/V6-same-words.json) and count persistent false matches. |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

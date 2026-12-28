@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Identical wording, different signs
+
+- Preserved full neighboring labels and brought 406 gaps into review, up from 377. The new reader compares 19 passages and 42 image pairs.
+- Recovered 434 of 475 known signs with competing answers in identical wording. Paired images alone gave 395.
+- Traced two unstable results to one damaged reference. With the correct family unavailable, 58 false matches persisted across four runs. All three new agreements remain unconfirmed.
+
+[Study](docs/same-words.md) · [Notebook 36](notebooks/36-same-words.ipynb) · [Counts](results/V6-same-words.json)
+
 ### A missing word before prayer
 
 - Cut persistent false matches from 21 to 9 on 680 signs with the correct family removed. The new method retained 205 stable correct choices with the answer present, up from 182.

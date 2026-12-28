@@ -1850,6 +1850,11 @@ def main():
     else:
         from prayer_check import check as check_prayer
     check_prayer()
+    if __package__:
+        from .same_words import check as check_words
+    else:
+        from same_words import check as check_words
+    check_words()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

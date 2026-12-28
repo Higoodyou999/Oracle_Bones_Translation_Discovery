@@ -1,0 +1,805 @@
+{
+  "title": "Identical context, different signs",
+  "confirmed": 0,
+  "retrieval": {
+    "n": 522,
+    "groups": 467,
+    "families": 125,
+    "can": 388,
+    "possible": 11,
+    "scores": {
+      "drawing": {
+        "complete": 356,
+        "take": 276,
+        "right": 274,
+        "failed": 1,
+        "labels": 10
+      },
+      "rubbing": {
+        "complete": 267,
+        "take": 139,
+        "right": 137,
+        "failed": 0,
+        "labels": 7
+      },
+      "average": {
+        "complete": 352,
+        "take": 210,
+        "right": 210,
+        "failed": 0,
+        "labels": 10
+      },
+      "global": {
+        "complete": 355,
+        "take": 274,
+        "right": 272,
+        "failed": 1,
+        "labels": 10
+      },
+      "regional": {
+        "complete": 356,
+        "take": 261,
+        "right": 259,
+        "failed": 1,
+        "labels": 10
+      },
+      "reflected": {
+        "complete": 356,
+        "take": 254,
+        "right": 251,
+        "failed": 1,
+        "labels": 10
+      },
+      "consistency": {
+        "complete": 369,
+        "take": 284,
+        "right": 282,
+        "failed": 1,
+        "labels": 10
+      }
+    },
+    "edge": {
+      "accepted": 284,
+      "withheld": 59,
+      "after": 225
+    },
+    "open": {
+      "n": 2704,
+      "flagged": 173,
+      "accepted": 694,
+      "withheld": 123,
+      "after": 571
+    },
+    "views": {
+      "H30304": [
+        5,
+        2
+      ],
+      "H30311": [
+        5,
+        4
+      ],
+      "H30333": [
+        5,
+        0
+      ],
+      "H30671": [
+        5,
+        4
+      ],
+      "H30692": [
+        5,
+        3
+      ],
+      "H30940": [
+        5,
+        5
+      ],
+      "H32645": [
+        5,
+        3
+      ],
+      "H32673": [
+        5,
+        3
+      ],
+      "H32742": [
+        5,
+        4
+      ]
+    },
+    "sets": 5
+  },
+  "grammar": {
+    "panels": {
+      "test": {
+        "n": 12188,
+        "groups": 1750,
+        "words": 577
+      },
+      "cal": {
+        "n": 3655,
+        "groups": 543,
+        "words": 392
+      },
+      "fit": {
+        "n": 23326,
+        "groups": 4049,
+        "words": 806
+      }
+    },
+    "results": {
+      "all": {
+        "n": 12188,
+        "groups": 1750,
+        "labels": 577,
+        "covered": 12112,
+        "tops": {
+          "single": 4634,
+          "full": 4673,
+          "role": 4647,
+          "clock": 4670
+        },
+        "won": 529,
+        "lost": 490,
+        "net": 39,
+        "ci": [
+          -0.1939,
+          0.8279
+        ]
+      },
+      "dual": {
+        "n": 1419,
+        "groups": 247,
+        "labels": 213,
+        "covered": 1412,
+        "tops": {
+          "single": 584,
+          "full": 623,
+          "role": 621,
+          "clock": 626
+        },
+        "won": 117,
+        "lost": 78,
+        "net": 39,
+        "ci": [
+          0.6231,
+          4.852
+        ]
+      },
+      "opened": {
+        "n": 213,
+        "groups": 156,
+        "labels": 90,
+        "covered": 212,
+        "tops": {
+          "single": 68,
+          "full": 90,
+          "role": 92,
+          "clock": 92
+        },
+        "won": 32,
+        "lost": 10,
+        "net": 22,
+        "ci": [
+          4.1284,
+          16.5138
+        ]
+      },
+      "strict": {
+        "n": 1252,
+        "groups": 243,
+        "labels": 211,
+        "covered": 1246,
+        "tops": {
+          "single": 514,
+          "full": 548,
+          "role": 547,
+          "clock": 551
+        },
+        "won": 105,
+        "lost": 71,
+        "net": 34,
+        "ci": [
+          0.3852,
+          5.0997
+        ]
+      },
+      "other": {
+        "n": 10769,
+        "groups": 1593,
+        "labels": 563,
+        "covered": 10700,
+        "tops": {
+          "single": 4050,
+          "full": 4050,
+          "role": 4026,
+          "clock": 4044
+        },
+        "won": 412,
+        "lost": 412,
+        "net": 0,
+        "ci": [
+          -0.53,
+          0.5145
+        ]
+      },
+      "rare": {
+        "n": 841,
+        "groups": 614,
+        "labels": 314,
+        "covered": 841,
+        "tops": {
+          "single": 63,
+          "full": 64,
+          "role": 68,
+          "clock": 66
+        },
+        "won": 11,
+        "lost": 10,
+        "net": 1
+      },
+      "riteDual": {
+        "n": 107,
+        "groups": 84,
+        "labels": 11,
+        "covered": 107,
+        "tops": {
+          "single": 45,
+          "full": 53,
+          "role": 55,
+          "clock": 54
+        },
+        "won": 13,
+        "lost": 5,
+        "net": 8,
+        "ci": [
+          0.0,
+          15.0943
+        ]
+      },
+      "label宜": {
+        "n": 8,
+        "groups": 8,
+        "labels": 1,
+        "covered": 8,
+        "tops": {
+          "single": 0,
+          "full": 0,
+          "role": 1,
+          "clock": 1
+        },
+        "won": 0,
+        "lost": 0,
+        "net": 0
+      }
+    },
+    "review": {
+      "n": 1914,
+      "image": 1013,
+      "edge": 61,
+      "position": 820,
+      "prior": 377,
+      "both": 949,
+      "current": 406,
+      "extra": 31,
+      "removed": 2,
+      "unit": 111
+    }
+  },
+  "gallery": {
+    "n": 6846,
+    "groups": 3249,
+    "words": 806,
+    "represented": 805,
+    "six": 327
+  },
+  "panels": {
+    "learn": {
+      "q": 1651,
+      "g": 243,
+      "skips": {
+        "pixels": 17
+      },
+      "sure": 127,
+      "available": 1591,
+      "unfamiliar": 898,
+      "alternative": 74,
+      "repeated": 95,
+      "dual": 157,
+      "rare": 112
+    },
+    "tune": {
+      "q": 1972,
+      "g": 300,
+      "skips": {
+        "pixels": 15
+      },
+      "sure": 189,
+      "available": 1884,
+      "unfamiliar": 1026,
+      "alternative": 75,
+      "repeated": 85,
+      "dual": 214,
+      "rare": 152
+    },
+    "test": {
+      "q": 12087,
+      "g": 1750,
+      "skips": {
+        "pixels": 101
+      },
+      "sure": 967,
+      "available": 11649,
+      "unfamiliar": 6344,
+      "alternative": 475,
+      "repeated": 586,
+      "dual": 1408,
+      "rare": 837
+    }
+  },
+  "tune": {
+    "n": 1972,
+    "groups": 300,
+    "labels": 310,
+    "one": 749,
+    "rub": 1260,
+    "draw": 1636,
+    "ensemble": 1642,
+    "combined": 1786,
+    "rescued": 173,
+    "spoilt": 29,
+    "accept": 667,
+    "correct": 665,
+    "without": 8,
+    "union": 9
+  },
+  "joint": {
+    "all": {
+      "n": 12087,
+      "groups": 1750,
+      "labels": 576,
+      "one": 4644,
+      "rub": 7589,
+      "draw": 10224,
+      "ensemble": 10136,
+      "combined": 11042,
+      "rescued": 1044,
+      "spoilt": 138,
+      "accept": 4009,
+      "correct": 3998,
+      "without": 71,
+      "union": 73,
+      "ci": [
+        6.928,
+        8.046
+      ],
+      "same": 11384,
+      "stable": 3657,
+      "right": 3647,
+      "missing": 58
+    },
+    "other": {
+      "n": 12086,
+      "groups": 1750,
+      "labels": 576,
+      "one": 4644,
+      "rub": 7589,
+      "draw": 10224,
+      "ensemble": 10136,
+      "combined": 11042,
+      "rescued": 1044,
+      "spoilt": 138,
+      "accept": 4009,
+      "correct": 3998,
+      "without": 71,
+      "union": 73
+    },
+    "alternative": {
+      "n": 475,
+      "groups": 300,
+      "labels": 142,
+      "one": 134,
+      "rub": 320,
+      "draw": 393,
+      "ensemble": 395,
+      "combined": 434,
+      "rescued": 46,
+      "spoilt": 7,
+      "accept": 193,
+      "correct": 193,
+      "without": 5,
+      "union": 5,
+      "ci": [
+        5.081,
+        11.31
+      ],
+      "same": 445,
+      "stable": 179,
+      "right": 179,
+      "missing": 4
+    },
+    "collision": {
+      "n": 233,
+      "groups": 187,
+      "labels": 123,
+      "one": 18,
+      "rub": 153,
+      "draw": 186,
+      "ensemble": 187,
+      "combined": 203,
+      "rescued": 18,
+      "spoilt": 2,
+      "accept": 80,
+      "correct": 80,
+      "without": 1,
+      "union": 1
+    },
+    "unfamiliar": {
+      "n": 6344,
+      "groups": 1692,
+      "labels": 249,
+      "one": 2634,
+      "rub": 3599,
+      "draw": 5263,
+      "ensemble": 5165,
+      "combined": 5764,
+      "rescued": 665,
+      "spoilt": 66,
+      "accept": 1996,
+      "correct": 1990,
+      "without": 23,
+      "union": 24,
+      "ci": [
+        8.637,
+        10.287
+      ],
+      "same": 5956,
+      "stable": 1801,
+      "right": 1795,
+      "missing": 18
+    },
+    "novel": {
+      "n": 6194,
+      "groups": 1692,
+      "labels": 145,
+      "one": 2633,
+      "rub": 3585,
+      "draw": 5238,
+      "ensemble": 5139,
+      "combined": 5734,
+      "rescued": 656,
+      "spoilt": 61,
+      "accept": 1996,
+      "correct": 1990,
+      "without": 23,
+      "union": 24
+    },
+    "noSix": {
+      "n": 438,
+      "groups": 347,
+      "labels": 258,
+      "one": 17,
+      "rub": 119,
+      "draw": 191,
+      "ensemble": 182,
+      "combined": 201,
+      "rescued": 31,
+      "spoilt": 12,
+      "accept": 0,
+      "correct": 0,
+      "without": 0,
+      "union": 0
+    },
+    "rare": {
+      "n": 837,
+      "groups": 610,
+      "labels": 313,
+      "one": 64,
+      "rub": 338,
+      "draw": 532,
+      "ensemble": 511,
+      "combined": 560,
+      "rescued": 79,
+      "spoilt": 30,
+      "accept": 29,
+      "correct": 29,
+      "without": 1,
+      "union": 1,
+      "ci": [
+        3.49,
+        8.265
+      ],
+      "same": 657,
+      "stable": 25,
+      "right": 25,
+      "missing": 1
+    },
+    "compound": {
+      "n": 1408,
+      "groups": 247,
+      "labels": 213,
+      "one": 621,
+      "rub": 883,
+      "draw": 1213,
+      "ensemble": 1193,
+      "combined": 1298,
+      "rescued": 121,
+      "spoilt": 16,
+      "accept": 465,
+      "correct": 461,
+      "without": 6,
+      "union": 8
+    },
+    "answerless": {
+      "n": 76,
+      "groups": 74,
+      "labels": 64,
+      "one": 0,
+      "rub": 0,
+      "draw": 0,
+      "ensemble": 0,
+      "combined": 0,
+      "rescued": 0,
+      "spoilt": 0,
+      "accept": 0,
+      "correct": 0,
+      "without": 0,
+      "union": 0
+    },
+    "sure": {
+      "n": 967,
+      "groups": 591,
+      "labels": 57,
+      "one": 937,
+      "rub": 589,
+      "draw": 890,
+      "ensemble": 881,
+      "combined": 951,
+      "rescued": 72,
+      "spoilt": 2,
+      "accept": 633,
+      "correct": 633,
+      "without": 1,
+      "union": 1,
+      "ci": [
+        5.579,
+        8.918
+      ],
+      "same": 962,
+      "stable": 581,
+      "right": 581,
+      "missing": 1
+    },
+    "mistakes": {
+      "n": 30,
+      "groups": 29,
+      "labels": 21,
+      "one": 0,
+      "rub": 18,
+      "draw": 20,
+      "ensemble": 22,
+      "combined": 20,
+      "rescued": 0,
+      "spoilt": 2,
+      "accept": 0,
+      "correct": 0,
+      "without": 0,
+      "union": 0
+    },
+    "旬": {
+      "n": 40,
+      "groups": 37,
+      "labels": 1,
+      "one": 28,
+      "rub": 13,
+      "draw": 28,
+      "ensemble": 28,
+      "combined": 34,
+      "rescued": 8,
+      "spoilt": 2,
+      "accept": 2,
+      "correct": 2,
+      "without": 0,
+      "union": 0
+    },
+    "畫": {
+      "n": 8,
+      "groups": 8,
+      "labels": 1,
+      "one": 0,
+      "rub": 5,
+      "draw": 6,
+      "ensemble": 6,
+      "combined": 5,
+      "rescued": 0,
+      "spoilt": 1,
+      "accept": 0,
+      "correct": 0,
+      "without": 0,
+      "union": 0
+    },
+    "歲": {
+      "n": 92,
+      "groups": 86,
+      "labels": 1,
+      "one": 22,
+      "rub": 79,
+      "draw": 84,
+      "ensemble": 84,
+      "combined": 86,
+      "rescued": 3,
+      "spoilt": 1,
+      "accept": 24,
+      "correct": 24,
+      "without": 0,
+      "union": 0
+    },
+    "尞": {
+      "n": 49,
+      "groups": 44,
+      "labels": 1,
+      "one": 21,
+      "rub": 43,
+      "draw": 43,
+      "ensemble": 44,
+      "combined": 45,
+      "rescued": 2,
+      "spoilt": 1,
+      "accept": 16,
+      "correct": 16,
+      "without": 0,
+      "union": 0
+    },
+    "宜": {
+      "n": 8,
+      "groups": 8,
+      "labels": 1,
+      "one": 0,
+      "rub": 7,
+      "draw": 7,
+      "ensemble": 7,
+      "combined": 7,
+      "rescued": 0,
+      "spoilt": 0,
+      "accept": 1,
+      "correct": 1,
+      "without": 0,
+      "union": 0
+    },
+    "祭": {
+      "n": 14,
+      "groups": 12,
+      "labels": 1,
+      "one": 2,
+      "rub": 7,
+      "draw": 14,
+      "ensemble": 13,
+      "combined": 14,
+      "rescued": 1,
+      "spoilt": 0,
+      "accept": 1,
+      "correct": 1,
+      "without": 0,
+      "union": 0
+    },
+    "禱": {
+      "n": 35,
+      "groups": 32,
+      "labels": 1,
+      "one": 11,
+      "rub": 26,
+      "draw": 31,
+      "ensemble": 32,
+      "combined": 33,
+      "rescued": 2,
+      "spoilt": 1,
+      "accept": 12,
+      "correct": 12,
+      "without": 0,
+      "union": 0
+    }
+  },
+  "sensitivity": [
+    {
+      "represented": 805,
+      "refs": 6845,
+      "six": 327,
+      "changed": 0,
+      "newOnly": 0,
+      "lost": 0,
+      "n": 12087,
+      "groups": 1750,
+      "labels": 576,
+      "one": 4644,
+      "rub": 7589,
+      "draw": 10224,
+      "ensemble": 10136,
+      "combined": 11042,
+      "rescued": 1044,
+      "spoilt": 138,
+      "accept": 4009,
+      "correct": 3998,
+      "without": 71,
+      "union": 73
+    },
+    {
+      "represented": 805,
+      "refs": 6845,
+      "six": 327,
+      "changed": 439,
+      "newOnly": 113,
+      "lost": 115,
+      "n": 12087,
+      "groups": 1750,
+      "labels": 576,
+      "one": 4644,
+      "rub": 7620,
+      "draw": 10211,
+      "ensemble": 10138,
+      "combined": 11040,
+      "rescued": 1030,
+      "spoilt": 128,
+      "accept": 4140,
+      "correct": 4128,
+      "without": 78,
+      "union": 80
+    },
+    {
+      "represented": 798,
+      "refs": 6566,
+      "six": 322,
+      "changed": 554,
+      "newOnly": 129,
+      "lost": 169,
+      "n": 12087,
+      "groups": 1750,
+      "labels": 576,
+      "one": 4644,
+      "rub": 7560,
+      "draw": 10168,
+      "ensemble": 10075,
+      "combined": 11002,
+      "rescued": 1074,
+      "spoilt": 147,
+      "accept": 4439,
+      "correct": 4422,
+      "without": 78,
+      "union": 84
+    }
+  ],
+  "review": {
+    "n": 1906,
+    "current": 406,
+    "stable": 919,
+    "currentStable": 203,
+    "both": 34,
+    "three": [
+      "H13132",
+      "H14049",
+      "H32057"
+    ],
+    "passed": 2,
+    "inside": 0,
+    "shared": 5,
+    "totalRefs": 7,
+    "changed": [
+      "H30940",
+      "H32673"
+    ],
+    "eligible": [
+      "H32645",
+      "H32673"
+    ],
+    "comparison": {
+      "H32772": [
+        63,
+        82
+      ],
+      "H32865": [
+        73,
+        25
+      ]
+    }
+  }
+}

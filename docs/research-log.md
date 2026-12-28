@@ -6,6 +6,10 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Separating shared wording from shared meaning
+
+The wording around 旬 (*xún*, ten days) on H16852 also surrounds 畫 (*huà*) on H32772. The text model repeated 旬, but its low image ranks prevented acceptance. Across 12,087 known positions the combined model corrected 1,044 image choices and lost 138. The unresolved signs on H13132, H14049 and H32057 deserve review for different reasons. None passed. [Study](same-words.md) · [Notebook 36](../notebooks/36-same-words.ipynb) · [Measurements](../results/V6-same-words.json)
+
 ### V6 · Comparing the same shape across different sentence positions
 
 H1439 matched a visual neighbor group above the cutoff in 26 of 31 reference draws. Eleven of the 14 comparison marks precede 貞 (*zhēn*) in catalogue order, whereas H1439 follows it. A text model recovered only two of seven known signs between 貞 and 禱 (*dǎo*, pray). The surviving phrase is readable. Its missing word remains open. [Study](prayer-check.md) · [Notebook 35](../notebooks/35-prayer-check.ipynb) · [Measurements](../results/V6-prayer-check.json)
