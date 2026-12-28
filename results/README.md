@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Missing labels and repeated votes](V6-missing-labels.json) · [Study notes](../docs/missing-labels.md) · [Notebook 27](../notebooks/27-missing-labels.ipynb) compares source counts, repeated alternatives and decisions left blank.
+
 [Character pairs and joined entries](V6-joined-signs.json) · [Study notes](../docs/joined-signs.md) · [Notebook 26](../notebooks/26-joined-signs.ipynb) reports ordered recovery and paired differences between automatic and marked boxes.
 
 [Rare sign controls](V6-rare-readings.json) · [Study notes](../docs/rare-readings.md) · [Notebook 25](../notebooks/25-rare-readings.ipynb) compares an expanded vocabulary, shared reference images and 8,171 hidden signs on lines with real gaps. The histograms support resampling by source group or by groups linked through image retrieval.

@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 28 December 2026
 
+### V6 · Testing a repeated match against a missing answer
+
+We compared 1,222 known positions with three outside lists, then added 939 archive examples. The combined model kept 31 matches with the archive included. Of these, 28 matched the scoring key. Removing the answer produced six false calls on 1,166 positions where the correct key had been available.
+
+On a separate set of source groups, 月 (*yuè*, month) attracted 夕 (*xī*, evening) on 13 of 16 groups after removing 月. The two views agreed in each case. A strong score cutoff rejected that substitution but also rejected many legitimate matches. We will test agreement across different sentence patterns and check whether alternative spellings are already known.
+
+**New words** — H32742 and H4493 remain unresolved. The reader labels the earlier interpretation of 雈 (*huán*) as 舊 (*jiù*, old) on H30681 separately from the analogy on H30693.
+
+[Read the study](missing-labels.md) · [Review the calculations](../notebooks/27-missing-labels.ipynb)
+
 ### V6 · How accurately the model separates two signs
 
 When a rubbing shows two shapes close together, the archive can record them as one entry or two. Recognizing two neighboring labels gave a much better result than reading a two-character entry. The automatic cropping test used 1,950 pairs. Supplying their marked boxes recovered 128 missed readings and lost 37 that were right before.

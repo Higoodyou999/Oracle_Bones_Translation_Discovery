@@ -1805,6 +1805,11 @@ def main():
     else:
         from joined_signs import check as check_joined_signs
     check_joined_signs()
+    if __package__:
+        from .missing_labels import check as check_missing_labels
+    else:
+        from missing_labels import check as check_missing_labels
+    check_missing_labels()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

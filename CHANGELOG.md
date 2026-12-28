@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### When the correct reading is missing
+
+- Tested 73 known spellings on 1,086 additional positions. After removing the correct labels, nine spellings still produced the same alternative in both images on eight or more source groups.
+- Found that the strict score cutoff also blocked most good comparisons. Only one spelling still reached eight correct votes. The reader now shows how often each rule gives an answer alongside its accuracy.
+- Added six revised passage translations, nine ranked examples with sources and a dictionary distinction between a published reading and an analogy. No new translation was confirmed.
+
+[Study notes](docs/missing-labels.md) · [Notebook 27](notebooks/27-missing-labels.ipynb) · [Measurements](results/V6-missing-labels.json)
+
 ### Reading two characters in one sign
 
 - Tested the model on 1,950 pairs of known neighbors and 252 joined entries. It recovered both labels in order for 1,547 neighboring pairs and 66 joined entries.
