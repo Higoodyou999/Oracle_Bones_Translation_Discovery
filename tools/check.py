@@ -1840,6 +1840,11 @@ def main():
     else:
         from sound_clues import check as check_sound_clues
     check_sound_clues()
+    if __package__:
+        from .rain_check import check as check_rain
+    else:
+        from rain_check import check as check_rain
+    check_rain()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Rain and boundaries](V6-rain-check.json) · [Study](../docs/rain-check.md) · [Notebook 34](../notebooks/34-rain-check.ipynb). Layout matrices, paired spelling errors, context tests and other-source substitutions.
+
 [Sound clues](V6-sound-clues.json) · [Study](../docs/sound-clues.md) · [Notebook 33](../notebooks/33-sound-clues.ipynb). Counts and paired checks for recorded spellings, withheld proposals and local print alignment.
 
 [Joined signs](V6-written-units.json) · [Study](../docs/written-units.md) · [Notebook 32](../notebooks/32-written-units.ipynb) covers 342 double labels and 5,214 additional single controls.

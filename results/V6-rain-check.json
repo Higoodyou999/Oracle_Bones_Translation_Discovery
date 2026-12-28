@@ -1,0 +1,2185 @@
+{
+  "title": "Rain, dance and the risk of splitting a sign",
+  "confirmed": 0,
+  "review": {
+    "n": 7,
+    "groups": 6,
+    "parts": 1,
+    "horizontal": 2,
+    "separate": 1,
+    "passed": 0,
+    "same": 0
+  },
+  "layout": {
+    "totals": {
+      "0": {
+        "n": 1800,
+        "groups": 1451,
+        "unique": 353,
+        "new": 0,
+        "refs": 1619
+      },
+      "1": {
+        "n": 330,
+        "groups": 318,
+        "unique": 66,
+        "new": 0,
+        "refs": 306
+      },
+      "2": {
+        "n": 1799,
+        "groups": 1432,
+        "unique": 916,
+        "new": 0,
+        "refs": 1592
+      }
+    },
+    "excluded": 1,
+    "checks": {
+      "all": {
+        "n": 2272,
+        "labels": 953,
+        "groups": 1456,
+        "totals": [
+          1000,
+          272,
+          1000
+        ],
+        "correct": {
+          "scale": 1611,
+          "ink": 2046,
+          "joint": 2046,
+          "drawing": 2047,
+          "rubbing": 1973
+        },
+        "matrix": {
+          "scale": [
+            [
+              608,
+              273,
+              119
+            ],
+            [
+              110,
+              148,
+              14
+            ],
+            [
+              97,
+              48,
+              855
+            ]
+          ],
+          "ink": [
+            [
+              925,
+              31,
+              44
+            ],
+            [
+              89,
+              154,
+              29
+            ],
+            [
+              23,
+              10,
+              967
+            ]
+          ],
+          "joint": [
+            [
+              932,
+              33,
+              35
+            ],
+            [
+              100,
+              152,
+              20
+            ],
+            [
+              22,
+              16,
+              962
+            ]
+          ],
+          "drawing": [
+            [
+              926,
+              43,
+              31
+            ],
+            [
+              97,
+              159,
+              16
+            ],
+            [
+              20,
+              18,
+              962
+            ]
+          ],
+          "rubbing": [
+            [
+              890,
+              57,
+              53
+            ],
+            [
+              108,
+              133,
+              31
+            ],
+            [
+              32,
+              18,
+              950
+            ]
+          ]
+        },
+        "kept": 1669,
+        "hit": 1594,
+        "balanced": {
+          "scale": 0.6690392156862744,
+          "ink": 0.8193921568627451,
+          "joint": 0.8176078431372549,
+          "drawing": 0.824186274509804,
+          "rubbing": 0.7763235294117647
+        }
+      },
+      "fresh": {
+        "n": 759,
+        "labels": 495,
+        "groups": 633,
+        "totals": [
+          220,
+          92,
+          447
+        ],
+        "correct": {
+          "scale": 563,
+          "ink": 645,
+          "joint": 641,
+          "drawing": 640,
+          "rubbing": 636
+        },
+        "matrix": {
+          "scale": [
+            [
+              122,
+              80,
+              18
+            ],
+            [
+              29,
+              60,
+              3
+            ],
+            [
+              37,
+              29,
+              381
+            ]
+          ],
+          "ink": [
+            [
+              183,
+              14,
+              23
+            ],
+            [
+              49,
+              31,
+              12
+            ],
+            [
+              10,
+              6,
+              431
+            ]
+          ],
+          "joint": [
+            [
+              185,
+              16,
+              19
+            ],
+            [
+              50,
+              31,
+              11
+            ],
+            [
+              12,
+              10,
+              425
+            ]
+          ],
+          "drawing": [
+            [
+              181,
+              19,
+              20
+            ],
+            [
+              50,
+              33,
+              9
+            ],
+            [
+              10,
+              11,
+              426
+            ]
+          ],
+          "rubbing": [
+            [
+              179,
+              22,
+              19
+            ],
+            [
+              43,
+              35,
+              14
+            ],
+            [
+              15,
+              10,
+              422
+            ]
+          ]
+        },
+        "kept": 539,
+        "hit": 491,
+        "balanced": {
+          "scale": 0.6863561202925078,
+          "ink": 0.7109935067040407,
+          "joint": 0.7095495368036949,
+          "drawing": 0.7114810197097912,
+          "rubbing": 0.7127142448706499
+        }
+      },
+      "tallFresh": {
+        "n": 351,
+        "labels": 266,
+        "groups": 311,
+        "totals": [
+          106,
+          25,
+          220
+        ],
+        "correct": {
+          "scale": 261,
+          "ink": 304,
+          "joint": 299,
+          "drawing": 297,
+          "rubbing": 296
+        },
+        "matrix": {
+          "scale": [
+            [
+              77,
+              16,
+              13
+            ],
+            [
+              10,
+              12,
+              3
+            ],
+            [
+              28,
+              20,
+              172
+            ]
+          ],
+          "ink": [
+            [
+              90,
+              2,
+              14
+            ],
+            [
+              15,
+              3,
+              7
+            ],
+            [
+              5,
+              4,
+              211
+            ]
+          ],
+          "joint": [
+            [
+              90,
+              4,
+              12
+            ],
+            [
+              15,
+              3,
+              7
+            ],
+            [
+              8,
+              6,
+              206
+            ]
+          ],
+          "drawing": [
+            [
+              88,
+              5,
+              13
+            ],
+            [
+              16,
+              4,
+              5
+            ],
+            [
+              7,
+              8,
+              205
+            ]
+          ],
+          "rubbing": [
+            [
+              86,
+              8,
+              12
+            ],
+            [
+              11,
+              5,
+              9
+            ],
+            [
+              9,
+              6,
+              205
+            ]
+          ]
+        },
+        "kept": 246,
+        "hit": 225,
+        "balanced": {
+          "scale": 0.6627444253859348,
+          "ink": 0.642715837621498,
+          "joint": 0.6351400800457404,
+          "drawing": 0.6406689536878216,
+          "rubbing": 0.6477129788450543
+        }
+      }
+    },
+    "matched": {
+      "bins": [
+        [
+          1,
+          [
+            37,
+            38,
+            2
+          ]
+        ],
+        [
+          2,
+          [
+            70,
+            29,
+            12
+          ]
+        ],
+        [
+          3,
+          [
+            58,
+            17,
+            20
+          ]
+        ],
+        [
+          4,
+          [
+            26,
+            4,
+            33
+          ]
+        ],
+        [
+          5,
+          [
+            15,
+            3,
+            88
+          ]
+        ]
+      ],
+      "minPerType": 38,
+      "balanced": {
+        "scale": 0.4332730107028034,
+        "ink": 0.6006547373010264,
+        "joint": 0.5813055378510532,
+        "drawing": 0.6062209397473033,
+        "rubbing": 0.5882747304074556
+      }
+    },
+    "paths": {
+      "single": {
+        "n": 106,
+        "path": [
+          [
+            90,
+            89,
+            88
+          ],
+          [
+            94,
+            80,
+            47
+          ]
+        ],
+        "inner": [
+          [
+            89,
+            87,
+            86
+          ],
+          [
+            94,
+            79,
+            44
+          ]
+        ],
+        "gaps": [
+          [
+            12,
+            13,
+            13
+          ],
+          [
+            6,
+            21,
+            51
+          ]
+        ],
+        "both": [
+          87,
+          78,
+          45
+        ],
+        "either": [
+          97,
+          91,
+          90
+        ],
+        "bothGaps": [
+          4,
+          10,
+          12
+        ],
+        "stable": [
+          88,
+          47
+        ],
+        "never": [
+          16,
+          12
+        ]
+      },
+      "compact": {
+        "n": 25,
+        "path": [
+          [
+            16,
+            16,
+            16
+          ],
+          [
+            17,
+            13,
+            11
+          ]
+        ],
+        "inner": [
+          [
+            16,
+            16,
+            16
+          ],
+          [
+            16,
+            13,
+            10
+          ]
+        ],
+        "gaps": [
+          [
+            8,
+            8,
+            8
+          ],
+          [
+            5,
+            11,
+            14
+          ]
+        ],
+        "both": [
+          15,
+          13,
+          11
+        ],
+        "either": [
+          18,
+          16,
+          16
+        ],
+        "bothGaps": [
+          5,
+          8,
+          8
+        ],
+        "stable": [
+          16,
+          11
+        ],
+        "never": [
+          9,
+          8
+        ]
+      },
+      "separate": {
+        "n": 220,
+        "path": [
+          [
+            33,
+            32,
+            29
+          ],
+          [
+            122,
+            59,
+            32
+          ]
+        ],
+        "inner": [
+          [
+            25,
+            23,
+            21
+          ],
+          [
+            111,
+            48,
+            23
+          ]
+        ],
+        "gaps": [
+          [
+            169,
+            171,
+            175
+          ],
+          [
+            48,
+            120,
+            163
+          ]
+        ],
+        "both": [
+          30,
+          27,
+          18
+        ],
+        "either": [
+          125,
+          64,
+          43
+        ],
+        "bothGaps": [
+          45,
+          112,
+          146
+        ],
+        "stable": [
+          29,
+          32
+        ],
+        "never": [
+          187,
+          98
+        ]
+      }
+    }
+  },
+  "recognition": {
+    "stats": {
+      "n": 17395,
+      "fit": 4569,
+      "all": 499,
+      "eligible": 484,
+      "known": 5052,
+      "compact": 342,
+      "groups": 2305
+    },
+    "intact": {
+      "n": 5052,
+      "groups": 2244,
+      "included": 4442,
+      "labels": 696,
+      "tie": [
+        39,
+        138,
+        50
+      ],
+      "kept": 2194,
+      "retained": 2126,
+      "hits": {
+        "head": [
+          3752,
+          3089,
+          3733
+        ],
+        "winner": [
+          3732,
+          3001,
+          3696
+        ],
+        "near": [
+          3721,
+          2947,
+          3684
+        ]
+      }
+    },
+    "covered": {
+      "n": 4442,
+      "groups": 2106,
+      "included": 4442,
+      "labels": 448,
+      "tie": [
+        25,
+        112,
+        38
+      ],
+      "kept": 2161,
+      "retained": 2126,
+      "hits": {
+        "head": [
+          3748,
+          3088,
+          3729
+        ],
+        "winner": [
+          3732,
+          3001,
+          3696
+        ],
+        "near": [
+          3716,
+          2947,
+          3682
+        ]
+      }
+    },
+    "missing": {
+      "n": 610,
+      "groups": 520,
+      "included": 0,
+      "labels": 248,
+      "tie": [
+        14,
+        26,
+        12
+      ],
+      "kept": 33,
+      "retained": 0,
+      "hits": {
+        "head": [
+          4,
+          1,
+          4
+        ],
+        "winner": [
+          0,
+          0,
+          0
+        ],
+        "near": [
+          5,
+          0,
+          2
+        ]
+      }
+    },
+    "forced": {
+      "single": {
+        "n": 5052,
+        "seen": 5048,
+        "included": 4442,
+        "both": 0,
+        "kept": 258,
+        "correct": 0,
+        "rain": 0,
+        "rainKept": 0,
+        "rainLike": 5
+      },
+      "compact": {
+        "n": 342,
+        "seen": 342,
+        "included": 285,
+        "both": 107,
+        "kept": 32,
+        "correct": 26,
+        "rain": 0,
+        "rainKept": 0,
+        "rainLike": 0
+      },
+      "new": {
+        "n": 63,
+        "seen": 63,
+        "included": 16,
+        "both": 8,
+        "kept": 3,
+        "correct": 1,
+        "rain": 0,
+        "rainKept": 0,
+        "rainLike": 0
+      }
+    },
+    "checks": [
+      {
+        "n": 65,
+        "groups": 65,
+        "included": 65,
+        "labels": 1,
+        "tie": [
+          0,
+          1,
+          0
+        ],
+        "kept": 44,
+        "retained": 44,
+        "hits": {
+          "head": [
+            63,
+            50,
+            63
+          ],
+          "winner": [
+            61,
+            52,
+            60
+          ],
+          "near": [
+            63,
+            51,
+            63
+          ]
+        }
+      },
+      {
+        "n": 1,
+        "groups": 1,
+        "included": 1,
+        "labels": 1,
+        "tie": [
+          0,
+          0,
+          0
+        ],
+        "kept": 1,
+        "retained": 1,
+        "hits": {
+          "head": [
+            1,
+            1,
+            1
+          ],
+          "winner": [
+            1,
+            1,
+            1
+          ],
+          "near": [
+            1,
+            1,
+            1
+          ]
+        }
+      },
+      {
+        "n": 8,
+        "groups": 8,
+        "included": 8,
+        "labels": 1,
+        "tie": [
+          0,
+          1,
+          1
+        ],
+        "kept": 4,
+        "retained": 4,
+        "hits": {
+          "head": [
+            8,
+            5,
+            8
+          ],
+          "winner": [
+            8,
+            5,
+            7
+          ],
+          "near": [
+            7,
+            5,
+            7
+          ]
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "plan": {
+      "counts": {
+        "bare": 7907,
+        "previous": 2338,
+        "derived": 1076,
+        "independent": 948,
+        "transfer": 877,
+        "described": 1076,
+        "missing": 11
+      },
+      "derivedLabels": 133,
+      "derivedFamilies": 120
+    },
+    "fresh": {
+      "n": 948,
+      "groups": 754,
+      "labels": 125,
+      "families": 115,
+      "top": {
+        "drawing": 155,
+        "rubbing": 151,
+        "image": 159,
+        "text": 250,
+        "joint": 239,
+        "dropD": 223,
+        "dropR": 256,
+        "swapText": 243,
+        "swapImage": 199,
+        "jointNoFlag": 228,
+        "coarse": 159
+      },
+      "macro": {
+        "drawing": 0.34212543263357426,
+        "rubbing": 0.29779406339972714,
+        "image": 0.3388734817722428,
+        "text": 0.3053901571685689,
+        "joint": 0.43139067407603127,
+        "dropD": 0.40336588355742353,
+        "dropR": 0.4502931748340999,
+        "swapText": 0.39505540846344606,
+        "swapImage": 0.2875685200860158,
+        "jointNoFlag": 0.43822739256182197,
+        "coarse": 0.3363023091592118
+      },
+      "available": {
+        "drawing": 764,
+        "rubbing": 764,
+        "image": 764,
+        "text": 945,
+        "joint": 945
+      },
+      "first": {
+        "drawing": 42,
+        "rubbing": 32,
+        "image": 39,
+        "text": 9,
+        "joint": 38
+      },
+      "near": {
+        "drawing": 71,
+        "rubbing": 61,
+        "image": 74,
+        "text": 16,
+        "joint": 76
+      },
+      "changed": {
+        "drawing": 590,
+        "rubbing": 599,
+        "image": 592,
+        "text": 705,
+        "joint": 675
+      },
+      "three": 630,
+      "distinct": 936,
+      "agree": 506,
+      "matched": 102,
+      "strict": 105,
+      "correct": 21,
+      "replace": 54,
+      "replaceCorrect": 21
+    },
+    "missing": {
+      "n": 11,
+      "groups": 11,
+      "labels": 7,
+      "families": 6,
+      "top": {
+        "drawing": 2,
+        "rubbing": 1,
+        "image": 3,
+        "text": 2,
+        "joint": 2,
+        "dropD": 2,
+        "dropR": 3,
+        "swapText": 2,
+        "swapImage": 0,
+        "jointNoFlag": 2,
+        "coarse": 3
+      },
+      "macro": {
+        "drawing": 0.2857142857142857,
+        "rubbing": 0.14285714285714285,
+        "image": 0.42857142857142855,
+        "text": 0.2857142857142857,
+        "joint": 0.2857142857142857,
+        "dropD": 0.2857142857142857,
+        "dropR": 0.42857142857142855,
+        "swapText": 0.2857142857142857,
+        "swapImage": 0.0,
+        "jointNoFlag": 0.2857142857142857,
+        "coarse": 0.42857142857142855
+      },
+      "available": {
+        "drawing": 6,
+        "rubbing": 6,
+        "image": 6,
+        "text": 8,
+        "joint": 8
+      },
+      "first": {
+        "drawing": 0,
+        "rubbing": 1,
+        "image": 0,
+        "text": 0,
+        "joint": 0
+      },
+      "near": {
+        "drawing": 1,
+        "rubbing": 1,
+        "image": 2,
+        "text": 0,
+        "joint": 1
+      },
+      "changed": {
+        "drawing": 11,
+        "rubbing": 11,
+        "image": 11,
+        "text": 10,
+        "joint": 11
+      },
+      "three": 4,
+      "distinct": 11,
+      "agree": 5,
+      "matched": 0,
+      "strict": 0,
+      "correct": 0,
+      "replace": 0,
+      "replaceCorrect": 0
+    },
+    "fixed": {
+      "n": 6994,
+      "groups": 1894,
+      "labels": 333,
+      "strict": 422,
+      "correct": 198,
+      "replace": 224,
+      "replaceCorrect": 0
+    },
+    "context": {
+      "n": 948,
+      "top": {
+        "frequent": 167,
+        "section": 159,
+        "definition": 248,
+        "blend": 250,
+        "noise": 249,
+        "model0": 249,
+        "model1": 247
+      },
+      "average": 7.2331223628691985,
+      "tie": 12
+    },
+    "swap": {
+      "all": {
+        "n": 948,
+        "components": 97,
+        "clues": 115,
+        "labels": 125,
+        "sources": 754,
+        "minGroups": 74,
+        "pairs": 216386,
+        "micro": {
+          "text": {
+            "real": 0.26371308016877637,
+            "alternate": 0.24637084565778816,
+            "difference": 0.017342234510988208,
+            "intervals": {
+              "g": [
+                -0.008309633007498695,
+                0.043135073620722296
+              ],
+              "component": [
+                -0.012338642138333605,
+                0.05758774299771611
+              ]
+            }
+          },
+          "image": {
+            "real": 0.16772151898734178,
+            "alternate": 0.15311040729673875,
+            "difference": 0.01461111169060303,
+            "intervals": {
+              "g": [
+                -0.006401373420415858,
+                0.03573453142961746
+              ],
+              "component": [
+                -0.05577637363695684,
+                0.10667110214846505
+              ]
+            }
+          },
+          "joint": {
+            "real": 0.2521097046413502,
+            "alternate": 0.22969057122982706,
+            "difference": 0.02241913341152313,
+            "intervals": {
+              "g": [
+                -0.003729194013919486,
+                0.04952410017737031
+              ],
+              "component": [
+                -0.06216889825580392,
+                0.13528254542534301
+              ]
+            }
+          },
+          "otherText": {
+            "real": 0.2521097046413502,
+            "alternate": 0.2508181399668402,
+            "difference": 0.0012915646745099707,
+            "intervals": {
+              "g": [
+                -0.012542198064559395,
+                0.015773966450449744
+              ],
+              "component": [
+                -0.016001736616801456,
+                0.019698374386229657
+              ]
+            }
+          },
+          "otherImage": {
+            "real": 0.2521097046413502,
+            "alternate": 0.22896410399403452,
+            "difference": 0.02314560064731566,
+            "intervals": {
+              "g": [
+                -0.0013370729002954464,
+                0.048366315163943754
+              ],
+              "component": [
+                -0.059841080184921173,
+                0.13119840841718192
+              ]
+            }
+          }
+        },
+        "macro": {
+          "text": {
+            "real": 0.3053901571685688,
+            "alternate": 0.21216429914850146,
+            "difference": 0.09322585802006736,
+            "intervals": {
+              "g": [
+                0.04151161046196574,
+                0.14686920103387624
+              ],
+              "component": [
+                0.03972888744613236,
+                0.14593921665149948
+              ]
+            }
+          },
+          "image": {
+            "real": 0.3388734817722428,
+            "alternate": 0.15419482722499497,
+            "difference": 0.18467865454724783,
+            "intervals": {
+              "g": [
+                0.1270708857360316,
+                0.24168768042581815
+              ],
+              "component": [
+                0.1205848883826284,
+                0.25145398807375563
+              ]
+            }
+          },
+          "joint": {
+            "real": 0.43139067407603127,
+            "alternate": 0.22099709974033727,
+            "difference": 0.210393574335694,
+            "intervals": {
+              "g": [
+                0.14742497133620697,
+                0.2738027544564453
+              ],
+              "component": [
+                0.13594534641097128,
+                0.288155562343931
+              ]
+            }
+          },
+          "otherText": {
+            "real": 0.43139067407603127,
+            "alternate": 0.37966972154088285,
+            "difference": 0.05172095253514841,
+            "intervals": {
+              "g": [
+                0.01466786244133003,
+                0.09032061033041988
+              ],
+              "component": [
+                0.014375699065487796,
+                0.09020951614671466
+              ]
+            }
+          },
+          "otherImage": {
+            "real": 0.43139067407603127,
+            "alternate": 0.24577234423683286,
+            "difference": 0.1856183298391984,
+            "intervals": {
+              "g": [
+                0.12388269356666416,
+                0.24731161560108073
+              ],
+              "component": [
+                0.11830685678934844,
+                0.2579471826544209
+              ]
+            }
+          }
+        }
+      },
+      "length": {
+        "n": 946,
+        "components": 97,
+        "clues": 115,
+        "labels": 125,
+        "sources": 754,
+        "minGroups": 1,
+        "pairs": 86286,
+        "micro": {
+          "text": {
+            "real": 0.2642706131078224,
+            "alternate": 0.24847276662041948,
+            "difference": 0.015797846487402928,
+            "intervals": {
+              "g": [
+                -0.009706042245989054,
+                0.04193051882718042
+              ],
+              "component": [
+                -0.014658761943319236,
+                0.056372265119331764
+              ]
+            }
+          },
+          "image": {
+            "real": 0.16701902748414377,
+            "alternate": 0.1517396089384711,
+            "difference": 0.015279418545672663,
+            "intervals": {
+              "g": [
+                -0.005510843016838561,
+                0.03633219394768023
+              ],
+              "component": [
+                -0.0499072763512192,
+                0.10288264186702836
+              ]
+            }
+          },
+          "joint": {
+            "real": 0.25158562367864695,
+            "alternate": 0.22831143244780294,
+            "difference": 0.02327419123084401,
+            "intervals": {
+              "g": [
+                -0.003343713839441728,
+                0.050595248595549244
+              ],
+              "component": [
+                -0.05788665652819687,
+                0.13219231101826573
+              ]
+            }
+          },
+          "otherText": {
+            "real": 0.25158562367864695,
+            "alternate": 0.25145379347383956,
+            "difference": 0.00013183020480739271,
+            "intervals": {
+              "g": [
+                -0.014008309012405223,
+                0.014875993591170145
+              ],
+              "component": [
+                -0.01737583249898565,
+                0.019277552375870553
+              ]
+            }
+          },
+          "otherImage": {
+            "real": 0.25158562367864695,
+            "alternate": 0.22608803756410095,
+            "difference": 0.025497586114546,
+            "intervals": {
+              "g": [
+                0.0007567610827423859,
+                0.05032607953364154
+              ],
+              "component": [
+                -0.05502473818169403,
+                0.13128225443451566
+              ]
+            }
+          }
+        },
+        "macro": {
+          "text": {
+            "real": 0.3062489326787729,
+            "alternate": 0.21843351312946863,
+            "difference": 0.08781541954930427,
+            "intervals": {
+              "g": [
+                0.03651457596677025,
+                0.1407253264135775
+              ],
+              "component": [
+                0.035262407433965096,
+                0.14109001814253933
+              ]
+            }
+          },
+          "image": {
+            "real": 0.3388832776906102,
+            "alternate": 0.15646501452990724,
+            "difference": 0.18241826316070298,
+            "intervals": {
+              "g": [
+                0.12471782586338773,
+                0.24131035829142583
+              ],
+              "component": [
+                0.11791949271717812,
+                0.2501540686965559
+              ]
+            }
+          },
+          "joint": {
+            "real": 0.43140700060664344,
+            "alternate": 0.22203864681412147,
+            "difference": 0.20936835379252197,
+            "intervals": {
+              "g": [
+                0.14618998041265396,
+                0.27302996145854275
+              ],
+              "component": [
+                0.1340524525536486,
+                0.2863849512661507
+              ]
+            }
+          },
+          "otherText": {
+            "real": 0.43140700060664344,
+            "alternate": 0.37883163297157674,
+            "difference": 0.052575367635066705,
+            "intervals": {
+              "g": [
+                0.015594985759041167,
+                0.09002836861154498
+              ],
+              "component": [
+                0.015056923967973887,
+                0.09157978682334975
+              ]
+            }
+          },
+          "otherImage": {
+            "real": 0.43140700060664344,
+            "alternate": 0.24439344242092084,
+            "difference": 0.1870135581857226,
+            "intervals": {
+              "g": [
+                0.1246008008659457,
+                0.24953024546442448
+              ],
+              "component": [
+                0.11850772029759819,
+                0.26055038723171386
+              ]
+            }
+          }
+        }
+      }
+    },
+    "exposure": [
+      {
+        "n": 55,
+        "labels": 55,
+        "groups": 55,
+        "hits": {
+          "text": 18,
+          "image": 20,
+          "joint": 25
+        },
+        "expected": {
+          "text": 10.06871608165758,
+          "image": 8.065558825978599,
+          "joint": 10.893064888035935,
+          "otherText": 20.304853079331473,
+          "otherImage": 12.735040951503256
+        }
+      },
+      {
+        "n": 38,
+        "labels": 19,
+        "groups": 37,
+        "hits": {
+          "text": 9,
+          "image": 15,
+          "joint": 20
+        },
+        "expected": {
+          "text": 7.247157266715774,
+          "image": 5.68613488247901,
+          "joint": 8.534628965491743,
+          "otherText": 17.55807303160263,
+          "otherImage": 9.460538003483162
+        }
+      },
+      {
+        "n": 75,
+        "labels": 22,
+        "groups": 73,
+        "hits": {
+          "text": 29,
+          "image": 27,
+          "joint": 37
+        },
+        "expected": {
+          "text": 22.225815030757932,
+          "image": 11.140004873677798,
+          "joint": 20.102373678962135,
+          "otherText": 32.93927461793971,
+          "otherImage": 21.857458735514985
+        }
+      },
+      {
+        "n": 51,
+        "labels": 9,
+        "groups": 50,
+        "hits": {
+          "text": 18,
+          "image": 19,
+          "joint": 22
+        },
+        "expected": {
+          "text": 11.088581087089802,
+          "image": 10.420569413789753,
+          "joint": 12.006537249625827,
+          "otherText": 22.14520053845981,
+          "otherImage": 15.439417209082418
+        }
+      },
+      {
+        "n": 90,
+        "labels": 7,
+        "groups": 89,
+        "hits": {
+          "text": 16,
+          "image": 14,
+          "joint": 20
+        },
+        "expected": {
+          "text": 18.69989947686871,
+          "image": 10.94565495378043,
+          "joint": 17.460454317639503,
+          "otherText": 23.287129210892225,
+          "otherImage": 16.95503720071575
+        }
+      },
+      {
+        "n": 639,
+        "labels": 13,
+        "groups": 551,
+        "hits": {
+          "text": 160,
+          "image": 64,
+          "joint": 115
+        },
+        "expected": {
+          "text": 164.22939274049338,
+          "image": 98.89074316760271,
+          "joint": 148.7496024261209,
+          "otherText": 121.54106621033867,
+          "otherImage": 140.61047848604517
+        }
+      }
+    ],
+    "small": {
+      "n": 168,
+      "labels": 96,
+      "groups": 157,
+      "hits": {
+        "text": 56,
+        "image": 62,
+        "joint": 82
+      },
+      "expected": {
+        "text": 39.54168837913129,
+        "image": 24.891698582135408,
+        "joint": 39.53006753248981,
+        "otherText": 70.80220072887381,
+        "otherImage": 44.053037690501405
+      }
+    }
+  },
+  "weather": {
+    "questions": {
+      "n": 303,
+      "groups": 248,
+      "top": {
+        "retained": 118,
+        "distinct": 114,
+        "dry": 16
+      }
+    },
+    "fresh": {
+      "groups": 56,
+      "n": 62,
+      "labels": 10,
+      "top": {
+        "frequency": 10,
+        "prefix": 39,
+        "four": 39,
+        "retained": 38,
+        "distinct": 38,
+        "dry": 25,
+        "noRain": 33,
+        "allWords": 24
+      },
+      "macro": {
+        "frequency": 0.1,
+        "prefix": 0.4969444444444445,
+        "four": 0.4969444444444445,
+        "retained": 0.4714814814814815,
+        "distinct": 0.3663888888888889,
+        "dry": 0.19796296296296295,
+        "noRain": 0.42018518518518516,
+        "allWords": 0.25666666666666665
+      },
+      "keep": 16,
+      "correct": 14,
+      "falseWhenRemoved": 7,
+      "changed": 16
+    },
+    "unique": {
+      "groups": 54,
+      "n": 59,
+      "labels": 10,
+      "top": {
+        "frequency": 10,
+        "prefix": 36,
+        "four": 36,
+        "retained": 35,
+        "distinct": 35,
+        "dry": 22,
+        "noRain": 30,
+        "allWords": 21
+      },
+      "macro": {
+        "frequency": 0.1,
+        "prefix": 0.49416666666666675,
+        "four": 0.49416666666666675,
+        "retained": 0.4691666666666666,
+        "distinct": 0.365,
+        "dry": 0.19333333333333333,
+        "noRain": 0.41833333333333333,
+        "allWords": 0.2525
+      },
+      "keep": 13,
+      "correct": 11,
+      "falseWhenRemoved": 7,
+      "changed": 16
+    },
+    "train": {
+      "n": 21109,
+      "groups": 4011,
+      "labels": 803,
+      "rainy": 3356
+    },
+    "dry": {
+      "n": 17753,
+      "groups": 3479
+    },
+    "clear": 3,
+    "distinct": 3,
+    "verified": 0
+  },
+  "combined": {
+    "all": {
+      "n": 2272,
+      "covered": 1197,
+      "rawExact": 812,
+      "groups": 1456,
+      "rows": [
+        1000,
+        272,
+        1000
+      ],
+      "gates": {
+        "parts": {
+          "n": 348,
+          "groups": 320,
+          "split": 45,
+          "exact": 293,
+          "placement": 288,
+          "both": 282,
+          "extras": 10,
+          "unavailable": 2
+        },
+        "topChoice": {
+          "n": 295,
+          "groups": 277,
+          "split": 3,
+          "exact": 286,
+          "placement": 288,
+          "both": 282,
+          "extras": 6,
+          "unavailable": 0
+        },
+        "layout": {
+          "n": 241,
+          "groups": 227,
+          "split": 2,
+          "exact": 234,
+          "placement": 238,
+          "both": 233,
+          "extras": 5,
+          "unavailable": 0
+        },
+        "ordered": {
+          "n": 227,
+          "groups": 214,
+          "split": 2,
+          "exact": 221,
+          "placement": 224,
+          "both": 220,
+          "extras": 4,
+          "unavailable": 0
+        },
+        "compact": {
+          "n": 0,
+          "groups": 0,
+          "split": 0,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        }
+      }
+    },
+    "single": {
+      "n": 1000,
+      "covered": 0,
+      "rawExact": 0,
+      "groups": 806,
+      "rows": [
+        1000,
+        0,
+        0
+      ],
+      "gates": {
+        "parts": {
+          "n": 45,
+          "groups": 45,
+          "split": 45,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "topChoice": {
+          "n": 3,
+          "groups": 3,
+          "split": 3,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "layout": {
+          "n": 2,
+          "groups": 2,
+          "split": 2,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "ordered": {
+          "n": 2,
+          "groups": 2,
+          "split": 2,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "compact": {
+          "n": 0,
+          "groups": 0,
+          "split": 0,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        }
+      }
+    },
+    "compact": {
+      "n": 272,
+      "covered": 229,
+      "rawExact": 91,
+      "groups": 252,
+      "rows": [
+        0,
+        272,
+        0
+      ],
+      "gates": {
+        "parts": {
+          "n": 27,
+          "groups": 26,
+          "split": 0,
+          "exact": 22,
+          "placement": 17,
+          "both": 16,
+          "extras": 5,
+          "unavailable": 2
+        },
+        "topChoice": {
+          "n": 19,
+          "groups": 18,
+          "split": 0,
+          "exact": 18,
+          "placement": 17,
+          "both": 16,
+          "extras": 1,
+          "unavailable": 0
+        },
+        "layout": {
+          "n": 14,
+          "groups": 14,
+          "split": 0,
+          "exact": 13,
+          "placement": 13,
+          "both": 12,
+          "extras": 1,
+          "unavailable": 0
+        },
+        "ordered": {
+          "n": 1,
+          "groups": 1,
+          "split": 0,
+          "exact": 1,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "compact": {
+          "n": 0,
+          "groups": 0,
+          "split": 0,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        }
+      }
+    },
+    "separate": {
+      "n": 1000,
+      "covered": 968,
+      "rawExact": 721,
+      "groups": 825,
+      "rows": [
+        0,
+        0,
+        1000
+      ],
+      "gates": {
+        "parts": {
+          "n": 276,
+          "groups": 261,
+          "split": 0,
+          "exact": 271,
+          "placement": 271,
+          "both": 266,
+          "extras": 5,
+          "unavailable": 0
+        },
+        "topChoice": {
+          "n": 273,
+          "groups": 258,
+          "split": 0,
+          "exact": 268,
+          "placement": 271,
+          "both": 266,
+          "extras": 5,
+          "unavailable": 0
+        },
+        "layout": {
+          "n": 225,
+          "groups": 212,
+          "split": 0,
+          "exact": 221,
+          "placement": 225,
+          "both": 221,
+          "extras": 4,
+          "unavailable": 0
+        },
+        "ordered": {
+          "n": 224,
+          "groups": 211,
+          "split": 0,
+          "exact": 220,
+          "placement": 224,
+          "both": 220,
+          "extras": 4,
+          "unavailable": 0
+        },
+        "compact": {
+          "n": 0,
+          "groups": 0,
+          "split": 0,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        }
+      }
+    },
+    "fresh": {
+      "n": 759,
+      "covered": 493,
+      "rawExact": 325,
+      "groups": 633,
+      "rows": [
+        220,
+        92,
+        447
+      ],
+      "gates": {
+        "parts": {
+          "n": 143,
+          "groups": 139,
+          "split": 9,
+          "exact": 129,
+          "placement": 124,
+          "both": 121,
+          "extras": 5,
+          "unavailable": 2
+        },
+        "topChoice": {
+          "n": 128,
+          "groups": 125,
+          "split": 1,
+          "exact": 124,
+          "placement": 124,
+          "both": 121,
+          "extras": 3,
+          "unavailable": 0
+        },
+        "layout": {
+          "n": 107,
+          "groups": 106,
+          "split": 1,
+          "exact": 103,
+          "placement": 105,
+          "both": 102,
+          "extras": 3,
+          "unavailable": 0
+        },
+        "ordered": {
+          "n": 102,
+          "groups": 101,
+          "split": 1,
+          "exact": 98,
+          "placement": 100,
+          "both": 97,
+          "extras": 3,
+          "unavailable": 0
+        },
+        "compact": {
+          "n": 0,
+          "groups": 0,
+          "split": 0,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        }
+      }
+    },
+    "familiar": {
+      "n": 1513,
+      "covered": 704,
+      "rawExact": 487,
+      "groups": 1106,
+      "rows": [
+        780,
+        180,
+        553
+      ],
+      "gates": {
+        "parts": {
+          "n": 205,
+          "groups": 194,
+          "split": 36,
+          "exact": 164,
+          "placement": 164,
+          "both": 161,
+          "extras": 5,
+          "unavailable": 0
+        },
+        "topChoice": {
+          "n": 167,
+          "groups": 160,
+          "split": 2,
+          "exact": 162,
+          "placement": 164,
+          "both": 161,
+          "extras": 3,
+          "unavailable": 0
+        },
+        "layout": {
+          "n": 134,
+          "groups": 128,
+          "split": 1,
+          "exact": 131,
+          "placement": 133,
+          "both": 131,
+          "extras": 2,
+          "unavailable": 0
+        },
+        "ordered": {
+          "n": 125,
+          "groups": 119,
+          "split": 1,
+          "exact": 123,
+          "placement": 124,
+          "both": 123,
+          "extras": 1,
+          "unavailable": 0
+        },
+        "compact": {
+          "n": 0,
+          "groups": 0,
+          "split": 0,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        }
+      }
+    },
+    "newSingle": {
+      "n": 220,
+      "covered": 0,
+      "rawExact": 0,
+      "groups": 211,
+      "rows": [
+        220,
+        0,
+        0
+      ],
+      "gates": {
+        "parts": {
+          "n": 9,
+          "groups": 9,
+          "split": 9,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "topChoice": {
+          "n": 1,
+          "groups": 1,
+          "split": 1,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "layout": {
+          "n": 1,
+          "groups": 1,
+          "split": 1,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "ordered": {
+          "n": 1,
+          "groups": 1,
+          "split": 1,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "compact": {
+          "n": 0,
+          "groups": 0,
+          "split": 0,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        }
+      }
+    },
+    "newCompact": {
+      "n": 92,
+      "covered": 78,
+      "rawExact": 38,
+      "groups": 87,
+      "rows": [
+        0,
+        92,
+        0
+      ],
+      "gates": {
+        "parts": {
+          "n": 11,
+          "groups": 10,
+          "split": 0,
+          "exact": 9,
+          "placement": 5,
+          "both": 5,
+          "extras": 2,
+          "unavailable": 2
+        },
+        "topChoice": {
+          "n": 7,
+          "groups": 6,
+          "split": 0,
+          "exact": 7,
+          "placement": 5,
+          "both": 5,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "layout": {
+          "n": 5,
+          "groups": 5,
+          "split": 0,
+          "exact": 5,
+          "placement": 4,
+          "both": 4,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "ordered": {
+          "n": 1,
+          "groups": 1,
+          "split": 0,
+          "exact": 1,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        },
+        "compact": {
+          "n": 0,
+          "groups": 0,
+          "split": 0,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        }
+      }
+    },
+    "newSeparate": {
+      "n": 447,
+      "covered": 415,
+      "rawExact": 287,
+      "groups": 393,
+      "rows": [
+        0,
+        0,
+        447
+      ],
+      "gates": {
+        "parts": {
+          "n": 123,
+          "groups": 121,
+          "split": 0,
+          "exact": 120,
+          "placement": 119,
+          "both": 116,
+          "extras": 3,
+          "unavailable": 0
+        },
+        "topChoice": {
+          "n": 120,
+          "groups": 118,
+          "split": 0,
+          "exact": 117,
+          "placement": 119,
+          "both": 116,
+          "extras": 3,
+          "unavailable": 0
+        },
+        "layout": {
+          "n": 101,
+          "groups": 100,
+          "split": 0,
+          "exact": 98,
+          "placement": 101,
+          "both": 98,
+          "extras": 3,
+          "unavailable": 0
+        },
+        "ordered": {
+          "n": 100,
+          "groups": 99,
+          "split": 0,
+          "exact": 97,
+          "placement": 100,
+          "both": 97,
+          "extras": 3,
+          "unavailable": 0
+        },
+        "compact": {
+          "n": 0,
+          "groups": 0,
+          "split": 0,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        }
+      }
+    },
+    "eligible": {
+      "n": 1197,
+      "covered": 1197,
+      "rawExact": 812,
+      "groups": 936,
+      "rows": [
+        0,
+        229,
+        968
+      ],
+      "gates": {
+        "parts": {
+          "n": 301,
+          "groups": 283,
+          "split": 0,
+          "exact": 293,
+          "placement": 288,
+          "both": 282,
+          "extras": 8,
+          "unavailable": 0
+        },
+        "topChoice": {
+          "n": 292,
+          "groups": 275,
+          "split": 0,
+          "exact": 286,
+          "placement": 288,
+          "both": 282,
+          "extras": 6,
+          "unavailable": 0
+        },
+        "layout": {
+          "n": 239,
+          "groups": 225,
+          "split": 0,
+          "exact": 234,
+          "placement": 238,
+          "both": 233,
+          "extras": 5,
+          "unavailable": 0
+        },
+        "ordered": {
+          "n": 225,
+          "groups": 212,
+          "split": 0,
+          "exact": 221,
+          "placement": 224,
+          "both": 220,
+          "extras": 4,
+          "unavailable": 0
+        },
+        "compact": {
+          "n": 0,
+          "groups": 0,
+          "split": 0,
+          "exact": 0,
+          "placement": 0,
+          "both": 0,
+          "extras": 0,
+          "unavailable": 0
+        }
+      }
+    }
+  }
+}

@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Rain, dance and false splits](rain-check.md) compares H30031 with known positions, seven repetitions of one rain formula, and the effects of withholding whole sound families. [Notebook 34](../notebooks/34-rain-check.ipynb)
+
 [A sound clue still needs a reading](sound-clues.md) follows H22996, the eight withheld 召 (*zhào*) matches and the published interpretation of H10307. [Notebook 33](../notebooks/33-sound-clues.ipynb)
 
 [When one sign looks like two](written-units.md) examines H30940 and H32673. [Notebook 32](../notebooks/32-written-units.ipynb) measures the price of avoiding false splits.

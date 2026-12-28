@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Rain, dance and false splits
+
+- Reduced false splits from 45 to 2 on 1,000 single signs. Requiring layout agreement kept 234 of the 293 correctly read pairs.
+- Tested unfamiliar sound families on 948 known positions. Images and text together recovered 82 of the 168 positions with scarce test spellings. Context alone did better overall.
+- Added 16 local passage comparisons. No rain-and-dance mark passed both checks. The reader separates the existing interpretation of H30031 from the image results.
+
+[Study](docs/rain-check.md) · [Notebook 34](notebooks/34-rain-check.ipynb) · [Counts](results/V6-rain-check.json)
+
 ### Sound clues and earlier readings
 
 - Tested context on 1,479 known spellings from held-out sources. With a sound family supplied, the primary model chose 1,385 correctly, compared with 1,278 for frequency. On 80 rare examples it reached 37.
