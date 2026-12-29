@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### A closer look at H32673
+
+- Added surrounding images to the three leading comparisons. A broken edge on H23208 makes 暮 (*mù*, dusk) look closer to H32673 than the more complete example on H24348.
+- Expanded the visual search to 972 spellings. The new review rule found 223 correct matches across 2,420 tests, up from 89. Both rules found just six correct matches in the 1,362 tests of unfamiliar forms.
+- Kept the proposed translations open. The reader shows the results of hiding the correct answer alongside the ordinary recognition test.
+
+[Research note](docs/image-rivals.md) · [Notebook 46](notebooks/46-image-rivals.ipynb)
+
 ### A reference can drive the result
 
 - Expanded the reader to 128 comparisons. The New words list puts three unverified ordinary-word proposals first and separates earlier readings and possible names.

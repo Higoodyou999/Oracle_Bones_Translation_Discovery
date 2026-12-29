@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[The image below the box](image-rivals.md) compares H32673 with a damaged reference and a more complete one. A larger image search improved the recognition of familiar signs while leaving the unfamiliar readings open.
+
 [When a combined score is misleading](combined-evidence.md) follows three possible readings through reference removal. It explains how one close parallel can dominate a prediction.
 
 [Three examples per rare sign](rare-signs.md) traces a false match to the direction of a stroke, then compares grammar with the known hunting verbs on H10310 and H10321.

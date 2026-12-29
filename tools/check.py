@@ -1900,6 +1900,11 @@ def main():
     else:
         from combined_evidence import check as check_combined
     check_combined()
+    if __package__:
+        from .image_rivals import check as check_rivals
+    else:
+        from image_rivals import check as check_rivals
+    check_rivals()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

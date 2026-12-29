@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### The shorter form on H32673
+
+Seven of eight image searches favored 暮 (*mù*, dusk). The bone breaks under the sign in the closest reference for H32673. On a more complete example the catalogue includes a further mark below the box. The surface on H32673 continues beyond the box without a matching mark.
+
+On the final 753 control objects the learned review rule flagged 98 correct matches. Hiding the right answers still produced six false matches. Across all three panels the gain came from familiar signs. We kept the three ordinary-word proposals open and added the wider views to the reader.
+
+[Study](image-rivals.md) · [Notebook 46](../notebooks/46-image-rivals.ipynb) · [Results](../results/V6-image-rivals.json)
+
 ### Removing a close parallel
 
 We traced three proposals back to the individual reference sources that most closely matched their wording. Removing H33016 took 告 (*gào*, announce) on H32673 from first to eleventh overall. Without H10398, 逐 (*zhú*, pursue) on H15918 fell from first to 61st in grammar. Without H30388, 若 (*ruò*, be favorable) on H6734 fell from first to 276th in grammar.

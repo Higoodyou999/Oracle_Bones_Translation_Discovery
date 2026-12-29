@@ -53,6 +53,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [43 · A familiar numeral](43-neighbor-control.ipynb) | Compare [neighbors and word identity](../docs/neighbor-control.md), audit the 29-word test and rebuild the [paired control counts](../results/V6-neighbor-control.json). |
 | [44 · Rare signs and stroke direction](44-rare-signs.ipynb) | Audit [mirror errors](../docs/rare-signs.md), inspect the hunting-verb test and recompute [joined-sign results](../results/V6-rare-signs.json). |
 | [45 · When a combined score is misleading](45-combined-evidence.ipynb) | Reproduce the [reference-removal test](../results/V6-combined-evidence.json) and follow [three readings](../docs/combined-evidence.md) through their strongest counterexamples. |
+| [46 · Distinguishing a resemblance from a reading](46-image-rivals.ipynb) | Inspect a broken reference on [H32673](../docs/image-rivals.md) and separate the [results for familiar and unfamiliar forms](../results/V6-image-rivals.json). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 
