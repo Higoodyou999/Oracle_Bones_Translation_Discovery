@@ -6,6 +6,9 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Testing 歲 on the same bone](grammar-check.md) · Compare two forms on H32645, trace the loss on rare words and follow an extra sign after 勿 across different inscriptions.
+
+
 [The wrong word in the right sentence](restoring-neighbors.md) follows the identical guesses on H7344 and H7324. Reviewing errors on known inscriptions kept four tempting readings out of the shortlist.
 
 [The image below the box](image-rivals.md) compares H32673 with a damaged reference and a more complete one. A larger image search improved the recognition of familiar signs while leaving the unfamiliar readings open.

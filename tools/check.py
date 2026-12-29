@@ -1910,6 +1910,11 @@ def main():
     else:
         from restoring_neighbors import check as check_neighbors
     check_neighbors()
+    if __package__:
+        from .grammar_check import check as check_grammar
+    else:
+        from grammar_check import check as check_grammar
+    check_grammar()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

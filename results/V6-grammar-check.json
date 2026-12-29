@@ -1,0 +1,231 @@
+{
+  "release": "V6",
+  "confirmedReadings": 0,
+  "target": "H32645",
+  "reference": "歲",
+  "paired": {
+    "primary": {
+      "n": 1259,
+      "earlier": 327,
+      "expanded": 346,
+      "gain": 63,
+      "lost": 44,
+      "change": 1.509,
+      "interval": [
+        -0.079,
+        3.098
+      ],
+      "exact_p": 0.081353
+    },
+    "rare": {
+      "n": 291,
+      "earlier": 59,
+      "expanded": 54,
+      "gain": 7,
+      "lost": 12,
+      "change": -1.718,
+      "interval": [
+        -4.811,
+        1.031
+      ],
+      "exact_p": 0.359283
+    },
+    "budget40": {
+      "earlier": {
+        "correct": 37,
+        "absentAlerts": 4
+      },
+      "expanded": {
+        "correct": 36,
+        "absentAlerts": 6
+      }
+    },
+    "training": {
+      "examples": 16182,
+      "groups": 3105,
+      "words": 278
+    },
+    "omitted": 240,
+    "top5": [
+      599,
+      608
+    ]
+  },
+  "forms": {
+    "cut": 0.4749376,
+    "dev": 98,
+    "repeat": {
+      "n": 167,
+      "below": 9,
+      "minimum": 0.2387388
+    },
+    "other": {
+      "n": 258,
+      "below": 239,
+      "minimum": -0.0815856
+    },
+    "suiSame": 2,
+    "cases": [
+      {
+        "bone": "H32645",
+        "target": "H32645",
+        "drawing": 0.12469,
+        "rubbing": 0.2298346,
+        "pair": 0.1509761
+      },
+      {
+        "bone": "H32645",
+        "target": "H32673",
+        "drawing": 0.9532303,
+        "rubbing": 0.8585913,
+        "pair": 0.8822511
+      },
+      {
+        "bone": "H32645",
+        "target": "H32742",
+        "drawing": 0.9278201,
+        "rubbing": 0.8502595,
+        "pair": 0.8696496
+      },
+      {
+        "bone": "H32673",
+        "target": "H32742",
+        "drawing": 0.9438176,
+        "rubbing": 0.8754762,
+        "pair": 0.8925616
+      }
+    ]
+  },
+  "roles": {
+    "baseline": {
+      "spelling": [
+        20,
+        47
+      ],
+      "position": [
+        395,
+        1675
+      ],
+      "勿弜": [
+        5,
+        27
+      ],
+      "不弗": [
+        42,
+        80
+      ],
+      "withoutQi": [
+        14,
+        50
+      ]
+    },
+    "chosen": {
+      "spelling": [
+        20,
+        47
+      ],
+      "position": [
+        405,
+        1675
+      ],
+      "勿弜": [
+        6,
+        27
+      ],
+      "不弗": [
+        39,
+        80
+      ],
+      "withoutQi": [
+        15,
+        50
+      ]
+    },
+    "hideMarkers": {
+      "spelling": [
+        19,
+        47
+      ],
+      "position": [
+        374,
+        1675
+      ],
+      "勿弜": [
+        7,
+        27
+      ],
+      "不弗": [
+        18,
+        80
+      ],
+      "withoutQi": [
+        9,
+        50
+      ]
+    },
+    "groups": 926,
+    "qi": [
+      33,
+      57
+    ]
+  },
+  "boundaries": [
+    [
+      614,
+      2133
+    ],
+    [
+      529,
+      2075
+    ],
+    [
+      490,
+      2020
+    ],
+    [
+      552,
+      2042
+    ]
+  ],
+  "usage": {
+    "sample": 35,
+    "leftKnown": 26,
+    "afterA": 20,
+    "afterB": 2,
+    "afterAWithRight": 16,
+    "following": {
+      "actions": 8,
+      "other": 4,
+      "preposition": 3,
+      "counts": 1
+    },
+    "alternates": [
+      [
+        9,
+        16
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        1,
+        11
+      ]
+    ],
+    "threeSignPair": [
+      "H2627",
+      "H2626"
+    ]
+  },
+  "sources": {
+    "earlier": {
+      "seen": 1889,
+      "passed": 1889,
+      "offset": 6
+    },
+    "additional": 18,
+    "paired": 14,
+    "matchedLines": 60
+  }
+}

@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Checking a proposed reading on the same bone
+
+- Flagged a visual conflict with 歲 (*suì*) on H32645. The unresolved form resembles marks on H32673 and H32742, yet the comparison with the indexed 歲 scored below all 167 known repeated pairs.
+- Kept the earlier rare-word ranking policy. More training contexts raised first choices from 327 to 346 of 1,259 while reducing rare-word hits from 59 to 54 of 291.
+
+[Study and limitations](docs/grammar-check.md) · [Notebook 48](notebooks/48-grammar-check.ipynb) · [Results](results/V6-grammar-check.json)
+
+
 ### Testing the words around a gap
 
 - Added a grammar check that inserts each possible word and tests whether it helps recover nearby signs. On 291 rare known words, first choices improved from 40 to 59 correct.

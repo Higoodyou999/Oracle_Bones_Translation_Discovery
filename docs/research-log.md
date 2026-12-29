@@ -4,6 +4,17 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 30 December 2026
+
+### Two different marks on H32645
+
+The unresolved mark and indexed 歲 (*suì*) score 0.151 together. The minimum among 167 repeated reference pairs was 0.239. This weakens a visual match. A shared ritual sense remains open. The grammar model improved overall and lost five correct answers on the rare subset, so it stays experimental.
+
+H2627 and H2626 share three signs after an optional position in an instruction. Their endings differ. On H1860 two changes occur together. We kept both comparisons for study without assigning a modern translation.
+
+[Analysis](grammar-check.md) · [Notebook 48](../notebooks/48-grammar-check.ipynb) · [Data](../results/V6-grammar-check.json)
+
+
 ## 29 December 2026
 
 ### Four confident guesses that depended on familiar wording
