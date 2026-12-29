@@ -51,6 +51,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [41 · Locating a sign on an earlier print](41-earlier-prints.ipynb) | Compare [two pieces of H31981](../docs/earlier-prints.md) and reconstruct the [location and ink checks](../results/V6-earlier-prints.json). |
 | [42 · Two dates on H30732](42-two-dates.ipynb) | Rebuild the [placement and role tests](../docs/two-dates.md) and check the [position counts](../results/V6-two-dates.json). |
 | [43 · A familiar numeral](43-neighbor-control.ipynb) | Compare [neighbors and word identity](../docs/neighbor-control.md), audit the 29-word test and rebuild the [paired control counts](../results/V6-neighbor-control.json). |
+| [44 · Rare signs and stroke direction](44-rare-signs.ipynb) | Audit [mirror errors](../docs/rare-signs.md), inspect the hunting-verb test and recompute [joined-sign results](../results/V6-rare-signs.json). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

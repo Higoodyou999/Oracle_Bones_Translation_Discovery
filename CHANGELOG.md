@@ -10,6 +10,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Rare signs and the direction of their strokes
+
+- Added 17 comparisons and 12 revised summaries to the local reader. It now includes 114 passage checks.
+- Tested three reference examples per sign on 112 withheld spellings. The paired search recovered 478 of 631 first choices. Three of four strict matches confused 佑 with 左.
+- Found a weakness in reading joined signs. The learned cut improved ordinary adjacent pairs by 64 correct answers, but got only 19 of 102 labelled multi-character boxes right.
+- Kept movement, hunting and animal-offering comparisons out of the verified translation count. The published interpretation on H10321 is marked as earlier work.
+
+[Research note](docs/rare-signs.md) · [Notebook 44](notebooks/44-rare-signs.ipynb)
+
 ### A familiar numeral checks the model
 
 - Added 24 paired comparisons across two reviews, bringing the reader to 97. H17238 now distinguishes an earlier knee-ailment proposal from suggestions made about other passages.

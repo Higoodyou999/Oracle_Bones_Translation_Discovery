@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### The direction of the short strokes
+
+A search over 6,567 held-out positions found 478 of the 631 known rare signs on the first try. The strict rule made only four calls. Three returned 左 (*zuǒ*) for 佑 (*yòu*). With the same batches and seeds, training without reflection and preserving orientation at evaluation reduced that confusion. On a further 29,356 labelled positions it still accepted 51 wrong matches. The model can help locate comparable images, but an automatic identity assignment would be unreliable.
+
+A separate grammar study recovered 384 of 918 unseen contexts from the exact spelling inventory. When the right word was withheld, the model recovered the activity group for just three of 42 hunting examples. We recorded the earlier proposal on H10321, the weak result on H35986 and the ambiguous animal on H32513. The archive has no newly verified reading from these tests.
+
+[Study](rare-signs.md) · [Notebook 44](../notebooks/44-rare-signs.ipynb) · [Results](../results/V6-rare-signs.json)
+
 ### A repeated neighbor can explain a split
 
 We used six encoders to check whether the divided sign on H17238 behaves differently before an animal term. The model grouped seven of eight examples by the next word. Hiding neighbors and line boundaries left four of eight. A control using 十 (*shí*, ten) placed the cattle split first in 3,148 of 3,150 overlapping selections from just 16 sources. Six selections kept at least seven individual matches in both conditions.

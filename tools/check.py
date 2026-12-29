@@ -1890,6 +1890,11 @@ def main():
     else:
         from neighbor_control import check as check_neighbor_control
     check_neighbor_control()
+    if __package__:
+        from .rare_signs import check as check_rare_signs
+    else:
+        from rare_signs import check as check_rare_signs
+    check_rare_signs()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

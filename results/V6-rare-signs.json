@@ -1,0 +1,687 @@
+{
+  "title": "Rare signs and the direction of their strokes",
+  "scope": "V6 · blind controls and downstream comparisons · 29 December 2026",
+  "status": {
+    "confirmed": 0,
+    "automaticChanges": 0,
+    "comparisonsBefore": 97,
+    "added": 17,
+    "reworded": 12,
+    "comparisons": 114
+  },
+  "search": {
+    "set": {
+      "fit": {
+        "plates": 2778,
+        "groups": 2717,
+        "positions": 8168,
+        "labels": 181
+      },
+      "shot": {
+        "plates": 326,
+        "groups": 325,
+        "positions": 336,
+        "labels": 112
+      },
+      "dev": {
+        "plates": 595,
+        "groups": 569,
+        "positions": 4073,
+        "labels": 428,
+        "positive": 424
+      },
+      "test": {
+        "plates": 970,
+        "groups": 893,
+        "positions": 6567,
+        "labels": 499,
+        "positive": 631
+      },
+      "new": {
+        "plates": 1399,
+        "groups": 1369,
+        "positions": 7752,
+        "labels": 422,
+        "target": 0,
+        "forms": 0,
+        "left": 0,
+        "other": 91
+      },
+      "extra": {
+        "plates": 3250,
+        "groups": 2849,
+        "positions": 29356,
+        "labels": 752,
+        "target": 809,
+        "forms": 110,
+        "left": 8,
+        "other": 418
+      }
+    },
+    "references": 3,
+    "classes": 112,
+    "fit": 181,
+    "neuralSeeds": [
+      3455461,
+      3460938,
+      3466415
+    ],
+    "updates": 2880,
+    "contrast": [
+      0.32,
+      0.61,
+      0.08
+    ],
+    "test": {
+      "draw": [
+        501,
+        585,
+        [
+          95,
+          103,
+          108,
+          111
+        ]
+      ],
+      "rub": [
+        379,
+        511,
+        [
+          70,
+          92,
+          100,
+          105
+        ]
+      ],
+      "min": [
+        396,
+        512,
+        [
+          72,
+          93,
+          98,
+          102
+        ]
+      ],
+      "median": [
+        453,
+        569,
+        [
+          87,
+          102,
+          105,
+          108
+        ]
+      ],
+      "max": [
+        475,
+        581,
+        [
+          81,
+          103,
+          108,
+          110
+        ]
+      ],
+      "center": [
+        487,
+        587,
+        [
+          94,
+          104,
+          108,
+          109
+        ]
+      ],
+      "dual": [
+        478,
+        580,
+        [
+          89,
+          104,
+          107,
+          109
+        ]
+      ],
+      "raw": [
+        93,
+        220,
+        [
+          8,
+          17,
+          23,
+          39
+        ]
+      ]
+    },
+    "direction": {
+      "both_both": {
+        "dev": {
+          "score": 319,
+          "strict": {
+            "accepted": 1,
+            "correct": 1,
+            "wrong": 0,
+            "outside": 0,
+            "left_to_left": 1,
+            "rival_to_left": 0
+          },
+          "ordering": [
+            106,
+            0,
+            170
+          ],
+          "mistakes": 33,
+          "recovered": 5
+        },
+        "test": {
+          "score": 478,
+          "strict": {
+            "accepted": 4,
+            "correct": 1,
+            "wrong": 3,
+            "outside": 3,
+            "left_to_left": 0,
+            "rival_to_left": 3
+          },
+          "ordering": [
+            336,
+            0,
+            630
+          ],
+          "mistakes": 59,
+          "recovered": 10
+        },
+        "new": {
+          "score": null,
+          "strict": {
+            "accepted": 6,
+            "correct": 0,
+            "wrong": 6,
+            "outside": 6,
+            "left_to_left": 0,
+            "rival_to_left": 6
+          },
+          "ordering": null,
+          "mistakes": 85,
+          "recovered": 0
+        },
+        "extra": {
+          "score": 560,
+          "strict": {
+            "accepted": 9,
+            "correct": 2,
+            "wrong": 7,
+            "outside": 7,
+            "left_to_left": 1,
+            "rival_to_left": 7
+          },
+          "ordering": [
+            1654,
+            0,
+            3344
+          ],
+          "mistakes": 390,
+          "recovered": 8
+        }
+      },
+      "both_fixed": {
+        "dev": {
+          "score": 315,
+          "strict": {
+            "accepted": 16,
+            "correct": 16,
+            "wrong": 0,
+            "outside": 0,
+            "left_to_left": 2,
+            "rival_to_left": 0
+          },
+          "ordering": [
+            133,
+            0,
+            170
+          ],
+          "mistakes": 33,
+          "recovered": 5
+        },
+        "test": {
+          "score": 473,
+          "strict": {
+            "accepted": 26,
+            "correct": 24,
+            "wrong": 2,
+            "outside": 2,
+            "left_to_left": 1,
+            "rival_to_left": 0
+          },
+          "ordering": [
+            444,
+            0,
+            630
+          ],
+          "mistakes": 58,
+          "recovered": 10
+        },
+        "new": {
+          "score": null,
+          "strict": {
+            "accepted": 4,
+            "correct": 0,
+            "wrong": 4,
+            "outside": 4,
+            "left_to_left": 0,
+            "rival_to_left": 1
+          },
+          "ordering": null,
+          "mistakes": 80,
+          "recovered": 0
+        },
+        "extra": {
+          "score": 546,
+          "strict": {
+            "accepted": 48,
+            "correct": 21,
+            "wrong": 27,
+            "outside": 27,
+            "left_to_left": 2,
+            "rival_to_left": 2
+          },
+          "ordering": [
+            2613,
+            0,
+            3344
+          ],
+          "mistakes": 376,
+          "recovered": 8
+        }
+      },
+      "fixed_both": {
+        "dev": {
+          "score": 309,
+          "strict": {
+            "accepted": 0,
+            "correct": 0,
+            "wrong": 0,
+            "outside": 0,
+            "left_to_left": 0,
+            "rival_to_left": 0
+          },
+          "ordering": [
+            109,
+            0,
+            170
+          ],
+          "mistakes": 34,
+          "recovered": 5
+        },
+        "test": {
+          "score": 469,
+          "strict": {
+            "accepted": 4,
+            "correct": 2,
+            "wrong": 2,
+            "outside": 2,
+            "left_to_left": 1,
+            "rival_to_left": 2
+          },
+          "ordering": [
+            372,
+            0,
+            630
+          ],
+          "mistakes": 59,
+          "recovered": 10
+        },
+        "new": {
+          "score": null,
+          "strict": {
+            "accepted": 3,
+            "correct": 0,
+            "wrong": 3,
+            "outside": 3,
+            "left_to_left": 0,
+            "rival_to_left": 3
+          },
+          "ordering": null,
+          "mistakes": 85,
+          "recovered": 0
+        },
+        "extra": {
+          "score": 545,
+          "strict": {
+            "accepted": 10,
+            "correct": 4,
+            "wrong": 6,
+            "outside": 6,
+            "left_to_left": 1,
+            "rival_to_left": 6
+          },
+          "ordering": [
+            1679,
+            0,
+            3344
+          ],
+          "mistakes": 395,
+          "recovered": 8
+        }
+      },
+      "fixed_fixed": {
+        "dev": {
+          "score": 292,
+          "strict": {
+            "accepted": 20,
+            "correct": 20,
+            "wrong": 0,
+            "outside": 0,
+            "left_to_left": 2,
+            "rival_to_left": 0
+          },
+          "ordering": [
+            168,
+            0,
+            170
+          ],
+          "mistakes": 30,
+          "recovered": 5
+        },
+        "test": {
+          "score": 438,
+          "strict": {
+            "accepted": 43,
+            "correct": 38,
+            "wrong": 5,
+            "outside": 5,
+            "left_to_left": 3,
+            "rival_to_left": 0
+          },
+          "ordering": [
+            532,
+            0,
+            630
+          ],
+          "mistakes": 52,
+          "recovered": 10
+        },
+        "new": {
+          "score": null,
+          "strict": {
+            "accepted": 7,
+            "correct": 0,
+            "wrong": 7,
+            "outside": 7,
+            "left_to_left": 0,
+            "rival_to_left": 1
+          },
+          "ordering": null,
+          "mistakes": 68,
+          "recovered": 0
+        },
+        "extra": {
+          "score": 502,
+          "strict": {
+            "accepted": 77,
+            "correct": 26,
+            "wrong": 51,
+            "outside": 51,
+            "left_to_left": 2,
+            "rival_to_left": 3
+          },
+          "ordering": [
+            2844,
+            0,
+            3344
+          ],
+          "mistakes": 344,
+          "recovered": 8
+        }
+      }
+    },
+    "reciprocal": {
+      "queries": 336,
+      "labels": 112,
+      "rule": "One query per reference impression, three per label. A mutual top match must retain both orientation rankings, separate drawing and rubbing support. Stronger rules increase abstentions. The panels are the same ones used in the orientation analysis.",
+      "columns": [
+        "accepted",
+        "correct",
+        "wrong",
+        "distinctCorrectLabels"
+      ],
+      "dev": [
+        82,
+        60,
+        22,
+        54
+      ],
+      "test": [
+        82,
+        57,
+        25,
+        51
+      ],
+      "new": [
+        47,
+        0,
+        47,
+        0
+      ],
+      "extra": [
+        78,
+        44,
+        34,
+        40
+      ]
+    },
+    "testLayout": [
+      "top1",
+      "top5",
+      "labelsWithTrueMatchAt1_5_10_25"
+    ],
+    "modeLayout": "Training policy followed by inference policy. Both permits mirrors. Fixed preserves original direction. Ordering gives pairwise wins for the true label, ties and comparisons. Each ordering reuses positions.",
+    "directionSources": {
+      "dev": [
+        5,
+        34
+      ],
+      "test": [
+        10,
+        63
+      ],
+      "new": [
+        0,
+        91
+      ],
+      "extra": [
+        8,
+        418
+      ]
+    },
+    "originalErrors": [
+      "H32398",
+      "H32786",
+      "H33029"
+    ],
+    "overlap": {
+      "screened": 192,
+      "shortlisted": 64,
+      "topFive": 3,
+      "first": 0,
+      "comparisons": 48084,
+      "positionChecks": 298,
+      "contexts": 74,
+      "other": 32,
+      "promoted": 0
+    },
+    "sites": {
+      "H35549": "Damaged edge. Ritual competitors outrank the image choice.",
+      "H32513": "Close parallel has a published pig reading on H32512. Count the shared evidence only once.",
+      "H30953": "Possible joined graph. An image of the whole box gives a weak comparison."
+    },
+    "warning": "Old score and new score are distinct experiments. New supplies only negatives. Extra contains labelled positions on other protected surfaces. Use only as a diagnostic. No human identifications were trained from outside plates."
+  },
+  "grammar": {
+    "groups": {
+      "training": 1983,
+      "development": 407,
+      "held": 998,
+      "interrupted": 83
+    },
+    "trainingPositions": 3264,
+    "labels": 83,
+    "strictNominations": 0,
+    "visibleSeeds": [
+      3187,
+      7193,
+      26009
+    ],
+    "omissionFolds": 4,
+    "animalMaskedRuns": 3,
+    "panels": {
+      "all": {
+        "n": 998,
+        "words": 83,
+        "first": 436,
+        "five": 652,
+        "literal": 379,
+        "ties": 359,
+        "noanimals": 424,
+        "heldRole": 293
+      },
+      "newInput": {
+        "n": 918,
+        "words": 82,
+        "first": 384,
+        "five": 581,
+        "literal": 331,
+        "ties": 333,
+        "noanimals": 372,
+        "heldRole": 274
+      },
+      "newAllInputs": {
+        "n": 761,
+        "words": 81,
+        "first": 304,
+        "five": 474,
+        "literal": 264,
+        "ties": 279,
+        "noanimals": 296,
+        "heldRole": 238
+      },
+      "rare": {
+        "n": 146,
+        "words": 35,
+        "first": 28,
+        "five": 59,
+        "literal": 22,
+        "ties": 64,
+        "noanimals": 29,
+        "heldRole": 36
+      },
+      "sixVerbs": {
+        "n": 42,
+        "words": 6,
+        "first": 16,
+        "five": 21,
+        "literal": 12,
+        "ties": 21,
+        "noanimals": 15,
+        "heldRole": 3
+      },
+      "interrupted": {
+        "n": 83,
+        "words": 40,
+        "first": 29,
+        "five": 51,
+        "literal": 26,
+        "ties": 40,
+        "noanimals": 27,
+        "heldRole": 19
+      }
+    },
+    "deer": {
+      "withModal": {
+        "n": 7,
+        "capture": 7
+      },
+      "anyPreceding": {
+        "n": 28,
+        "capture": 10,
+        "pursuit": 4,
+        "shoot": 1,
+        "other": 13
+      },
+      "family": {
+        "positions": 9,
+        "plates": 8,
+        "earlierUses": 3,
+        "abbreviated": 6,
+        "modelEligible": 4,
+        "partialSources": 6
+      }
+    },
+    "stressOnly": "Panels overlap. The 83 interrupted cases have separate source groups. Class recovery with the answer removed tests contextual transfer. All six hunting verbs belong to the same class, which makes a constant response on just that subset uninformative."
+  },
+  "images": {
+    "isolatedTraining": 10731,
+    "classes": 193,
+    "trainingPairs": 1880,
+    "trainingTall": 1880,
+    "tests": {
+      "one": {
+        "n": 122,
+        "covered": 119,
+        "whole": 107,
+        "drawWhole": 106,
+        "rubWhole": 91
+      },
+      "long": {
+        "n": 593,
+        "two": 16,
+        "strict": 0
+      },
+      "two": {
+        "n": 580,
+        "covered": 578,
+        "two": 567,
+        "strict": 133,
+        "strictExact": 132,
+        "fixed": 407,
+        "learned": 471,
+        "gained": 70,
+        "lost": 6,
+        "detectedExact": 466
+      },
+      "bound": {
+        "n": 102,
+        "covered": 66,
+        "two": 17,
+        "strict": 1,
+        "strictExact": 0,
+        "fixed": 11,
+        "learned": 19,
+        "gained": 11,
+        "lost": 3,
+        "detectedExact": 8
+      }
+    },
+    "stack": {
+      "positions": 36,
+      "plates": 25,
+      "groups": 18,
+      "forced": 28,
+      "bothViews": 19,
+      "strict": 3,
+      "strictGroups": 2,
+      "preselected": 9,
+      "preselectedBoth": 5,
+      "preselectedStrict": 1
+    },
+    "seed": 762991
+  },
+  "edition": {
+    "positions": 14,
+    "participantUses": 7,
+    "participantSources": 5,
+    "divisionConflicts": 1,
+    "remaining": 6
+  }
+}
