@@ -1875,6 +1875,11 @@ def main():
     else:
         from missing_answers import check as check_missing_answers
     check_missing_answers()
+    if __package__:
+        from .earlier_prints import check as check_earlier_prints
+    else:
+        from earlier_prints import check as check_earlier_prints
+    check_earlier_prints()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

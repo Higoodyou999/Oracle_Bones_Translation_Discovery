@@ -1,0 +1,226 @@
+{
+  "title": "Locating a sign on an earlier print",
+  "scope": "Aggregate counts from two early volumes. A match with another print adds no independent bone. The known checks cover locations, not vocabulary accuracy.",
+  "summary": {
+    "all": {
+      "n": 320,
+      "groups": 270,
+      "plates": 285,
+      "families": 151,
+      "lines": 312,
+      "eight": 5,
+      "different": 4,
+      "agreement": 95,
+      "exact": 0,
+      "five": 0
+    },
+    "long": {
+      "n": 233,
+      "groups": 188,
+      "plates": 203,
+      "families": 106,
+      "lines": 225,
+      "eight": 4,
+      "different": 4,
+      "agreement": 62,
+      "exact": 0,
+      "five": 0
+    }
+  },
+  "previous": {
+    "all": {
+      "n": 333,
+      "groups": 282,
+      "plates": 298,
+      "families": 159,
+      "lines": 325,
+      "eight": 5,
+      "different": 4,
+      "agreement": 99,
+      "exact": 0,
+      "five": 0
+    },
+    "long": {
+      "n": 243,
+      "groups": 197,
+      "plates": 213,
+      "families": 114,
+      "lines": 235,
+      "eight": 4,
+      "different": 4,
+      "agreement": 65,
+      "exact": 0,
+      "five": 0
+    }
+  },
+  "counts": {
+    "prior": 4,
+    "debate": 2,
+    "caution": 2,
+    "role": 3,
+    "review": 2
+  },
+  "discoveryClaims": 0,
+  "control": {
+    "plates": 4700,
+    "tested": 4700,
+    "foil": 3129,
+    "counts": {
+      "opaque": 132,
+      "single": 1572,
+      "identical": 1291,
+      "no frame": 2914,
+      "compatible": 82,
+      "different": 199,
+      "several": 82
+    },
+    "control": {
+      "opaque": 51,
+      "no frame": 2843,
+      "single": 225,
+      "changed": 119,
+      "sameWord": 106,
+      "several": 10
+    }
+  },
+  "flags": {
+    "n": 333,
+    "plates": 225,
+    "counts": {
+      "no index": 80,
+      "no frame": 171,
+      "missing side": 8,
+      "opaque": 44,
+      "several": 11,
+      "single": 8,
+      "too short": 11
+    }
+  },
+  "editions": {
+    "known": {
+      "listed": 14,
+      "other": 70,
+      "otherPlaced": 0,
+      "otherThree": 2,
+      "otherVisible": 1,
+      "otherInspect": 0,
+      "ref": 14,
+      "refPlaced": 14,
+      "refThree": 14,
+      "refVisible": 13,
+      "refInspect": 13
+    },
+    "linked": {
+      "listed": 17,
+      "other": 85,
+      "otherPlaced": 0,
+      "otherThree": 11,
+      "otherVisible": 4,
+      "otherInspect": 0,
+      "ref": 17,
+      "refPlaced": 16,
+      "refThree": 17,
+      "refVisible": 13,
+      "refInspect": 13
+    },
+    "upper": {
+      "listed": 34,
+      "other": 160,
+      "otherPlaced": 0,
+      "otherThree": 16,
+      "otherVisible": 3,
+      "otherInspect": 0,
+      "ref": 32,
+      "refPlaced": 32,
+      "refThree": 32,
+      "refVisible": 29,
+      "refInspect": 29
+    }
+  },
+  "combined": {
+    "listed": 51,
+    "ref": 49,
+    "refPlaced": 48,
+    "refInspect": 42,
+    "other": 245,
+    "otherVisible": 7,
+    "otherThree": 27,
+    "otherInspect": 0
+  },
+  "books": {
+    "lower": {
+      "searched": 333,
+      "placed": 28,
+      "kept": 14
+    },
+    "upper": {
+      "searched": 333,
+      "placed": 7,
+      "kept": 3
+    },
+    "both": {
+      "searched": 333,
+      "placed": 33,
+      "kept": 17
+    },
+    "upperPages": 68,
+    "lowerPages": 88
+  },
+  "openObjects": 16,
+  "examples": 8,
+  "represented": 7,
+  "settings": {
+    "angles": [
+      -8,
+      -6,
+      -4,
+      -2,
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    "scales": [
+      0.5,
+      1,
+      2
+    ],
+    "comparePages": 6,
+    "firstMinimum": 0.18,
+    "required": 3,
+    "gap": 0.05,
+    "innerMinimum": 0.25,
+    "fullSign": 0.15,
+    "third": 0.12,
+    "minimumInkRatio": 0.13
+  },
+  "upperCoverage": {
+    "indexed": 36,
+    "outside": 2,
+    "noAnchors": 2,
+    "searched": 32
+  },
+  "descriptive": "We inspected examples while choosing the ink criteria. Results describe review coverage on this collection. The unselected sheets were not independently certified as negatives.",
+  "sameSource": [
+    {
+      "source": "H31981",
+      "volume": "upper",
+      "page": 48,
+      "anchors": 28,
+      "near": 18,
+      "disjoint": 17,
+      "visible": false
+    },
+    {
+      "source": "H31981",
+      "volume": "lower",
+      "page": 56,
+      "anchors": 28,
+      "near": 7,
+      "disjoint": 7,
+      "visible": true
+    }
+  ],
+  "sourceVotesAdded": 0
+}

@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Locating a sign on an earlier print](earlier-prints.md) follows two fragments of H31981 and explains how the reader checks for earlier interpretations before treating a blank label as a discovery lead.
+
 [When the answer is missing](missing-answers.md) compares real training omissions with hiding an answer at ranking time and examines the extra mark on H784.
 
 [When the outline matches](when-outlines-match.md) traces the errors behind three apparent matches to 宜 (*yí*) and measures the cost of stricter checks.

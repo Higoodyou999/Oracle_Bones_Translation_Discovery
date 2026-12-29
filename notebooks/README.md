@@ -48,6 +48,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [38 · Independent examples](38-independent-examples.ipynb) | Inspect [the HD267 correction](../docs/independent-examples.md), compare reference budgets and replay the [H5280 evidence counts](../results/V6-independent-examples.json). |
 | [39 · When the outline matches](39-when-outlines-match.ipynb) | Compare [the original and retrained image tests](../docs/when-outlines-match.md) and audit [missing references](../results/V6-when-outlines-match.json). |
 | [40 · When the answer is missing](40-missing-answers.ipynb) | Rebuild [paired gains and losses](../docs/missing-answers.md) and check [other spellings](../results/V6-missing-answers.json). |
+| [41 · Locating a sign on an earlier print](41-earlier-prints.ipynb) | Compare [two pieces of H31981](../docs/earlier-prints.md) and reconstruct the [location and ink checks](../results/V6-earlier-prints.json). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

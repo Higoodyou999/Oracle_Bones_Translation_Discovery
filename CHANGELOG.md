@@ -10,6 +10,13 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Reading an earlier print
+
+- Separated finding a plate from seeing the disputed sign. Of 49 searchable known locations, 48 aligned correctly and 42 retained enough detail to inspect.
+- Added eight historical views to the reader and reviewed 13 uses. Four already had published interpretations, two have competing readings and seven remain on hold. The next search starts with 320 positions on 285 plates. No new translation was confirmed.
+
+[Research note](docs/earlier-prints.md) · [Notebook 41](notebooks/41-earlier-prints.ipynb)
+
 ### When the answer is missing
 
 - Trained new text models without individual spellings and checked the substitutions against paired images. The first-choice rule recovered 81 of 432 known positions on the revised test. On 959 other positions it recovered 194 and left 765 open.

@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Checking the exact position on the sheet
+
+The H31981 copy with the strongest surrounding match left the disputed sign outside the printed fragment. The other copy preserved it. Across 333 research positions we found 33 plausible placements and retained 17 for visual review. Reprints supplied no new witnesses. Checking previous interpretations also caught a mismatch on H13359. The dictionary already covered 大驟風 (*dà zhòu fēng*, a violent gust) while the research pool still included the middle sign.
+
+[Study](earlier-prints.md) · [Notebook 41](../notebooks/41-earlier-prints.ipynb) · [Results](../results/V6-earlier-prints.json)
+
 ### V6 · Withholding the right word
 
 The text model changed its substitute on 187 of 432 controls when the correct spelling was removed from training instead of being hidden only at scoring. Agreement with the images rejected many guesses. In the second panel it still admitted 射 (*shè*) in place of 彘 (*zhì*) on H15942 when the model could no longer choose 彘. Four out of 68 rare positions passed correctly with the answer available.
