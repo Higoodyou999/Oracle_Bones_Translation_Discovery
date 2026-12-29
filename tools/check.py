@@ -1925,6 +1925,11 @@ def main():
     else:
         from clause_and_form import check as check_form
     check_form()
+    if __package__:
+        from .independent_comparisons import check as check_groups
+    else:
+        from independent_comparisons import check as check_groups
+    check_groups()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

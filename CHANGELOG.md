@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Checking a word across several inscriptions
+
+- Added a search for other examples without supplying the sign label. The separate test rose from 208 to 346 correct first choices out of 1,079.
+- Added an eight-source check that removes each source in turn. It accepted 130 queries and got the full group and word right on 113. None of the 289 rare queries passed.
+- Compared the six-spoked sign with an early rubbing of H34622. Held H313 because eight images supplied only two neighboring role patterns.
+
+[Study](docs/independent-comparisons.md) · [Notebook 51](notebooks/51-independent-comparisons.ipynb)
+
 ### Reading a sign in its sentence
 
 - Added clause comparisons to the paired images. Recovered 280 of 509 unfamiliar known signs, up from 266. A separate test improved from 166 to 183 of 368.

@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+### Independent comparisons
+
+The multi-passage test gained 161 correct answers and lost 23 out of 1,079 separate source groups. The stricter rule accepted 130 cases. Sixteen had the correct group but the wrong answer. One more group mixed different signs.
+
+**New words** · Only H313 reached eight sources among 1,536 open positions. Seven shared the same following word. The proposed 佑 (*yòu*) also repeated a visible neighbor on two objects. No new translation passed. A related mark on H34623 already has an indexed interpretation as 燎 (*liáo*).
+
+[Source checks](independent-comparisons.md) · [Notebook 51](../notebooks/51-independent-comparisons.ipynb)
+
 ### A short note and a failed ritual comparison
 
 The disputed mark after 二 on H14049 resembles 告 (*gào*) in separate notes on other objects. Among 125 main-text controls, the two-view check picked all 11 examples of 告 and two other signs. An earlier transcription already separates 二告. We retain the finding as a boundary correction.

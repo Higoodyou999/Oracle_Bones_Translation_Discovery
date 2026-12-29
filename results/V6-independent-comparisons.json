@@ -1,0 +1,1054 @@
+{
+  "title": "Comparing several inscriptions without a supplied match",
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "plan": {
+    "train": {
+      "rows": 1364,
+      "groups": 295,
+      "primary": 295,
+      "missing": 46
+    },
+    "gate": {
+      "rows": 904,
+      "groups": 184,
+      "primary": 184,
+      "missing": 42
+    },
+    "test": {
+      "rows": 6207,
+      "groups": 1258,
+      "primary": 1258,
+      "missing": 240
+    },
+    "transfer": {
+      "rows": 5838,
+      "groups": 1079,
+      "primary": 1079,
+      "missing": 193
+    }
+  },
+  "cutoffs": {
+    "paired": {
+      "utility": {
+        "cut": 0.995,
+        "others": 2
+      },
+      "stable": {
+        "cut": 0.999,
+        "others": 7
+      }
+    },
+    "rubbing": {
+      "utility": {
+        "cut": 0.995,
+        "others": 2
+      },
+      "stable": {
+        "cut": 0.9999,
+        "others": 7
+      }
+    }
+  },
+  "training": {
+    "words": 278,
+    "clauses": 15390,
+    "groups": 3092,
+    "links": 16368,
+    "visual": 8064,
+    "visualWords": 179
+  },
+  "runs": {
+    "test": {
+      "paired": {
+        "pair": {
+          "n": 1258,
+          "pre": 314,
+          "post": 455,
+          "won": 160,
+          "lost": 19,
+          "used": 832,
+          "wrong": 82
+        },
+        "diff": {
+          "before": 455,
+          "after": 459,
+          "gained": 61,
+          "lost": 57
+        },
+        "utility": {
+          "all": {
+            "n": 1258,
+            "pre": 314,
+            "post": 459,
+            "won": 165,
+            "lost": 20,
+            "used": 563,
+            "rightGroup": 515,
+            "rightWord": 386,
+            "rightBoth": 380,
+            "priorFive": 597,
+            "afterFive": 693
+          },
+          "rare": {
+            "n": 291,
+            "pre": 39,
+            "post": 40,
+            "won": 3,
+            "lost": 2,
+            "used": 38,
+            "rightGroup": 21,
+            "rightWord": 6,
+            "rightBoth": 5,
+            "priorFive": 100,
+            "afterFive": 104
+          },
+          "newLabel": {
+            "n": 393,
+            "pre": 26,
+            "post": 25,
+            "won": 1,
+            "lost": 2,
+            "used": 25,
+            "rightGroup": 5,
+            "rightWord": 2,
+            "rightBoth": 1,
+            "priorFive": 56,
+            "afterFive": 56
+          },
+          "long": {
+            "n": 193,
+            "pre": 54,
+            "post": 64,
+            "won": 12,
+            "lost": 2,
+            "used": 72,
+            "rightGroup": 61,
+            "rightWord": 47,
+            "rightBoth": 45,
+            "priorFive": 97,
+            "afterFive": 103
+          },
+          "noWord": {
+            "n": 240,
+            "pre": 0,
+            "post": 0,
+            "won": 0,
+            "lost": 0,
+            "used": 10,
+            "rightGroup": 1,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 0,
+            "afterFive": 0
+          },
+          "lexical": {
+            "n": 254,
+            "pre": 65,
+            "post": 124,
+            "won": 60,
+            "lost": 1,
+            "used": 117,
+            "rightGroup": 111,
+            "rightWord": 104,
+            "rightBoth": 103,
+            "priorFive": 124,
+            "afterFive": 157
+          },
+          "nonoverlap": {
+            "n": 67,
+            "pre": 17,
+            "post": 35,
+            "won": 20,
+            "lost": 2,
+            "used": 67,
+            "rightGroup": 56,
+            "rightWord": 35,
+            "rightBoth": 35,
+            "priorFive": 40,
+            "afterFive": 48
+          }
+        },
+        "stable": {
+          "all": {
+            "n": 1258,
+            "pre": 314,
+            "post": 372,
+            "won": 59,
+            "lost": 1,
+            "used": 174,
+            "rightGroup": 173,
+            "rightWord": 169,
+            "rightBoth": 169,
+            "priorFive": 597,
+            "afterFive": 623
+          },
+          "rare": {
+            "n": 291,
+            "pre": 39,
+            "post": 39,
+            "won": 0,
+            "lost": 0,
+            "used": 1,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 100,
+            "afterFive": 100
+          },
+          "newLabel": {
+            "n": 393,
+            "pre": 26,
+            "post": 26,
+            "won": 0,
+            "lost": 0,
+            "used": 1,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 56,
+            "afterFive": 56
+          },
+          "long": {
+            "n": 193,
+            "pre": 54,
+            "post": 57,
+            "won": 3,
+            "lost": 0,
+            "used": 12,
+            "rightGroup": 12,
+            "rightWord": 12,
+            "rightBoth": 12,
+            "priorFive": 97,
+            "afterFive": 99
+          },
+          "noWord": {
+            "n": 240,
+            "pre": 0,
+            "post": 0,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 0,
+            "afterFive": 0
+          },
+          "lexical": {
+            "n": 254,
+            "pre": 65,
+            "post": 81,
+            "won": 16,
+            "lost": 0,
+            "used": 26,
+            "rightGroup": 26,
+            "rightWord": 26,
+            "rightBoth": 26,
+            "priorFive": 124,
+            "afterFive": 132
+          },
+          "nonoverlap": {
+            "n": 20,
+            "pre": 9,
+            "post": 18,
+            "won": 9,
+            "lost": 0,
+            "used": 20,
+            "rightGroup": 19,
+            "rightWord": 18,
+            "rightBoth": 18,
+            "priorFive": 16,
+            "afterFive": 18
+          }
+        },
+        "reuse": {
+          "slots": 1907,
+          "groups": 645,
+          "spellings": 36
+        },
+        "errors": {
+          "incorrectSet": 1,
+          "wrongWordWithCorrectSet": 4
+        }
+      },
+      "rubbing": {
+        "pair": {
+          "n": 1258,
+          "pre": 314,
+          "post": 413,
+          "won": 114,
+          "lost": 15,
+          "used": 744,
+          "wrong": 102
+        },
+        "diff": {
+          "before": 413,
+          "after": 407,
+          "gained": 58,
+          "lost": 64
+        },
+        "utility": {
+          "all": {
+            "n": 1258,
+            "pre": 314,
+            "post": 407,
+            "won": 104,
+            "lost": 11,
+            "used": 422,
+            "rightGroup": 391,
+            "rightWord": 297,
+            "rightBoth": 292,
+            "priorFive": 597,
+            "afterFive": 653
+          },
+          "rare": {
+            "n": 291,
+            "pre": 39,
+            "post": 37,
+            "won": 1,
+            "lost": 3,
+            "used": 21,
+            "rightGroup": 9,
+            "rightWord": 5,
+            "rightBoth": 5,
+            "priorFive": 100,
+            "afterFive": 99
+          },
+          "newLabel": {
+            "n": 393,
+            "pre": 26,
+            "post": 25,
+            "won": 0,
+            "lost": 1,
+            "used": 16,
+            "rightGroup": 3,
+            "rightWord": 2,
+            "rightBoth": 2,
+            "priorFive": 56,
+            "afterFive": 55
+          },
+          "long": {
+            "n": 193,
+            "pre": 54,
+            "post": 59,
+            "won": 8,
+            "lost": 3,
+            "used": 56,
+            "rightGroup": 49,
+            "rightWord": 38,
+            "rightBoth": 36,
+            "priorFive": 97,
+            "afterFive": 102
+          },
+          "noWord": {
+            "n": 240,
+            "pre": 0,
+            "post": 0,
+            "won": 0,
+            "lost": 0,
+            "used": 7,
+            "rightGroup": 1,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 0,
+            "afterFive": 0
+          },
+          "lexical": {
+            "n": 254,
+            "pre": 65,
+            "post": 100,
+            "won": 35,
+            "lost": 0,
+            "used": 79,
+            "rightGroup": 76,
+            "rightWord": 69,
+            "rightBoth": 69,
+            "priorFive": 124,
+            "afterFive": 141
+          },
+          "nonoverlap": {
+            "n": 68,
+            "pre": 24,
+            "post": 40,
+            "won": 18,
+            "lost": 2,
+            "used": 68,
+            "rightGroup": 60,
+            "rightWord": 40,
+            "rightBoth": 40,
+            "priorFive": 45,
+            "afterFive": 56
+          }
+        },
+        "stable": {
+          "all": {
+            "n": 1258,
+            "pre": 314,
+            "post": 326,
+            "won": 12,
+            "lost": 0,
+            "used": 78,
+            "rightGroup": 78,
+            "rightWord": 78,
+            "rightBoth": 78,
+            "priorFive": 597,
+            "afterFive": 602
+          },
+          "rare": {
+            "n": 291,
+            "pre": 39,
+            "post": 39,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 100,
+            "afterFive": 100
+          },
+          "newLabel": {
+            "n": 393,
+            "pre": 26,
+            "post": 26,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 56,
+            "afterFive": 56
+          },
+          "long": {
+            "n": 193,
+            "pre": 54,
+            "post": 55,
+            "won": 1,
+            "lost": 0,
+            "used": 3,
+            "rightGroup": 3,
+            "rightWord": 3,
+            "rightBoth": 3,
+            "priorFive": 97,
+            "afterFive": 97
+          },
+          "noWord": {
+            "n": 240,
+            "pre": 0,
+            "post": 0,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 0,
+            "afterFive": 0
+          },
+          "lexical": {
+            "n": 254,
+            "pre": 65,
+            "post": 65,
+            "won": 0,
+            "lost": 0,
+            "used": 5,
+            "rightGroup": 5,
+            "rightWord": 5,
+            "rightBoth": 5,
+            "priorFive": 124,
+            "afterFive": 124
+          },
+          "nonoverlap": {
+            "n": 15,
+            "pre": 14,
+            "post": 15,
+            "won": 1,
+            "lost": 0,
+            "used": 15,
+            "rightGroup": 15,
+            "rightWord": 15,
+            "rightBoth": 15,
+            "priorFive": 15,
+            "afterFive": 15
+          }
+        },
+        "reuse": {
+          "slots": 819,
+          "groups": 367,
+          "spellings": 19
+        },
+        "errors": {
+          "incorrectSet": 0,
+          "wrongWordWithCorrectSet": 0
+        }
+      }
+    },
+    "transfer": {
+      "paired": {
+        "pair": {
+          "n": 1079,
+          "pre": 208,
+          "post": 304,
+          "won": 121,
+          "lost": 25,
+          "used": 747,
+          "wrong": 60
+        },
+        "diff": {
+          "before": 304,
+          "after": 346,
+          "gained": 90,
+          "lost": 48
+        },
+        "utility": {
+          "all": {
+            "n": 1079,
+            "pre": 208,
+            "post": 346,
+            "won": 161,
+            "lost": 23,
+            "used": 505,
+            "rightGroup": 478,
+            "rightWord": 290,
+            "rightBoth": 288,
+            "priorFive": 464,
+            "afterFive": 591
+          },
+          "rare": {
+            "n": 289,
+            "pre": 50,
+            "post": 56,
+            "won": 10,
+            "lost": 4,
+            "used": 86,
+            "rightGroup": 75,
+            "rightWord": 32,
+            "rightBoth": 31,
+            "priorFive": 93,
+            "afterFive": 114
+          },
+          "newLabel": {
+            "n": 326,
+            "pre": 19,
+            "post": 16,
+            "won": 0,
+            "lost": 3,
+            "used": 31,
+            "rightGroup": 19,
+            "rightWord": 5,
+            "rightBoth": 4,
+            "priorFive": 35,
+            "afterFive": 38
+          },
+          "long": {
+            "n": 164,
+            "pre": 20,
+            "post": 23,
+            "won": 7,
+            "lost": 4,
+            "used": 44,
+            "rightGroup": 42,
+            "rightWord": 18,
+            "rightBoth": 17,
+            "priorFive": 44,
+            "afterFive": 57
+          },
+          "noWord": {
+            "n": 193,
+            "pre": 0,
+            "post": 0,
+            "won": 0,
+            "lost": 0,
+            "used": 8,
+            "rightGroup": 4,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 0,
+            "afterFive": 0
+          },
+          "lexical": {
+            "n": 191,
+            "pre": 27,
+            "post": 74,
+            "won": 50,
+            "lost": 3,
+            "used": 94,
+            "rightGroup": 92,
+            "rightWord": 67,
+            "rightBoth": 67,
+            "priorFive": 70,
+            "afterFive": 102
+          },
+          "nonoverlap": {
+            "n": 57,
+            "pre": 14,
+            "post": 27,
+            "won": 16,
+            "lost": 3,
+            "used": 57,
+            "rightGroup": 48,
+            "rightWord": 27,
+            "rightBoth": 26,
+            "priorFive": 30,
+            "afterFive": 41
+          }
+        },
+        "stable": {
+          "all": {
+            "n": 1079,
+            "pre": 208,
+            "post": 266,
+            "won": 59,
+            "lost": 1,
+            "used": 130,
+            "rightGroup": 129,
+            "rightWord": 113,
+            "rightBoth": 113,
+            "priorFive": 464,
+            "afterFive": 498
+          },
+          "rare": {
+            "n": 289,
+            "pre": 50,
+            "post": 50,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 93,
+            "afterFive": 93
+          },
+          "newLabel": {
+            "n": 326,
+            "pre": 19,
+            "post": 19,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 35,
+            "afterFive": 35
+          },
+          "long": {
+            "n": 164,
+            "pre": 20,
+            "post": 22,
+            "won": 2,
+            "lost": 0,
+            "used": 5,
+            "rightGroup": 5,
+            "rightWord": 3,
+            "rightBoth": 3,
+            "priorFive": 44,
+            "afterFive": 45
+          },
+          "noWord": {
+            "n": 193,
+            "pre": 0,
+            "post": 0,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 0,
+            "afterFive": 0
+          },
+          "lexical": {
+            "n": 191,
+            "pre": 27,
+            "post": 49,
+            "won": 22,
+            "lost": 0,
+            "used": 28,
+            "rightGroup": 28,
+            "rightWord": 27,
+            "rightBoth": 27,
+            "priorFive": 70,
+            "afterFive": 81
+          },
+          "nonoverlap": {
+            "n": 17,
+            "pre": 3,
+            "post": 11,
+            "won": 8,
+            "lost": 0,
+            "used": 17,
+            "rightGroup": 16,
+            "rightWord": 11,
+            "rightBoth": 11,
+            "priorFive": 10,
+            "afterFive": 17
+          }
+        },
+        "reuse": {
+          "slots": 1420,
+          "groups": 478,
+          "spellings": 30
+        },
+        "errors": {
+          "incorrectSet": 1,
+          "wrongWordWithCorrectSet": 16
+        }
+      },
+      "rubbing": {
+        "pair": {
+          "n": 1079,
+          "pre": 208,
+          "post": 287,
+          "won": 93,
+          "lost": 14,
+          "used": 653,
+          "wrong": 83
+        },
+        "diff": {
+          "before": 287,
+          "after": 316,
+          "gained": 74,
+          "lost": 45
+        },
+        "utility": {
+          "all": {
+            "n": 1079,
+            "pre": 208,
+            "post": 316,
+            "won": 119,
+            "lost": 11,
+            "used": 372,
+            "rightGroup": 350,
+            "rightWord": 231,
+            "rightBoth": 228,
+            "priorFive": 464,
+            "afterFive": 550
+          },
+          "rare": {
+            "n": 289,
+            "pre": 50,
+            "post": 54,
+            "won": 6,
+            "lost": 2,
+            "used": 52,
+            "rightGroup": 45,
+            "rightWord": 26,
+            "rightBoth": 26,
+            "priorFive": 93,
+            "afterFive": 101
+          },
+          "newLabel": {
+            "n": 326,
+            "pre": 19,
+            "post": 17,
+            "won": 0,
+            "lost": 2,
+            "used": 18,
+            "rightGroup": 9,
+            "rightWord": 3,
+            "rightBoth": 3,
+            "priorFive": 35,
+            "afterFive": 34
+          },
+          "long": {
+            "n": 164,
+            "pre": 20,
+            "post": 26,
+            "won": 7,
+            "lost": 1,
+            "used": 32,
+            "rightGroup": 29,
+            "rightWord": 15,
+            "rightBoth": 15,
+            "priorFive": 44,
+            "afterFive": 52
+          },
+          "noWord": {
+            "n": 193,
+            "pre": 0,
+            "post": 0,
+            "won": 0,
+            "lost": 0,
+            "used": 5,
+            "rightGroup": 1,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 0,
+            "afterFive": 0
+          },
+          "lexical": {
+            "n": 191,
+            "pre": 27,
+            "post": 68,
+            "won": 41,
+            "lost": 0,
+            "used": 80,
+            "rightGroup": 80,
+            "rightWord": 57,
+            "rightBoth": 57,
+            "priorFive": 70,
+            "afterFive": 95
+          },
+          "nonoverlap": {
+            "n": 49,
+            "pre": 7,
+            "post": 20,
+            "won": 14,
+            "lost": 1,
+            "used": 49,
+            "rightGroup": 43,
+            "rightWord": 20,
+            "rightBoth": 19,
+            "priorFive": 20,
+            "afterFive": 38
+          }
+        },
+        "stable": {
+          "all": {
+            "n": 1079,
+            "pre": 208,
+            "post": 219,
+            "won": 11,
+            "lost": 0,
+            "used": 37,
+            "rightGroup": 37,
+            "rightWord": 37,
+            "rightBoth": 37,
+            "priorFive": 464,
+            "afterFive": 468
+          },
+          "rare": {
+            "n": 289,
+            "pre": 50,
+            "post": 50,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 93,
+            "afterFive": 93
+          },
+          "newLabel": {
+            "n": 326,
+            "pre": 19,
+            "post": 19,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 35,
+            "afterFive": 35
+          },
+          "long": {
+            "n": 164,
+            "pre": 20,
+            "post": 20,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 44,
+            "afterFive": 44
+          },
+          "noWord": {
+            "n": 193,
+            "pre": 0,
+            "post": 0,
+            "won": 0,
+            "lost": 0,
+            "used": 0,
+            "rightGroup": 0,
+            "rightWord": 0,
+            "rightBoth": 0,
+            "priorFive": 0,
+            "afterFive": 0
+          },
+          "lexical": {
+            "n": 191,
+            "pre": 27,
+            "post": 31,
+            "won": 4,
+            "lost": 0,
+            "used": 4,
+            "rightGroup": 4,
+            "rightWord": 4,
+            "rightBoth": 4,
+            "priorFive": 70,
+            "afterFive": 71
+          },
+          "nonoverlap": {
+            "n": 11,
+            "pre": 8,
+            "post": 11,
+            "won": 3,
+            "lost": 0,
+            "used": 11,
+            "rightGroup": 11,
+            "rightWord": 11,
+            "rightBoth": 11,
+            "priorFive": 11,
+            "afterFive": 11
+          }
+        },
+        "reuse": {
+          "slots": 404,
+          "groups": 200,
+          "spellings": 11
+        },
+        "errors": {
+          "incorrectSet": 0,
+          "wrongWordWithCorrectSet": 0
+        }
+      }
+    }
+  },
+  "open": {
+    "positions": 1536,
+    "sources": 1043,
+    "blocked": {
+      "text": 914,
+      "position": 200,
+      "earlier": 38,
+      "weak_final": 83
+    },
+    "prescreen": 160,
+    "rows": {
+      "paired": {
+        "reach": {
+          "three": 352,
+          "five": 181,
+          "eight": 44,
+          "stable": 40,
+          "screen": 0,
+          "sources": 34,
+          "largest": 11
+        },
+        "utility": {
+          "three": 259,
+          "five": 70,
+          "eight": 15,
+          "stable": 13,
+          "screen": 0,
+          "sources": 12,
+          "largest": 10
+        },
+        "tight": {
+          "three": 140,
+          "five": 22,
+          "eight": 1,
+          "stable": 0,
+          "screen": 0,
+          "sources": 0,
+          "largest": 8
+        }
+      },
+      "rubbing": {
+        "reach": {
+          "three": 172,
+          "five": 81,
+          "eight": 26,
+          "stable": 26,
+          "screen": 0,
+          "sources": 24,
+          "largest": 11
+        },
+        "utility": {
+          "three": 101,
+          "five": 41,
+          "eight": 12,
+          "stable": 10,
+          "screen": 0,
+          "sources": 9,
+          "largest": 9
+        },
+        "tight": {
+          "three": 23,
+          "five": 6,
+          "eight": 0,
+          "stable": 0,
+          "screen": 0,
+          "sources": 0,
+          "largest": 6
+        }
+      }
+    }
+  },
+  "cases": {
+    "H313": {
+      "plates": [
+        "H313",
+        "H14940",
+        "H32248",
+        "H32751",
+        "H32508",
+        "H32480",
+        "H32421",
+        "H32670"
+      ],
+      "strict": 8,
+      "rub": 3,
+      "frameTypes": 2,
+      "steady": true,
+      "inspection": "strict"
+    },
+    "H32673": {
+      "plates": [
+        "H32673",
+        "H32645",
+        "H30940",
+        "H30333"
+      ],
+      "strict": 3,
+      "rub": 2,
+      "frameTypes": 4,
+      "steady": true,
+      "inspection": "broad"
+    },
+    "H35399": {
+      "plates": [
+        "H35399",
+        "H35757",
+        "H35413",
+        "H35398",
+        "H35911",
+        "H35645"
+      ],
+      "strict": 3,
+      "rub": 2,
+      "frameTypes": 3,
+      "steady": true,
+      "inspection": "broad"
+    },
+    "H32742": {
+      "plates": [
+        "H32742",
+        "H32673"
+      ],
+      "strict": 2,
+      "rub": 1,
+      "frameTypes": 2,
+      "steady": false,
+      "inspection": "strict"
+    },
+    "H4493": {
+      "plates": [
+        "H4493"
+      ],
+      "strict": 1,
+      "rub": 1,
+      "frameTypes": 1,
+      "steady": false,
+      "inspection": "strict"
+    }
+  },
+  "confirmed": 0
+}
