@@ -1880,6 +1880,11 @@ def main():
     else:
         from earlier_prints import check as check_earlier_prints
     check_earlier_prints()
+    if __package__:
+        from .two_dates import check as check_two_dates
+    else:
+        from two_dates import check as check_two_dates
+    check_two_dates()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

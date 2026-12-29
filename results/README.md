@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Two dates on H30732](V6-two-dates.json) · [Study](../docs/two-dates.md) · [Notebook 42](../notebooks/42-two-dates.ipynb). The layout panels overlap. The role matrices count held-out examples by reference row and predicted column.
+
 [Locating a sign on an earlier print](V6-earlier-prints.json) · [Study](../docs/earlier-prints.md) · [Notebook 41](../notebooks/41-earlier-prints.ipynb). Placement and visible ink are measured separately. The earlier text and image predictions are unchanged.
 
 [When the answer is missing](V6-missing-answers.json) · [Study](../docs/missing-answers.md) · [Notebook 40](../notebooks/40-missing-answers.ipynb)

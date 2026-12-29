@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Pairing repeated endings with dated openings
+
+Two readings of H30732 place 歲 (*suì*) under different dates. The five directional models favored the archived pairing on all 1,280 small shifts of the boxes. Those shifts represent a single inscription. Only two reserved comparisons had the closest matching structure. We preserved the disagreement in the reader.
+
+A separate context model matched the broad role of 71 out of 125 held-out spellings, including only three of 13 names. The stricter action and object check retained six calls. Five matched the reference role. That left 53 of the 58 reference actions and objects unrecovered.
+
+[Study](two-dates.md) · [Notebook 42](../notebooks/42-two-dates.ipynb) · [Results](../results/V6-two-dates.json)
+
 ### V6 · Checking the exact position on the sheet
 
 The H31981 copy with the strongest surrounding match left the disputed sign outside the printed fragment. The other copy preserved it. Across 333 research positions we found 33 plausible placements and retained 17 for visual review. Reprints supplied no new witnesses. Checking previous interpretations also caught a mismatch on H13359. The dictionary already covered 大驟風 (*dà zhòu fēng*, a violent gust) while the research pool still included the middle sign.

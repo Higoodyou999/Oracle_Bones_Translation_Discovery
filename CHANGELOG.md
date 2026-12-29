@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Two dates on one bone
+
+- Added a switch between the two readings of H30732. The layout supports placing 歲 (*suì*) under 丁卯 (*dīngmǎo*). The other sign remains open.
+- Recovered ten assignments and lost one against a center-distance rule on 469 difficult pairs. The comparison starts with two known openings and two possible continuations.
+- Kept 45 positions with earlier readings or unresolved evidence out of the discovery rankings. The active pool contains 275 positions on 247 plates. No new translation was confirmed.
+
+[Research note](docs/two-dates.md) · [Notebook 42](notebooks/42-two-dates.ipynb)
+
 ### Reading an earlier print
 
 - Separated finding a plate from seeing the disputed sign. Of 49 searchable known locations, 48 aligned correctly and 42 retained enough detail to inspect.
