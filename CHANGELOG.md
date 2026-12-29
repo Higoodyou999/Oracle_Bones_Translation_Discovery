@@ -10,6 +10,12 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### When the outline matches
+
+- Retrained the 宜 (*yí*) image check using its earlier errors. Across the same test panels, false matches fell from 93 to 7 out of 13,528 alternatives. Known examples recovered fell from 37 to 36 out of 47.
+- Reduced false matches when the correct reference was missing from 14 to 2 on 905 additional examples. Kept the remaining errors in the results.
+- Added 15 passage checks and separated two possible names from ordinary vocabulary. No new reading was confirmed. [Study](docs/when-outlines-match.md) · [Notebook 39](notebooks/39-when-outlines-match.ipynb)
+
 ### Independent examples
 
 - Separated 50 positions on 35 plates from discovery review. The older pig hypothesis on HD267 now carries a reference to an earlier ewe reading.

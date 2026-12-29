@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[When the outline matches](when-outlines-match.md) traces the errors behind three apparent matches to 宜 (*yí*) and measures the cost of stricter checks.
+
 [Independent examples](independent-examples.md) separates prior readings from missing labels and tests whether different sets of bones support the same suggestion. [Notebook 38](../notebooks/38-independent-examples.ipynb) reproduces the count for all 165 selections at H5280.
 
 [The words around a gap](words-around.md) tests proposed insertions against the words on both sides. [Notebook 37](../notebooks/37-words-around.ipynb) separates gains for rare labels from errors when the intended word is absent.

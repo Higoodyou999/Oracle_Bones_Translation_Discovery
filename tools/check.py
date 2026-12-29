@@ -1865,6 +1865,11 @@ def main():
     else:
         from independent_examples import check as check_independent
     check_independent()
+    if __package__:
+        from .when_outlines_match import check as check_outlines
+    else:
+        from when_outlines_match import check as check_outlines
+    check_outlines()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

@@ -6,6 +6,10 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Testing the inside of a sign
+
+Matching a shared outline produced 12 alerts for 宜 (*yí*) in 349 positions. After retraining, three remained. The upper part disagreed on H17238. The other two examples may be personal designations. The reserve now contains 347 positions across 294 linked source groups. The [comparison](when-outlines-match.md) separates the effect of retraining from simply adjusting the cutoff.
+
 ### V6 · Changing the evidence behind a proposed reading
 
 The text models used 于 (*yú*) three times on HD39 when other passages were available. The two image views suggested sheep in two places. The source audit found earlier animal readings, including the ewe interpretation on HD267. We preserved the original predictions and moved 50 positions into source review. Of the 353 still eligible for screening, no repeated form passed the wider check.

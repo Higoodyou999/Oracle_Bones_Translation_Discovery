@@ -1,0 +1,818 @@
+{
+  "title": "When the outline matches",
+  "scope": {
+    "steps": [
+      353,
+      349,
+      347
+    ],
+    "visualAlerts": {
+      "n": 349,
+      "earlier": 12,
+      "current": 3,
+      "interior": 2,
+      "both": 2
+    },
+    "main": {
+      "eligible": {
+        "n": 347,
+        "groups": 294,
+        "codes": 157,
+        "eight": 5,
+        "different": 4,
+        "six": 7,
+        "lines": 339,
+        "plates": 310
+      },
+      "long": {
+        "n": 251,
+        "groups": 205,
+        "codes": 115,
+        "eight": 4,
+        "different": 4,
+        "six": 5,
+        "lines": 243,
+        "plates": 221
+      }
+    },
+    "confirmed": 0
+  },
+  "thresholds": {
+    "training": 14,
+    "calibration": 5452,
+    "development": 10,
+    "initial": 230,
+    "previousErrorsUsed": 134
+  },
+  "study": {
+    "aggregate": {
+      "earlier": [
+        37,
+        93
+      ],
+      "matched": [
+        27,
+        3
+      ],
+      "primary": [
+        36,
+        7
+      ],
+      "inner": [
+        26,
+        0
+      ],
+      "insideUpper": [
+        23,
+        0
+      ],
+      "eachView": [
+        20,
+        0
+      ],
+      "counts": [
+        47,
+        13528
+      ]
+    },
+    "panels": {
+      "test": {
+        "groups": 419,
+        "pos": 19,
+        "neg": 400,
+        "earlier": {
+          "correct": 15,
+          "wrong": 0,
+          "won": 0,
+          "lost": 0,
+          "fixed": 0,
+          "new": 0
+        },
+        "matched": {
+          "correct": 9,
+          "wrong": 0,
+          "won": 0,
+          "lost": 6,
+          "fixed": 0,
+          "new": 0
+        },
+        "primary": {
+          "correct": 16,
+          "wrong": 2,
+          "won": 1,
+          "lost": 0,
+          "fixed": 0,
+          "new": 2
+        },
+        "inner": {
+          "kept": 12,
+          "wrong": 0
+        },
+        "insideUpper": {
+          "kept": 10,
+          "wrong": 0
+        },
+        "eachView": {
+          "kept": 9,
+          "wrong": 0
+        }
+      },
+      "extra": {
+        "groups": 1066,
+        "pos": 28,
+        "neg": 1566,
+        "earlier": {
+          "correct": 22,
+          "wrong": 11,
+          "won": 0,
+          "lost": 0,
+          "fixed": 0,
+          "new": 0
+        },
+        "matched": {
+          "correct": 18,
+          "wrong": 1,
+          "won": 0,
+          "lost": 4,
+          "fixed": 10,
+          "new": 0
+        },
+        "primary": {
+          "correct": 20,
+          "wrong": 1,
+          "won": 1,
+          "lost": 3,
+          "fixed": 10,
+          "new": 0
+        },
+        "inner": {
+          "kept": 14,
+          "wrong": 0
+        },
+        "insideUpper": {
+          "kept": 13,
+          "wrong": 0
+        },
+        "eachView": {
+          "kept": 11,
+          "wrong": 0
+        }
+      },
+      "outside": {
+        "groups": 1946,
+        "pos": 0,
+        "neg": 11562,
+        "earlier": {
+          "correct": 0,
+          "wrong": 82,
+          "won": 0,
+          "lost": 0,
+          "fixed": 0,
+          "new": 0
+        },
+        "matched": {
+          "correct": 0,
+          "wrong": 2,
+          "won": 0,
+          "lost": 0,
+          "fixed": 80,
+          "new": 0
+        },
+        "primary": {
+          "correct": 0,
+          "wrong": 4,
+          "won": 0,
+          "lost": 0,
+          "fixed": 80,
+          "new": 2
+        },
+        "inner": {
+          "kept": 0,
+          "wrong": 0
+        },
+        "insideUpper": {
+          "kept": 0,
+          "wrong": 0
+        },
+        "eachView": {
+          "kept": 0,
+          "wrong": 0
+        }
+      }
+    },
+    "initial": {
+      "pos": 19,
+      "neg": 400,
+      "right": [
+        0,
+        0,
+        1,
+        15,
+        5,
+        16,
+        14,
+        10,
+        15,
+        15,
+        14
+      ],
+      "wrong": [
+        0,
+        0,
+        0,
+        2,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      "auc": [
+        0.54263,
+        0.29868,
+        0.3725,
+        0.99421,
+        0.99039,
+        0.99526,
+        0.99605,
+        0.97184,
+        0.99671,
+        0.99632,
+        0.99539
+      ],
+      "worst": [
+        0.13446000218391418,
+        0.1420000046491623,
+        0.15749000012874603,
+        -2.7126998901367188,
+        -2.636630058288574,
+        -3.173769950866699,
+        -2.198509931564331,
+        -3.2495899200439453,
+        -2.7126998901367188,
+        -2.5253899097442627,
+        -3.2495899200439453
+      ],
+      "median": [
+        0.2936899960041046,
+        0.3101600110530853,
+        0.2904599905014038,
+        1.2613400220870972,
+        -0.08752000331878662,
+        0.04594000056385994,
+        0.001120000029914081,
+        -0.11393000185489655,
+        -0.08752000331878662,
+        0.18955999612808228,
+        -0.8855299949645996
+      ]
+    },
+    "profile": {
+      "ordinary": {
+        "n": 35197,
+        "positive": 0,
+        "groups": 6039,
+        "hits": 0,
+        "bad": 259,
+        "classes": 59,
+        "common": [
+          [
+            "一",
+            58
+          ],
+          [
+            "貞",
+            29
+          ],
+          [
+            "其",
+            29
+          ],
+          [
+            "牢",
+            16
+          ],
+          [
+            "己",
+            13
+          ],
+          [
+            "三",
+            12
+          ],
+          [
+            "百",
+            9
+          ],
+          [
+            "日",
+            8
+          ],
+          [
+            "自",
+            8
+          ],
+          [
+            "二",
+            8
+          ],
+          [
+            "占",
+            5
+          ],
+          [
+            "今",
+            4
+          ]
+        ],
+        "kept": 0,
+        "left": 59
+      },
+      "protected": {
+        "n": 1594,
+        "positive": 28,
+        "groups": 1066,
+        "hits": 22,
+        "bad": 11,
+        "classes": 6,
+        "common": [
+          [
+            "貞",
+            4
+          ],
+          [
+            "周",
+            2
+          ],
+          [
+            "百",
+            2
+          ],
+          [
+            "今",
+            1
+          ],
+          [
+            "寢",
+            1
+          ],
+          [
+            "祭",
+            1
+          ]
+        ],
+        "kept": 19,
+        "left": 4
+      }
+    }
+  },
+  "language": {
+    "single": {
+      "n": 35,
+      "direct": 3,
+      "five": 4,
+      "ten": 8,
+      "median": 50.0,
+      "other": 12180,
+      "falseTop": 5
+    },
+    "full": {
+      "n": 35,
+      "direct": 1,
+      "five": 4,
+      "ten": 9,
+      "median": 41.0,
+      "other": 12180,
+      "falseTop": 5
+    },
+    "role": {
+      "n": 35,
+      "direct": 3,
+      "five": 6,
+      "ten": 9,
+      "median": 31.0,
+      "other": 12180,
+      "falseTop": 3
+    },
+    "clock": {
+      "n": 35,
+      "direct": 3,
+      "five": 6,
+      "ten": 8,
+      "median": 45.0,
+      "other": 12180,
+      "falseTop": 3
+    }
+  },
+  "slots": {
+    "all": {
+      "frequency": 347,
+      "grammar": 263,
+      "joint": 323
+    },
+    "dog": {
+      "frequency": 15,
+      "grammar": 11,
+      "joint": 14
+    },
+    "size": {
+      "frequency": 0,
+      "grammar": 10,
+      "joint": 3
+    },
+    "n": 519,
+    "by": [
+      347,
+      36,
+      40,
+      96
+    ],
+    "agreement": [
+      118,
+      0,
+      0,
+      0
+    ],
+    "accepted": 128
+  },
+  "context": {
+    "full": {
+      "n": 901,
+      "groups": 779,
+      "correct": [
+        871,
+        853
+      ],
+      "balanced": [
+        0.93958,
+        0.93905
+      ],
+      "rank": [
+        2,
+        1
+      ],
+      "false": [
+        70,
+        12
+      ],
+      "draws": 240
+    },
+    "exclude": {
+      "n": 901,
+      "groups": 779,
+      "correct": [
+        775,
+        795
+      ],
+      "balanced": [
+        0.86027,
+        0.91202
+      ],
+      "rank": [
+        32,
+        2
+      ],
+      "false": [
+        1,
+        2
+      ],
+      "draws": 240
+    },
+    "nearOnly": {
+      "n": 901,
+      "groups": 779,
+      "correct": [
+        824,
+        862
+      ],
+      "balanced": [
+        0.77961,
+        0.92459
+      ],
+      "rank": [
+        2,
+        1
+      ],
+      "false": [
+        31,
+        38
+      ],
+      "draws": 240
+    },
+    "noRight": {
+      "n": 901,
+      "groups": 779,
+      "correct": [
+        840,
+        825
+      ],
+      "balanced": [
+        0.92027,
+        0.92337
+      ],
+      "rank": [
+        7,
+        2
+      ],
+      "false": [
+        1,
+        4
+      ],
+      "draws": 240
+    }
+  },
+  "order": "The shape arm compares the record to known 宜. The independent text rank ranges from 1, the best fit in that context, to 806. Separate image alerts from words. These are not parallel votes. The development panel prompted the revised test and its errors remain visible.",
+  "earlier": {
+    "roles": 393,
+    "n": 1131,
+    "animal": 27,
+    "guessed": 23,
+    "descriptor": [
+      0,
+      8
+    ]
+  },
+  "strokes": {
+    "development": {
+      "full": {
+        "unchecked": [
+          59,
+          59
+        ],
+        "conflict": [
+          55,
+          55
+        ],
+        "checked": [
+          49,
+          49
+        ],
+        "strict": [
+          44,
+          44
+        ]
+      },
+      "missing": {
+        "unchecked": [
+          12,
+          0
+        ],
+        "conflict": [
+          1,
+          0
+        ],
+        "checked": [
+          0,
+          0
+        ],
+        "strict": [
+          0,
+          0
+        ]
+      }
+    },
+    "fresh": {
+      "known": {
+        "n": 905,
+        "top": 685,
+        "agree": 479,
+        "outcome": {
+          "unchecked": {
+            "n": 73,
+            "correct": 72,
+            "errors": 1,
+            "lost": 0,
+            "stopped": 0,
+            "countProposal": 9
+          },
+          "conflict": {
+            "n": 72,
+            "correct": 71,
+            "errors": 1,
+            "lost": 1,
+            "stopped": 0,
+            "countProposal": 9
+          },
+          "checked": {
+            "n": 72,
+            "correct": 71,
+            "errors": 1,
+            "lost": 1,
+            "stopped": 0,
+            "countProposal": 9
+          },
+          "strict": {
+            "n": 70,
+            "correct": 69,
+            "errors": 1,
+            "lost": 3,
+            "stopped": 0,
+            "countProposal": 7
+          }
+        }
+      },
+      "withdraw": {
+        "n": 905,
+        "top": 0,
+        "agree": 289,
+        "outcome": {
+          "unchecked": {
+            "n": 14,
+            "correct": 0,
+            "errors": 14,
+            "lost": 0,
+            "stopped": 0,
+            "countProposal": 12
+          },
+          "conflict": {
+            "n": 6,
+            "correct": 0,
+            "errors": 6,
+            "lost": 0,
+            "stopped": 8,
+            "countProposal": 5
+          },
+          "checked": {
+            "n": 2,
+            "correct": 0,
+            "errors": 2,
+            "lost": 0,
+            "stopped": 12,
+            "countProposal": 1
+          },
+          "strict": {
+            "n": 1,
+            "correct": 0,
+            "errors": 1,
+            "lost": 0,
+            "stopped": 13,
+            "countProposal": 0
+          }
+        }
+      },
+      "other": {
+        "n": 325,
+        "top": 0,
+        "agree": 98,
+        "outcome": {
+          "unchecked": {
+            "n": 2,
+            "correct": 0,
+            "errors": 2,
+            "lost": 0,
+            "stopped": 0,
+            "countProposal": 0
+          },
+          "conflict": {
+            "n": 2,
+            "correct": 0,
+            "errors": 2,
+            "lost": 0,
+            "stopped": 0,
+            "countProposal": 0
+          },
+          "checked": {
+            "n": 2,
+            "correct": 0,
+            "errors": 2,
+            "lost": 0,
+            "stopped": 0,
+            "countProposal": 0
+          },
+          "strict": {
+            "n": 2,
+            "correct": 0,
+            "errors": 2,
+            "lost": 0,
+            "stopped": 0,
+            "countProposal": 0
+          }
+        }
+      }
+    }
+  },
+  "targets": {
+    "H17238": {
+      "grammar": [
+        684,
+        495,
+        439,
+        435
+      ],
+      "whole": true,
+      "upper": false,
+      "inside": true,
+      "draw": true,
+      "rub": true
+    },
+    "H3159": {
+      "grammar": [
+        311,
+        249,
+        299,
+        281
+      ],
+      "whole": true,
+      "upper": true,
+      "inside": true,
+      "draw": true,
+      "rub": false
+    },
+    "H3160": {
+      "grammar": [
+        635,
+        361,
+        474,
+        548
+      ],
+      "whole": true,
+      "upper": true,
+      "inside": false,
+      "draw": false,
+      "rub": false
+    },
+    "H4493": {
+      "grammar": [
+        24,
+        23,
+        9,
+        10
+      ],
+      "whole": false,
+      "upper": false,
+      "inside": false,
+      "draw": false,
+      "rub": false
+    },
+    "H2585": {
+      "grammar": [
+        119,
+        41,
+        49,
+        46
+      ],
+      "whole": false,
+      "upper": false,
+      "inside": false,
+      "draw": false,
+      "rub": false
+    },
+    "H15600": {
+      "grammar": [
+        8,
+        11,
+        10,
+        13
+      ],
+      "whole": false,
+      "upper": false,
+      "inside": false,
+      "draw": true,
+      "rub": false
+    }
+  },
+  "comparisons": [
+    {
+      "plate": "H32742",
+      "label": "尞",
+      "ranks": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "plate": "H32742",
+      "label": "歲",
+      "ranks": [
+        1,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "plate": "H22698",
+      "label": "祭",
+      "ranks": [
+        2,
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "plate": "H4493",
+      "label": "尞",
+      "ranks": [
+        29,
+        11,
+        16,
+        23
+      ]
+    }
+  ]
+}
