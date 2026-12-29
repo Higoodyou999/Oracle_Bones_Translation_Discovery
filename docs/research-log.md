@@ -6,6 +6,8 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+- [Dates and actions](dates-and-actions.md) · Corrected a context mask that hid passage boundaries on 14 of 315 evaluation positions. The selected system caught 152 of 172 day branches and 14 of 39 time modifiers after cue removal. Grouping 440 possible image overlaps reduced the number of separate groups by 375. Five of eleven proposed gap readings have prior parallels. No discovery was added.
+
 - [Unfamiliar spellings](unfamiliar-spellings.md) · Across 937 linked groups, 165 known spellings met the eight-record rule. The model put 30 of 97 in the right category and rejected 55 of 68 outside the list. The 19 movement, campaign and ritual spellings all failed. Earlier impressions helped check three sign positions. H33127 demonstrated a one-figure discrepancy in the printed index. No translation was promoted.
 
 ### Independent comparisons

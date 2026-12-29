@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### The boundary between a date and a command
+
+- Compared known uses on 315 positions. With the immediate clue hidden the model ordered 21 of 22 pairs correctly and classified both sides correctly in 13.
+- Flagged 440 image overlaps and linked potentially repeated evidence before counting support. Reused 81 of 96 requested pages.
+- Added 13 reading comparisons and 11 reviews of empty labels. One false match was a broken edge. No new translation was accepted.
+
+[Study](docs/dates-and-actions.md) · [Notebook 53](notebooks/53-dates-and-actions.ipynb)
+
 ### Unfamiliar signs and misplaced drawings
 
 - Hid entire known spellings in 24 grammar runs. Eight uses raised correct broad categories from 15 to 30 of 97 in the combined panel. None of 19 movement, campaign and ritual spellings received the right category.

@@ -1935,6 +1935,11 @@ def main():
     else:
         from unfamiliar_spellings import check as check_bundles
     check_bundles()
+    if __package__:
+        from .dates_and_actions import check as check_dates
+    else:
+        from dates_and_actions import check as check_dates
+    check_dates()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 
