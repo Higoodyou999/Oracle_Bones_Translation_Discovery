@@ -1940,6 +1940,11 @@ def main():
     else:
         from dates_and_actions import check as check_dates
     check_dates()
+    if __package__:
+        from .picture_index import check as check_addresses
+    else:
+        from picture_index import check as check_addresses
+    check_addresses()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

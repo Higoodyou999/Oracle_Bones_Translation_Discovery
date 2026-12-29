@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Matching drawings to Huayuanzhuang rubbings
+
+- Flagged 31 likely shifts among 71 selected figures, including HD267 and HD142. Left the source index unchanged.
+- Separated the animal forms on HD267 and reconnected the two pages of figure 63622 for inspection. Published the comparison counts without source images.
+- Tested a hidden date or subject using only the following words. With comparisons from other groups, the system scored 157 of 182. It got 19 of 30 right without a match on the next word. No translation was promoted.
+
+[Study](docs/picture-index.md) · [Notebook 54](notebooks/54-picture-index.ipynb)
+
 ### The boundary between a date and a command
 
 - Compared known uses on 315 positions. With the immediate clue hidden the model ordered 21 of 22 pairs correctly and classified both sides correctly in 13.

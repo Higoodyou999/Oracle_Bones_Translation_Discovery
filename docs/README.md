@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Locating the right drawing](picture-index.md) · Follow two index discrepancies and see why the different animal forms on HD267 need separate review.
+
 [Dates and actions](dates-and-actions.md) · Compare a title beside a date with a command on another bone, then follow the matched tests.
 
 [Unfamiliar spellings](unfamiliar-spellings.md) · See where categories improve across eight uses and where action words still fail.

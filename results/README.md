@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Picture index](V6-picture-index.json) · [Notebook 54](../notebooks/54-picture-index.ipynb). Figure comparisons, local alignment counts, grammar controls and totals for the extra pages.
+
 [Dates and actions](V6-dates-and-actions.json) · [Notebook 53](../notebooks/53-dates-and-actions.ipynb). Classification errors by role, scores for 22 pairs, image overlaps and blank-label checks.
 
 [Unfamiliar spellings](V6-unfamiliar-spellings.json) · [Notebook 52](../notebooks/52-unfamiliar-spellings.ipynb). Six spelling groups, alternative methods, 16 confusion matrices and the image review totals.
