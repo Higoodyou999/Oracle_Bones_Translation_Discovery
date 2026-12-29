@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### A reference can drive the result
+
+- Expanded the reader to 128 comparisons. The New words list puts three unverified ordinary-word proposals first and separates earlier readings and possible names.
+- Tested 374 spellings using three references each. Requiring first place after every reference removal and support from all three inputs gave 148 correct answers in 153 accepted cases. There were 918 cases with an answer available.
+- Found that all three leading readings depend on one close comparison apiece. They remain open. No new translation passed verification.
+
+[Research note](docs/combined-evidence.md) · [Notebook 45](notebooks/45-combined-evidence.ipynb)
+
 ### Rare signs and the direction of their strokes
 
 - Added 17 comparisons and 12 revised summaries to the local reader. It now includes 114 passage checks.

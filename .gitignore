@@ -166,4 +166,6 @@
 !/results/V6-neighbor-control.json
 !/notebooks/43-neighbor-control.ipynb
 !/results/V6-rare-signs.json
+!/results/V6-combined-evidence.json
 !/notebooks/44-rare-signs.ipynb
+!/notebooks/45-combined-evidence.ipynb

@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### Removing a close parallel
+
+We traced three proposals back to the individual reference sources that most closely matched their wording. Removing H33016 took 告 (*gào*, announce) on H32673 from first to eleventh overall. Without H10398, 逐 (*zhú*, pursue) on H15918 fell from first to 61st in grammar. Without H30388, 若 (*ruò*, be favorable) on H6734 fell from first to 276th in grammar.
+
+The stricter test accepted 153 of 918 known examples and got 148 right. With the correct option removed it accepted 18 false alternatives. Eight out of 168 open positions survived the same screening rule using averaged scores across the panels. They represent six provisional codes. None establishes a new translation.
+
+[Study](combined-evidence.md) · [Notebook 45](../notebooks/45-combined-evidence.ipynb) · [Results](../results/V6-combined-evidence.json)
+
 ### The direction of the short strokes
 
 A search over 6,567 held-out positions found 478 of the 631 known rare signs on the first try. The strict rule made only four calls. Three returned 左 (*zuǒ*) for 佑 (*yòu*). With the same batches and seeds, training without reflection and preserving orientation at evaluation reduced that confusion. On a further 29,356 labelled positions it still accepted 51 wrong matches. The model can help locate comparable images, but an automatic identity assignment would be unreliable.

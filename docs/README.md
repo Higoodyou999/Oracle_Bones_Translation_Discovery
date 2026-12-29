@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[When a combined score is misleading](combined-evidence.md) follows three possible readings through reference removal. It explains how one close parallel can dominate a prediction.
+
 [Three examples per rare sign](rare-signs.md) traces a false match to the direction of a stroke, then compares grammar with the known hunting verbs on H10310 and H10321.
 
 [The numeral control](neighbor-control.md) shows how a familiar number can look like two word uses when the next sign changes. It also records the earlier proposal for H17238.

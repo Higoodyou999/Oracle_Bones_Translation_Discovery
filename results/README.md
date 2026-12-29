@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Combined evidence](V6-combined-evidence.json) · [Study](../docs/combined-evidence.md) · [Notebook 45](../notebooks/45-combined-evidence.ipynb). Held-out spellings, reference removal and comparisons with no correct option. The file separates test positions, linked sources and repeated words.
+
 [Rare signs](V6-rare-signs.json) · [Study](../docs/rare-signs.md) · [Notebook 44](../notebooks/44-rare-signs.ipynb). Visual retrieval, orientation checks, stacked signs and hunting verbs. The development, test, negative and additional panels stay separate. The 630 left-versus-right orderings come from 73 positions.
 
 [Neighbor control](V6-neighbor-control.json) · [Study](../docs/neighbor-control.md) · [Notebook 43](../notebooks/43-neighbor-control.ipynb). The paired histograms count overlapping selections of eight from 16 source groups. Use the two margins to check the effect of removing neighbors.

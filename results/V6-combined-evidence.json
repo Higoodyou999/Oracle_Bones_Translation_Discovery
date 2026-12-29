@@ -1,0 +1,713 @@
+{
+  "title": "When a combined score is misleading",
+  "status": {
+    "reader": 128,
+    "queue": 3,
+    "confirmed": 0,
+    "automaticChanges": 0
+  },
+  "design": {
+    "spellingCount": 374,
+    "referenceGroupsPerSpelling": 3,
+    "modelsPerPanel": 4,
+    "panels": 6,
+    "referenceSlots": 1122,
+    "weights": {
+      "text": 0.34,
+      "drawingWithinImages": 0.6,
+      "referenceMean": 0.74
+    },
+    "vision": {
+      "steps": 2120
+    },
+    "context": {
+      "steps": [
+        1430,
+        1230
+      ],
+      "span": 7
+    },
+    "training": [
+      6108,
+      6096,
+      6108,
+      6058,
+      6099,
+      6071
+    ]
+  },
+  "unseen": {
+    "three": {
+      "n": 207,
+      "one": 123,
+      "first": 171,
+      "five": 200,
+      "strict": [
+        109,
+        113,
+        50
+      ],
+      "paired": [
+        81,
+        83,
+        21
+      ],
+      "both": [
+        20,
+        20,
+        1
+      ],
+      "resilient": [
+        18,
+        18,
+        1
+      ]
+    },
+    "eight": {
+      "n": 121,
+      "one": 80,
+      "first": 114,
+      "five": 120,
+      "strict": [
+        97,
+        99,
+        29
+      ],
+      "paired": [
+        80,
+        82,
+        12
+      ],
+      "both": [
+        17,
+        17,
+        0
+      ],
+      "resilient": [
+        11,
+        11,
+        0
+      ]
+    },
+    "rare": {
+      "n": 87,
+      "available": 87,
+      "groups": 87,
+      "types": 53,
+      "first": 47,
+      "top5": 69,
+      "median": 1
+    },
+    "controls": {
+      "available": {
+        "n": 918,
+        "stats": {
+          "normal": {
+            "winner": [
+              564,
+              918
+            ],
+            "twoWeak": [
+              12,
+              88
+            ],
+            "oneWeak": [
+              128,
+              261
+            ],
+            "paired": [
+              424,
+              569
+            ],
+            "triad": [
+              177,
+              196
+            ],
+            "onlyJoint": [
+              65,
+              268
+            ],
+            "onlyJointWeak": [
+              6,
+              59
+            ],
+            "strong": [
+              43,
+              43
+            ]
+          },
+          "displaced": {
+            "winner": [
+              0,
+              918
+            ],
+            "twoWeak": [
+              0,
+              225
+            ],
+            "oneWeak": [
+              0,
+              303
+            ],
+            "paired": [
+              0,
+              390
+            ],
+            "triad": [
+              0,
+              35
+            ],
+            "onlyJoint": [
+              0,
+              471
+            ],
+            "onlyJointWeak": [
+              0,
+              159
+            ],
+            "strong": [
+              0,
+              3
+            ]
+          }
+        }
+      },
+      "unavailable": {
+        "n": 121,
+        "stats": {
+          "normal": {
+            "winner": [
+              0,
+              121
+            ],
+            "twoWeak": [
+              0,
+              33
+            ],
+            "oneWeak": [
+              0,
+              41
+            ],
+            "paired": [
+              0,
+              47
+            ],
+            "triad": [
+              0,
+              6
+            ],
+            "onlyJoint": [
+              0,
+              57
+            ],
+            "onlyJointWeak": [
+              0,
+              24
+            ],
+            "strong": [
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "order": [
+      "correct",
+      "accepted",
+      "acceptedWithAnswerRemoved"
+    ]
+  },
+  "role": {
+    "roles": [
+      156,
+      186
+    ],
+    "noAnimal": [
+      152,
+      186
+    ],
+    "cue": [
+      113,
+      186
+    ],
+    "sides": [
+      [
+        47,
+        62
+      ],
+      [
+        109,
+        124
+      ]
+    ],
+    "pooled": [
+      15,
+      16
+    ],
+    "harm": [
+      41,
+      86
+    ],
+    "full": {
+      "rows": 750,
+      "objects": 543,
+      "words": 34,
+      "first": [
+        479,
+        750
+      ],
+      "matrix": [
+        [
+          5,
+          0,
+          0,
+          1,
+          56
+        ],
+        [
+          1,
+          22,
+          0,
+          5,
+          96
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          15
+        ],
+        [
+          0,
+          3,
+          0,
+          0,
+          68
+        ],
+        [
+          9,
+          11,
+          2,
+          4,
+          452
+        ]
+      ],
+      "specific": [
+        16,
+        34
+      ],
+      "miss": [
+        16,
+        478
+      ]
+    },
+    "categories": [
+      "field",
+      "ritual",
+      "harm",
+      "favor",
+      "other"
+    ]
+  },
+  "frames": {
+    "unit": "Exact full neighboring boxes, including a single box containing a whole title. Counts of sources are distinct within each cell. Different cells may overlap.",
+    "columns": [
+      "slots",
+      "sources",
+      "known",
+      "knownSources"
+    ],
+    "counts": {
+      "其佑□于父丁": {
+        "all": [
+          3,
+          3,
+          1,
+          1
+        ],
+        "separate": [
+          1,
+          1,
+          0,
+          0
+        ],
+        "joined": [
+          2,
+          2,
+          1,
+          1
+        ]
+      },
+      "佑□于父丁": {
+        "all": [
+          9,
+          9,
+          7,
+          7
+        ],
+        "separate": [
+          5,
+          5,
+          4,
+          4
+        ],
+        "joined": [
+          4,
+          4,
+          3,
+          3
+        ]
+      },
+      "佑□于": {
+        "all": [
+          67,
+          57,
+          55,
+          46
+        ],
+        "separate": [
+          67,
+          57,
+          55,
+          46
+        ],
+        "joined": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "□于父丁": {
+        "all": [
+          57,
+          50,
+          50,
+          43
+        ],
+        "separate": [
+          38,
+          34,
+          37,
+          33
+        ],
+        "joined": [
+          19,
+          19,
+          13,
+          13
+        ]
+      },
+      "貞□兕": {
+        "all": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "separate": [
+          2,
+          2,
+          1,
+          1
+        ],
+        "joined": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "□兕": {
+        "all": [
+          51,
+          35,
+          40,
+          26
+        ],
+        "separate": [
+          51,
+          35,
+          40,
+          26
+        ],
+        "joined": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "帝□王": {
+        "all": [
+          4,
+          4,
+          2,
+          2
+        ],
+        "separate": [
+          4,
+          4,
+          2,
+          2
+        ],
+        "joined": [
+          0,
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    "spellingSources": {
+      "其佑□于父丁": {
+        "告": 0,
+        "歲": 1,
+        "尞": 0,
+        "伐": 0,
+        "匚": 0,
+        "若": 0,
+        "逐": 0,
+        "射": 0,
+        "獲": 0
+      },
+      "佑□于父丁": {
+        "告": 0,
+        "歲": 1,
+        "尞": 1,
+        "伐": 4,
+        "匚": 1,
+        "若": 0,
+        "逐": 0,
+        "射": 0,
+        "獲": 0
+      },
+      "佑□于": {
+        "告": 0,
+        "歲": 26,
+        "尞": 4,
+        "伐": 10,
+        "匚": 4,
+        "若": 0,
+        "逐": 0,
+        "射": 0,
+        "獲": 0
+      },
+      "□于父丁": {
+        "告": 6,
+        "歲": 5,
+        "尞": 2,
+        "伐": 4,
+        "匚": 1,
+        "若": 0,
+        "逐": 0,
+        "射": 0,
+        "獲": 0
+      },
+      "貞□兕": {
+        "告": 0,
+        "歲": 0,
+        "尞": 0,
+        "伐": 0,
+        "匚": 0,
+        "若": 0,
+        "逐": 1,
+        "射": 0,
+        "獲": 0
+      },
+      "□兕": {
+        "告": 0,
+        "歲": 0,
+        "尞": 0,
+        "伐": 0,
+        "匚": 0,
+        "若": 0,
+        "逐": 5,
+        "射": 3,
+        "獲": 9
+      },
+      "帝□王": {
+        "告": 0,
+        "歲": 0,
+        "尞": 0,
+        "伐": 0,
+        "匚": 0,
+        "若": 1,
+        "逐": 0,
+        "射": 0,
+        "獲": 0
+      }
+    }
+  },
+  "audit": {
+    "positions": 171,
+    "threeFirst": 0,
+    "matchingFirst": 1,
+    "fullGroups": 0,
+    "shortlist": 168,
+    "holds": 3,
+    "alignment": [
+      [
+        10,
+        11
+      ],
+      [
+        20,
+        59
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "referenceRemoval": {
+    "columns": [
+      "unique",
+      "correct",
+      "all5",
+      "correct5",
+      "all1",
+      "correct1",
+      "all1WithThreeInputsTop5",
+      "correctUnderThreeInputs"
+    ],
+    "present": {
+      "n": 918,
+      "joint": [
+        918,
+        564,
+        758,
+        524,
+        425,
+        358,
+        153,
+        148
+      ],
+      "text": [
+        918,
+        116,
+        503,
+        87,
+        202,
+        45,
+        33,
+        33
+      ]
+    },
+    "removed": {
+      "n": 918,
+      "joint": [
+        918,
+        0,
+        652,
+        0,
+        224,
+        0,
+        18,
+        0
+      ],
+      "text": [
+        918,
+        0,
+        485,
+        0,
+        188,
+        0,
+        0,
+        0
+      ]
+    },
+    "absent": {
+      "n": 121,
+      "joint": [
+        121,
+        0,
+        75,
+        0,
+        19,
+        0,
+        4,
+        0
+      ],
+      "text": [
+        121,
+        0,
+        46,
+        0,
+        12,
+        0,
+        0,
+        0
+      ]
+    },
+    "open": {
+      "positions": 168,
+      "stableJoint": 44,
+      "stableContext": 38,
+      "threeChannelsInFive": 8,
+      "stableAndThree": 8,
+      "provisionalTypes": 6
+    }
+  },
+  "leads": {
+    "order": [
+      "text",
+      "drawing",
+      "rubbing",
+      "joint"
+    ],
+    "results": {
+      "H6734": {
+        "word": "若",
+        "reference": "H30388",
+        "original": [
+          1,
+          62,
+          95,
+          4
+        ],
+        "after": [
+          276,
+          89,
+          87,
+          143
+        ]
+      },
+      "H15918": {
+        "word": "逐",
+        "reference": "H10398",
+        "original": [
+          1,
+          191,
+          154,
+          28
+        ],
+        "after": [
+          61,
+          213,
+          226,
+          158
+        ]
+      },
+      "H32673": {
+        "word": "告",
+        "reference": "H33016",
+        "original": [
+          3,
+          18,
+          11,
+          1
+        ],
+        "after": [
+          124,
+          20,
+          9,
+          11
+        ]
+      }
+    }
+  }
+}

@@ -1895,6 +1895,11 @@ def main():
     else:
         from rare_signs import check as check_rare_signs
     check_rare_signs()
+    if __package__:
+        from .combined_evidence import check as check_combined
+    else:
+        from combined_evidence import check as check_combined
+    check_combined()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 
