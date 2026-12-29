@@ -10,6 +10,13 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Testing the words around a gap
+
+- Added a grammar check that inserts each possible word and tests whether it helps recover nearby signs. On 291 rare known words, first choices improved from 40 to 59 correct.
+- Withheld four confident guesses after removing familiar phrases. The reader now shows the images and the disagreement between models. No new translation qualified.
+
+[Evidence and exceptions](docs/restoring-neighbors.md) · [Notebook 47](notebooks/47-restoring-neighbors.ipynb)
+
 ### A closer look at H32673
 
 - Added surrounding images to the three leading comparisons. A broken edge on H23208 makes 暮 (*mù*, dusk) look closer to H32673 than the more complete example on H24348.

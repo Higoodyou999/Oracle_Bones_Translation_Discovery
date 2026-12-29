@@ -1,0 +1,962 @@
+{
+  "title": "Testing the words around a missing sign",
+  "phase": "V6",
+  "date": "2026-12-29",
+  "confirmedReadings": 0,
+  "split": {
+    "fit": {
+      "n": 12960,
+      "objects": 3051,
+      "terms": 676,
+      "primary": [
+        3051,
+        2476,
+        0
+      ],
+      "other": [
+        9909,
+        9764,
+        0
+      ]
+    },
+    "dev": {
+      "n": 2272,
+      "objects": 480,
+      "terms": 313,
+      "primary": [
+        480,
+        391,
+        107
+      ],
+      "other": [
+        1792,
+        1773,
+        67
+      ]
+    },
+    "test": {
+      "n": 6210,
+      "objects": 1259,
+      "terms": 472,
+      "primary": [
+        1259,
+        1019,
+        291
+      ],
+      "other": [
+        4951,
+        4897,
+        208
+      ]
+    }
+  },
+  "lists": {
+    "spellings": 277,
+    "vocabulary": 734,
+    "minGroups": 5,
+    "rareMax": 19
+  },
+  "device": "NVIDIA GeForce RTX 5070 Ti",
+  "training": {
+    "architectures": [
+      {
+        "seed": 683841,
+        "layers": 3,
+        "steps": 1640,
+        "kind": "attention",
+        "hide": 0.14,
+        "center": 0.57
+      },
+      {
+        "seed": 936277,
+        "layers": 4,
+        "steps": 1770,
+        "kind": "mix",
+        "hide": 0.24,
+        "center": 0.48
+      },
+      {
+        "seed": 961835,
+        "layers": 4,
+        "steps": 1850,
+        "kind": "conv",
+        "hide": 0.19,
+        "center": 0.56
+      }
+    ],
+    "dim": 112,
+    "nhead": 4,
+    "batch": 152,
+    "lr": 0.00192,
+    "decay": 0.058,
+    "drop": 0.15,
+    "smooth": 0.033,
+    "rareWeight": 0.28,
+    "neighbors": [
+      -3,
+      -2,
+      -1,
+      1,
+      2,
+      3
+    ],
+    "window": 7,
+    "weights": [
+      0,
+      0.27,
+      0.58,
+      1,
+      1.7
+    ],
+    "prior": [
+      0,
+      0.25,
+      0.52,
+      0.8
+    ],
+    "limit": 0.992
+  },
+  "parameters": {
+    "plain": [
+      0,
+      0,
+      1
+    ],
+    "adjusted": [
+      0.25,
+      0,
+      1
+    ],
+    "inverse": [
+      0,
+      1,
+      0
+    ],
+    "mixed": [
+      0.52,
+      1.7,
+      1
+    ]
+  },
+  "cut": {
+    "plain": 4.852301518122355,
+    "adjusted": 4.782713699629834,
+    "inverse": 1.1199023723602295,
+    "mixed": 4.845223481326281
+  },
+  "development": {
+    "plain": {
+      "total": 480,
+      "present": 391,
+      "known": 119,
+      "five": 219,
+      "reciprocal": 0.4234894786910121,
+      "alerted": 24,
+      "correct": 22,
+      "absent": 89,
+      "falseAbsent": 0,
+      "falseRemoved": 3,
+      "falseRemovedSeen": 3
+    },
+    "adjusted": {
+      "total": 480,
+      "present": 391,
+      "known": 119,
+      "five": 219,
+      "reciprocal": 0.42557087926795606,
+      "alerted": 23,
+      "correct": 21,
+      "absent": 89,
+      "falseAbsent": 0,
+      "falseRemoved": 3,
+      "falseRemovedSeen": 3
+    },
+    "inverse": {
+      "total": 480,
+      "present": 391,
+      "known": 111,
+      "five": 201,
+      "reciprocal": 0.39019904818390017,
+      "alerted": 7,
+      "correct": 4,
+      "absent": 89,
+      "falseAbsent": 0,
+      "falseRemoved": 3,
+      "falseRemovedSeen": 3
+    },
+    "mixed": {
+      "total": 480,
+      "present": 391,
+      "known": 123,
+      "five": 235,
+      "reciprocal": 0.4408870937482718,
+      "alerted": 31,
+      "correct": 28,
+      "absent": 89,
+      "falseAbsent": 2,
+      "falseRemoved": 3,
+      "falseRemovedSeen": 1
+    }
+  },
+  "known": {
+    "all": {
+      "plain": {
+        "total": 1259,
+        "present": 1019,
+        "known": 288,
+        "five": 585,
+        "reciprocal": 0.4175997209629032,
+        "alerted": 34,
+        "correct": 31,
+        "absent": 240,
+        "falseAbsent": 0,
+        "falseRemoved": 8,
+        "falseRemovedSeen": 8
+      },
+      "adjusted": {
+        "total": 1259,
+        "present": 1019,
+        "known": 299,
+        "five": 586,
+        "reciprocal": 0.4271541419774707,
+        "alerted": 41,
+        "correct": 37,
+        "absent": 240,
+        "falseAbsent": 0,
+        "falseRemoved": 8,
+        "falseRemovedSeen": 8
+      },
+      "inverse": {
+        "total": 1259,
+        "present": 1019,
+        "known": 273,
+        "five": 487,
+        "reciprocal": 0.37133355524219264,
+        "alerted": 9,
+        "correct": 5,
+        "absent": 240,
+        "falseAbsent": 1,
+        "falseRemoved": 6,
+        "falseRemovedSeen": 5
+      },
+      "mixed": {
+        "total": 1259,
+        "present": 1019,
+        "known": 327,
+        "five": 599,
+        "reciprocal": 0.4445939510551659,
+        "alerted": 63,
+        "correct": 54,
+        "absent": 240,
+        "falseAbsent": 2,
+        "falseRemoved": 17,
+        "falseRemovedSeen": 15
+      }
+    },
+    "rare": {
+      "plain": {
+        "total": 291,
+        "present": 291,
+        "known": 40,
+        "five": 98,
+        "reciprocal": 0.24302538573520355,
+        "alerted": 7,
+        "correct": 5,
+        "absent": 0,
+        "falseAbsent": 0,
+        "falseRemoved": 3,
+        "falseRemovedSeen": 3
+      },
+      "adjusted": {
+        "total": 291,
+        "present": 291,
+        "known": 44,
+        "five": 104,
+        "reciprocal": 0.2625671538033348,
+        "alerted": 11,
+        "correct": 8,
+        "absent": 0,
+        "falseAbsent": 0,
+        "falseRemoved": 4,
+        "falseRemovedSeen": 4
+      },
+      "inverse": {
+        "total": 291,
+        "present": 291,
+        "known": 44,
+        "five": 85,
+        "reciprocal": 0.2326580367744848,
+        "alerted": 2,
+        "correct": 2,
+        "absent": 0,
+        "falseAbsent": 0,
+        "falseRemoved": 0,
+        "falseRemovedSeen": 0
+      },
+      "mixed": {
+        "total": 291,
+        "present": 291,
+        "known": 59,
+        "five": 115,
+        "reciprocal": 0.30351309153097444,
+        "alerted": 19,
+        "correct": 13,
+        "absent": 0,
+        "falseAbsent": 0,
+        "falseRemoved": 8,
+        "falseRemovedSeen": 8
+      }
+    }
+  },
+  "transitions": {
+    "all": {
+      "plain_to_mixed": [
+        262,
+        65,
+        26,
+        906
+      ],
+      "adjusted_to_mixed": [
+        278,
+        49,
+        21,
+        911
+      ],
+      "plain_to_adjusted": [
+        274,
+        25,
+        14,
+        946
+      ]
+    },
+    "rare": {
+      "plain_to_mixed": [
+        37,
+        22,
+        3,
+        229
+      ],
+      "adjusted_to_mixed": [
+        43,
+        16,
+        1,
+        231
+      ],
+      "plain_to_adjusted": [
+        37,
+        7,
+        3,
+        244
+      ]
+    }
+  },
+  "armOrder": [
+    "baseline",
+    "phraseControl",
+    "phrase",
+    "cueControl",
+    "cue"
+  ],
+  "runs": {
+    "baseline": {
+      "stats": {
+        "all": {
+          "total": 1259,
+          "present": 1019,
+          "known": 327,
+          "five": 599,
+          "reciprocal": 0.4445939510551659,
+          "alerted": 63,
+          "correct": 54,
+          "absent": 240,
+          "falseAbsent": 2,
+          "falseRemoved": 17,
+          "falseRemovedSeen": 15
+        },
+        "rare": {
+          "total": 291,
+          "present": 291,
+          "known": 59,
+          "five": 115,
+          "reciprocal": 0.30351309153097444,
+          "alerted": 19,
+          "correct": 13,
+          "absent": 0,
+          "falseAbsent": 0,
+          "falseRemoved": 8,
+          "falseRemovedSeen": 8
+        },
+        "focus": {
+          "total": 3,
+          "present": 3,
+          "known": 1,
+          "five": 1,
+          "reciprocal": 0.3588615023474178,
+          "alerted": 2,
+          "correct": 0,
+          "absent": 0,
+          "falseAbsent": 0,
+          "falseRemoved": 2,
+          "falseRemovedSeen": 2
+        },
+        "cue": {
+          "total": 29,
+          "present": 23,
+          "known": 4,
+          "five": 9,
+          "reciprocal": 0.2698121455226405,
+          "alerted": 4,
+          "correct": 1,
+          "absent": 6,
+          "falseAbsent": 0,
+          "falseRemoved": 3,
+          "falseRemovedSeen": 3
+        }
+      }
+    },
+    "phraseControl": {
+      "stats": {
+        "all": {
+          "total": 1259,
+          "present": 1019,
+          "known": 333,
+          "five": 603,
+          "reciprocal": 0.4499444668736706,
+          "alerted": 63,
+          "correct": 48,
+          "absent": 240,
+          "falseAbsent": 4,
+          "falseRemoved": 21,
+          "falseRemovedSeen": 17
+        },
+        "rare": {
+          "total": 291,
+          "present": 291,
+          "known": 60,
+          "five": 116,
+          "reciprocal": 0.3109251345962979,
+          "alerted": 19,
+          "correct": 13,
+          "absent": 0,
+          "falseAbsent": 0,
+          "falseRemoved": 9,
+          "falseRemovedSeen": 9
+        },
+        "focus": {
+          "total": 3,
+          "present": 3,
+          "known": 1,
+          "five": 1,
+          "reciprocal": 0.3769063180827887,
+          "alerted": 2,
+          "correct": 0,
+          "absent": 0,
+          "falseAbsent": 0,
+          "falseRemoved": 2,
+          "falseRemovedSeen": 2
+        },
+        "cue": {
+          "total": 29,
+          "present": 23,
+          "known": 3,
+          "five": 8,
+          "reciprocal": 0.23710479930359316,
+          "alerted": 5,
+          "correct": 1,
+          "absent": 6,
+          "falseAbsent": 0,
+          "falseRemoved": 4,
+          "falseRemovedSeen": 4
+        }
+      },
+      "fit": 12769,
+      "groups": 3018,
+      "excluded": 191,
+      "removed": 33,
+      "lostLabels": []
+    },
+    "phrase": {
+      "stats": {
+        "all": {
+          "total": 1259,
+          "present": 1019,
+          "known": 339,
+          "five": 603,
+          "reciprocal": 0.45238910649356046,
+          "alerted": 63,
+          "correct": 54,
+          "absent": 240,
+          "falseAbsent": 3,
+          "falseRemoved": 15,
+          "falseRemovedSeen": 12
+        },
+        "rare": {
+          "total": 291,
+          "present": 291,
+          "known": 57,
+          "five": 115,
+          "reciprocal": 0.2992279911168507,
+          "alerted": 16,
+          "correct": 13,
+          "absent": 0,
+          "falseAbsent": 0,
+          "falseRemoved": 5,
+          "falseRemovedSeen": 5
+        },
+        "focus": {
+          "total": 3,
+          "present": 3,
+          "known": 0,
+          "five": 1,
+          "reciprocal": 0.18050833738060545,
+          "alerted": 0,
+          "correct": 0,
+          "absent": 0,
+          "falseAbsent": 0,
+          "falseRemoved": 0,
+          "falseRemovedSeen": 0
+        },
+        "cue": {
+          "total": 29,
+          "present": 23,
+          "known": 1,
+          "five": 9,
+          "reciprocal": 0.20148264038211947,
+          "alerted": 1,
+          "correct": 0,
+          "absent": 6,
+          "falseAbsent": 0,
+          "falseRemoved": 1,
+          "falseRemovedSeen": 1
+        }
+      },
+      "fit": 12769,
+      "groups": 3018,
+      "excluded": 191,
+      "removed": 33,
+      "lostLabels": [
+        "乘"
+      ]
+    },
+    "cueControl": {
+      "stats": {
+        "all": {
+          "total": 1259,
+          "present": 1019,
+          "known": 354,
+          "five": 605,
+          "reciprocal": 0.45863792552924876,
+          "alerted": 64,
+          "correct": 53,
+          "absent": 240,
+          "falseAbsent": 2,
+          "falseRemoved": 14,
+          "falseRemovedSeen": 12
+        },
+        "rare": {
+          "total": 291,
+          "present": 291,
+          "known": 61,
+          "five": 116,
+          "reciprocal": 0.3097255113839845,
+          "alerted": 20,
+          "correct": 13,
+          "absent": 0,
+          "falseAbsent": 0,
+          "falseRemoved": 7,
+          "falseRemovedSeen": 7
+        },
+        "focus": {
+          "total": 3,
+          "present": 3,
+          "known": 1,
+          "five": 1,
+          "reciprocal": 0.36235827664399095,
+          "alerted": 2,
+          "correct": 0,
+          "absent": 0,
+          "falseAbsent": 0,
+          "falseRemoved": 2,
+          "falseRemovedSeen": 2
+        },
+        "cue": {
+          "total": 29,
+          "present": 23,
+          "known": 4,
+          "five": 9,
+          "reciprocal": 0.28267616738318635,
+          "alerted": 4,
+          "correct": 1,
+          "absent": 6,
+          "falseAbsent": 0,
+          "falseRemoved": 3,
+          "falseRemovedSeen": 3
+        }
+      },
+      "fit": 12457,
+      "groups": 2959,
+      "excluded": 503,
+      "removed": 92,
+      "lostLabels": []
+    },
+    "cue": {
+      "stats": {
+        "all": {
+          "total": 1259,
+          "present": 1019,
+          "known": 328,
+          "five": 602,
+          "reciprocal": 0.4415085644286135,
+          "alerted": 61,
+          "correct": 52,
+          "absent": 240,
+          "falseAbsent": 3,
+          "falseRemoved": 17,
+          "falseRemovedSeen": 14
+        },
+        "rare": {
+          "total": 291,
+          "present": 291,
+          "known": 55,
+          "five": 114,
+          "reciprocal": 0.2957342243327187,
+          "alerted": 17,
+          "correct": 15,
+          "absent": 0,
+          "falseAbsent": 0,
+          "falseRemoved": 5,
+          "falseRemovedSeen": 5
+        },
+        "focus": {
+          "total": 3,
+          "present": 3,
+          "known": 1,
+          "five": 1,
+          "reciprocal": 0.34788799240626483,
+          "alerted": 0,
+          "correct": 0,
+          "absent": 0,
+          "falseAbsent": 0,
+          "falseRemoved": 0,
+          "falseRemovedSeen": 0
+        },
+        "cue": {
+          "total": 29,
+          "present": 23,
+          "known": 2,
+          "five": 5,
+          "reciprocal": 0.15626414027523763,
+          "alerted": 1,
+          "correct": 0,
+          "absent": 6,
+          "falseAbsent": 0,
+          "falseRemoved": 1,
+          "falseRemovedSeen": 1
+        }
+      },
+      "fit": 12457,
+      "groups": 2959,
+      "excluded": 503,
+      "removed": 92,
+      "lostLabels": [
+        "乘",
+        "人",
+        "兕",
+        "望",
+        "眾"
+      ]
+    }
+  },
+  "attention": {
+    "reviewed": 176,
+    "eligible": 169,
+    "sourceGroups": 143,
+    "raised": 4,
+    "allSurvived": 0,
+    "controlRanks": {
+      "H7324": {
+        "label": "登",
+        "firstGuess": "収",
+        "ranks": [
+          16,
+          9,
+          142,
+          15,
+          49
+        ],
+        "alerts": [
+          true,
+          true,
+          false,
+          true,
+          false
+        ]
+      },
+      "H69": {
+        "label": "矢",
+        "firstGuess": "喪",
+        "ranks": [
+          71,
+          51,
+          29,
+          49,
+          43
+        ],
+        "alerts": [
+          true,
+          true,
+          false,
+          true,
+          false
+        ]
+      }
+    },
+    "leads": {
+      "H7344": {
+        "reference": "收",
+        "pinyin": "shōu",
+        "gloss": "gather",
+        "initial": "収",
+        "ranks": [
+          1,
+          1,
+          4,
+          1,
+          11
+        ],
+        "alerts": [
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        "exposure": [
+          15,
+          15,
+          7,
+          15,
+          7
+        ],
+        "individualFirst": [
+          3,
+          3,
+          0,
+          3,
+          0
+        ]
+      },
+      "H70": {
+        "reference": "喪",
+        "pinyin": "sàng",
+        "gloss": "lose",
+        "initial": "喪",
+        "ranks": [
+          1,
+          1,
+          23,
+          1,
+          15
+        ],
+        "alerts": [
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        "exposure": [
+          8,
+          8,
+          3,
+          8,
+          3
+        ],
+        "individualFirst": [
+          3,
+          3,
+          0,
+          3,
+          0
+        ]
+      },
+      "H20135": {
+        "reference": "令",
+        "pinyin": "lìng",
+        "gloss": "order",
+        "initial": "令",
+        "ranks": [
+          1,
+          1,
+          26,
+          1,
+          152
+        ],
+        "alerts": [
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        "exposure": [
+          89,
+          88,
+          83,
+          86,
+          81
+        ],
+        "individualFirst": [
+          3,
+          3,
+          0,
+          3,
+          0
+        ]
+      },
+      "H22438": {
+        "reference": "乘",
+        "pinyin": "chéng",
+        "gloss": "ride",
+        "initial": "乘",
+        "ranks": [
+          1,
+          1,
+          230,
+          1,
+          229
+        ],
+        "alerts": [
+          true,
+          true,
+          false,
+          true,
+          false
+        ],
+        "exposure": [
+          7,
+          7,
+          0,
+          7,
+          0
+        ],
+        "individualFirst": [
+          3,
+          3,
+          0,
+          3,
+          0
+        ]
+      },
+      "H15918": {
+        "reference": "逐",
+        "pinyin": "zhú",
+        "gloss": "pursue",
+        "initial": "逐",
+        "ranks": [
+          1,
+          1,
+          59,
+          1,
+          176
+        ],
+        "alerts": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "exposure": [
+          10,
+          10,
+          9,
+          10,
+          9
+        ],
+        "individualFirst": [
+          2,
+          1,
+          0,
+          1,
+          0
+        ]
+      },
+      "H6734": {
+        "reference": "害",
+        "pinyin": "hài",
+        "gloss": "harm",
+        "initial": "害",
+        "ranks": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "alerts": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "exposure": [
+          39,
+          38,
+          39,
+          34,
+          39
+        ],
+        "individualFirst": [
+          0,
+          2,
+          0,
+          1,
+          1
+        ]
+      },
+      "H32673": {
+        "reference": "歲",
+        "pinyin": "suì",
+        "gloss": "sacrificial rite",
+        "initial": "歲",
+        "ranks": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "alerts": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "exposure": [
+          99,
+          98,
+          99,
+          97,
+          99
+        ],
+        "individualFirst": [
+          3,
+          3,
+          3,
+          3,
+          3
+        ]
+      }
+    },
+    "eligibleAlerts": [
+      4,
+      4,
+      1,
+      4,
+      0
+    ]
+  }
+}

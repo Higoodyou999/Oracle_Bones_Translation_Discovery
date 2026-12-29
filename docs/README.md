@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[The wrong word in the right sentence](restoring-neighbors.md) follows the identical guesses on H7344 and H7324. Reviewing errors on known inscriptions kept four tempting readings out of the shortlist.
+
 [The image below the box](image-rivals.md) compares H32673 with a damaged reference and a more complete one. A larger image search improved the recognition of familiar signs while leaving the unfamiliar readings open.
 
 [When a combined score is misleading](combined-evidence.md) follows three possible readings through reference removal. It explains how one close parallel can dominate a prediction.

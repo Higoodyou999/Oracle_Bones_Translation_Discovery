@@ -1905,6 +1905,11 @@ def main():
     else:
         from image_rivals import check as check_rivals
     check_rivals()
+    if __package__:
+        from .restoring_neighbors import check as check_neighbors
+    else:
+        from restoring_neighbors import check as check_neighbors
+    check_neighbors()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Restoring neighboring words](V6-restoring-neighbors.json) · [Study](../docs/restoring-neighbors.md) · [Notebook 47](../notebooks/47-restoring-neighbors.ipynb). Paired gains and losses, hidden answers and four guesses tested by removing their usual phrases.
+
 [Image competition](V6-image-rivals.json) · [Study](../docs/image-rivals.md) · [Notebook 46](../notebooks/46-image-rivals.ipynb). Known-sign tests with 972 spellings, an independent final panel, answer removal and a grammar check on 暮 (*mù*, dusk).
 
 [Combined evidence](V6-combined-evidence.json) · [Study](../docs/combined-evidence.md) · [Notebook 45](../notebooks/45-combined-evidence.ipynb). Held-out spellings, reference removal and comparisons with no correct option. The file separates test positions, linked sources and repeated words.

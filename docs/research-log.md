@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### Four confident guesses that depended on familiar wording
+
+Reconstructing the words around a gap raised correct first choices from 288 to 327 on 1,259 known tests. When correct answers were suppressed, false alerts rose from eight to 17. A model that ranks more real words first can still mislead the search for an unknown one.
+
+All four initial alerts among 169 eligible positions held up after equally sized random removals. All four lost first place when the selected phrases were removed. On H22438 this also removed all seven training examples of 乘 (*chéng*), so its drop in rank cannot separate the two explanations. We kept the four cases for inspection and left their readings open.
+
+[Study](restoring-neighbors.md) · [Notebook 47](../notebooks/47-restoring-neighbors.ipynb) · [Results](../results/V6-restoring-neighbors.json)
+
 ### The shorter form on H32673
 
 Seven of eight image searches favored 暮 (*mù*, dusk). The bone breaks under the sign in the closest reference for H32673. On a more complete example the catalogue includes a further mark below the box. The surface on H32673 continues beyond the box without a matching mark.
