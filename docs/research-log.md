@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Changing the evidence behind a proposed reading
+
+The text models used 于 (*yú*) three times on HD39 when other passages were available. The two image views suggested sheep in two places. The source audit found earlier animal readings, including the ewe interpretation on HD267. We preserved the original predictions and moved 50 positions into source review. Of the 353 still eligible for screening, no repeated form passed the wider check.
+
+[Independent examples](independent-examples.md) · [Notebook 38](../notebooks/38-independent-examples.ipynb) · [Counts and ranks](../results/V6-independent-examples.json)
+
 ### V6 · Testing what a proposed sign explains
 
 H1464 illustrates why eight text scores cannot substitute for independent visual witnesses. All favored 害 (*hài*, harm). Neither image model put that answer first. The new comparison also separates the weather use on H13132, 放晴 (*fàngqíng*, for the sky to clear), from an earlier transcription on H35361. Those plates no longer contribute evidence to each other. [Study](words-around.md) · [Notebook 37](../notebooks/37-words-around.ipynb) · [Measurements](../results/V6-words-around.json)

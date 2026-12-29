@@ -10,6 +10,13 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Independent examples
+
+- Separated 50 positions on 35 plates from discovery review. The older pig hypothesis on HD267 now carries a reference to an earlier ewe reading.
+- Tested when another passage helps the model. On 513 long lines without a repeated answer, adding another passage dropped correct first choices from 164 to 152.
+- Repeated the rare-sign experiment across two new folds. Stress testing the balanced model cut false passes from 17 to 3 of 112 when the answer was removed. It also reduced correct acceptances from 34 to 15.
+- Withheld the H5280 suggestion after testing all 165 sets of eight sources. [Study](docs/independent-examples.md) · [Notebook 38](notebooks/38-independent-examples.ipynb)
+
 ### The words around a gap
 
 - Added an outward prediction test for the words on either side of a missing sign. Combining it with the original model recovered 494 more of 12,188 held-out positions. Balancing the fit across labels recovered 32 more of 841 rare signs.

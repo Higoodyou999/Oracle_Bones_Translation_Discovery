@@ -1860,6 +1860,11 @@ def main():
     else:
         from words_around import check as check_surrounding
     check_surrounding()
+    if __package__:
+        from .independent_examples import check as check_independent
+    else:
+        from independent_examples import check as check_independent
+    check_independent()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

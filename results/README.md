@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Independent examples](V6-independent-examples.json) · [Evidence and methods](../docs/independent-examples.md) · [Notebook 38](../notebooks/38-independent-examples.ipynb). Includes repeated rare-sign trials, changes when other passages are visible, equal reference budgets and 50 source checks.
+
 [The words around a gap](V6-words-around.json) · [Study](../docs/words-around.md) · [Notebook 37](../notebooks/37-words-around.ipynb). Neighbor prediction, rare labels, repeated settings and source checks.
 
 [Same words, different signs](V6-same-words.json) · [Study](../docs/same-words.md) · [Notebook 36](../notebooks/36-same-words.ipynb). Full text labels, paired image comparisons, four reference checks and missing answers.
