@@ -1,0 +1,3039 @@
+{
+  "heading": "When the answer is missing",
+  "conditions": "A masked spelling is not a semantic label. The 432 controls re-use sources that helped identify the earlier problem. Report both directions of change. Bootstrap source groups with all their positions together. This measures sensitivity to the composition of these controls only. No correction goes into either fit or scoring. A new independent evaluation would be needed to attribute gains to curation.",
+  "study": {
+    "terms": 16,
+    "steps": 1360,
+    "networks": 51,
+    "repeat": 12000,
+    "training": 23108,
+    "vocab": 803,
+    "calibration": 137,
+    "groups": 363,
+    "frames": 234,
+    "current": 432,
+    "previous": 445,
+    "tests": 12063,
+    "images": 7293,
+    "encoder": 10786
+  },
+  "removals": {
+    "fit": {
+      "all": 23320,
+      "remaining": 23108,
+      "direct": 34,
+      "excluded": 212,
+      "label": 119,
+      "left": 85,
+      "related": 178
+    },
+    "cal": {
+      "all": 3640,
+      "remaining": 3608,
+      "direct": 5,
+      "excluded": 32,
+      "label": 22,
+      "left": 17,
+      "related": 27,
+      "panelBefore": 143,
+      "panelAfter": 137
+    },
+    "test": {
+      "all": 12142,
+      "remaining": 12063,
+      "direct": 11,
+      "excluded": 79,
+      "label": 55,
+      "left": 44,
+      "related": 68,
+      "panelBefore": 445,
+      "panelAfter": 432
+    },
+    "reference": {
+      "all": 7298,
+      "remaining": 7293,
+      "direct": 5,
+      "excluded": 5,
+      "label": 28,
+      "left": 23,
+      "related": 0
+    },
+    "image": {
+      "all": 10786,
+      "remaining": 10786,
+      "direct": 0,
+      "excluded": 0,
+      "label": 0,
+      "left": 0,
+      "related": 0
+    }
+  },
+  "uses": {
+    "unclear": 25,
+    "provisional": 32,
+    "calendar": 11,
+    "retain": 1,
+    "published": 2,
+    "ambiguous": 4,
+    "count": 1
+  },
+  "pairs": {
+    "text": {
+      "earlier": 96,
+      "revised": 107,
+      "kept": 85,
+      "lost": 11,
+      "gained": 22,
+      "percentagePoints": 2.5463,
+      "interval": [
+        0.0,
+        5.1802
+      ]
+    },
+    "topFive": {
+      "earlier": 203,
+      "revised": 204,
+      "kept": 185,
+      "lost": 18,
+      "gained": 19,
+      "percentagePoints": 0.2315,
+      "interval": [
+        -2.3866,
+        2.9412
+      ]
+    },
+    "accepted": {
+      "earlier": 74,
+      "revised": 81,
+      "kept": 66,
+      "lost": 8,
+      "gained": 15,
+      "percentagePoints": 1.6204,
+      "interval": [
+        -0.4684,
+        3.8095
+      ]
+    },
+    "short": {
+      "earlier": 148,
+      "revised": 144,
+      "kept": 133,
+      "lost": 15,
+      "gained": 11,
+      "percentagePoints": -0.9259,
+      "interval": [
+        -3.2333,
+        1.3825
+      ]
+    }
+  },
+  "matched": {
+    "original": {
+      "full": {
+        "any": {
+          "text": [
+            97,
+            348
+          ],
+          "drawing": [
+            92,
+            1
+          ],
+          "rubbing": [
+            76,
+            0
+          ],
+          "pair": [
+            86,
+            0
+          ],
+          "both": [
+            75,
+            0
+          ]
+        },
+        "agree": {
+          "text": [
+            50,
+            74
+          ],
+          "drawing": [
+            46,
+            1
+          ],
+          "rubbing": [
+            39,
+            0
+          ],
+          "pair": [
+            43,
+            0
+          ],
+          "both": [
+            38,
+            0
+          ]
+        },
+        "high": {
+          "text": [
+            11,
+            8
+          ],
+          "drawing": [
+            10,
+            1
+          ],
+          "rubbing": [
+            8,
+            0
+          ],
+          "pair": [
+            10,
+            0
+          ],
+          "both": [
+            8,
+            0
+          ]
+        },
+        "shortlist": [
+          149,
+          2
+        ]
+      },
+      "absent": {
+        "any": {
+          "text": [
+            0,
+            445
+          ],
+          "drawing": [
+            0,
+            5
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            2
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "agree": {
+          "text": [
+            0,
+            113
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "high": {
+          "text": [
+            0,
+            15
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "shortlist": [
+          0,
+          5
+        ]
+      }
+    },
+    "excluded": {
+      "full": {
+        "any": {
+          "text": [
+            1,
+            12
+          ],
+          "drawing": [
+            1,
+            0
+          ],
+          "rubbing": [
+            1,
+            0
+          ],
+          "pair": [
+            1,
+            0
+          ],
+          "both": [
+            1,
+            0
+          ]
+        },
+        "agree": {
+          "text": [
+            1,
+            0
+          ],
+          "drawing": [
+            1,
+            0
+          ],
+          "rubbing": [
+            1,
+            0
+          ],
+          "pair": [
+            1,
+            0
+          ],
+          "both": [
+            1,
+            0
+          ]
+        },
+        "high": {
+          "text": [
+            0,
+            0
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "shortlist": [
+          1,
+          2
+        ]
+      },
+      "absent": {
+        "any": {
+          "text": [
+            0,
+            13
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "agree": {
+          "text": [
+            0,
+            1
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "high": {
+          "text": [
+            0,
+            0
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "shortlist": [
+          0,
+          1
+        ]
+      }
+    },
+    "matched": {
+      "full": {
+        "any": {
+          "text": [
+            96,
+            336
+          ],
+          "drawing": [
+            91,
+            1
+          ],
+          "rubbing": [
+            75,
+            0
+          ],
+          "pair": [
+            85,
+            0
+          ],
+          "both": [
+            74,
+            0
+          ]
+        },
+        "agree": {
+          "text": [
+            49,
+            74
+          ],
+          "drawing": [
+            45,
+            1
+          ],
+          "rubbing": [
+            38,
+            0
+          ],
+          "pair": [
+            42,
+            0
+          ],
+          "both": [
+            37,
+            0
+          ]
+        },
+        "high": {
+          "text": [
+            11,
+            8
+          ],
+          "drawing": [
+            10,
+            1
+          ],
+          "rubbing": [
+            8,
+            0
+          ],
+          "pair": [
+            10,
+            0
+          ],
+          "both": [
+            8,
+            0
+          ]
+        },
+        "shortlist": [
+          148,
+          0
+        ]
+      },
+      "absent": {
+        "any": {
+          "text": [
+            0,
+            432
+          ],
+          "drawing": [
+            0,
+            4
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "agree": {
+          "text": [
+            0,
+            112
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "high": {
+          "text": [
+            0,
+            15
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "shortlist": [
+          0,
+          4
+        ]
+      }
+    },
+    "gallery": {
+      "full": {
+        "any": {
+          "text": [
+            96,
+            336
+          ],
+          "drawing": [
+            91,
+            1
+          ],
+          "rubbing": [
+            75,
+            0
+          ],
+          "pair": [
+            85,
+            0
+          ],
+          "both": [
+            74,
+            0
+          ]
+        },
+        "agree": {
+          "text": [
+            49,
+            74
+          ],
+          "drawing": [
+            45,
+            1
+          ],
+          "rubbing": [
+            38,
+            0
+          ],
+          "pair": [
+            42,
+            0
+          ],
+          "both": [
+            37,
+            0
+          ]
+        },
+        "high": {
+          "text": [
+            11,
+            8
+          ],
+          "drawing": [
+            10,
+            1
+          ],
+          "rubbing": [
+            8,
+            0
+          ],
+          "pair": [
+            10,
+            0
+          ],
+          "both": [
+            8,
+            0
+          ]
+        },
+        "shortlist": [
+          148,
+          0
+        ]
+      },
+      "absent": {
+        "any": {
+          "text": [
+            0,
+            432
+          ],
+          "drawing": [
+            0,
+            4
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "agree": {
+          "text": [
+            0,
+            112
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "high": {
+          "text": [
+            0,
+            15
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "shortlist": [
+          0,
+          4
+        ]
+      }
+    },
+    "current": {
+      "full": {
+        "any": {
+          "text": [
+            107,
+            325
+          ],
+          "drawing": [
+            99,
+            2
+          ],
+          "rubbing": [
+            82,
+            0
+          ],
+          "pair": [
+            92,
+            0
+          ],
+          "both": [
+            81,
+            0
+          ]
+        },
+        "agree": {
+          "text": [
+            50,
+            77
+          ],
+          "drawing": [
+            47,
+            1
+          ],
+          "rubbing": [
+            40,
+            0
+          ],
+          "pair": [
+            43,
+            0
+          ],
+          "both": [
+            39,
+            0
+          ]
+        },
+        "high": {
+          "text": [
+            12,
+            8
+          ],
+          "drawing": [
+            10,
+            1
+          ],
+          "rubbing": [
+            9,
+            0
+          ],
+          "pair": [
+            10,
+            0
+          ],
+          "both": [
+            9,
+            0
+          ]
+        },
+        "shortlist": [
+          144,
+          1
+        ]
+      },
+      "absent": {
+        "any": {
+          "text": [
+            0,
+            432
+          ],
+          "drawing": [
+            0,
+            2
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "agree": {
+          "text": [
+            0,
+            104
+          ],
+          "drawing": [
+            0,
+            2
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "high": {
+          "text": [
+            0,
+            10
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "shortlist": [
+          0,
+          2
+        ]
+      }
+    }
+  },
+  "counts": {
+    "n": 432,
+    "groups": 363,
+    "frames": 234,
+    "full": {
+      "hit": 107,
+      "five": 204,
+      "agree": 127,
+      "agreeRight": 50,
+      "inList": 175,
+      "inListAgree": 66,
+      "erasedBar": [
+        14,
+        8
+      ],
+      "allBar": [
+        12,
+        8
+      ]
+    },
+    "erased": {
+      "hit": 0,
+      "five": 0,
+      "agree": 110,
+      "agreeRight": 0,
+      "inList": 104,
+      "inListAgree": 31,
+      "erasedBar": [
+        0,
+        11
+      ],
+      "allBar": [
+        0,
+        10
+      ]
+    },
+    "absent": {
+      "hit": 0,
+      "five": 0,
+      "agree": 104,
+      "agreeRight": 0,
+      "inList": 92,
+      "inListAgree": 28,
+      "erasedBar": [
+        0,
+        13
+      ],
+      "allBar": [
+        0,
+        10
+      ]
+    },
+    "changed": 187,
+    "changedRight": 56,
+    "absentSame": 194,
+    "acceptBoth": 5
+  },
+  "natural": {
+    "n": 77,
+    "groups": 75,
+    "views": 18,
+    "text": 10,
+    "high": 3,
+    "direct": 0,
+    "broad": 0,
+    "alsoInBank": 1
+  },
+  "labels": [
+    {
+      "n": 42,
+      "groups": 41,
+      "right": 3,
+      "prior": 3,
+      "keep": 2,
+      "passed": 2,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 4,
+      "groups": 4,
+      "right": 1,
+      "prior": 0,
+      "keep": 1,
+      "passed": 1,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 39,
+      "groups": 39,
+      "right": 2,
+      "prior": 0,
+      "keep": 2,
+      "passed": 2,
+      "false": 0,
+      "false5": 1
+    },
+    {
+      "n": 5,
+      "groups": 4,
+      "right": 0,
+      "prior": 0,
+      "keep": 0,
+      "passed": 0,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 7,
+      "groups": 7,
+      "right": 1,
+      "prior": 1,
+      "keep": 1,
+      "passed": 1,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 48,
+      "groups": 43,
+      "right": 14,
+      "prior": 16,
+      "keep": 13,
+      "passed": 13,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 16,
+      "groups": 16,
+      "right": 5,
+      "prior": 3,
+      "keep": 2,
+      "passed": 2,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 44,
+      "groups": 35,
+      "right": 10,
+      "prior": 9,
+      "keep": 7,
+      "passed": 7,
+      "false": 0,
+      "false5": 1
+    },
+    {
+      "n": 91,
+      "groups": 86,
+      "right": 22,
+      "prior": 18,
+      "keep": 17,
+      "passed": 17,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 12,
+      "groups": 12,
+      "right": 1,
+      "prior": 0,
+      "keep": 0,
+      "passed": 0,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 14,
+      "groups": 12,
+      "right": 0,
+      "prior": 1,
+      "keep": 0,
+      "passed": 0,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 36,
+      "groups": 36,
+      "right": 22,
+      "prior": 21,
+      "keep": 15,
+      "passed": 15,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 35,
+      "groups": 32,
+      "right": 12,
+      "prior": 12,
+      "keep": 11,
+      "passed": 11,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 3,
+      "groups": 3,
+      "right": 1,
+      "prior": 1,
+      "keep": 0,
+      "passed": 0,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 5,
+      "groups": 4,
+      "right": 1,
+      "prior": 0,
+      "keep": 1,
+      "passed": 1,
+      "false": 0,
+      "false5": 0
+    },
+    {
+      "n": 31,
+      "groups": 28,
+      "right": 12,
+      "prior": 11,
+      "keep": 9,
+      "passed": 9,
+      "false": 0,
+      "false5": 0
+    }
+  ],
+  "visual": {
+    "core": {
+      "n": 432,
+      "views": [
+        375,
+        280,
+        351
+      ],
+      "five": 406,
+      "agreement": [
+        276,
+        13
+      ],
+      "false": 146,
+      "strict": [
+        54,
+        0
+      ],
+      "falseStrict": 2
+    },
+    "extra": {
+      "n": 959,
+      "views": [
+        850,
+        638,
+        810
+      ],
+      "five": 903,
+      "agreement": [
+        621,
+        21
+      ],
+      "false": 271,
+      "strict": [
+        46,
+        0
+      ],
+      "falseStrict": 0
+    }
+  },
+  "change": 155,
+  "before": {
+    "n": 445,
+    "groups": 374,
+    "frames": 240,
+    "full": {
+      "hit": 97,
+      "five": 204,
+      "agree": 124,
+      "agreeRight": 50,
+      "inList": 169,
+      "inListAgree": 71,
+      "erasedBar": [
+        11,
+        8
+      ],
+      "allBar": [
+        11,
+        8
+      ]
+    },
+    "erased": {
+      "hit": 0,
+      "five": 0,
+      "agree": 103,
+      "agreeRight": 0,
+      "inList": 106,
+      "inListAgree": 31,
+      "erasedBar": [
+        0,
+        10
+      ],
+      "allBar": [
+        0,
+        10
+      ]
+    },
+    "absent": {
+      "hit": 0,
+      "five": 0,
+      "agree": 113,
+      "agreeRight": 0,
+      "inList": 103,
+      "inListAgree": 34,
+      "erasedBar": [
+        0,
+        15
+      ],
+      "allBar": [
+        0,
+        15
+      ]
+    },
+    "changed": 185,
+    "changedRight": 50,
+    "absentSame": 213,
+    "acceptBoth": 6
+  },
+  "frequency": [
+    0.38738541605062393,
+    0.4804597701149425
+  ],
+  "pool": {
+    "eligible": {
+      "n": 333,
+      "groups": 282,
+      "plates": 298,
+      "families": 159,
+      "lines": 325,
+      "eight": 5,
+      "different": 4,
+      "agreement": 99,
+      "exact": 0,
+      "five": 0
+    },
+    "long": {
+      "n": 243,
+      "groups": 197,
+      "plates": 213,
+      "families": 114,
+      "lines": 235,
+      "eight": 4,
+      "different": 4,
+      "agreement": 65,
+      "exact": 0,
+      "five": 0
+    }
+  },
+  "previousScope": {
+    "n": 347,
+    "groups": 294,
+    "distinct": 172,
+    "plates": 310,
+    "eight": 5,
+    "different": 4,
+    "images": 105,
+    "direct": 1,
+    "shortlist": 4,
+    "usableDirect": 1,
+    "usableFive": 3,
+    "strong": 0
+  },
+  "flags": {
+    "printed-rite": 5,
+    "printed-comparison": 1,
+    "possible-name": 5,
+    "competing-text": 1,
+    "formula-review": 1,
+    "earlier-animal": 1
+  },
+  "confirmed": 0,
+  "transfer": {
+    "cal": {
+      "all": {
+        "n": 305,
+        "labels": 28,
+        "groups": 226,
+        "frames": 182,
+        "full": {
+          "text": [
+            87,
+            218
+          ],
+          "drawing": [
+            77,
+            2
+          ],
+          "rubbing": [
+            68,
+            1
+          ],
+          "pair": [
+            78,
+            1
+          ],
+          "both": [
+            67,
+            1
+          ]
+        },
+        "absent": {
+          "text": [
+            0,
+            305
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            2
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "review": [
+          115,
+          1
+        ],
+        "falseReview": 6,
+        "allAgree": {
+          "text": [
+            50,
+            38
+          ],
+          "drawing": [
+            45,
+            1
+          ],
+          "rubbing": [
+            39,
+            1
+          ],
+          "pair": [
+            45,
+            1
+          ],
+          "both": [
+            38,
+            1
+          ]
+        },
+        "falseAgree": {
+          "text": [
+            0,
+            71
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "margin": {
+          "text": [
+            6,
+            4
+          ],
+          "drawing": [
+            5,
+            1
+          ],
+          "rubbing": [
+            4,
+            1
+          ],
+          "pair": [
+            5,
+            1
+          ],
+          "both": [
+            4,
+            1
+          ]
+        },
+        "falseMargin": {
+          "text": [
+            0,
+            6
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "changed": 138,
+        "firstFive": 157
+      },
+      "rare": {
+        "n": 28,
+        "labels": 10,
+        "groups": 27,
+        "frames": 28,
+        "full": {
+          "text": [
+            2,
+            26
+          ],
+          "drawing": [
+            2,
+            0
+          ],
+          "rubbing": [
+            1,
+            0
+          ],
+          "pair": [
+            2,
+            0
+          ],
+          "both": [
+            1,
+            0
+          ]
+        },
+        "absent": {
+          "text": [
+            0,
+            28
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "review": [
+          2,
+          0
+        ],
+        "falseReview": 1,
+        "allAgree": {
+          "text": [
+            2,
+            3
+          ],
+          "drawing": [
+            2,
+            0
+          ],
+          "rubbing": [
+            1,
+            0
+          ],
+          "pair": [
+            2,
+            0
+          ],
+          "both": [
+            1,
+            0
+          ]
+        },
+        "falseAgree": {
+          "text": [
+            0,
+            6
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "margin": {
+          "text": [
+            1,
+            2
+          ],
+          "drawing": [
+            1,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            1,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "falseMargin": {
+          "text": [
+            0,
+            1
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "changed": 15,
+        "firstFive": 3
+      },
+      "new": {
+        "n": 260,
+        "labels": 28,
+        "groups": 192,
+        "frames": 173,
+        "full": {
+          "text": [
+            66,
+            194
+          ],
+          "drawing": [
+            59,
+            2
+          ],
+          "rubbing": [
+            52,
+            1
+          ],
+          "pair": [
+            58,
+            1
+          ],
+          "both": [
+            52,
+            1
+          ]
+        },
+        "absent": {
+          "text": [
+            0,
+            260
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            2
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "review": [
+          87,
+          1
+        ],
+        "falseReview": 6,
+        "allAgree": {
+          "text": [
+            35,
+            30
+          ],
+          "drawing": [
+            32,
+            1
+          ],
+          "rubbing": [
+            27,
+            1
+          ],
+          "pair": [
+            31,
+            1
+          ],
+          "both": [
+            27,
+            1
+          ]
+        },
+        "falseAgree": {
+          "text": [
+            0,
+            55
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "margin": {
+          "text": [
+            2,
+            3
+          ],
+          "drawing": [
+            1,
+            1
+          ],
+          "rubbing": [
+            1,
+            1
+          ],
+          "pair": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "falseMargin": {
+          "text": [
+            0,
+            5
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "changed": 123,
+        "firstFive": 121
+      },
+      "long": {
+        "n": 63,
+        "labels": 19,
+        "groups": 49,
+        "frames": 47,
+        "full": {
+          "text": [
+            20,
+            43
+          ],
+          "drawing": [
+            18,
+            1
+          ],
+          "rubbing": [
+            16,
+            0
+          ],
+          "pair": [
+            18,
+            0
+          ],
+          "both": [
+            16,
+            0
+          ]
+        },
+        "absent": {
+          "text": [
+            0,
+            63
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "review": [
+          25,
+          0
+        ],
+        "falseReview": 2,
+        "allAgree": {
+          "text": [
+            10,
+            7
+          ],
+          "drawing": [
+            9,
+            0
+          ],
+          "rubbing": [
+            7,
+            0
+          ],
+          "pair": [
+            9,
+            0
+          ],
+          "both": [
+            7,
+            0
+          ]
+        },
+        "falseAgree": {
+          "text": [
+            0,
+            19
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "margin": {
+          "text": [
+            1,
+            0
+          ],
+          "drawing": [
+            1,
+            0
+          ],
+          "rubbing": [
+            1,
+            0
+          ],
+          "pair": [
+            1,
+            0
+          ],
+          "both": [
+            1,
+            0
+          ]
+        },
+        "falseMargin": {
+          "text": [
+            0,
+            1
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "changed": 28,
+        "firstFive": 34
+      },
+      "slots": {
+        "n": 189,
+        "labels": 26,
+        "groups": 144,
+        "frames": 150,
+        "full": {
+          "text": [
+            45,
+            144
+          ],
+          "drawing": [
+            40,
+            1
+          ],
+          "rubbing": [
+            36,
+            1
+          ],
+          "pair": [
+            41,
+            1
+          ],
+          "both": [
+            35,
+            1
+          ]
+        },
+        "absent": {
+          "text": [
+            0,
+            189
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "review": [
+          56,
+          1
+        ],
+        "falseReview": 5,
+        "allAgree": {
+          "text": [
+            22,
+            20
+          ],
+          "drawing": [
+            20,
+            1
+          ],
+          "rubbing": [
+            18,
+            1
+          ],
+          "pair": [
+            20,
+            1
+          ],
+          "both": [
+            17,
+            1
+          ]
+        },
+        "falseAgree": {
+          "text": [
+            0,
+            34
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "margin": {
+          "text": [
+            1,
+            2
+          ],
+          "drawing": [
+            1,
+            1
+          ],
+          "rubbing": [
+            1,
+            1
+          ],
+          "pair": [
+            1,
+            1
+          ],
+          "both": [
+            1,
+            1
+          ]
+        },
+        "falseMargin": {
+          "text": [
+            0,
+            4
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "changed": 98,
+        "firstFive": 80
+      }
+    },
+    "test": {
+      "all": {
+        "n": 959,
+        "labels": 30,
+        "groups": 709,
+        "frames": 375,
+        "full": {
+          "text": [
+            280,
+            679
+          ],
+          "drawing": [
+            259,
+            0
+          ],
+          "rubbing": [
+            198,
+            1
+          ],
+          "pair": [
+            242,
+            0
+          ],
+          "both": [
+            194,
+            0
+          ]
+        },
+        "absent": {
+          "text": [
+            0,
+            959
+          ],
+          "drawing": [
+            0,
+            4
+          ],
+          "rubbing": [
+            0,
+            7
+          ],
+          "pair": [
+            0,
+            4
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "review": [
+          368,
+          1
+        ],
+        "falseReview": 7,
+        "allAgree": {
+          "text": [
+            137,
+            132
+          ],
+          "drawing": [
+            130,
+            0
+          ],
+          "rubbing": [
+            104,
+            0
+          ],
+          "pair": [
+            122,
+            0
+          ],
+          "both": [
+            102,
+            0
+          ]
+        },
+        "falseAgree": {
+          "text": [
+            0,
+            207
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            3
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "margin": {
+          "text": [
+            34,
+            8
+          ],
+          "drawing": [
+            31,
+            0
+          ],
+          "rubbing": [
+            27,
+            0
+          ],
+          "pair": [
+            32,
+            0
+          ],
+          "both": [
+            26,
+            0
+          ]
+        },
+        "falseMargin": {
+          "text": [
+            0,
+            21
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "changed": 429,
+        "firstFive": 525
+      },
+      "rare": {
+        "n": 68,
+        "labels": 12,
+        "groups": 62,
+        "frames": 59,
+        "full": {
+          "text": [
+            6,
+            62
+          ],
+          "drawing": [
+            5,
+            0
+          ],
+          "rubbing": [
+            4,
+            0
+          ],
+          "pair": [
+            4,
+            0
+          ],
+          "both": [
+            4,
+            0
+          ]
+        },
+        "absent": {
+          "text": [
+            0,
+            68
+          ],
+          "drawing": [
+            0,
+            1
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "review": [
+          7,
+          1
+        ],
+        "falseReview": 3,
+        "allAgree": {
+          "text": [
+            4,
+            4
+          ],
+          "drawing": [
+            3,
+            0
+          ],
+          "rubbing": [
+            2,
+            0
+          ],
+          "pair": [
+            2,
+            0
+          ],
+          "both": [
+            2,
+            0
+          ]
+        },
+        "falseAgree": {
+          "text": [
+            0,
+            4
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "margin": {
+          "text": [
+            2,
+            0
+          ],
+          "drawing": [
+            2,
+            0
+          ],
+          "rubbing": [
+            2,
+            0
+          ],
+          "pair": [
+            2,
+            0
+          ],
+          "both": [
+            2,
+            0
+          ]
+        },
+        "falseMargin": {
+          "text": [
+            0,
+            0
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "changed": 38,
+        "firstFive": 12
+      },
+      "new": {
+        "n": 818,
+        "labels": 30,
+        "groups": 600,
+        "frames": 370,
+        "full": {
+          "text": [
+            204,
+            614
+          ],
+          "drawing": [
+            188,
+            0
+          ],
+          "rubbing": [
+            144,
+            1
+          ],
+          "pair": [
+            174,
+            0
+          ],
+          "both": [
+            140,
+            0
+          ]
+        },
+        "absent": {
+          "text": [
+            0,
+            818
+          ],
+          "drawing": [
+            0,
+            3
+          ],
+          "rubbing": [
+            0,
+            7
+          ],
+          "pair": [
+            0,
+            4
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "review": [
+          283,
+          1
+        ],
+        "falseReview": 7,
+        "allAgree": {
+          "text": [
+            97,
+            105
+          ],
+          "drawing": [
+            92,
+            0
+          ],
+          "rubbing": [
+            71,
+            0
+          ],
+          "pair": [
+            84,
+            0
+          ],
+          "both": [
+            69,
+            0
+          ]
+        },
+        "falseAgree": {
+          "text": [
+            0,
+            149
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            3
+          ],
+          "pair": [
+            0,
+            1
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "margin": {
+          "text": [
+            17,
+            8
+          ],
+          "drawing": [
+            15,
+            0
+          ],
+          "rubbing": [
+            12,
+            0
+          ],
+          "pair": [
+            15,
+            0
+          ],
+          "both": [
+            11,
+            0
+          ]
+        },
+        "falseMargin": {
+          "text": [
+            0,
+            15
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "changed": 392,
+        "firstFive": 406
+      },
+      "long": {
+        "n": 249,
+        "labels": 27,
+        "groups": 172,
+        "frames": 149,
+        "full": {
+          "text": [
+            76,
+            173
+          ],
+          "drawing": [
+            70,
+            0
+          ],
+          "rubbing": [
+            52,
+            0
+          ],
+          "pair": [
+            65,
+            0
+          ],
+          "both": [
+            51,
+            0
+          ]
+        },
+        "absent": {
+          "text": [
+            0,
+            249
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            1
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "review": [
+          105,
+          0
+        ],
+        "falseReview": 2,
+        "allAgree": {
+          "text": [
+            24,
+            31
+          ],
+          "drawing": [
+            22,
+            0
+          ],
+          "rubbing": [
+            18,
+            0
+          ],
+          "pair": [
+            21,
+            0
+          ],
+          "both": [
+            18,
+            0
+          ]
+        },
+        "falseAgree": {
+          "text": [
+            0,
+            58
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "margin": {
+          "text": [
+            5,
+            2
+          ],
+          "drawing": [
+            5,
+            0
+          ],
+          "rubbing": [
+            3,
+            0
+          ],
+          "pair": [
+            4,
+            0
+          ],
+          "both": [
+            3,
+            0
+          ]
+        },
+        "falseMargin": {
+          "text": [
+            0,
+            8
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "changed": 115,
+        "firstFive": 143
+      },
+      "slots": {
+        "n": 552,
+        "labels": 30,
+        "groups": 435,
+        "frames": 337,
+        "full": {
+          "text": [
+            121,
+            431
+          ],
+          "drawing": [
+            115,
+            0
+          ],
+          "rubbing": [
+            88,
+            0
+          ],
+          "pair": [
+            106,
+            0
+          ],
+          "both": [
+            86,
+            0
+          ]
+        },
+        "absent": {
+          "text": [
+            0,
+            552
+          ],
+          "drawing": [
+            0,
+            3
+          ],
+          "rubbing": [
+            0,
+            4
+          ],
+          "pair": [
+            0,
+            3
+          ],
+          "both": [
+            0,
+            1
+          ]
+        },
+        "review": [
+          170,
+          1
+        ],
+        "falseReview": 5,
+        "allAgree": {
+          "text": [
+            57,
+            74
+          ],
+          "drawing": [
+            55,
+            0
+          ],
+          "rubbing": [
+            43,
+            0
+          ],
+          "pair": [
+            51,
+            0
+          ],
+          "both": [
+            42,
+            0
+          ]
+        },
+        "falseAgree": {
+          "text": [
+            0,
+            89
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "margin": {
+          "text": [
+            12,
+            6
+          ],
+          "drawing": [
+            11,
+            0
+          ],
+          "rubbing": [
+            9,
+            0
+          ],
+          "pair": [
+            12,
+            0
+          ],
+          "both": [
+            8,
+            0
+          ]
+        },
+        "falseMargin": {
+          "text": [
+            0,
+            12
+          ],
+          "drawing": [
+            0,
+            0
+          ],
+          "rubbing": [
+            0,
+            0
+          ],
+          "pair": [
+            0,
+            0
+          ],
+          "both": [
+            0,
+            0
+          ]
+        },
+        "changed": 274,
+        "firstFive": 238
+      }
+    },
+    "groupOverlap": 137,
+    "bySpelling": [
+      {
+        "n": 3,
+        "groups": 3,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 2
+      },
+      {
+        "n": 7,
+        "groups": 7,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 4
+      },
+      {
+        "n": 96,
+        "groups": 89,
+        "right": 36,
+        "direct": [
+          27,
+          0
+        ],
+        "wrong": 0,
+        "different": 49
+      },
+      {
+        "n": 6,
+        "groups": 6,
+        "right": 2,
+        "direct": [
+          1,
+          0
+        ],
+        "wrong": 0,
+        "different": 2
+      },
+      {
+        "n": 7,
+        "groups": 7,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 7
+      },
+      {
+        "n": 54,
+        "groups": 51,
+        "right": 1,
+        "direct": [
+          1,
+          0
+        ],
+        "wrong": 0,
+        "different": 26
+      },
+      {
+        "n": 6,
+        "groups": 6,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 3
+      },
+      {
+        "n": 33,
+        "groups": 32,
+        "right": 5,
+        "direct": [
+          3,
+          0
+        ],
+        "wrong": 0,
+        "different": 20
+      },
+      {
+        "n": 19,
+        "groups": 16,
+        "right": 2,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 10
+      },
+      {
+        "n": 91,
+        "groups": 82,
+        "right": 39,
+        "direct": [
+          27,
+          0
+        ],
+        "wrong": 0,
+        "different": 43
+      },
+      {
+        "n": 9,
+        "groups": 8,
+        "right": 3,
+        "direct": [
+          3,
+          0
+        ],
+        "wrong": 0,
+        "different": 7
+      },
+      {
+        "n": 61,
+        "groups": 61,
+        "right": 13,
+        "direct": [
+          10,
+          0
+        ],
+        "wrong": 0,
+        "different": 24
+      },
+      {
+        "n": 9,
+        "groups": 9,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 5
+      },
+      {
+        "n": 16,
+        "groups": 16,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 6
+      },
+      {
+        "n": 79,
+        "groups": 72,
+        "right": 34,
+        "direct": [
+          22,
+          0
+        ],
+        "wrong": 0,
+        "different": 22
+      },
+      {
+        "n": 221,
+        "groups": 203,
+        "right": 107,
+        "direct": [
+          77,
+          0
+        ],
+        "wrong": 0,
+        "different": 90
+      },
+      {
+        "n": 8,
+        "groups": 6,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 2
+      },
+      {
+        "n": 27,
+        "groups": 26,
+        "right": 7,
+        "direct": [
+          3,
+          0
+        ],
+        "wrong": 0,
+        "different": 17
+      },
+      {
+        "n": 22,
+        "groups": 20,
+        "right": 3,
+        "direct": [
+          1,
+          0
+        ],
+        "wrong": 0,
+        "different": 11
+      },
+      {
+        "n": 3,
+        "groups": 3,
+        "right": 1,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 2
+      },
+      {
+        "n": 4,
+        "groups": 4,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 2
+      },
+      {
+        "n": 68,
+        "groups": 68,
+        "right": 12,
+        "direct": [
+          10,
+          0
+        ],
+        "wrong": 0,
+        "different": 28
+      },
+      {
+        "n": 1,
+        "groups": 1,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 1,
+        "different": 1
+      },
+      {
+        "n": 13,
+        "groups": 12,
+        "right": 6,
+        "direct": [
+          3,
+          0
+        ],
+        "wrong": 0,
+        "different": 5
+      },
+      {
+        "n": 13,
+        "groups": 12,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 8
+      },
+      {
+        "n": 10,
+        "groups": 10,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 4
+      },
+      {
+        "n": 32,
+        "groups": 31,
+        "right": 2,
+        "direct": [
+          2,
+          0
+        ],
+        "wrong": 0,
+        "different": 16
+      },
+      {
+        "n": 15,
+        "groups": 13,
+        "right": 2,
+        "direct": [
+          1,
+          0
+        ],
+        "wrong": 0,
+        "different": 6
+      },
+      {
+        "n": 4,
+        "groups": 4,
+        "right": 0,
+        "direct": [
+          0,
+          0
+        ],
+        "wrong": 0,
+        "different": 2
+      },
+      {
+        "n": 22,
+        "groups": 21,
+        "right": 5,
+        "direct": [
+          3,
+          0
+        ],
+        "wrong": 0,
+        "different": 5
+      }
+    ],
+    "networks": 93
+  },
+  "description": {
+    "topic": "When the answer is missing",
+    "check": "Exact transcription recovery. Compare the strict three image rankings with the average first choice of the three text models. The two image views and their combined score are correlated. The model must have at least three supporting reference groups. The wider rule permits any of the top five text choices and is used for inspection only.",
+    "units": "The denominator is the number of positions. The sixteen original spellings and thirty additional test spellings are distinct. Reports count a linked group once within each panel. Some source groups contribute to both panels. Supplementary checks use the same fitting sources and match rule. No percentage measures progress to a decipherment.",
+    "notes": "The transfer trial uses the same full ensemble. One additional spelling occurs only in calibration, giving thirty-one new omissions with three model types each. Errors remain in the data even where earlier checks have found possible label issues. The 77 natural text omissions include one spelling that remains in the gallery.",
+    "fields": "A pair gives [right, wrong] counts. Review permits any first-five text choice. Full means the word is available. Absent excludes that spelling at training time, with its family removed from image references. Erased removes the true spelling only at scoring time for text. Group intervals measure changes in percentage points."
+  }
+}

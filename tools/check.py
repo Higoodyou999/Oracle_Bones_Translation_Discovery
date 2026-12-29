@@ -1870,6 +1870,11 @@ def main():
     else:
         from when_outlines_match import check as check_outlines
     check_outlines()
+    if __package__:
+        from .missing_answers import check as check_missing_answers
+    else:
+        from missing_answers import check as check_missing_answers
+    check_missing_answers()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

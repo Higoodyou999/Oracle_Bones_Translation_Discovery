@@ -6,6 +6,12 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### V6 · Withholding the right word
+
+The text model changed its substitute on 187 of 432 controls when the correct spelling was removed from training instead of being hidden only at scoring. Agreement with the images rejected many guesses. In the second panel it still admitted 射 (*shè*) in place of 彘 (*zhì*) on H15942 when the model could no longer choose 彘. Four out of 68 rare positions passed correctly with the answer available.
+
+[Study](missing-answers.md) · [Notebook 40](../notebooks/40-missing-answers.ipynb) · [Results](../results/V6-missing-answers.json)
+
 ### V6 · Testing the inside of a sign
 
 Matching a shared outline produced 12 alerts for 宜 (*yí*) in 349 positions. After retraining, three remained. The upper part disagreed on H17238. The other two examples may be personal designations. The reserve now contains 347 positions across 294 linked source groups. The [comparison](when-outlines-match.md) separates the effect of retraining from simply adjusting the cutoff.

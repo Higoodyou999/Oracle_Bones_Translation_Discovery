@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[When the answer is missing](V6-missing-answers.json) · [Study](../docs/missing-answers.md) · [Notebook 40](../notebooks/40-missing-answers.ipynb)
+
 [When the outline matches](V6-when-outlines-match.json) · [Study](../docs/when-outlines-match.md) · [Rebuild the comparison](../notebooks/39-when-outlines-match.ipynb)
 
 [Independent examples](V6-independent-examples.json) · [Evidence and methods](../docs/independent-examples.md) · [Notebook 38](../notebooks/38-independent-examples.ipynb). Includes repeated rare-sign trials, changes when other passages are visible, equal reference budgets and 50 source checks.

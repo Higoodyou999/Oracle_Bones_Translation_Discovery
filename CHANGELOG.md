@@ -10,6 +10,13 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### When the answer is missing
+
+- Trained new text models without individual spellings and checked the substitutions against paired images. The first-choice rule recovered 81 of 432 known positions on the revised test. On 959 other positions it recovered 194 and left 765 open.
+- Preserved the H15942 false match, added the earlier ram interpretation on H784 and separated two date and quantity readings from 御 (*yù*). The research list now covers 333 positions on 298 plates. No new translation was confirmed.
+
+[Research note](docs/missing-answers.md) · [Notebook 40](notebooks/40-missing-answers.ipynb)
+
 ### When the outline matches
 
 - Retrained the 宜 (*yí*) image check using its earlier errors. Across the same test panels, false matches fell from 93 to 7 out of 13,528 alternatives. Known examples recovered fell from 37 to 36 out of 47.

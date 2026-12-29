@@ -47,6 +47,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [37 · The words around a gap](37-words-around.ipynb) | Reconstruct [rare-sign gains](../results/V6-words-around.json) and [the tests of repeated wording](../docs/words-around.md) when the right answer is unavailable. |
 | [38 · Independent examples](38-independent-examples.ipynb) | Inspect [the HD267 correction](../docs/independent-examples.md), compare reference budgets and replay the [H5280 evidence counts](../results/V6-independent-examples.json). |
 | [39 · When the outline matches](39-when-outlines-match.ipynb) | Compare [the original and retrained image tests](../docs/when-outlines-match.md) and audit [missing references](../results/V6-when-outlines-match.json). |
+| [40 · When the answer is missing](40-missing-answers.ipynb) | Rebuild [paired gains and losses](../docs/missing-answers.md) and check [other spellings](../results/V6-missing-answers.json). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 
