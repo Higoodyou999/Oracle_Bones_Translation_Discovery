@@ -1885,6 +1885,11 @@ def main():
     else:
         from two_dates import check as check_two_dates
     check_two_dates()
+    if __package__:
+        from .neighbor_control import check as check_neighbor_control
+    else:
+        from neighbor_control import check as check_neighbor_control
+    check_neighbor_control()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Neighbor control](V6-neighbor-control.json) · [Study](../docs/neighbor-control.md) · [Notebook 43](../notebooks/43-neighbor-control.ipynb). The paired histograms count overlapping selections of eight from 16 source groups. Use the two margins to check the effect of removing neighbors.
+
 [Two dates on H30732](V6-two-dates.json) · [Study](../docs/two-dates.md) · [Notebook 42](../notebooks/42-two-dates.ipynb). The layout panels overlap. The role matrices count held-out examples by reference row and predicted column.
 
 [Locating a sign on an earlier print](V6-earlier-prints.json) · [Study](../docs/earlier-prints.md) · [Notebook 41](../notebooks/41-earlier-prints.ipynb). Placement and visible ink are measured separately. The earlier text and image predictions are unchanged.

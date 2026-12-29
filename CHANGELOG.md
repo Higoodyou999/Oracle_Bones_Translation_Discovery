@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### A familiar numeral checks the model
+
+- Added 24 paired comparisons across two reviews, bringing the reader to 97. H17238 now distinguishes an earlier knee-ailment proposal from suggestions made about other passages.
+- Tested 29 hidden spellings. The six-model average ranked the right word first in 46 of 158 final queries. The strict rule kept just two, both correct.
+- Showed that a change in the neighboring word can separate uses of 十 (*shí*, ten) even while its meaning stays the same. We kept four comparisons on hold and confirmed no new reading.
+
+[Research note](docs/neighbor-control.md) · [Notebook 43](notebooks/43-neighbor-control.ipynb)
+
 ### Two dates on one bone
 
 - Added a switch between the two readings of H30732. The layout supports placing 歲 (*suì*) under 丁卯 (*dīngmǎo*). The other sign remains open.

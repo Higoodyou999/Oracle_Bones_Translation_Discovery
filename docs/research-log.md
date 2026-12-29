@@ -6,6 +6,16 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 29 December 2026
 
+### A repeated neighbor can explain a split
+
+We used six encoders to check whether the divided sign on H17238 behaves differently before an animal term. The model grouped seven of eight examples by the next word. Hiding neighbors and line boundaries left four of eight. A control using 十 (*shí*, ten) placed the cattle split first in 3,148 of 3,150 overlapping selections from just 16 sources. Six selections kept at least seven individual matches in both conditions.
+
+The earlier review set aside 30 potential participants and 49 positions with possible ritual readings. The same comparison shape led on 40 of 40 sources in a two-way test, then stayed stable on only five after expanding the field and removing references one by one. In a separate benchmark, 36 of 61 stable shape choices matched the reference. Shape alone remains insufficient.
+
+The four new context holds bring the working list to 192 positions across 178 plates. H17238 already figures in a published proposal. The other comparisons remain open. No new word passed.
+
+[Study](neighbor-control.md) · [Notebook 43](../notebooks/43-neighbor-control.ipynb) · [Results](../results/V6-neighbor-control.json)
+
 ### V6 · Pairing repeated endings with dated openings
 
 Two readings of H30732 place 歲 (*suì*) under different dates. The five directional models favored the archived pairing on all 1,280 small shifts of the boxes. Those shifts represent a single inscription. Only two reserved comparisons had the closest matching structure. We preserved the disagreement in the reader.

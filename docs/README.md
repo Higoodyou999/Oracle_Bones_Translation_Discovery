@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[The numeral control](neighbor-control.md) shows how a familiar number can look like two word uses when the next sign changes. It also records the earlier proposal for H17238.
+
 [Two dates on H30732](two-dates.md) compares two ways to assign neighboring columns, the evidence for each date and the risk of treating a name as a common word.
 
 [Locating a sign on an earlier print](earlier-prints.md) follows two fragments of H31981 and explains how the reader checks for earlier interpretations before treating a blank label as a discovery lead.
