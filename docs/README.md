@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[A report mark and an uncertain rite](clause-and-form.md) · Check how a short note on H14049 changes the sentence boundary and why the same reading fails elsewhere.
+
 [Names and repeated questions](grammar-cues.md) · Follow the withdrawn H22438 reading, the new source links and the limits of grammar cues on rare words.
 
 [Testing 歲 on the same bone](grammar-check.md) · Compare two forms on H32645, trace the loss on rare words and follow an extra sign after 勿 across different inscriptions.

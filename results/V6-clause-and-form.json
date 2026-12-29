@@ -1,0 +1,1253 @@
+{
+ "study": "A report mark and an uncertain rite",
+ "device": "NVIDIA GeForce RTX 5070 Ti",
+ "training": {
+  "contexts": 5331,
+  "groups": 2034,
+  "classes": 173,
+  "vocab": 481,
+  "unfamiliar": 105
+ },
+ "weights": {
+  "rubbing": 0.15,
+  "paired": 0.2
+ },
+ "test": {
+  "rubbing": {
+   "unseen": {
+    "total": 509,
+    "correct": 233,
+    "high": 29,
+    "correctHigh": 26,
+    "falseRemoved": 4,
+    "before": 210,
+    "after": 233,
+    "won": 28,
+    "lost": 5
+   },
+   "common": {
+    "total": 855,
+    "correct": 634,
+    "high": 197,
+    "correctHigh": 196,
+    "falseRemoved": 19,
+    "before": 596,
+    "after": 634,
+    "won": 44,
+    "lost": 6
+   },
+   "all": {
+    "total": 872,
+    "correct": 559,
+    "high": 170,
+    "correctHigh": 168,
+    "falseRemoved": 10,
+    "before": 520,
+    "after": 559,
+    "won": 42,
+    "lost": 3
+   },
+   "absent": {
+    "total": 369,
+    "correct": 0,
+    "high": 3,
+    "correctHigh": 0,
+    "falseRemoved": 3,
+    "before": 0,
+    "after": 0,
+    "won": 0,
+    "lost": 0
+   }
+  },
+  "paired": {
+   "unseen": {
+    "total": 509,
+    "correct": 280,
+    "high": 29,
+    "correctHigh": 26,
+    "falseRemoved": 4,
+    "before": 266,
+    "after": 280,
+    "won": 27,
+    "lost": 13
+   },
+   "common": {
+    "total": 855,
+    "correct": 733,
+    "high": 231,
+    "correctHigh": 231,
+    "falseRemoved": 19,
+    "before": 700,
+    "after": 733,
+    "won": 42,
+    "lost": 9
+   },
+   "all": {
+    "total": 872,
+    "correct": 635,
+    "high": 196,
+    "correctHigh": 193,
+    "falseRemoved": 11,
+    "before": 602,
+    "after": 635,
+    "won": 42,
+    "lost": 9
+   },
+   "absent": {
+    "total": 369,
+    "correct": 0,
+    "high": 3,
+    "correctHigh": 0,
+    "falseRemoved": 3,
+    "before": 0,
+    "after": 0,
+    "won": 0,
+    "lost": 0
+   }
+  }
+ },
+ "transfer": {
+  "confirmation": {
+   "paired": {
+    "complete": {
+     "total": 368,
+     "correct": 183,
+     "high": 13,
+     "correctHigh": 12,
+     "falseRemoved": 1,
+     "before": 166,
+     "after": 183,
+     "won": 30,
+     "lost": 13
+    },
+    "long": {
+     "total": 134,
+     "correct": 66,
+     "high": 2,
+     "correctHigh": 2,
+     "falseRemoved": 0,
+     "before": 61,
+     "after": 66,
+     "won": 15,
+     "lost": 10
+    }
+   },
+   "rubbing": {
+    "complete": {
+     "total": 368,
+     "correct": 147,
+     "high": 8,
+     "correctHigh": 8,
+     "falseRemoved": 1,
+     "before": 134,
+     "after": 147,
+     "won": 18,
+     "lost": 5
+    },
+    "long": {
+     "total": 134,
+     "correct": 55,
+     "high": 1,
+     "correctHigh": 1,
+     "falseRemoved": 1,
+     "before": 47,
+     "after": 55,
+     "won": 12,
+     "lost": 4
+    }
+   }
+  },
+  "fresh": {
+   "paired": {
+    "complete": {
+     "total": 942,
+     "correct": 419,
+     "high": 19,
+     "correctHigh": 13,
+     "falseRemoved": 21,
+     "before": 380,
+     "after": 419,
+     "won": 58,
+     "lost": 19
+    },
+    "long": {
+     "total": 235,
+     "correct": 111,
+     "high": 7,
+     "correctHigh": 5,
+     "falseRemoved": 7,
+     "before": 87,
+     "after": 111,
+     "won": 30,
+     "lost": 6
+    }
+   },
+   "rubbing": {
+    "complete": {
+     "total": 942,
+     "correct": 351,
+     "high": 13,
+     "correctHigh": 11,
+     "falseRemoved": 12,
+     "before": 314,
+     "after": 351,
+     "won": 47,
+     "lost": 10
+    },
+    "long": {
+     "total": 235,
+     "correct": 96,
+     "high": 5,
+     "correctHigh": 4,
+     "falseRemoved": 2,
+     "before": 78,
+     "after": 96,
+     "won": 21,
+     "lost": 3
+    }
+   }
+  },
+  "absent": {
+   "paired": {
+    "complete": {
+     "total": 423,
+     "correct": 0,
+     "high": 3,
+     "correctHigh": 0,
+     "falseRemoved": 3,
+     "before": 0,
+     "after": 0,
+     "won": 0,
+     "lost": 0
+    },
+    "long": {
+     "total": 69,
+     "correct": 0,
+     "high": 0,
+     "correctHigh": 0,
+     "falseRemoved": 0,
+     "before": 0,
+     "after": 0,
+     "won": 0,
+     "lost": 0
+    }
+   },
+   "rubbing": {
+    "complete": {
+     "total": 423,
+     "correct": 0,
+     "high": 4,
+     "correctHigh": 0,
+     "falseRemoved": 4,
+     "before": 0,
+     "after": 0,
+     "won": 0,
+     "lost": 0
+    },
+    "long": {
+     "total": 69,
+     "correct": 0,
+     "high": 0,
+     "correctHigh": 0,
+     "falseRemoved": 0,
+     "before": 0,
+     "after": 0,
+     "won": 0,
+     "lost": 0
+    }
+   }
+  }
+ },
+ "family": {
+  "rubbing": {
+   "coded": {
+    "total": 1241,
+    "correct": 588,
+    "high": 39,
+    "correctHigh": 37,
+    "before": 538,
+    "after": 588,
+    "won": 61,
+    "lost": 11
+   },
+   "unavailable": {
+    "total": 1530,
+    "correct": 0,
+    "high": 21,
+    "correctHigh": 0,
+    "before": 0,
+    "after": 0,
+    "won": 0,
+    "lost": 0
+   }
+  },
+  "paired": {
+   "coded": {
+    "total": 1241,
+    "correct": 736,
+    "high": 55,
+    "correctHigh": 54,
+    "before": 691,
+    "after": 736,
+    "won": 70,
+    "lost": 25
+   },
+   "unavailable": {
+    "total": 1530,
+    "correct": 0,
+    "high": 19,
+    "correctHigh": 0,
+    "before": 0,
+    "after": 0,
+    "won": 0,
+    "lost": 0
+   }
+  }
+ },
+ "dateReview": {
+  "policy": "Labels unchanged",
+  "model": "寅",
+  "record": "矢",
+  "cases": [
+   "H1210",
+   "H15393",
+   "H12091"
+  ],
+  "supportConflict": "H21319"
+ },
+ "note": {
+  "plate": "H14049",
+  "sources": 27,
+  "threshold": 0.65,
+  "views": {
+   "drawing": {
+    "count": 125,
+    "positive": 11,
+    "hit": 11,
+    "rival": 3,
+    "auroc": 1.0,
+    "score": 0.93299,
+    "lowerTrue": 9,
+    "lowerOther": 114
+   },
+   "rubbing": {
+    "count": 125,
+    "positive": 11,
+    "hit": 10,
+    "rival": 9,
+    "auroc": 0.9800637958532695,
+    "score": 0.90813,
+    "lowerTrue": 11,
+    "lowerOther": 114
+   },
+   "paired": {
+    "count": 125,
+    "positive": 11,
+    "hit": 11,
+    "rival": 2,
+    "auroc": 0.9984051036682615,
+    "score": 0.90122,
+    "lowerTrue": 11,
+    "lowerOther": 114
+   }
+  },
+  "nearest": [
+   "H10870",
+   "H18406",
+   "H13124"
+  ]
+ },
+ "wide": {
+  "H32673": {
+   "歲": [
+    23,
+    306,
+    362,
+    404
+   ],
+   "告": [
+    1,
+    306,
+    26,
+    404
+   ],
+   "禱": [
+    2,
+    306,
+    71,
+    404
+   ],
+   "尞": [
+    6,
+    306,
+    46,
+    404
+   ]
+  },
+  "H32645": {
+   "歲": [
+    12,
+    306,
+    286,
+    405
+   ],
+   "告": [
+    5,
+    306,
+    42,
+    405
+   ],
+   "禱": [
+    42,
+    306,
+    161,
+    405
+   ],
+   "尞": [
+    39,
+    306,
+    61,
+    405
+   ]
+  },
+  "H32742": {
+   "歲": [
+    16,
+    306,
+    338,
+    405
+   ],
+   "告": [
+    1,
+    306,
+    34,
+    405
+   ],
+   "禱": [
+    2,
+    306,
+    96,
+    405
+   ],
+   "尞": [
+    4,
+    306,
+    64,
+    405
+   ]
+  },
+  "H15918": {
+   "射": [
+    123,
+    306,
+    373,
+    405
+   ],
+   "逐": [
+    76,
+    306,
+    300,
+    405
+   ],
+   "若": [
+    136,
+    306,
+    1,
+    405
+   ]
+  },
+  "H6734": {
+   "害": [
+    135,
+    306,
+    227,
+    405
+   ],
+   "若": [
+    1,
+    306,
+    70,
+    405
+   ]
+  },
+  "H1464": {
+   "害": [
+    7,
+    306,
+    275,
+    405
+   ],
+   "若": [
+    124,
+    306,
+    102,
+    405
+   ]
+  }
+ },
+ "narrow": {
+  "draws": 512,
+  "groups": 469,
+  "positions": 541,
+  "shared": 161,
+  "tests": {
+   "all": {
+    "choices": "告禱祼歲尞祭御宜殺伐彡令用冓求奏受",
+    "references": {
+     "令": 52,
+     "伐": 50,
+     "冓": 28,
+     "用": 49,
+     "御": 35,
+     "殺": 6,
+     "受": 40,
+     "彡": 31,
+     "尞": 41,
+     "告": 39,
+     "禱": 29,
+     "求": 10,
+     "歲": 58,
+     "祝": 9,
+     "奏": 6,
+     "宜": 8,
+     "祼": 31,
+     "劦": 3,
+     "祭": 16
+    },
+    "known": {
+     "form": 153,
+     "language": 53,
+     "joint": 153
+    },
+    "knownTotal": 159,
+    "byWord": {
+     "告": [
+      14,
+      14,
+      0,
+      14
+     ],
+     "禱": [
+      9,
+      9,
+      2,
+      9
+     ],
+     "祼": [
+      6,
+      6,
+      5,
+      6
+     ],
+     "歲": [
+      21,
+      21,
+      3,
+      21
+     ],
+     "尞": [
+      13,
+      13,
+      8,
+      13
+     ],
+     "祭": [
+      3,
+      3,
+      1,
+      3
+     ],
+     "御": [
+      14,
+      13,
+      0,
+      13
+     ],
+     "宜": [
+      2,
+      2,
+      0,
+      2
+     ],
+     "殺": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "伐": [
+      11,
+      11,
+      0,
+      11
+     ],
+     "彡": [
+      3,
+      3,
+      1,
+      3
+     ],
+     "令": [
+      11,
+      10,
+      8,
+      10
+     ],
+     "用": [
+      14,
+      14,
+      4,
+      14
+     ],
+     "冓": [
+      7,
+      6,
+      4,
+      6
+     ],
+     "求": [
+      7,
+      4,
+      1,
+      4
+     ],
+     "奏": [
+      3,
+      3,
+      0,
+      3
+     ],
+     "受": [
+      20,
+      20,
+      16,
+      20
+     ]
+    },
+    "stable": {
+     "repeat": [
+      149,
+      148
+     ],
+     "all": [
+      41,
+      41
+     ]
+    },
+    "offList": 737,
+    "falseAlerts": {
+     "repeat": [
+      196,
+      0
+     ],
+     "all": [
+      8,
+      0
+     ]
+    },
+    "cases": {
+     "H32673": {
+      "first": {
+       "form": "冓",
+       "language": "尞",
+       "joint": "冓",
+       "kintext": "尞"
+      },
+      "gao": [
+       2,
+       5,
+       2
+      ],
+      "jointWins": 476,
+      "absolute": 0.63273,
+      "floor": 0.44663,
+      "n": 7,
+      "above": 6,
+      "agree": false
+     },
+     "H32742": {
+      "first": {
+       "form": "冓",
+       "language": "尞",
+       "joint": "冓",
+       "kintext": "尞"
+      },
+      "gao": [
+       2,
+       6,
+       2
+      ],
+      "jointWins": 490,
+      "absolute": 0.62226,
+      "floor": 0.44663,
+      "n": 7,
+      "above": 6,
+      "agree": false
+     },
+     "H32645": {
+      "first": {
+       "form": "冓",
+       "language": "歲",
+       "joint": "冓",
+       "kintext": "御"
+      },
+      "gao": [
+       2,
+       6,
+       2
+      ],
+      "jointWins": 406,
+      "absolute": 0.56379,
+      "floor": 0.44663,
+      "n": 7,
+      "above": 6,
+      "agree": false
+     },
+     "H22706": {
+      "first": {
+       "form": "祼",
+       "language": "祼",
+       "joint": "祼",
+       "kintext": "祼"
+      },
+      "gao": [
+       9,
+       5,
+       9
+      ],
+      "jointWins": 493,
+      "absolute": 0.56785,
+      "floor": 0.60964,
+      "n": 6,
+      "above": 6,
+      "agree": true
+     },
+     "H5250": {
+      "first": {
+       "form": "奏",
+       "language": "奏",
+       "joint": "奏",
+       "kintext": "奏"
+      },
+      "gao": [
+       17,
+       6,
+       17
+      ],
+      "jointWins": 471,
+      "absolute": 0.53917,
+      "floor": 0.80204,
+      "n": 3,
+      "above": 3,
+      "agree": true
+     }
+    }
+   },
+   "remote": {
+    "choices": "告禱祼歲尞祭御宜殺伐彡令用冓求奏受",
+    "references": {
+     "令": 38,
+     "伐": 36,
+     "冓": 24,
+     "用": 38,
+     "御": 33,
+     "殺": 5,
+     "受": 40,
+     "彡": 26,
+     "尞": 35,
+     "告": 31,
+     "禱": 24,
+     "求": 10,
+     "歲": 43,
+     "祝": 6,
+     "奏": 6,
+     "宜": 4,
+     "祼": 29,
+     "劦": 2,
+     "祭": 16
+    },
+    "known": {
+     "form": 153,
+     "language": 47,
+     "joint": 153
+    },
+    "knownTotal": 159,
+    "byWord": {
+     "告": [
+      14,
+      14,
+      0,
+      14
+     ],
+     "禱": [
+      9,
+      9,
+      2,
+      9
+     ],
+     "祼": [
+      6,
+      6,
+      5,
+      6
+     ],
+     "歲": [
+      21,
+      21,
+      1,
+      21
+     ],
+     "尞": [
+      13,
+      13,
+      8,
+      13
+     ],
+     "祭": [
+      3,
+      3,
+      1,
+      3
+     ],
+     "御": [
+      14,
+      13,
+      0,
+      13
+     ],
+     "宜": [
+      2,
+      2,
+      0,
+      2
+     ],
+     "殺": [
+      1,
+      1,
+      0,
+      1
+     ],
+     "伐": [
+      11,
+      11,
+      0,
+      11
+     ],
+     "彡": [
+      3,
+      3,
+      1,
+      3
+     ],
+     "令": [
+      11,
+      10,
+      9,
+      10
+     ],
+     "用": [
+      14,
+      14,
+      2,
+      14
+     ],
+     "冓": [
+      7,
+      6,
+      4,
+      6
+     ],
+     "求": [
+      7,
+      4,
+      0,
+      4
+     ],
+     "奏": [
+      3,
+      3,
+      0,
+      3
+     ],
+     "受": [
+      20,
+      20,
+      14,
+      20
+     ]
+    },
+    "stable": {
+     "repeat": [
+      151,
+      149
+     ],
+     "all": [
+      36,
+      36
+     ]
+    },
+    "offList": 737,
+    "falseAlerts": {
+     "repeat": [
+      207,
+      0
+     ],
+     "all": [
+      8,
+      0
+     ]
+    },
+    "cases": {
+     "H32673": {
+      "first": {
+       "form": "冓",
+       "language": "尞",
+       "joint": "冓",
+       "kintext": "尞"
+      },
+      "gao": [
+       2,
+       6,
+       2
+      ],
+      "jointWins": 480,
+      "absolute": 0.63521,
+      "floor": 0.44814,
+      "n": 7,
+      "above": 6,
+      "agree": false
+     },
+     "H32742": {
+      "first": {
+       "form": "冓",
+       "language": "尞",
+       "joint": "冓",
+       "kintext": "尞"
+      },
+      "gao": [
+       2,
+       5,
+       2
+      ],
+      "jointWins": 496,
+      "absolute": 0.6273,
+      "floor": 0.44814,
+      "n": 7,
+      "above": 6,
+      "agree": false
+     },
+     "H32645": {
+      "first": {
+       "form": "冓",
+       "language": "歲",
+       "joint": "冓",
+       "kintext": "御"
+      },
+      "gao": [
+       2,
+       9,
+       2
+      ],
+      "jointWins": 415,
+      "absolute": 0.57627,
+      "floor": 0.44814,
+      "n": 7,
+      "above": 6,
+      "agree": false
+     },
+     "H22706": {
+      "first": {
+       "form": "祼",
+       "language": "祼",
+       "joint": "祼",
+       "kintext": "祼"
+      },
+      "gao": [
+       9,
+       7,
+       9
+      ],
+      "jointWins": 498,
+      "absolute": 0.56704,
+      "floor": 0.61733,
+      "n": 6,
+      "above": 6,
+      "agree": true
+     },
+     "H5250": {
+      "first": {
+       "form": "奏",
+       "language": "冓",
+       "joint": "奏",
+       "kintext": "冓"
+      },
+      "gao": [
+       17,
+       8,
+       17
+      ],
+      "jointWins": 473,
+      "absolute": 0.53917,
+      "floor": 0.77903,
+      "n": 3,
+      "above": 3,
+      "agree": false
+     }
+    }
+   },
+   "outside": {
+    "choices": "告禱祼歲尞祭御宜殺伐彡令用冓求奏受",
+    "references": {
+     "令": 37,
+     "伐": 36,
+     "冓": 6,
+     "用": 27,
+     "御": 33,
+     "殺": 5,
+     "受": 24,
+     "彡": 24,
+     "尞": 31,
+     "告": 27,
+     "禱": 11,
+     "求": 9,
+     "歲": 36,
+     "祝": 2,
+     "奏": 4,
+     "宜": 3,
+     "祼": 24,
+     "劦": 1,
+     "祭": 15
+    },
+    "known": {
+     "form": 152,
+     "language": 48,
+     "joint": 152
+    },
+    "knownTotal": 159,
+    "byWord": {
+     "告": [
+      14,
+      14,
+      0,
+      14
+     ],
+     "禱": [
+      9,
+      9,
+      1,
+      9
+     ],
+     "祼": [
+      6,
+      6,
+      5,
+      6
+     ],
+     "歲": [
+      21,
+      21,
+      0,
+      21
+     ],
+     "尞": [
+      13,
+      13,
+      9,
+      13
+     ],
+     "祭": [
+      3,
+      3,
+      0,
+      3
+     ],
+     "御": [
+      14,
+      13,
+      0,
+      13
+     ],
+     "宜": [
+      2,
+      2,
+      0,
+      2
+     ],
+     "殺": [
+      1,
+      1,
+      0,
+      0
+     ],
+     "伐": [
+      11,
+      11,
+      0,
+      11
+     ],
+     "彡": [
+      3,
+      3,
+      1,
+      3
+     ],
+     "令": [
+      11,
+      10,
+      8,
+      10
+     ],
+     "用": [
+      14,
+      14,
+      2,
+      14
+     ],
+     "冓": [
+      7,
+      6,
+      4,
+      6
+     ],
+     "求": [
+      7,
+      3,
+      0,
+      4
+     ],
+     "奏": [
+      3,
+      3,
+      0,
+      3
+     ],
+     "受": [
+      20,
+      20,
+      18,
+      20
+     ]
+    },
+    "stable": {
+     "repeat": [
+      150,
+      148
+     ],
+     "all": [
+      40,
+      39
+     ]
+    },
+    "offList": 737,
+    "falseAlerts": {
+     "repeat": [
+      209,
+      0
+     ],
+     "all": [
+      11,
+      0
+     ]
+    },
+    "cases": {
+     "H32673": {
+      "first": {
+       "form": "冓",
+       "language": "尞",
+       "joint": "冓",
+       "kintext": "尞"
+      },
+      "gao": [
+       2,
+       6,
+       2
+      ],
+      "jointWins": 499,
+      "absolute": 0.64302,
+      "floor": 0.44883,
+      "n": 7,
+      "above": 6,
+      "agree": false
+     },
+     "H32742": {
+      "first": {
+       "form": "冓",
+       "language": "尞",
+       "joint": "冓",
+       "kintext": "尞"
+      },
+      "gao": [
+       2,
+       5,
+       2
+      ],
+      "jointWins": 506,
+      "absolute": 0.6273,
+      "floor": 0.44883,
+      "n": 7,
+      "above": 6,
+      "agree": false
+     },
+     "H32645": {
+      "first": {
+       "form": "冓",
+       "language": "歲",
+       "joint": "冓",
+       "kintext": "御"
+      },
+      "gao": [
+       2,
+       9,
+       2
+      ],
+      "jointWins": 410,
+      "absolute": 0.57801,
+      "floor": 0.44883,
+      "n": 7,
+      "above": 6,
+      "agree": false
+     },
+     "H22706": {
+      "first": {
+       "form": "祼",
+       "language": "祼",
+       "joint": "祼",
+       "kintext": "祼"
+      },
+      "gao": [
+       9,
+       8,
+       9
+      ],
+      "jointWins": 502,
+      "absolute": 0.56531,
+      "floor": 0.62682,
+      "n": 6,
+      "above": 6,
+      "agree": true
+     },
+     "H5250": {
+      "first": {
+       "form": "奏",
+       "language": "奏",
+       "joint": "奏",
+       "kintext": "奏"
+      },
+      "gao": [
+       17,
+       4,
+       17
+      ],
+      "jointWins": 436,
+      "absolute": 0.56789,
+      "floor": 0.77437,
+      "n": 3,
+      "above": 3,
+      "agree": false
+     }
+    }
+   }
+  }
+ },
+ "confirmed": 0
+}

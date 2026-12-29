@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+### A short note and a failed ritual comparison
+
+The disputed mark after 二 on H14049 resembles 告 (*gào*) in separate notes on other objects. Among 125 main-text controls, the two-view check picked all 11 examples of 告 and two other signs. An earlier transcription already separates 二告. We retain the finding as a boundary correction.
+
+On H32673 and H32742 an earlier context match to 告 fell away with different examples and a shorter list of choices. Even a repeated winner with support in both views and two wording checks failed on 8 of 737 controls without a correct option. The current evidence cannot identify a new translation.
+
+[Study](clause-and-form.md) · [Notebook 50](../notebooks/50-clause-and-form.ipynb) · [Data](../results/V6-clause-and-form.json)
+
 ### A name mistaken for a verb
 
 H22438 lost its apparent match to 乘 (*chéng*). The test hid only 望 (*wàng*) at prediction time, preserving all eight training examples. The change to 百 (*bǎi*) shows how heavily the result relied on its neighbor. The boxed sign remains open.

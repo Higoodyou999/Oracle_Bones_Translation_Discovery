@@ -1920,6 +1920,11 @@ def main():
     else:
         from grammar_cues import check as check_cues
     check_cues()
+    if __package__:
+        from .clause_and_form import check as check_form
+    else:
+        from clause_and_form import check as check_form
+    check_form()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

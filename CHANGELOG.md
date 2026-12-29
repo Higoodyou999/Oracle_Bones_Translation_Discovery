@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Reading a sign in its sentence
+
+- Added clause comparisons to the paired images. Recovered 280 of 509 unfamiliar known signs, up from 266. A separate test improved from 166 to 183 of 368.
+- Flagged a probable boundary before 二告 (*èr gào*) on H14049. Kept the earlier reading visible and three disputed dates in the test scores.
+- Replaced all comparison examples for two ritual passages. The images and grammar still disagree. The proposed translation stays open.
+
+[Study](docs/clause-and-form.md) · [Notebook 50](notebooks/50-clause-and-form.ipynb) · [Measurements](results/V6-clause-and-form.json)
+
 ### Separating repeated names from new readings
 
 - Withdrew “ride” on H22438. Every training example of 乘 followed 望. The reference inscriptions supply a personal name and the open mark has a different shape.
