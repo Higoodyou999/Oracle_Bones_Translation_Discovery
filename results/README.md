@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Unfamiliar spellings](V6-unfamiliar-spellings.json) · [Notebook 52](../notebooks/52-unfamiliar-spellings.ipynb). Six spelling groups, alternative methods, 16 confusion matrices and the image review totals.
+
 [Independent comparisons](V6-independent-comparisons.json) · [Notebook 51](../notebooks/51-independent-comparisons.ipynb). Changes on repeated and separate panels, counts of accepted sources, errors and rare-word exclusions.
 
 [Image and clause scores](V6-clause-and-form.json) · [Notebook 50](../notebooks/50-clause-and-form.ipynb). Paired gains and losses, date conflicts, the H14049 note and three sets of replacement examples.

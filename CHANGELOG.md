@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Unfamiliar signs and misplaced drawings
+
+- Hid entire known spellings in 24 grammar runs. Eight uses raised correct broad categories from 15 to 30 of 97 in the combined panel. None of 19 movement, campaign and ritual spellings received the right category.
+- Added a visual check for 46 Kyoto records. Eight fit a neighboring printed figure more closely. H33127 is a clear example.
+- Kept the new guesses out of the translation rankings. A second print of the same object remains one source.
+
+[Study](docs/unfamiliar-spellings.md) · [Notebook 52](notebooks/52-unfamiliar-spellings.ipynb)
+
 ### Checking a word across several inscriptions
 
 - Added a search for other examples without supplying the sign label. The separate test rose from 208 to 346 correct first choices out of 1,079.

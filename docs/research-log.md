@@ -6,6 +6,8 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+- [Unfamiliar spellings](unfamiliar-spellings.md) · Across 937 linked groups, 165 known spellings met the eight-record rule. The model put 30 of 97 in the right category and rejected 55 of 68 outside the list. The 19 movement, campaign and ritual spellings all failed. Earlier impressions helped check three sign positions. H33127 demonstrated a one-figure discrepancy in the printed index. No translation was promoted.
+
 ### Independent comparisons
 
 The multi-passage test gained 161 correct answers and lost 23 out of 1,079 separate source groups. The stricter rule accepted 130 cases. Sixteen had the correct group but the wrong answer. One more group mixed different signs.

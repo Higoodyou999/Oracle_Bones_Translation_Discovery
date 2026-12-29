@@ -1930,6 +1930,11 @@ def main():
     else:
         from independent_comparisons import check as check_groups
     check_groups()
+    if __package__:
+        from .unfamiliar_spellings import check as check_bundles
+    else:
+        from unfamiliar_spellings import check as check_bundles
+    check_bundles()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Unfamiliar spellings](unfamiliar-spellings.md) · See where categories improve across eight uses and where action words still fail.
+
 [Independent comparisons](independent-comparisons.md) · Test a reading against several other bones and see where an apparent eight-source match fails.
 
 [A report mark and an uncertain rite](clause-and-form.md) · Check how a short note on H14049 changes the sentence boundary and why the same reading fails elsewhere.
