@@ -1,5 +1,7 @@
 # A same-bone check on 歲
 
+> **Update on source separation.** The experiment below predates five additional catalogue links. The [revised study](grammar-cues.md) replaces the grammar and role scores for current use. The paired image comparison on H32645 remains a separate observation.
+
 [Research](README.md) · [Notebook 48](../notebooks/48-grammar-check.ipynb) · [Data](../results/V6-grammar-check.json) · [Earlier grammar study](restoring-neighbors.md)
 
 A grammar model repeatedly proposed 歲 (*suì*) on H32673. In a ritual sequence, the suggestion concerns an offering practice. Substituting the modern everyday sense “year” would distort the passage. H32645 carries a similar unresolved sign and an indexed 歲 in different lines. The two marks look substantially different in both views.

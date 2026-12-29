@@ -6,6 +6,14 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+### A name mistaken for a verb
+
+H22438 lost its apparent match to 乘 (*chéng*). The test hid only 望 (*wàng*) at prediction time, preserving all eight training examples. The change to 百 (*bǎi*) shows how heavily the result relied on its neighbor. The boxed sign remains open.
+
+The source audit added five links. One of them connected an earlier development source to a training source. After the exclusions, the expanded training set recovered 348 of 1,259 positions against 318 in the smaller set. Explicit grammar cues brought the count to 351, with worse results on the wider set of 6,210 positions. A separate comparison recovered 36 of 48 withheld spellings from lists of twelve.
+
+[Analysis](grammar-cues.md) · [Notebook 49](../notebooks/49-grammar-cues.ipynb) · [Data](../results/V6-grammar-cues.json)
+
 ### Two different marks on H32645
 
 The unresolved mark and indexed 歲 (*suì*) score 0.151 together. The minimum among 167 repeated reference pairs was 0.239. This weakens a visual match. A shared ritual sense remains open. The grammar model improved overall and lost five correct answers on the rare subset, so it stays experimental.

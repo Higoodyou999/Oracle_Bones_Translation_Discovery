@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Grammar and source controls](V6-grammar-cues.json) · [Study](../docs/grammar-cues.md) · [Notebook 49](../notebooks/49-grammar-cues.ipynb). Revised group counts, paired tests, missing options, and a withdrawn verb on H22438.
+
 [Same-bone and grammar controls](V6-grammar-check.json) · [Study](../docs/grammar-check.md) · [Notebook 48](../notebooks/48-grammar-check.ipynb). Includes visual controls, paired gains and losses, negative markers, and source review counts.
 
 

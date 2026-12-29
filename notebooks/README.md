@@ -55,6 +55,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [45 · When a combined score is misleading](45-combined-evidence.ipynb) | Reproduce the [reference-removal test](../results/V6-combined-evidence.json) and follow [three readings](../docs/combined-evidence.md) through their strongest counterexamples. |
 | [46 · Distinguishing a resemblance from a reading](46-image-rivals.ipynb) | Inspect a broken reference on [H32673](../docs/image-rivals.md) and separate the [results for familiar and unfamiliar forms](../results/V6-image-rivals.json). |
 | [47 · Checking the words around a missing sign](47-restoring-neighbors.ipynb) | Track the gains on rare words and follow [four failed predictions](../docs/restoring-neighbors.md) through [matched removals](../results/V6-restoring-neighbors.json). |
+| [49 · Names and repeated questions](49-grammar-cues.ipynb) | Reproduce the [linked source comparison](../docs/grammar-cues.md) and trace a personal name that misled all nine models. |
 | [48 · Testing a reading against the same bone](48-grammar-check.ipynb) | Recompute the [H32645 comparisons](../docs/grammar-check.md), compare rare-word errors and examine the effect of a negative marker. |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.

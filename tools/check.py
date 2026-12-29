@@ -1915,6 +1915,11 @@ def main():
     else:
         from grammar_check import check as check_grammar
     check_grammar()
+    if __package__:
+        from .grammar_cues import check as check_cues
+    else:
+        from grammar_cues import check as check_cues
+    check_cues()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

@@ -1,0 +1,1067 @@
+{
+  "release": "V6",
+  "theme": "Forms, names and repeated questions",
+  "confirmed": 0,
+  "groups": {
+    "before": 9388,
+    "after": 9383,
+    "pairs": [
+      {
+        "catalogue": [
+          "H10377",
+          "H4332"
+        ],
+        "kind": "published"
+      },
+      {
+        "catalogue": [
+          "H3937",
+          "H3938"
+        ],
+        "kind": "listed"
+      },
+      {
+        "catalogue": [
+          "H23861",
+          "H24661"
+        ],
+        "kind": "possible"
+      },
+      {
+        "catalogue": [
+          "H29816",
+          "H30583"
+        ],
+        "kind": "listed"
+      },
+      {
+        "catalogue": [
+          "H30374",
+          "H31071"
+        ],
+        "kind": "listed"
+      }
+    ],
+    "omitted": 15,
+    "plan": {
+      "narrow": {
+        "rows": 12943,
+        "sources": 3046,
+        "types": 277
+      },
+      "expanded": {
+        "rows": 16167,
+        "sources": 3101,
+        "types": 278
+      },
+      "structured": {
+        "rows": 16167,
+        "sources": 3101,
+        "types": 278
+      },
+      "dev": {
+        "rows": 2272,
+        "sources": 480
+      },
+      "test": {
+        "rows": 6210,
+        "sources": 1259
+      }
+    }
+  },
+  "scores": {
+    "narrow": {
+      "panels": {
+        "all": {
+          "total": 6210,
+          "known": 2499,
+          "five": 4230,
+          "absent": 294,
+          "alerted": 585,
+          "correct": 563,
+          "falseRemoved": 61
+        },
+        "primary": {
+          "total": 1259,
+          "known": 318,
+          "five": 599,
+          "absent": 240,
+          "alerted": 49,
+          "correct": 45,
+          "falseRemoved": 6
+        },
+        "long": {
+          "total": 194,
+          "known": 59,
+          "five": 96,
+          "absent": 54,
+          "alerted": 11,
+          "correct": 11,
+          "falseRemoved": 0
+        },
+        "negative": {
+          "total": 90,
+          "known": 33,
+          "five": 58,
+          "absent": 9,
+          "alerted": 4,
+          "correct": 4,
+          "falseRemoved": 1
+        },
+        "rareFixed": {
+          "total": 291,
+          "known": 51,
+          "five": 109,
+          "absent": 0,
+          "alerted": 12,
+          "correct": 11,
+          "falseRemoved": 1
+        }
+      },
+      "budget": {
+        "n": 40,
+        "hits": 38
+      },
+      "tune": {
+        "rr": 0.4433941286333877,
+        "alpha": 1.45,
+        "freq": 0.24
+      }
+    },
+    "expanded": {
+      "panels": {
+        "all": {
+          "total": 6210,
+          "known": 2609,
+          "five": 4298,
+          "absent": 293,
+          "alerted": 440,
+          "correct": 427,
+          "falseRemoved": 28
+        },
+        "primary": {
+          "total": 1259,
+          "known": 348,
+          "five": 605,
+          "absent": 240,
+          "alerted": 32,
+          "correct": 29,
+          "falseRemoved": 6
+        },
+        "long": {
+          "total": 194,
+          "known": 62,
+          "five": 98,
+          "absent": 54,
+          "alerted": 6,
+          "correct": 6,
+          "falseRemoved": 2
+        },
+        "negative": {
+          "total": 90,
+          "known": 33,
+          "five": 57,
+          "absent": 9,
+          "alerted": 3,
+          "correct": 3,
+          "falseRemoved": 0
+        },
+        "rareFixed": {
+          "total": 291,
+          "known": 52,
+          "five": 108,
+          "absent": 0,
+          "alerted": 11,
+          "correct": 9,
+          "falseRemoved": 3
+        }
+      },
+      "budget": {
+        "n": 40,
+        "hits": 35
+      },
+      "tune": {
+        "rr": 0.4488938509316913,
+        "alpha": 1.45,
+        "freq": 0.24
+      }
+    },
+    "structured": {
+      "panels": {
+        "all": {
+          "total": 6210,
+          "known": 2479,
+          "five": 4162,
+          "absent": 293,
+          "alerted": 525,
+          "correct": 509,
+          "falseRemoved": 41
+        },
+        "primary": {
+          "total": 1259,
+          "known": 351,
+          "five": 608,
+          "absent": 240,
+          "alerted": 44,
+          "correct": 40,
+          "falseRemoved": 9
+        },
+        "long": {
+          "total": 194,
+          "known": 58,
+          "five": 100,
+          "absent": 54,
+          "alerted": 11,
+          "correct": 11,
+          "falseRemoved": 2
+        },
+        "negative": {
+          "total": 90,
+          "known": 35,
+          "five": 57,
+          "absent": 9,
+          "alerted": 5,
+          "correct": 4,
+          "falseRemoved": 1
+        },
+        "rareFixed": {
+          "total": 291,
+          "known": 61,
+          "five": 120,
+          "absent": 0,
+          "alerted": 16,
+          "correct": 13,
+          "falseRemoved": 5
+        }
+      },
+      "budget": {
+        "n": 40,
+        "hits": 37
+      },
+      "tune": {
+        "rr": 0.4470334520936323,
+        "alpha": 1.45,
+        "freq": 0.66
+      }
+    },
+    "structured-noTags": {
+      "panels": {
+        "primary": {
+          "total": 1259,
+          "known": 353,
+          "five": 602,
+          "absent": 240,
+          "alerted": 42,
+          "correct": 39,
+          "falseRemoved": 8
+        },
+        "long": {
+          "total": 194,
+          "known": 61,
+          "five": 100,
+          "absent": 54,
+          "alerted": 10,
+          "correct": 10,
+          "falseRemoved": 1
+        },
+        "negative": {
+          "total": 90,
+          "known": 35,
+          "five": 56,
+          "absent": 9,
+          "alerted": 4,
+          "correct": 3,
+          "falseRemoved": 1
+        },
+        "rareFixed": {
+          "total": 291,
+          "known": 58,
+          "five": 119,
+          "absent": 0,
+          "alerted": 15,
+          "correct": 13,
+          "falseRemoved": 4
+        }
+      },
+      "budget": {
+        "n": 40,
+        "hits": 37
+      },
+      "tune": {
+        "rr": 0.4470334520936323,
+        "alpha": 1.45,
+        "freq": 0.66
+      }
+    },
+    "structured-dateChange": {
+      "panels": {
+        "primary": {
+          "total": 1259,
+          "known": 350,
+          "five": 609,
+          "absent": 240,
+          "alerted": 47,
+          "correct": 42,
+          "falseRemoved": 10
+        },
+        "long": {
+          "total": 194,
+          "known": 60,
+          "five": 100,
+          "absent": 54,
+          "alerted": 13,
+          "correct": 13,
+          "falseRemoved": 2
+        },
+        "negative": {
+          "total": 90,
+          "known": 35,
+          "five": 57,
+          "absent": 9,
+          "alerted": 5,
+          "correct": 4,
+          "falseRemoved": 1
+        },
+        "rareFixed": {
+          "total": 291,
+          "known": 60,
+          "five": 119,
+          "absent": 0,
+          "alerted": 17,
+          "correct": 13,
+          "falseRemoved": 6
+        }
+      },
+      "budget": {
+        "n": 40,
+        "hits": 36
+      },
+      "tune": {
+        "rr": 0.4470334520936323,
+        "alpha": 1.45,
+        "freq": 0.66
+      }
+    }
+  },
+  "paired": {
+    "narrow_to_expanded": {
+      "rareFixed": {
+        "before": 51,
+        "after": 52,
+        "n": 291,
+        "won": 11,
+        "lost": 10,
+        "intervalPoints": [
+          -2.749,
+          3.436
+        ],
+        "p": 1,
+        "sameTop": 185
+      },
+      "long": {
+        "before": 59,
+        "after": 62,
+        "n": 194,
+        "won": 7,
+        "lost": 4,
+        "intervalPoints": [
+          -1.546,
+          5.155
+        ],
+        "p": 0.5488281,
+        "sameTop": 141
+      },
+      "primary": {
+        "before": 318,
+        "after": 348,
+        "n": 1259,
+        "won": 64,
+        "lost": 34,
+        "intervalPoints": [
+          0.874,
+          3.892
+        ],
+        "p": 0.0031887,
+        "sameTop": 852
+      }
+    },
+    "expanded_to_structured": {
+      "rareFixed": {
+        "before": 52,
+        "after": 61,
+        "n": 291,
+        "won": 11,
+        "lost": 2,
+        "intervalPoints": [
+          0.687,
+          5.498
+        ],
+        "p": 0.0224609,
+        "sameTop": 209
+      },
+      "long": {
+        "before": 62,
+        "after": 58,
+        "n": 194,
+        "won": 2,
+        "lost": 6,
+        "intervalPoints": [
+          -5.155,
+          0.515
+        ],
+        "p": 0.2890625,
+        "sameTop": 146
+      },
+      "primary": {
+        "before": 348,
+        "after": 351,
+        "n": 1259,
+        "won": 29,
+        "lost": 26,
+        "intervalPoints": [
+          -0.953,
+          1.35
+        ],
+        "p": 0.7877062,
+        "sameTop": 943
+      }
+    },
+    "narrow_to_structured": {
+      "rareFixed": {
+        "before": 51,
+        "after": 61,
+        "n": 291,
+        "won": 18,
+        "lost": 8,
+        "intervalPoints": [
+          0,
+          6.873
+        ],
+        "p": 0.0755187,
+        "sameTop": 188
+      },
+      "long": {
+        "before": 59,
+        "after": 58,
+        "n": 194,
+        "won": 5,
+        "lost": 6,
+        "intervalPoints": [
+          -3.608,
+          2.577
+        ],
+        "p": 1,
+        "sameTop": 135
+      },
+      "primary": {
+        "before": 318,
+        "after": 351,
+        "n": 1259,
+        "won": 70,
+        "lost": 37,
+        "intervalPoints": [
+          1.033,
+          4.21
+        ],
+        "p": 0.0018401,
+        "sameTop": 824
+      }
+    },
+    "structured_to_structured-noTags": {
+      "rareFixed": {
+        "before": 61,
+        "after": 58,
+        "n": 291,
+        "won": 5,
+        "lost": 8,
+        "intervalPoints": [
+          -3.436,
+          1.375
+        ],
+        "p": 0.5810547,
+        "sameTop": 241
+      },
+      "long": {
+        "before": 58,
+        "after": 61,
+        "n": 194,
+        "won": 5,
+        "lost": 2,
+        "intervalPoints": [
+          -1.031,
+          4.124
+        ],
+        "p": 0.453125,
+        "sameTop": 168
+      },
+      "primary": {
+        "before": 351,
+        "after": 353,
+        "n": 1259,
+        "won": 18,
+        "lost": 16,
+        "intervalPoints": [
+          -0.715,
+          1.033
+        ],
+        "p": 0.8641662,
+        "sameTop": 1106
+      }
+    },
+    "structured_to_structured-dateChange": {
+      "rareFixed": {
+        "before": 61,
+        "after": 60,
+        "n": 291,
+        "won": 0,
+        "lost": 1,
+        "intervalPoints": [
+          -1.031,
+          0
+        ],
+        "p": 1,
+        "sameTop": 281
+      },
+      "long": {
+        "before": 58,
+        "after": 60,
+        "n": 194,
+        "won": 2,
+        "lost": 0,
+        "intervalPoints": [
+          0,
+          2.577
+        ],
+        "p": 0.5,
+        "sameTop": 189
+      },
+      "primary": {
+        "before": 351,
+        "after": 350,
+        "n": 1259,
+        "won": 2,
+        "lost": 3,
+        "intervalPoints": [
+          -0.477,
+          0.238
+        ],
+        "p": 1,
+        "sameTop": 1231
+      }
+    }
+  },
+  "analogies": {
+    "choices": [
+      "御禱祼尞祭宜告祝彡伐受用",
+      "令乎求逐射獲取入往出歸至",
+      "牢犬牛羊豕鹿黍禾羌眾人帚",
+      "自于在以其叀隹允先多今翌"
+    ],
+    "scores": {
+      "plain": {
+        "words": {
+          "n": 48,
+          "hits": 36,
+          "in3": 45,
+          "mrr": 0.8435606
+        },
+        "byBank": [
+          {
+            "n": 12,
+            "hits": 9,
+            "in3": 12,
+            "mrr": 0.8611111
+          },
+          {
+            "n": 12,
+            "hits": 9,
+            "in3": 11,
+            "mrr": 0.8361111
+          },
+          {
+            "n": 12,
+            "hits": 8,
+            "in3": 10,
+            "mrr": 0.7742424
+          },
+          {
+            "n": 12,
+            "hits": 10,
+            "in3": 12,
+            "mrr": 0.9027778
+          }
+        ],
+        "position": {
+          "n": 505,
+          "hits": 187,
+          "in3": 316,
+          "mrr": 0.5405393
+        }
+      },
+      "hand": {
+        "words": {
+          "n": 48,
+          "hits": 34,
+          "in3": 43,
+          "mrr": 0.8140625
+        },
+        "byBank": [
+          {
+            "n": 12,
+            "hits": 7,
+            "in3": 11,
+            "mrr": 0.7569444
+          },
+          {
+            "n": 12,
+            "hits": 9,
+            "in3": 10,
+            "mrr": 0.8152778
+          },
+          {
+            "n": 12,
+            "hits": 9,
+            "in3": 11,
+            "mrr": 0.8298611
+          },
+          {
+            "n": 12,
+            "hits": 9,
+            "in3": 11,
+            "mrr": 0.8541667
+          }
+        ],
+        "position": {
+          "n": 505,
+          "hits": 184,
+          "in3": 318,
+          "mrr": 0.5360966
+        }
+      }
+    },
+    "summary": {
+      "cut": 0.189943,
+      "called": [
+        "祼",
+        "受",
+        "求",
+        "獲",
+        "豕",
+        "鹿",
+        "黍",
+        "禾",
+        "于",
+        "今",
+        "翌"
+      ],
+      "correct": 10,
+      "falseOmissions": [
+        "祼",
+        "彡",
+        "豕",
+        "翌"
+      ],
+      "groups": 360,
+      "positions": 505
+    },
+    "sensitivity": {
+      "plain": {
+        "n": 48,
+        "first": 36,
+        "false": 4
+      },
+      "dropDay": {
+        "n": 48,
+        "first": 36,
+        "false": 5
+      },
+      "hideOpening": {
+        "n": 48,
+        "first": 36,
+        "false": 3
+      },
+      "hideAll": {
+        "n": 48,
+        "first": 35,
+        "false": 3
+      },
+      "hideFirst": {
+        "n": 48,
+        "first": 32,
+        "false": 6
+      },
+      "dedupFrame": {
+        "n": 48,
+        "first": 37,
+        "false": 2
+      },
+      "ritualOnly": {
+        "n": 9,
+        "first": 5,
+        "false": 5
+      },
+      "otherOnly": {
+        "n": 48,
+        "first": 35,
+        "false": 4
+      },
+      "nonRoyalRefs": {
+        "n": 48,
+        "first": 34,
+        "false": 3
+      }
+    }
+  },
+  "H22698": {
+    "plain": {
+      "ritual": {
+        "top": "祭",
+        "row": "祭",
+        "first": 11,
+        "n": 20
+      },
+      "function": {
+        "top": "翌",
+        "row": "翌",
+        "first": 14,
+        "n": 19
+      }
+    },
+    "dropDay": {
+      "ritual": {
+        "top": "祭",
+        "row": "祭",
+        "first": 11,
+        "n": 20
+      },
+      "function": {
+        "top": "翌",
+        "row": "翌",
+        "first": 14,
+        "n": 19
+      }
+    },
+    "hideAll": {
+      "ritual": {
+        "top": "彡",
+        "row": "彡",
+        "first": 12,
+        "n": 20
+      },
+      "function": {
+        "top": "翌",
+        "row": "翌",
+        "first": 14,
+        "n": 19
+      }
+    },
+    "dedupFrame": {
+      "ritual": {
+        "top": "祭",
+        "row": "祭",
+        "first": 1,
+        "n": 5
+      },
+      "function": {
+        "top": "翌",
+        "row": "翌",
+        "first": 2,
+        "n": 5
+      }
+    },
+    "nonRoyalRefs": {
+      "ritual": {
+        "top": "祭",
+        "row": "祭",
+        "first": 14,
+        "n": 20
+      },
+      "function": {
+        "top": "隹",
+        "row": "隹",
+        "first": 11,
+        "n": 19
+      }
+    }
+  },
+  "roles": {
+    "baseline": {
+      "spelling": [
+        20,
+        47
+      ],
+      "position": [
+        393,
+        1675
+      ],
+      "勿弜": [
+        4,
+        27
+      ],
+      "不弗": [
+        33,
+        80
+      ],
+      "withoutQi": [
+        12,
+        50
+      ]
+    },
+    "chosen": {
+      "spelling": [
+        20,
+        47
+      ],
+      "position": [
+        393,
+        1675
+      ],
+      "勿弜": [
+        4,
+        27
+      ],
+      "不弗": [
+        33,
+        80
+      ],
+      "withoutQi": [
+        12,
+        50
+      ]
+    },
+    "hideMarkers": {
+      "spelling": [
+        19,
+        47
+      ],
+      "position": [
+        370,
+        1675
+      ],
+      "勿弜": [
+        4,
+        27
+      ],
+      "不弗": [
+        18,
+        80
+      ],
+      "withoutQi": [
+        7,
+        50
+      ]
+    },
+    "groups": 926,
+    "qi": [
+      25,
+      57
+    ]
+  },
+  "boundaries": [
+    [
+      623,
+      2133
+    ],
+    [
+      554,
+      2075
+    ],
+    [
+      530,
+      2020
+    ],
+    [
+      558,
+      2042
+    ]
+  ],
+  "usage": {
+    "sample": 35,
+    "leftKnown": 26,
+    "afterA": 20,
+    "afterB": 2,
+    "afterAWithRight": 16,
+    "following": {
+      "actions": 8,
+      "other": 4,
+      "preposition": 3,
+      "counts": 1
+    },
+    "alternates": [
+      [
+        9,
+        16
+      ],
+      [
+        3,
+        13
+      ],
+      [
+        1,
+        11
+      ]
+    ],
+    "threeSignPair": [
+      "H2627",
+      "H2626"
+    ]
+  },
+  "audit": {
+    "pool": 1966,
+    "alerts": 22,
+    "preselected": 167,
+    "join": [
+      "H22438",
+      "H7344"
+    ],
+    "cases": {
+      "H32673": {
+        "narrow": "歲",
+        "expanded": "歲",
+        "structured": "歲",
+        "structured_left": "歲",
+        "structured_right": "歲",
+        "structured_censor": "歲",
+        "votes": [
+          "歲",
+          "歲",
+          "歲"
+        ],
+        "alert": false
+      },
+      "H32645": {
+        "narrow": "歲",
+        "expanded": "歲",
+        "structured": "歲",
+        "structured_left": "歲",
+        "structured_right": "歲",
+        "structured_censor": "歲",
+        "votes": [
+          "歲",
+          "其",
+          "同"
+        ],
+        "alert": false
+      },
+      "H15918": {
+        "narrow": "獲",
+        "expanded": "逐",
+        "structured": "射",
+        "structured_left": "獲",
+        "structured_right": "戉",
+        "structured_censor": "射",
+        "votes": [
+          "獲",
+          "射",
+          "獲"
+        ],
+        "alert": false
+      },
+      "H6734": {
+        "narrow": "害",
+        "expanded": "害",
+        "structured": "害",
+        "structured_left": "叶",
+        "structured_right": "二",
+        "structured_censor": "二",
+        "votes": [
+          "害",
+          "害",
+          "土"
+        ],
+        "alert": false
+      },
+      "H1464": {
+        "narrow": "害",
+        "expanded": "害",
+        "structured": "害",
+        "structured_left": "害",
+        "structured_right": "生",
+        "structured_censor": "生",
+        "votes": [
+          "害",
+          "害",
+          "害"
+        ],
+        "alert": false
+      },
+      "H22698": {
+        "narrow": "協",
+        "expanded": "協",
+        "structured": "協",
+        "structured_left": "祼",
+        "structured_right": "協",
+        "structured_censor": "祭",
+        "votes": [
+          "協",
+          "祭",
+          "祼"
+        ],
+        "alert": false
+      },
+      "H22438": {
+        "narrow": "乘",
+        "expanded": "乘",
+        "structured": "乘",
+        "structured_left": "百",
+        "structured_right": "乘",
+        "structured_censor": "乘",
+        "votes": [
+          "乘",
+          "乘",
+          "乘"
+        ],
+        "alert": true
+      },
+      "H35903": {
+        "narrow": "協",
+        "expanded": "協",
+        "structured": "協",
+        "structured_left": "祭",
+        "structured_right": "協",
+        "structured_censor": "協",
+        "votes": [
+          "協",
+          "協",
+          "協"
+        ],
+        "alert": false
+      }
+    },
+    "narrow": {
+      "afterWang": 7,
+      "used": 7,
+      "groups": 7
+    },
+    "expanded": {
+      "afterWang": 8,
+      "used": 8,
+      "groups": 7
+    },
+    "H30190": {
+      "expected": "悔",
+      "first": "擒",
+      "primary": false
+    }
+  },
+  "acquisition": {
+    "new_sheets": 30,
+    "reused": 11,
+    "new_records": 28,
+    "passed": 24,
+    "matches": 111
+  },
+  "index": {
+    "catalogueRecords": 30736,
+    "nonduplicate": 352,
+    "sameLinePointers": 2,
+    "newRecords": 41,
+    "expanded": 207,
+    "newReadableSlots": 1998,
+    "shortOrLongLinkEntries": 5766,
+    "skippedIdentifiers": 5,
+    "accessionLinks": 8418,
+    "previouslyUnassociated": 4,
+    "bytes": 405796
+  }
+}

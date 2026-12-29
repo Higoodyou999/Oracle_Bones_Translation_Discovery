@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Separating repeated names from new readings
+
+- Withdrew “ride” on H22438. Every training example of 乘 followed 望. The reference inscriptions supply a personal name and the open mark has a different shape.
+- Linked five record pairs for evaluation and withheld fifteen training positions. The updated grammar test recovered 351 of 1,259 known signs. The extra grammar cues alone accounted for a net gain of three and increased false alerts.
+- Retained the earlier experiments as historical results. New word review now shows the two image views, conflicting predictions and the effect of hiding neighboring words.
+
+[Study](docs/grammar-cues.md) · [Notebook 49](notebooks/49-grammar-cues.ipynb) · [Measurements](results/V6-grammar-cues.json)
+
 ### Checking a proposed reading on the same bone
 
 - Flagged a visual conflict with 歲 (*suì*) on H32645. The unresolved form resembles marks on H32673 and H32742, yet the comparison with the indexed 歲 scored below all 167 known repeated pairs.
