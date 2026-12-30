@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Separating a likely name from an action
+
+- Trained on 69 commands and checked 74 other examples. The model recovered more participants, while a simple rule won overall by two.
+- Set H10471 aside after checking a published personal-name reading. The comparison with 夾 (*jiā*, flank) does not establish a translation.
+- Revised five local passage notes and checked 56 sheets in volume 18.
+
+[Study notes](docs/command-roles.md) · [Notebook 60](notebooks/60-command-roles.ipynb)
+
 ### Parallel passages and a catalogue repair
 
 - Matched an unlabelled sign on H16779 to 旬 (*xún*, ten days) in the other question on the same piece.

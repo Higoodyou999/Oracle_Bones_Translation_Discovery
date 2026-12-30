@@ -1,0 +1,879 @@
+{
+ "title": "Testing a name against an action",
+ "phase": "V6",
+ "date": "2026-12-30",
+ "device": "NVIDIA GeForce RTX 5070 Ti",
+ "command": {
+  "fit": {
+   "n": 69,
+   "groups": 64,
+   "actions": 28,
+   "earlier": 74,
+   "unseen": 21,
+   "excluded": {}
+  },
+  "distinctWithheld": 16,
+  "previousModel": {
+   "n": 74,
+   "hits": 39,
+   "matrix": [
+    [
+     5,
+     32
+    ],
+    [
+     3,
+     34
+    ]
+   ],
+   "macro": 0.56463
+  },
+  "panels": {
+   "crossfit": {
+    "n": 69,
+    "matrices": {
+     "primary": [
+      [
+       31,
+       10
+      ],
+      [
+       9,
+       19
+      ]
+     ],
+     "noFollower": [
+      [
+       24,
+       17
+      ],
+      [
+       11,
+       17
+      ]
+     ],
+     "sparse": [
+      [
+       25,
+       16
+      ],
+      [
+       9,
+       19
+      ]
+     ],
+     "noOrderGaps": [
+      [
+       30,
+       11
+      ],
+      [
+       7,
+       21
+      ]
+     ],
+     "rule": [
+      [
+       27,
+       14
+      ],
+      [
+       3,
+       25
+      ]
+     ]
+    },
+    "vsRule": [
+     44,
+     6,
+     8,
+     11
+    ],
+    "vsHidden": [
+     37,
+     13,
+     4,
+     15
+    ]
+   },
+   "earlier": {
+    "n": 74,
+    "matrices": {
+     "primary": [
+      [
+       29,
+       8
+      ],
+      [
+       7,
+       30
+      ]
+     ],
+     "noFollower": [
+      [
+       19,
+       18
+      ],
+      [
+       8,
+       29
+      ]
+     ],
+     "sparse": [
+      [
+       26,
+       11
+      ],
+      [
+       8,
+       29
+      ]
+     ],
+     "noOrderGaps": [
+      [
+       28,
+       9
+      ],
+      [
+       8,
+       29
+      ]
+     ],
+     "rule": [
+      [
+       25,
+       12
+      ],
+      [
+       1,
+       36
+      ]
+     ]
+    },
+    "vsRule": [
+     52,
+     7,
+     9,
+     6
+    ],
+    "vsHidden": [
+     45,
+     14,
+     3,
+     12
+    ]
+   },
+   "newAnswers": {
+    "n": 21,
+    "matrices": {
+     "primary": [
+      [
+       3,
+       2
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "noFollower": [
+      [
+       3,
+       2
+      ],
+      [
+       6,
+       10
+      ]
+     ],
+     "sparse": [
+      [
+       2,
+       3
+      ],
+      [
+       5,
+       11
+      ]
+     ],
+     "noOrderGaps": [
+      [
+       3,
+       2
+      ],
+      [
+       6,
+       10
+      ]
+     ],
+     "rule": [
+      [
+       4,
+       1
+      ],
+      [
+       1,
+       15
+      ]
+     ]
+    },
+    "vsRule": [
+     13,
+     1,
+     6,
+     1
+    ],
+    "vsHidden": [
+     12,
+     2,
+     1,
+     6
+    ]
+   },
+   "all": {
+    "n": 143,
+    "matrices": {
+     "primary": [
+      [
+       60,
+       18
+      ],
+      [
+       16,
+       49
+      ]
+     ],
+     "noFollower": [
+      [
+       43,
+       35
+      ],
+      [
+       19,
+       46
+      ]
+     ],
+     "sparse": [
+      [
+       51,
+       27
+      ],
+      [
+       17,
+       48
+      ]
+     ],
+     "noOrderGaps": [
+      [
+       58,
+       20
+      ],
+      [
+       15,
+       50
+      ]
+     ],
+     "rule": [
+      [
+       52,
+       26
+      ],
+      [
+       4,
+       61
+      ]
+     ]
+    },
+    "vsRule": [
+     96,
+     13,
+     17,
+     17
+    ],
+    "vsHidden": [
+     82,
+     27,
+     7,
+     27
+    ]
+   }
+  },
+  "strongest": {
+   "first69": [
+    18,
+    21
+   ],
+   "previous": [
+    15,
+    16
+   ],
+   "unseen": [
+    6,
+    6
+   ],
+   "onePerSource": [
+    32,
+    35
+   ],
+   "clear": [
+    28,
+    30
+   ],
+   "both": [
+    33,
+    37
+   ]
+  }
+ },
+ "transfer": {
+  "n": 1222,
+  "groups": 1045,
+  "test": 98,
+  "forms": 15,
+  "excluded": 61,
+  "main": {
+   "all": {
+    "total": 98,
+    "right": 41,
+    "matrix": [
+     [
+      14,
+      2,
+      2
+     ],
+     [
+      25,
+      20,
+      25
+     ],
+     [
+      0,
+      3,
+      7
+     ]
+    ]
+   },
+   "source": {
+    "total": 75,
+    "right": 28,
+    "matrix": [
+     [
+      4,
+      2,
+      1
+     ],
+     [
+      22,
+      17,
+      20
+     ],
+     [
+      0,
+      2,
+      7
+     ]
+    ]
+   },
+   "head": {
+    "total": 16,
+    "right": 13,
+    "matrix": [
+     [
+      13,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "position": {
+   "all": {
+    "total": 98,
+    "right": 31,
+    "matrix": [
+     [
+      10,
+      5,
+      3
+     ],
+     [
+      30,
+      15,
+      25
+     ],
+     [
+      3,
+      1,
+      6
+     ]
+    ]
+   },
+   "source": {
+    "total": 75,
+    "right": 21,
+    "matrix": [
+     [
+      3,
+      2,
+      2
+     ],
+     [
+      25,
+      12,
+      22
+     ],
+     [
+      2,
+      1,
+      6
+     ]
+    ]
+   },
+   "head": {
+    "total": 16,
+    "right": 9,
+    "matrix": [
+     [
+      9,
+      4,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "rule": {
+   "all": {
+    "total": 98,
+    "right": 80,
+    "matrix": [
+     [
+      13,
+      5,
+      0
+     ],
+     [
+      3,
+      67,
+      0
+     ],
+     [
+      0,
+      10,
+      0
+     ]
+    ]
+   },
+   "source": {
+    "total": 75,
+    "right": 60,
+    "matrix": [
+     [
+      4,
+      3,
+      0
+     ],
+     [
+      3,
+      56,
+      0
+     ],
+     [
+      0,
+      9,
+      0
+     ]
+    ]
+   },
+   "head": {
+    "total": 16,
+    "right": 13,
+    "matrix": [
+     [
+      13,
+      0,
+      0
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "noLeft": {
+   "all": {
+    "total": 98,
+    "right": 40,
+    "matrix": [
+     [
+      9,
+      6,
+      3
+     ],
+     [
+      22,
+      25,
+      23
+     ],
+     [
+      2,
+      2,
+      6
+     ]
+    ]
+   },
+   "source": {
+    "total": 75,
+    "right": 32,
+    "matrix": [
+     [
+      4,
+      2,
+      1
+     ],
+     [
+      19,
+      22,
+      18
+     ],
+     [
+      1,
+      2,
+      6
+     ]
+    ]
+   },
+   "head": {
+    "total": 16,
+    "right": 7,
+    "matrix": [
+     [
+      7,
+      5,
+      1
+     ],
+     [
+      2,
+      0,
+      1
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  },
+  "expose": {
+   "all": {
+    "total": 98,
+    "right": 23,
+    "matrix": [
+     [
+      13,
+      2,
+      3
+     ],
+     [
+      16,
+      3,
+      51
+     ],
+     [
+      1,
+      2,
+      7
+     ]
+    ]
+   },
+   "source": {
+    "total": 75,
+    "right": 14,
+    "matrix": [
+     [
+      4,
+      2,
+      1
+     ],
+     [
+      13,
+      3,
+      43
+     ],
+     [
+      1,
+      1,
+      7
+     ]
+    ]
+   },
+   "head": {
+    "total": 16,
+    "right": 12,
+    "matrix": [
+     [
+      12,
+      0,
+      1
+     ],
+     [
+      3,
+      0,
+      0
+     ],
+     [
+      0,
+      0,
+      0
+     ]
+    ]
+   }
+  }
+ },
+ "frames": {
+  "command": {
+   "all": {
+    "n": 19,
+    "roles": [
+     17,
+     2
+    ],
+    "right": 16
+   },
+   "source": {
+    "n": 18,
+    "roles": [
+     16,
+     2
+    ],
+    "right": 15
+   }
+  },
+  "front": {
+   "all": {
+    "n": 16,
+    "roles": [
+     13,
+     3,
+     0
+    ],
+    "right": 13
+   },
+   "source": {
+    "n": 11,
+    "roles": [
+     8,
+     3,
+     0
+    ],
+    "right": 8
+   }
+  },
+  "divine": {
+   "all": {
+    "n": 11,
+    "roles": [
+     10,
+     1,
+     0
+    ],
+    "right": 10
+   },
+   "source": {
+    "n": 6,
+    "roles": [
+     5,
+     1,
+     0
+    ],
+    "right": 5
+   }
+  }
+ },
+ "images": {
+  "spellings": 334,
+  "values": {
+   "total": 1002,
+   "first": 500,
+   "top3": 666,
+   "draw": 501,
+   "rub": 243,
+   "verified": 25,
+   "falseDouble": 2
+  },
+  "pairs": {
+   "same": 1002,
+   "different": 500499,
+   "right": 82,
+   "wrong": 27
+  }
+ },
+ "application": {
+  "rows": 31,
+  "plates": 30,
+  "groups": 28,
+  "command": 3,
+  "catch": 4,
+  "jiaTop": 1,
+  "jia3": 17,
+  "jiaOne": 1,
+  "jiaTwo": 0,
+  "focus": "H10471",
+  "shapeRank": [
+   2,
+   7,
+   3
+  ],
+  "actionScores": {
+   "H689": 0.2992,
+   "H6561": 0.0811,
+   "H6563": 0.6001
+  },
+  "roleScores": [
+   0.6826,
+   0.3055,
+   0.0119
+  ],
+  "withoutFish": [
+   0.7436,
+   0.2359,
+   0.0206
+  ],
+  "decision": "Prior name interpretation. Exact reading open.",
+  "twoCardRanks": [
+   3,
+   4,
+   1
+  ]
+ },
+ "repeated": {
+  "training": {
+   "n": 7257,
+   "words": 147,
+   "groups": 3288,
+   "minimum": 8,
+   "maximum": 118
+  },
+  "controls": {
+   "nearest": {
+    "top": 13,
+    "three": 18,
+    "reciprocal": 0.64863,
+    "total": 24
+   },
+   "clause": {
+    "top": 12,
+    "three": 18,
+    "reciprocal": 0.63115,
+    "total": 24
+   },
+   "single": {
+    "top": 7,
+    "three": 17,
+    "reciprocal": 0.51047,
+    "total": 24
+   },
+   "other": {
+    "top": 10,
+    "three": 17,
+    "reciprocal": 0.58384,
+    "total": 24
+   },
+   "pooled": {
+    "top": 10,
+    "three": 16,
+    "reciprocal": 0.58007,
+    "total": 24
+   },
+   "weighted": {
+    "top": 13,
+    "three": 17,
+    "reciprocal": 0.65647,
+    "total": 24
+   }
+  },
+  "retained": 1,
+  "screened": 78,
+  "instances": 864,
+  "cut": 0.45212623476982117,
+  "larger": {
+   "total": 195,
+   "controls": {
+    "top": 17,
+    "three": 25,
+    "reciprocal": 0.48229,
+    "total": 48
+   },
+   "retained": 0,
+   "withheld": 0,
+   "wrong": 0,
+   "held": 0,
+   "priorHeld": 0
+  },
+  "experiments": [
+   {
+    "candidate": "尤",
+    "uses": 17,
+    "margin": 0.46591,
+    "widerMargin": 0.069396,
+    "wins": 19,
+    "trials": 30
+   },
+   {
+    "candidate": "祭",
+    "uses": 16,
+    "margin": 0.46496,
+    "widerMargin": 0.224965,
+    "wins": 30,
+    "trials": 30
+   }
+  ]
+ },
+ "sources": {
+  "inspected": 56,
+  "existing": 117,
+  "requested": 17,
+  "records": 18,
+  "newDirect": 16,
+  "corrected": [
+   [
+    "46516",
+    65,
+    64
+   ],
+   [
+    "46479",
+    62,
+    61
+   ]
+  ]
+ },
+ "acceptedReadings": []
+}

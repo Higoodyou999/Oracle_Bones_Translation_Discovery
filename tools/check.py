@@ -1970,6 +1970,11 @@ def main():
     else:
         from parallel_passages import check as check_parallels
     check_parallels()
+    if __package__:
+        from .command_roles import check as check_commands
+    else:
+        from command_roles import check as check_commands
+    check_commands()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

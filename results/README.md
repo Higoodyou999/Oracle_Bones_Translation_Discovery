@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Commands and capture passages](V6-command-roles.json) · [Notebook 60](../notebooks/60-command-roles.ipynb). Paired decisions, held-spelling tests, larger candidate lists and source corrections.
+
 [Parallel passages](V6-parallel-passages.json) · [Notebook 59](../notebooks/59-parallel-passages.ipynb). Within-object retrieval, missing answers, reference changes and 18 inspected plate numbers.
 
 [Animal context](V6-animal-context.json) · [Notebook 58](../notebooks/58-animal-context.ipynb). Withheld animal terms, visual comparisons, reference omissions and H15918.

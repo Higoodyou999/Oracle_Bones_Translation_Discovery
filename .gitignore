@@ -197,3 +197,5 @@
 !/notebooks/58-animal-context.ipynb
 !/results/V6-parallel-passages.json
 !/notebooks/59-parallel-passages.ipynb
+!/results/V6-command-roles.json
+!/notebooks/60-command-roles.ipynb
