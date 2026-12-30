@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**116 releases across seven phases** · From V1.1.1 through V7.1
+**117 releases across seven phases** · From V1.1.1 through V7.2
 
 V7 begins the comparison across sources. V7.1 records the first set of findings about the parts of a sign. Research runs do not receive release numbers. Older labels retain the phase, series and patch format. Find a previous label in the [release index](releases.md).
 
@@ -14,7 +14,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
 - [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 79 patches
 - [V6 · Character discovery](patch-guide.md#v6) · 1 milestone
-- [V7 · Reading across sources](patch-guide.md#v7) · 2 milestones
+- [V7 · Reading across sources](patch-guide.md#v7) · 3 milestones
 
 ## V1
 
@@ -252,6 +252,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | --- | --- |
 | **V7** | We checked 122 additional bronze texts, 16 oracle plates in a 1937 print, and five bronze comparisons. Training with bronze shapes improved the image test from 153 to 167 correct out of 747. Forcing a bronze vote into the final choice made familiar words harder to recover. The new review of H4493 separates a possible offering from its exact name. [Study](bronze.md) · [Notebook](../notebooks/62-bronze.ipynb) |
 | **V7.1** | Moving the cut in a joined sign recovered 118 of 701 unfamiliar pairs, up from 81. Drawings alone gave 181. We checked a ten-day sign against two earlier proposals and a disputed ritual against a bronze date. The reader separates published parallels from open priorities and reviews 29 passages. [Study](marks.md) · [Notebook](../notebooks/63-marks.ipynb) |
+| **V7.2** | Eight contexts recovered 32 of 48 known spellings. With no correct answer available, the image check still made eight false matches. A date on H17314 was corrected. Two distinct forms on H35530 keep the royal rite open. [Study](checks.md) · [Notebook](../notebooks/64-checks.ipynb) |
 
 ## Further reading
 

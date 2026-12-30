@@ -8,6 +8,16 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.2 · Reading the same sign across bones
+
+Combining eight uses brought the text model from **14 to 32 of 48 hidden spellings** with 24 choices. It gained 20 answers and lost two. Removing repeated wording left 30.
+
+- H35530 places the disputed ritual sign and a clear 祭 (*jì*) in the same line. The earlier alternative 𩛥 (*zài*, present food) was outside both test lists. H22698 remains open.
+- Removing the correct option exposed eight false image matches. Requiring both text splits to agree rejected all eight, but retained only 28 of 384 known examples. The rule remains experimental.
+- H17314 now reads 甲辰 (*jiǎchén*) in the interpretation. The original catalogue label stays visible. The local reader compares 57 passages on 54 plates, with 22 source checks and new interactive results.
+
+[Study](docs/checks.md) · [Notebook 64](notebooks/64-checks.ipynb) · [Chart](results/V7.2-context.svg) · [Results](results/V7.2.json)
+
 ## V7.1 · One sign or two
 
 The drawing recovered both parts of **181 of 701 unfamiliar joins**. Adding the rubbing repaired 26 answers and lost 89. The paired images remain available side by side. The new result gives us a reason to test when each view helps.

@@ -6,6 +6,8 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+- [V7.2 · Reading the same sign across bones](checks.md) · Distinct uses improve the spelling comparison. Requiring a second passage fails its test. H35530 writes two different signs for rites to Dà Jiǎ and Xiǎo Jiǎ. H22698 stays in earlier proposals.
+- [Notebook 64](../notebooks/64-checks.ipynb) · Rebuild the held-out tests and compare a regular calendar opening, a participant and an irregular date.
 - [V7.1 · One sign or two](marks.md) · Three of nine ritual examples passed the image comparison. None had enough grammatical support to insert a second sign. H35757 joins earlier published parallels.
 - [Notebook 63](../notebooks/63-marks.ipynb) · On the same 701 unfamiliar joins, including the rubbing lost 89 correct answers and recovered 26. The study separates full signs, known joins and unverified parts.
 - [V7 · The language of offerings](bronze.md) · The images suggested 饗 (*xiǎng*, present a feast). None of nine dated records with the spelling puts a number immediately after it. On H8032 one uncertain neighbor flips the leading verb between 宜 (*yí*) and 尞 (*liáo*). H14552 has both verbs with ten cattle.

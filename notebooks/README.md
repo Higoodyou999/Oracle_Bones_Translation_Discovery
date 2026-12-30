@@ -71,6 +71,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [61 · Knowing when a match is weak](61-rejection.ipynb) | Reconstruct [two decision rules](../docs/rejection.md), measure calls lost and recovered, and remove documented variants together. |
 | [62 · Reading the language of offerings](62-bronze.ipynb) | Measure the contribution of bronze forms, reconstruct gains and losses, test grammar and evaluate the [evidence on H4493](../docs/bronze.md). |
 | [63 · One sign or two](63-marks.ipynb) | Recreate the paired image comparison, measure false splits, and separate [two proposed readings of a ten-day question](../docs/marks.md) from a new identification. |
+| [64 · Reading the same sign across bones](64-checks.ipynb) | Recover the hidden-spelling comparisons, measure how often the model declines to answer and inspect [the royal rite on H22698](../docs/checks.md). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

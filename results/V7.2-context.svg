@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 930 455" role="img" aria-labelledby="t desc">
+<title id="t">Hidden spellings matched from text</title>
+<desc id="desc">Among 24 possible choices, the single-passage model matched 14, 23 and 32 of 48 spellings. After removing repeated masked patterns it matched 30.</desc>
+<rect width="930" height="455" rx="18" fill="#f5f7f3"/>
+<g font-family="system-ui,sans-serif" fill="#143f37">
+<text x="40" y="52" font-size="28" font-weight="700">One sign in several passages</text>
+<text x="40" y="88" font-size="17">First choice among 24 held-out spellings · same 48 answers at each step</text>
+<path d="M254 112v222" stroke="#c8d7cd"/>
+<text x="254" y="358" font-size="16" text-anchor="middle">0</text>
+<path d="M386 112v222" stroke="#c8d7cd"/>
+<text x="386" y="358" font-size="16" text-anchor="middle">12</text>
+<path d="M518 112v222" stroke="#c8d7cd"/>
+<text x="518" y="358" font-size="16" text-anchor="middle">24</text>
+<path d="M650 112v222" stroke="#c8d7cd"/>
+<text x="650" y="358" font-size="16" text-anchor="middle">36</text>
+<path d="M782 112v222" stroke="#c8d7cd"/>
+<text x="782" y="358" font-size="16" text-anchor="middle">48</text>
+<text x="40" y="147" font-size="17">One use</text>
+<rect x="254" y="126" width="154" height="30" rx="4" fill="#598079"/>
+<text x="880" y="147" font-size="18" font-weight="700" text-anchor="end">14 / 48</text>
+<text x="40" y="202" font-size="17">Three uses</text>
+<rect x="254" y="181" width="253" height="30" rx="4" fill="#598079"/>
+<text x="880" y="202" font-size="18" font-weight="700" text-anchor="end">23 / 48</text>
+<text x="40" y="257" font-size="17">Eight uses</text>
+<rect x="254" y="236" width="352" height="30" rx="4" fill="#126250"/>
+<text x="880" y="257" font-size="18" font-weight="700" text-anchor="end">32 / 48</text>
+<text x="40" y="312" font-size="17">After removing repeats</text>
+<rect x="254" y="291" width="330" height="30" rx="4" fill="#aa6032"/>
+<text x="880" y="312" font-size="18" font-weight="700" text-anchor="end">30 / 48</text>
+<path d="M40 383H890" stroke="#c8d7cd"/>
+<text x="40" y="418" font-size="16">Removing repeated text patterns can shrink both the query set and the comparison set.</text>
+</g></svg>

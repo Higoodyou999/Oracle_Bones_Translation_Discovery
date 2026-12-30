@@ -1158,5 +1158,15 @@
     "series_title": "Reading across sources",
     "patch": 1,
     "legacy_name": "Run 114"
+  },
+  "115": {
+    "name": "V7.2",
+    "phase": "Reading across sources",
+    "title": "Competing rites, date corrections and missing answers",
+    "version": 7,
+    "series": 1,
+    "series_title": "Reading across sources",
+    "patch": 2,
+    "legacy_name": "Run 115"
   }
 }

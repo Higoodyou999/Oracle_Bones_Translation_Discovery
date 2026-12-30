@@ -983,6 +983,7 @@ def check_archive_notes(labels):
     notebooks = sorted(book_dir.glob("[0-9][0-9]-*.ipynb"))
     require(len(notebooks) >= 62 and notebooks[61].name == "62-bronze.ipynb", "V7 notebook")
     require(len(notebooks) >= 63 and notebooks[62].name == "63-marks.ipynb", "V7.1 notebook")
+    require(len(notebooks) >= 64 and notebooks[63].name == "64-checks.ipynb", "V7.2 notebook")
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
@@ -1501,11 +1502,16 @@ def main():
         path.write_text(image, encoding="utf-8")
     require(path.read_text(encoding="utf-8") == image, "Run tools/check.py --render")
     ElementTree.parse(path)
-    from figure import render
+    if __package__:
+        from .figure import render
+        from .offering import render as render_offering
+        from .animal_review import verify
+    else:
+        from figure import render
+        from offering import render as render_offering
+        from animal_review import verify
     render(args.render)
-    from offering import render as render_offering
     render_offering(offer=summary["offerings22"], write=args.render)
-    from animal_review import verify
     verify()
     current = json.loads((RESULTS / "V4-Patch-5.json").read_text(encoding="utf8"))
     require(current["release"] == labels["29"]["name"], "Current milestone")
@@ -1526,7 +1532,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 116 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 117 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -1995,6 +2001,13 @@ def main():
     else:
         from marks import verify_files as verify_mark_files
     verify_mark_files()
+    require(labels["115"]["name"] == "V7.2" and labels["115"]["patch"] == 2 and
+            labels["115"]["phase"] == labels["113"]["phase"], "V7.2 label")
+    if __package__:
+        from .checks import verify_files as verify_reading_files
+    else:
+        from checks import verify_files as verify_reading_files
+    verify_reading_files()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

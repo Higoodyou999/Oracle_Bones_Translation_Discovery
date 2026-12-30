@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[Reading the same sign across bones](checks.md) follows a high-ranking ritual word through a missing-answer challenge, a same-line contrast and an earlier proposal. [Notebook 64](../notebooks/64-checks.ipynb) reconstructs the grammar, shape and date tests.
+
 [One sign or two](marks.md) compares 1914 impressions with drawings, checks whether a missing sign belongs in a sentence and examines a date on a Western Zhou bronze. [Notebook 63](../notebooks/63-marks.ipynb) reproduces the evidence for using each image separately. [View the three-way comparison](../results/V7.1-views.svg).
 
 [The language of offerings](bronze.md) follows a disputed sign through oracle and bronze images, Shang wording, reconstructed sounds and prior publications. [Notebook 62](../notebooks/62-bronze.ipynb) separates gains from better recognition and gains from a wider choice of spellings. [View the error comparison](../results/V7-coverage.svg).

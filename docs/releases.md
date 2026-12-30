@@ -16,6 +16,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 | --- | --- | --- | --- |
 | V7 | Bronze inscriptions and the language of offerings | Run 113 | 113 |
 | V7.1 | One sign or two in a ten-day question and a ritual | Run 114 | 114 |
+| V7.2 | Competing rites, date corrections and missing answers | Run 115 | 115 |
 
 ## V6 · Character discovery
 
