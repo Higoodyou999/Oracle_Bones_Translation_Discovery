@@ -8,6 +8,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.5 · A verb before the king and a turn between columns
+
+[Study](docs/print-order.md) · [Notebook 67](notebooks/67-print-order.ipynb) · [Comparison chart](results/V7.5-comparison.svg) · [Tests](tools/print_order.py)
+
+- **Reading order.** On 706 additional test pages, links that crossed passages fell from 164 to 120. Link F1 rose from 65.73% to 66.65%. The rule lost 31 correct links on the longer subset and gained 17 on the remaining pages. The reader preserves both orders for comparison.
+- **Source checks.** Two searches found the same sign before 王 (*wáng*, king). Its six-sign passage belongs to a previously joined bone. The repeat counts once. Removing a single grammar parallel drops 若 (*ruò*, favor) from first to 276th. The graph remains unresolved.
+- **Reader.** Explore 1,007 historical scans, 28 selected museum photographs and 53 ranked passage reviews. Thirty-seven reviews include fresh Chinese wording, pinyin and English. A new view shows how a proposed order can jump to another column.
+
 ## V7.4 · The lower box and two rites for Father Ding
 
 H32673 now leads the research list. A rite for Father Ding is clear enough to translate. The exact action remains open. The oracle comparison favors 燎 (*liáo*, burn in offering), while the larger grammar test favors 歲 (*suì*, a sacrificial rite).

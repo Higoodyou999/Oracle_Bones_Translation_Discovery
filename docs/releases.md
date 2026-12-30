@@ -19,6 +19,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 | V7.2 | Competing rites, date corrections and missing answers | Run 115 | 115 |
 | V7.3 | Wine measures, cattle terms and the limits of agreement | Run 116 | 116 |
 | V7.4 | The lower box and two rites for Father Ding | Run 117 | 117 |
+| V7.5 | A verb before the king and a turn between columns | Run 118 | 118 |
 
 ## V6 · Character discovery
 

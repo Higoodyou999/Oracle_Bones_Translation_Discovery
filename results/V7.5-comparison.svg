@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 644" width="1060" height="644" role="img" aria-labelledby="title desc">
+<title id="title">Reading order on 706 additional rubbings</title>
+<desc id="desc">Compared with the earlier order, the new policy reduces cross-passage links from 164 to 120. It gains 145 correct links and loses 159. On 199 multi-passage tests correct links fall from 1176 to 1145.</desc>
+<rect width="1060" height="644" rx="18" fill="#f7f8f2"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="42" y="47" font-weight="700" font-size="16" fill="#076a57" text-anchor="start">PROJECT ORACLE    /    V7.5     •     706 ADDITIONAL RUBBINGS</text>
+<text x="42" y="96" font-weight="700" font-size="33" fill="#183d39" text-anchor="start">Fewer false links, with a cost in coverage</text>
+<text x="42" y="131" font-weight="400" font-size="17" fill="#183d39" text-anchor="start">Both methods start from the same detected signs. The bars use a 0 to 100 percent scale.</text>
+<rect x="663" y="160" width="16.00" height="16" rx="3" fill="#5c6d77"/>
+<text x="687" y="175" font-weight="700" font-size="17" fill="#5c6d77" text-anchor="start">Earlier</text>
+<rect x="791" y="160" width="16.00" height="16" rx="3" fill="#076a57"/>
+<text x="815" y="175" font-weight="700" font-size="17" fill="#076a57" text-anchor="start">Learned order</text>
+<text x="42" y="224" font-weight="700" font-size="21" fill="#183d39" text-anchor="start">Precision</text>
+<text x="42" y="249" font-weight="400" font-size="16" fill="#5c6d77" text-anchor="start">Correct / proposed</text>
+<rect x="285" y="213" width="480.00" height="15" rx="3" fill="#e0e6e0"/>
+<rect x="285" y="213" width="343.88" height="15" rx="3" fill="#5c6d77"/>
+<text x="915" y="227" font-weight="400" font-size="16" fill="#5c6d77" text-anchor="end">2,506 / 3,498</text>
+<text x="1010" y="227" font-weight="700" font-size="17" fill="#5c6d77" text-anchor="end">71.6%</text>
+<rect x="285" y="237" width="480.00" height="15" rx="3" fill="#e0e6e0"/>
+<rect x="285" y="237" width="356.96" height="15" rx="3" fill="#076a57"/>
+<text x="915" y="251" font-weight="400" font-size="16" fill="#076a57" text-anchor="end">2,492 / 3,351</text>
+<text x="1010" y="251" font-weight="700" font-size="17" fill="#076a57" text-anchor="end">74.4%</text>
+<text x="42" y="302" font-weight="700" font-size="21" fill="#183d39" text-anchor="start">Recall</text>
+<text x="42" y="327" font-weight="400" font-size="16" fill="#5c6d77" text-anchor="start">Correct / reference</text>
+<rect x="285" y="291" width="480.00" height="15" rx="3" fill="#e0e6e0"/>
+<rect x="285" y="291" width="291.47" height="15" rx="3" fill="#5c6d77"/>
+<text x="915" y="305" font-weight="400" font-size="16" fill="#5c6d77" text-anchor="end">2,506 / 4,127</text>
+<text x="1010" y="305" font-weight="700" font-size="17" fill="#5c6d77" text-anchor="end">60.7%</text>
+<rect x="285" y="315" width="480.00" height="15" rx="3" fill="#e0e6e0"/>
+<rect x="285" y="315" width="289.84" height="15" rx="3" fill="#076a57"/>
+<text x="915" y="329" font-weight="400" font-size="16" fill="#076a57" text-anchor="end">2,492 / 4,127</text>
+<text x="1010" y="329" font-weight="700" font-size="17" fill="#076a57" text-anchor="end">60.4%</text>
+<text x="42" y="380" font-weight="700" font-size="21" fill="#183d39" text-anchor="start">Column turns</text>
+<text x="42" y="405" font-weight="400" font-size="16" fill="#5c6d77" text-anchor="start">Correct / marked moves</text>
+<rect x="285" y="369" width="480.00" height="15" rx="3" fill="#e0e6e0"/>
+<rect x="285" y="369" width="124.88" height="15" rx="3" fill="#5c6d77"/>
+<text x="915" y="383" font-weight="400" font-size="16" fill="#5c6d77" text-anchor="end">243 / 934</text>
+<text x="1010" y="383" font-weight="700" font-size="17" fill="#5c6d77" text-anchor="end">26.0%</text>
+<rect x="285" y="393" width="480.00" height="15" rx="3" fill="#e0e6e0"/>
+<rect x="285" y="393" width="152.63" height="15" rx="3" fill="#076a57"/>
+<text x="915" y="407" font-weight="400" font-size="16" fill="#076a57" text-anchor="end">297 / 934</text>
+<text x="1010" y="407" font-weight="700" font-size="17" fill="#076a57" text-anchor="end">31.8%</text>
+<rect x="40" y="441" width="980.00" height="2" rx="3" fill="#d3ddd5"/>
+<text x="42" y="485" font-weight="700" font-size="18" fill="#183d39" text-anchor="start">Cross passages</text>
+<text x="42" y="529" font-weight="700" font-size="31" fill="#076a57" text-anchor="start">164 → 120</text>
+<text x="348" y="485" font-weight="700" font-size="18" fill="#183d39" text-anchor="start">Wrong or unverified</text>
+<text x="348" y="529" font-weight="700" font-size="31" fill="#076a57" text-anchor="start">992 → 859</text>
+<text x="668" y="485" font-weight="700" font-size="18" fill="#183d39" text-anchor="start">Missed between found signs</text>
+<text x="668" y="529" font-weight="700" font-size="31" fill="#934216" text-anchor="start">487 → 501</text>
+<text x="42" y="584" font-weight="400" font-size="17" fill="#183d39" text-anchor="start">Of 4,127 directed links, 2,347 were recovered both ways. The new order gained 145 and lost 159.</text>
+<text x="42" y="613" font-weight="400" font-size="16" fill="#5c6d77" text-anchor="start">Cross-passage errors are included in the wrong or unverified count. Reference readings remain intact.</text>
+</g>
+</svg>

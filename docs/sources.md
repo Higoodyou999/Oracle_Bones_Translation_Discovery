@@ -42,6 +42,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Comparison across sources
 
+The [Tokyo National Museum collection TJ-4666 on ColBase](https://colbase.nich.go.jp/collection_items/tnm/TJ-4666?locale=en) supplied 409 views. Twenty-eight fronts remain in the local comparison. Crops and overlays are project edits subject to the [ColBase terms](https://colbase.nich.go.jp/pages/term?locale=en). The [early print study](print-order.md) identifies the book, leaf, related join and published comparison. No museum image is redistributed here.
+
 [The lower-mark study](lower-marks.md) records the selection and overlap rules for 484 early drawing pairs from [Wang et al., S1 Dataset](https://doi.org/10.1371/journal.pone.0272974.s003) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The comparison uses two published drawings per retained folder. They count as one paired reference and zero excavated objects. The study also documents the five separately retained Kyoto images, the Unicode sound indices, known inscription tests and the published notation for the H32673 group.
 
 The [V7.3 study](roles.md) distinguishes printed identifications of a wine vessel, competing cattle interpretations, and an instruction on HD157.2. It links the primary editions, the museum comparison, the datasets and the sound reference. A later drawing of a known object contributes no additional independent vote.

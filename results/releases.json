@@ -1188,5 +1188,15 @@
     "series_title": "Reading across sources",
     "patch": 4,
     "legacy_name": "Run 117"
+  },
+  "118": {
+    "name": "V7.5",
+    "phase": "Reading across sources",
+    "title": "A verb before the king and a turn between columns",
+    "version": 7,
+    "series": 1,
+    "series_title": "Reading across sources",
+    "patch": 5,
+    "legacy_name": "Run 118"
   }
 }

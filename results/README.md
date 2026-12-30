@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[V7.5 anonymous outcomes](V7.5.json) · [Comparison chart](V7.5-comparison.svg) · [Study](../docs/print-order.md) · [Notebook 67](../notebooks/67-print-order.ipynb). Run `python -B tools/print_order.py` at the repository root to verify the results and resample 706 test pages.
+
 [V7.4 anonymous outcomes](V7.4.json) · [Comparison chart](V7.4-comparison.svg) · [Study](../docs/lower-marks.md) · [Notebook 66](../notebooks/66-lower-marks.ipynb). Run `python -B tools/lower_marks.py` from the repository root to recover the paired image gains, class-balanced grammar results and conditional intervals. The file contains counts of outcome patterns for 382 drawing pairs, 61 held identities and 35 recorded variants. The 60 nearby grammar cases overlap the 256 two-action cases, which in turn belong to the twelve-action test.
 
 [V7.3 anonymous outcomes](V7.3.json) · [Evidence chart](V7.3-roles.svg) · [Study](../docs/roles.md) · [Notebook 65](../notebooks/65-roles.ipynb). Run `python -B tools/roles.py` from the project root to check all 97 paired spelling outcomes, redraw the chart in memory and compare vision results with and without bronze training.

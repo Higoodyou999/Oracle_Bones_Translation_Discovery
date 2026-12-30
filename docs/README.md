@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[A verb before the king and a turn between columns](print-order.md) locates a shared search result in an old book and tests two ways of reading the columns. [Notebook 67](../notebooks/67-print-order.ipynb) measures the cost of fewer passage crossings.
+
 [The lower mark on H32673](lower-marks.md) follows two competing rites through drawings, original inscriptions, grammar and historical sound. [Notebook 66](../notebooks/66-lower-marks.ipynb) shows how a plausible written match survives a wrong sign boundary.
 
 [Wine measures, cattle terms and agreement](roles.md) follows a missing word class from a measured error on known signs to a published reading on H30815. [Notebook 65](../notebooks/65-roles.ipynb) compares grammar and image tests on held-out cases.

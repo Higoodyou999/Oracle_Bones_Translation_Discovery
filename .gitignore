@@ -216,3 +216,6 @@
 !/results/V7.4.json
 !/results/V7.4-comparison.svg
 !/notebooks/66-lower-marks.ipynb
+!/results/V7.5.json
+!/results/V7.5-comparison.svg
+!/notebooks/67-print-order.ipynb
