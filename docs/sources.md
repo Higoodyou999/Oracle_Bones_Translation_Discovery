@@ -42,6 +42,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Comparison across sources
 
+The [V7.3 study](roles.md) distinguishes printed identifications of a wine vessel, competing cattle interpretations, and an instruction on HD157.2. It links the primary editions, the museum comparison, the datasets and the sound reference. A later drawing of a known object contributes no additional independent vote.
+
 The [V7.2 source notes](checks.md#checking-the-source-pages) identify an early impression and commentary for H17314, six independently located drawings and regular-day controls. Of 21 relevant full pages, 16 were new to the archive and five were reused. External plates and scholarly transcriptions were reserved for checking interpretations. The [public outcome file](../results/V7.2.json) contains counts and anonymous combinations of correct and incorrect decisions.
 
 The [component study](marks.md#sources-and-access) documents the 1914 pages, two display photographs and the Freer bronze. We compare the earlier proposals for 戾 (*lì*) and 憂 (*yōu*) with the image search. Five additional views represent three previously known objects. Local derivatives keep the source identifier, pixel bounds and checksums. The repository carries only aggregate counts and original analysis.

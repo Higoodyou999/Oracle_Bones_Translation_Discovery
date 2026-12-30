@@ -8,6 +8,16 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.3 · Wine measures, cattle terms and the limits of agreement
+
+With one passage group the model recovered 32 of 97 known word roles. With eight it recovered 53. Removing the correct choice still left 35 consistent wrong answers. The new review keeps exact readings separate from guesses about a word’s role.
+
+- **Wine measures.** A published comparison explains five vessels of aromatic wine on H30815. H15795 supplies the same construction with one vessel.
+- **Cattle terms.** HD157.2 contains an instruction to wait. Two ways of interpreting the other cattle sign already appear in print. Neither passes the independent image checks.
+- **Reader.** Compare the drawings, rubbings and source pages behind 76 passage notes. Twelve have revised wording. No new reading was accepted.
+
+[Study](docs/roles.md) · [Notebook 65](notebooks/65-roles.ipynb) · [Chart](results/V7.3-roles.svg) · [Results](results/V7.3.json)
+
 ## V7.2 · Reading the same sign across bones
 
 Combining eight uses brought the text model from **14 to 32 of 48 hidden spellings** with 24 choices. It gained 20 answers and lost two. Removing repeated wording left 30.

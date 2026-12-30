@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 542" role="img" aria-labelledby="title desc">
+<title id="title">Repeated evidence and the cost of a missing answer</title>
+<desc id="desc">In 97 known spellings, correct role calls rise from 32 to 53. With the correct answer removed, 35 wrong calls still meet all stability checks.</desc>
+<rect width="960" height="542" rx="16" fill="#fbfaf5"/>
+<g font-family="system-ui, sans-serif" fill="#153f39">
+<text x="36" y="41" font-size="14" font-weight="700" letter-spacing="2">V7.3 · MASKED GRAMMAR</text>
+<text x="36" y="84" font-size="27" font-weight="650">More passages help. A missing choice still fools the model.</text>
+<text x="36" y="116" font-size="17">97 known spellings · one vote per spelling · ten possible roles</text>
+<path d="M36 144H924M488 172V444M36 463H924" stroke="#bdccc4"/>
+<text x="36" y="184" font-size="18" font-weight="650">Correct roles by number of groups</text>
+<text x="520" y="184" font-size="18" font-weight="650">Stable calls after a choice is removed</text>
+<text x="36" y="237" font-size="16">1 group</text>
+<rect x="124" y="216" width="291" height="28" rx="3" fill="#e4ebe6"/>
+<rect x="124" y="216" width="96" height="28" rx="3" fill="#186455"/>
+<text x="448" y="237" font-size="17" text-anchor="end">32</text>
+<text x="36" y="292" font-size="16">3 groups</text>
+<rect x="124" y="271" width="291" height="28" rx="3" fill="#e4ebe6"/>
+<rect x="124" y="271" width="120" height="28" rx="3" fill="#186455"/>
+<text x="448" y="292" font-size="17" text-anchor="end">40</text>
+<text x="36" y="347" font-size="16">5 groups</text>
+<rect x="124" y="326" width="291" height="28" rx="3" fill="#e4ebe6"/>
+<rect x="124" y="326" width="153" height="28" rx="3" fill="#186455"/>
+<text x="448" y="347" font-size="17" text-anchor="end">51</text>
+<text x="36" y="402" font-size="16">8 groups</text>
+<rect x="124" y="381" width="291" height="28" rx="3" fill="#e4ebe6"/>
+<rect x="124" y="381" width="159" height="28" rx="3" fill="#186455"/>
+<text x="448" y="402" font-size="17" text-anchor="end">53</text>
+<text x="520" y="228" font-size="16">All choices</text>
+<rect x="520" y="237" width="291" height="26" rx="3" fill="#e4ebe6"/>
+<rect x="520" y="237" width="105" height="26" fill="#186455"/>
+<rect x="625" y="237" width="33" height="26" fill="#a4472e"/>
+<text x="918" y="257" font-size="16" text-anchor="end">11 wrong</text>
+<text x="520" y="306" font-size="16">Unrelated choice removed</text>
+<rect x="520" y="315" width="291" height="26" rx="3" fill="#e4ebe6"/>
+<rect x="520" y="315" width="111" height="26" fill="#186455"/>
+<rect x="631" y="315" width="33" height="26" fill="#a4472e"/>
+<text x="918" y="335" font-size="16" text-anchor="end">11 wrong</text>
+<text x="520" y="384" font-size="16">Correct role removed</text>
+<rect x="520" y="393" width="291" height="26" rx="3" fill="#e4ebe6"/>
+<rect x="520" y="393" width="0" height="26" fill="#186455"/>
+<rect x="520" y="393" width="105" height="26" fill="#a4472e"/>
+<text x="918" y="413" font-size="16" text-anchor="end">35 wrong</text>
+<rect x="36" y="492" width="15" height="15" fill="#186455"/>
+<text x="60" y="505" font-size="16">Correct</text>
+<rect x="147" y="492" width="15" height="15" fill="#a4472e"/>
+<text x="171" y="505" font-size="16">Wrong</text>
+<text x="280" y="505" font-size="16">The right panel uses all eligible groups and reruns the stability tests.</text>
+</g></svg>

@@ -4,6 +4,11 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 31 December 2026
+
+- [V7.3 · Wine measures and cattle terms](roles.md) · The text and two bronze-trained models agree on 卣 (*yǒu*, wine vessel) in a published passage. An earlier edition resolves the opening of HD157.2. The proposed identification on H4493 remains open.
+- [Notebook 65](../notebooks/65-roles.ipynb) · Reproduce the comparison of one to eight groups, 35 stable errors after deleting the answer, and two image tests that differ on the value of bronze training.
+
 ## 30 December 2026
 
 - [V7.2 · Reading the same sign across bones](checks.md) · Distinct uses improve the spelling comparison. Requiring a second passage fails its test. H35530 writes two different signs for rites to Dà Jiǎ and Xiǎo Jiǎ. H22698 stays in earlier proposals.

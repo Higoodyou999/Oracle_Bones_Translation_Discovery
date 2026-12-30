@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[Wine measures, cattle terms and agreement](roles.md) follows a missing word class from a measured error on known signs to a published reading on H30815. [Notebook 65](../notebooks/65-roles.ipynb) compares grammar and image tests on held-out cases.
+
 [Reading the same sign across bones](checks.md) follows a high-ranking ritual word through a missing-answer challenge, a same-line contrast and an earlier proposal. [Notebook 64](../notebooks/64-checks.ipynb) reconstructs the grammar, shape and date tests.
 
 [One sign or two](marks.md) compares 1914 impressions with drawings, checks whether a missing sign belongs in a sentence and examines a date on a Western Zhou bronze. [Notebook 63](../notebooks/63-marks.ipynb) reproduces the evidence for using each image separately. [View the three-way comparison](../results/V7.1-views.svg).

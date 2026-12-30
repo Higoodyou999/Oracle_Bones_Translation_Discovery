@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[V7.3 anonymous outcomes](V7.3.json) · [Evidence chart](V7.3-roles.svg) · [Study](../docs/roles.md) · [Notebook 65](../notebooks/65-roles.ipynb). Run `python -B tools/roles.py` from the project root to check all 97 paired spelling outcomes, redraw the chart in memory and compare vision results with and without bronze training.
+
 [V7.2 paired outcomes](V7.2.json) · [Repeated passages](V7.2-context.svg) · [Notebook 64](../notebooks/64-checks.ipynb) · [Study](../docs/checks.md). Run `python -B tools/checks.py` to reproduce gains and losses. Each compact grammar row has twelve binary outcomes and a frequency. The methods are alignment, single passage and companion passage, each with one, three, eight and deduplicated uses. The image and day comparisons use the same five-column count format as V7.
 
 [V7.1 measurements](V7.1.json) · [Image comparison](V7.1-views.svg) · [Notebook 63](../notebooks/63-marks.ipynb) · [Study](../docs/marks.md). Run `python -B tools/marks.py` for paired changes and fresh uncertainty estimates. Each anonymous row gives cases, both correct, gains, losses and the number of groups with that pattern. The group and spelling panels summarize the same positions. Resample them separately.
