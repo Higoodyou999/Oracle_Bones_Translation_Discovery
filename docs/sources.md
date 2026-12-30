@@ -42,6 +42,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Comparison across sources
 
+The [component study](marks.md#sources-and-access) documents the 1914 pages, two display photographs and the Freer bronze. We compare the earlier proposals for 戾 (*lì*) and 憂 (*yōu*) with the image search. Five additional views represent three previously known objects. Local derivatives keep the source identifier, pixel bounds and checksums. The repository carries only aggregate counts and original analysis.
+
 The [V7 study](bronze.md) distinguishes other editions of known oracle objects, dated Shang and Western Zhou texts, graphic references and historical sound reconstructions. The study links to the editions and prior discussions next to each claim. Its [aggregate measurements](../results/V7.json) exclude source images and full transcriptions. Consult the license and attribution terms of each original collection before reuse. Neither Mandarin spelling nor a modern catalogue heading establishes the value of an unresolved sign.
 
 ## Published readings

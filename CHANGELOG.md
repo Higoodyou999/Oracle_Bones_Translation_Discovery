@@ -4,9 +4,19 @@
 
 Major findings and reader improvements appear here, newest first. The [research log](docs/research-log.md) covers work in progress.
 
-**Release names** &nbsp; V7 opens a research phase. A later milestone in the same phase will be V7.1. Routine training runs, checks and reader fixes share the next substantial update. Older releases keep their original names.
+**Release names** &nbsp; V7 opens a research phase. V7.1 marks a substantial result within it. Routine training runs, checks and reader fixes share the next substantial update. Older releases keep their original names.
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+
+## V7.1 · One sign or two
+
+The drawing recovered both parts of **181 of 701 unfamiliar joins**. Adding the rubbing repaired 26 answers and lost 89. The paired images remain available side by side. The new result gives us a reason to test when each view helps.
+
+- **Ten-day questions.** H35757 concerns safety over the coming ten days. Earlier scholarship already proposes 戾 (*lì*) and 憂 (*yōu*) for parallels. We moved this comparison out of the discovery list.
+- **Ritual language.** Five of nine forms retrieved 尞丁 (*liáo dīng*) when forced into two parts. The images and sentence tests never jointly supported that split. We kept the gap.
+- **Reader.** Reviewed 29 passages on 26 plates, added a dictionary comparison for 㞢求 (*yǒu qiú*) and connected 11 source views to their full sheets. The update adds no confirmed translation.
+
+[Study](docs/marks.md) · [Notebook 63](notebooks/63-marks.ipynb) · [Chart](results/V7.1-views.svg) · [Results](results/V7.1.json)
 
 ## V7 · Reading across sources
 

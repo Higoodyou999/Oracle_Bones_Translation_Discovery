@@ -55,21 +55,22 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [45 · When a combined score is misleading](45-combined-evidence.ipynb) | Reproduce the [reference-removal test](../results/V6-combined-evidence.json) and follow [three readings](../docs/combined-evidence.md) through their strongest counterexamples. |
 | [46 · Distinguishing a resemblance from a reading](46-image-rivals.ipynb) | Inspect a broken reference on [H32673](../docs/image-rivals.md) and separate the [results for familiar and unfamiliar forms](../results/V6-image-rivals.json). |
 | [47 · Checking the words around a missing sign](47-restoring-neighbors.ipynb) | Track the gains on rare words and follow [four failed predictions](../docs/restoring-neighbors.md) through [matched removals](../results/V6-restoring-neighbors.json). |
+| [48 · Testing a reading against the same bone](48-grammar-check.ipynb) | Recompute the [H32645 comparisons](../docs/grammar-check.md), compare rare-word errors and examine the effect of a negative marker. |
+| [49 · Names and repeated questions](49-grammar-cues.ipynb) | Reproduce the [linked source comparison](../docs/grammar-cues.md) and trace a personal name that misled all nine models. |
+| [50 · A report mark and an uncertain rite](50-clause-and-form.ipynb) | Recompute the [image and context comparison](../docs/clause-and-form.md) and check a proposed reading against 541 different examples. |
+| [51 · Independent comparisons](51-independent-comparisons.ipynb) | Check [groups of related inscriptions](../docs/independent-comparisons.md), count reused sources and distinguish a correct image group from a correct word. |
+| [52 · Unfamiliar spellings](52-unfamiliar-spellings.ipynb) | Reconstruct the [blind spelling test](../docs/unfamiliar-spellings.md), inspect action errors and check the cost of duplicate images. |
+| [53 · Dates and actions](53-dates-and-actions.ipynb) | Rebuild the [calendar comparison](../docs/dates-and-actions.md), examine the 22 pairs and trace the exclusions for repeated scans. |
+| [54 · Following the right drawing](54-picture-index.ipynb) | Check the [31 possible shifts](../docs/picture-index.md) and compare subject and date predictions with and without parallels. |
+| [55 · Eight sources for one word](55-eight-sources.ipynb) | Recompute the [51 sets of hidden words](../docs/eight-sources.md), balance the score by word and check H22698 without a repeated expression. |
+| [56 · A visible marker](56-visible-marker.ipynb) | Recalculate the [paired tests](../docs/visible-marker.md), separate out 于 and test for missing alternatives. |
+| [57 · Comparing written forms](57-written-forms.ipynb) | Reconstruct the [alternative comparisons](../docs/written-forms.md), from 98 possible answers to a separate panel of 115 objects. |
+| [58 · Reading the neighboring animal](58-animal-context.ipynb) | Check [the H15918 hypothesis](../docs/animal-context.md) against held-out verbs, related drawings and a contested reference. |
+| [59 · Matching parallel passages](59-parallel-passages.ipynb) | Check [H16779 and 18 local lookups](../docs/parallel-passages.md) and trace false matches when no correct answer is available. |
+| [60 · Testing a name against an action](60-command-roles.ipynb) | Compare [commands and fishing passages](../docs/command-roles.md), trace paired errors and check the rank of 夾 (*jiā*) on H10471. |
 | [61 · Knowing when a match is weak](61-rejection.ipynb) | Reconstruct [two decision rules](../docs/rejection.md), measure calls lost and recovered, and remove documented variants together. |
 | [62 · Reading the language of offerings](62-bronze.ipynb) | Measure the contribution of bronze forms, reconstruct gains and losses, test grammar and evaluate the [evidence on H4493](../docs/bronze.md). |
-| [60 · Testing a name against an action](60-command-roles.ipynb) | Compare [commands and fishing passages](../docs/command-roles.md), trace paired errors and check the rank of 夾 (*jiā*) on H10471. |
-| [59 · Matching parallel passages](59-parallel-passages.ipynb) | Check [H16779 and 18 local lookups](../docs/parallel-passages.md) and trace false matches when no correct answer is available. |
-| [58 · Reading the neighboring animal](58-animal-context.ipynb) | Check [the H15918 hypothesis](../docs/animal-context.md) against held-out verbs, related drawings and a contested reference. |
-| [57 · Comparing written forms](57-written-forms.ipynb) | Reconstruct the [alternative comparisons](../docs/written-forms.md), from 98 possible answers to a separate panel of 115 objects. |
-| [56 · A visible marker](56-visible-marker.ipynb) | Recalculate the [paired tests](../docs/visible-marker.md), separate out 于 and test for missing alternatives. |
-| [55 · Eight sources for one word](55-eight-sources.ipynb) | Recompute the [51 sets of hidden words](../docs/eight-sources.md), balance the score by word and check H22698 without a repeated expression. |
-| [54 · Following the right drawing](54-picture-index.ipynb) | Check the [31 possible shifts](../docs/picture-index.md) and compare subject and date predictions with and without parallels. |
-| [53 · Dates and actions](53-dates-and-actions.ipynb) | Rebuild the [calendar comparison](../docs/dates-and-actions.md), examine the 22 pairs and trace the exclusions for repeated scans. |
-| [52 · Unfamiliar spellings](52-unfamiliar-spellings.ipynb) | Reconstruct the [blind spelling test](../docs/unfamiliar-spellings.md), inspect action errors and check the cost of duplicate images. |
-| [51 · Independent comparisons](51-independent-comparisons.ipynb) | Check [groups of related inscriptions](../docs/independent-comparisons.md), count reused sources and distinguish a correct image group from a correct word. |
-| [50 · A report mark and an uncertain rite](50-clause-and-form.ipynb) | Recompute the [image and context comparison](../docs/clause-and-form.md) and check a proposed reading against 541 different examples. |
-| [49 · Names and repeated questions](49-grammar-cues.ipynb) | Reproduce the [linked source comparison](../docs/grammar-cues.md) and trace a personal name that misled all nine models. |
-| [48 · Testing a reading against the same bone](48-grammar-check.ipynb) | Recompute the [H32645 comparisons](../docs/grammar-check.md), compare rare-word errors and examine the effect of a negative marker. |
+| [63 · One sign or two](63-marks.ipynb) | Recreate the paired image comparison, measure false splits, and separate [two proposed readings of a ten-day question](../docs/marks.md) from a new identification. |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

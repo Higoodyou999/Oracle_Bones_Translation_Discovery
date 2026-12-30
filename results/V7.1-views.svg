@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" role="img" aria-labelledby="title desc">
+<title id="title">Recognizing both components on 701 unfamiliar joined signs</title>
+<desc id="desc">Drawing alone recovered 181 of 701. Both views recovered 118 of 701. Rubbing alone recovered 64 of 701.</desc>
+<rect width="920" height="400" rx="18" fill="#f8f7f0"/>
+<g font-family="system-ui, sans-serif" fill="#173b35">
+<text x="38" y="49" font-size="26" font-weight="700">Recovering both parts of a joined sign</text>
+<text x="38" y="82" font-size="17">Same 701 test cases across all views · higher is better</text>
+<path d="M230 104v198" stroke="#cbd6cb"/>
+<text x="230" y="323" text-anchor="middle" font-size="15">0%</text>
+<path d="M390 104v198" stroke="#cbd6cb"/>
+<text x="390" y="323" text-anchor="middle" font-size="15">10%</text>
+<path d="M550 104v198" stroke="#cbd6cb"/>
+<text x="550" y="323" text-anchor="middle" font-size="15">20%</text>
+<path d="M710 104v198" stroke="#cbd6cb"/>
+<text x="710" y="323" text-anchor="middle" font-size="15">30%</text>
+<text x="38" y="144" font-size="18">Drawing alone</text>
+<rect x="230" y="123" width="413.124" height="30" rx="4" fill="#116652"/>
+<text x="885" y="144" text-anchor="end" font-size="18" font-weight="650">181  (25.8%)</text>
+<text x="38" y="208" font-size="18">Both views</text>
+<rect x="230" y="187" width="269.330" height="30" rx="4" fill="#285878"/>
+<text x="885" y="208" text-anchor="end" font-size="18" font-weight="650">118  (16.8%)</text>
+<text x="38" y="272" font-size="18">Rubbing alone</text>
+<rect x="230" y="251" width="146.077" height="30" rx="4" fill="#976338"/>
+<text x="885" y="272" text-anchor="end" font-size="18" font-weight="650">64  (9.1%)</text>
+<path d="M38 348H882" stroke="#cbd6cb"/>
+<text x="38" y="379" font-size="16">Adding a rubbing to the drawing fixed 26 answers and lost 89 on these known signs.</text>
+</g>
+</svg>

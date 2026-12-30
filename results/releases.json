@@ -1148,5 +1148,15 @@
     "series_title": "Reading across sources",
     "patch": 0,
     "legacy_name": "Run 113"
+  },
+  "114": {
+    "name": "V7.1",
+    "phase": "Reading across sources",
+    "title": "One sign or two in a ten-day question and a ritual",
+    "version": 7,
+    "series": 1,
+    "series_title": "Reading across sources",
+    "patch": 1,
+    "legacy_name": "Run 114"
   }
 }
