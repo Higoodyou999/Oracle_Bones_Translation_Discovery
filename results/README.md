@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Animal context](V6-animal-context.json) · [Notebook 58](../notebooks/58-animal-context.ipynb). Withheld animal terms, visual comparisons, reference omissions and H15918.
+
 [Written forms](V6-written-forms.json) · [Notebook 57](../notebooks/57-written-forms.ipynb). Comparison lists, paired performance, 115 additional objects and repeated reference tests.
 
 [Visible marker](V6-visible-marker.json) · [Notebook 56](../notebooks/56-visible-marker.ipynb). Paired counts by spelling, four internal blocks, omission controls and cue sensitivity.

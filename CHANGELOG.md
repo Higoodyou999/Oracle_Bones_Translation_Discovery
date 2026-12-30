@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Animal clauses and reference conflicts
+
+- Added an animal test on 54 unseen objects. Showing the animal to the grammar model helped in eight cases. It still missed every example of 射.
+- Traced the only direct visual match for H15918 to a different word order on H30765.
+- Found conflicting labels on three animal signs and measured their effect on the previous results. No reading was promoted.
+
+[Study](docs/animal-context.md) · [Notebook 58](notebooks/58-animal-context.ipynb)
+
 ### Broader comparisons and unknown readings
 
 - Added 98-way comparisons and a direct check on alternate written forms.

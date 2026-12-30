@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Reading the neighboring animal](animal-context.md) · Test a damaged ending against known verbs, direct visual matches and competing animal labels.
+
 [Comparing written forms](written-forms.md) · Check how alternative spellings, reference choices and omitted answers change a prediction.
 
 [A visible marker](visible-marker.md) · Separate gains on common phrases from rare words. Inspect the missing options on H4271 and H10303.

@@ -1960,6 +1960,11 @@ def main():
     else:
         from written_forms import check as check_forms
     check_forms()
+    if __package__:
+        from .animal_context import check as check_animals
+    else:
+        from animal_context import check as check_animals
+    check_animals()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

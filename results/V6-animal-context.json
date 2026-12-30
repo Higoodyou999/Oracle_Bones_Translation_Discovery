@@ -1,0 +1,490 @@
+{
+ "gpuFits": {
+  "visual": 3,
+  "grammar": 9
+ },
+ "grammarFit": [
+  1983,
+  1578,
+  33
+ ],
+ "visualFit": [
+  12378,
+  3540,
+  228
+ ],
+ "grammar": {
+  "dev": {
+   "n": 105,
+   "selected": "masked",
+   "modes": {
+    "frequency": {
+     "exact": 4,
+     "category": 12,
+     "hidden": 4,
+     "gains": 0,
+     "losses": 0
+    },
+    "local": {
+     "exact": 46,
+     "category": 66,
+     "hidden": 45,
+     "gains": 1,
+     "losses": 0
+    },
+    "tokens": {
+     "exact": 48,
+     "category": 73,
+     "hidden": 47,
+     "gains": 2,
+     "losses": 1
+    },
+    "grammar": {
+     "exact": 52,
+     "category": 77,
+     "hidden": 53,
+     "gains": 0,
+     "losses": 1
+    },
+    "masked": {
+     "exact": 54,
+     "category": 77,
+     "hidden": 54,
+     "gains": 0,
+     "losses": 0
+    },
+    "consensus": {
+     "exact": 53,
+     "category": 75,
+     "hidden": 53,
+     "gains": 0,
+     "losses": 0
+    }
+   }
+  },
+  "test": {
+   "n": 211,
+   "selected": "masked",
+   "modes": {
+    "frequency": {
+     "exact": 8,
+     "category": 24,
+     "hidden": 8,
+     "gains": 0,
+     "losses": 0
+    },
+    "local": {
+     "exact": 80,
+     "category": 125,
+     "hidden": 80,
+     "gains": 1,
+     "losses": 1
+    },
+    "tokens": {
+     "exact": 85,
+     "category": 133,
+     "hidden": 84,
+     "gains": 2,
+     "losses": 1
+    },
+    "grammar": {
+     "exact": 85,
+     "category": 133,
+     "hidden": 83,
+     "gains": 2,
+     "losses": 0
+    },
+    "masked": {
+     "exact": 82,
+     "category": 129,
+     "hidden": 82,
+     "gains": 0,
+     "losses": 0
+    },
+    "consensus": {
+     "exact": 85,
+     "category": 129,
+     "hidden": 84,
+     "gains": 1,
+     "losses": 0
+    }
+   }
+  },
+  "animal": {
+   "n": 54,
+   "selected": "masked",
+   "modes": {
+    "frequency": {
+     "exact": 6,
+     "category": 11,
+     "hidden": 6,
+     "gains": 0,
+     "losses": 0
+    },
+    "local": {
+     "exact": 13,
+     "category": 24,
+     "hidden": 13,
+     "gains": 0,
+     "losses": 0
+    },
+    "tokens": {
+     "exact": 17,
+     "category": 29,
+     "hidden": 17,
+     "gains": 0,
+     "losses": 0
+    },
+    "grammar": {
+     "exact": 26,
+     "category": 36,
+     "hidden": 18,
+     "gains": 8,
+     "losses": 0
+    },
+    "masked": {
+     "exact": 18,
+     "category": 28,
+     "hidden": 18,
+     "gains": 0,
+     "losses": 0
+    },
+    "consensus": {
+     "exact": 21,
+     "category": 30,
+     "hidden": 19,
+     "gains": 2,
+     "losses": 0
+    }
+   }
+  }
+ },
+ "controls": {
+  "逐": [
+   5,
+   6
+  ],
+  "獲": [
+   7,
+   10
+  ],
+  "射": [
+   0,
+   4
+  ],
+  "宜": [
+   0,
+   4
+  ],
+  "歲": [
+   8,
+   10
+  ],
+  "尞": [
+   2,
+   4
+  ]
+ },
+ "visual": {
+  "dev": {
+   "n": 134,
+   "references": 45,
+   "positive": 402,
+   "negative": 5628,
+   "ordinary": 238,
+   "alternate": 164,
+   "nearest": {
+    "drawing": 125,
+    "rubbing": 101,
+    "average": 125,
+    "relation": 104,
+    "blend": 116
+   },
+   "accepted": {
+    "ordinary": 13,
+    "alternate": 3,
+    "wrong": 0,
+    "queriesWithWrong": 0
+   }
+  },
+  "test": {
+   "n": 688,
+   "references": 294,
+   "positive": 2064,
+   "negative": 200208,
+   "ordinary": 1445,
+   "alternate": 619,
+   "nearest": {
+    "drawing": 461,
+    "rubbing": 279,
+    "average": 435,
+    "relation": 317,
+    "blend": 338
+   },
+   "accepted": {
+    "ordinary": 105,
+    "alternate": 3,
+    "wrong": 7,
+    "queriesWithWrong": 5
+   }
+  },
+  "fresh": {
+   "n": 115,
+   "references": 294,
+   "positive": 345,
+   "negative": 33465,
+   "ordinary": 243,
+   "alternate": 102,
+   "nearest": {
+    "drawing": 92,
+    "rubbing": 55,
+    "average": 83,
+    "relation": 59,
+    "blend": 65
+   },
+   "accepted": {
+    "ordinary": 16,
+    "alternate": 0,
+    "wrong": 0,
+    "queriesWithWrong": 0
+   }
+  },
+  "reserve": {
+   "n": 15,
+   "references": 21,
+   "positive": 45,
+   "negative": 270,
+   "ordinary": 25,
+   "alternate": 20,
+   "nearest": {
+    "drawing": 14,
+    "rubbing": 14,
+    "average": 15,
+    "relation": 14,
+    "blend": 14
+   },
+   "accepted": {
+    "ordinary": 1,
+    "alternate": 2,
+    "wrong": 0,
+    "queriesWithWrong": 0
+   }
+  }
+ },
+ "referenceCheck": {
+  "test": {
+   "H20729": {
+    "old": 486,
+    "now": 488,
+    "added": 2,
+    "lost": 0,
+    "total": 688,
+    "hitsBefore": 1,
+    "hitsAfter": 1,
+    "passes": 28,
+    "falseWithheld": 0,
+    "changed": 3,
+    "increased": 0,
+    "decreased": 0
+   },
+   "H10411": {
+    "old": 486,
+    "now": 487,
+    "added": 2,
+    "lost": 1,
+    "total": 688,
+    "hitsBefore": 1,
+    "hitsAfter": 0,
+    "passes": 28,
+    "falseWithheld": 0,
+    "changed": 4,
+    "increased": 0,
+    "decreased": 0
+   },
+   "H10422": {
+    "old": 486,
+    "now": 486,
+    "added": 0,
+    "lost": 0,
+    "total": 688,
+    "hitsBefore": 1,
+    "hitsAfter": 1,
+    "passes": 28,
+    "falseWithheld": 0,
+    "changed": 1,
+    "increased": 0,
+    "decreased": 0
+   }
+  },
+  "fresh": {
+   "H20729": {
+    "old": 89,
+    "now": 89,
+    "added": 0,
+    "lost": 0,
+    "total": 115,
+    "hitsBefore": 0,
+    "hitsAfter": 0,
+    "passes": 4,
+    "falseWithheld": 1,
+    "changed": 0,
+    "increased": 0,
+    "decreased": 0
+   },
+   "H10411": {
+    "old": 89,
+    "now": 89,
+    "added": 0,
+    "lost": 0,
+    "total": 115,
+    "hitsBefore": 0,
+    "hitsAfter": 0,
+    "passes": 4,
+    "falseWithheld": 1,
+    "changed": 0,
+    "increased": 0,
+    "decreased": 0
+   },
+   "H10422": {
+    "old": 89,
+    "now": 89,
+    "added": 0,
+    "lost": 0,
+    "total": 115,
+    "hitsBefore": 0,
+    "hitsAfter": 0,
+    "passes": 4,
+    "falseWithheld": 1,
+    "changed": 0,
+    "increased": 0,
+    "decreased": 0
+   }
+  },
+  "open": {
+   "H20729": {
+    "passes": 3,
+    "changed": 3,
+    "increased": 0,
+    "decreased": 0
+   },
+   "H10411": {
+    "passes": 3,
+    "changed": 3,
+    "increased": 0,
+    "decreased": 0
+   },
+   "H10422": {
+    "passes": 3,
+    "changed": 2,
+    "increased": 0,
+    "decreased": 0
+   }
+  }
+ },
+ "animalCheck": {
+  "draws": 256,
+  "labels": [
+   "兔",
+   "兕"
+  ],
+  "known": {
+   "drawing": [
+    [
+     12,
+     17
+    ],
+    [
+     21,
+     25
+    ]
+   ],
+   "rubbing": [
+    [
+     13,
+     17
+    ],
+    [
+     19,
+     25
+    ]
+   ],
+   "joint": [
+    [
+     13,
+     17
+    ],
+    [
+     22,
+     25
+    ]
+   ],
+   "relation": [
+    [
+     13,
+     17
+    ],
+    [
+     20,
+     25
+    ]
+   ]
+  },
+  "withheld": {
+   "H20726": {
+    "drawing": 118,
+    "rubbing": 222,
+    "joint": 202,
+    "relation": 151
+   },
+   "H20728": {
+    "drawing": 172,
+    "rubbing": 149,
+    "joint": 156,
+    "relation": 214
+   },
+   "H20729": {
+    "drawing": 109,
+    "rubbing": 196,
+    "joint": 167,
+    "relation": 44
+   },
+   "H15918": {
+    "drawing": 169,
+    "rubbing": 196,
+    "joint": 178,
+    "relation": 147
+   }
+  }
+ },
+ "cases": {
+  "clusters": 244,
+  "probes": 1975,
+  "comparisons": 30911,
+  "passed": 1297,
+  "atLeastEight": 13
+ },
+ "H15918": {
+  "n": 19,
+  "groups": 16,
+  "component": 6,
+  "edges": 7,
+  "direct": 1,
+  "comparison": "H30765",
+  "ranks": {
+   "獲": 10,
+   "射": 17,
+   "逐": 19
+  },
+  "afterMarker": [
+   33,
+   149
+  ],
+  "lead": {
+   "observed": "乎",
+   "after 獲": "逐",
+   "prior off": "歲",
+   "name off": "乎"
+  }
+ },
+ "acceptedReadings": 0
+}
