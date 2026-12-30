@@ -1945,6 +1945,11 @@ def main():
     else:
         from picture_index import check as check_addresses
     check_addresses()
+    if __package__:
+        from .eight_sources import check as check_eight
+    else:
+        from eight_sources import check as check_eight
+    check_eight()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

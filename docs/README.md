@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Eight sources for one word](eight-sources.md) · Compare 507 fresh examples and trace a misleading ritual prediction back to repeated wording.
+
 [Locating the right drawing](picture-index.md) · Follow two index discrepancies and see why the different animal forms on HD267 need separate review.
 
 [Dates and actions](dates-and-actions.md) · Compare a title beside a date with a command on another bone, then follow the matched tests.

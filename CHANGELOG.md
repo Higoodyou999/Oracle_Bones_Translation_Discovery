@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Matching hidden words across independent passages
+
+- Added a check for repeated drawings and joined fragments. This reduced the comparison groups by 124.
+- Tested 507 more source groups with the model fixed. Combining text and grammar gave 27 correct first choices in 51 sets of eight. Text alone gave 19.
+- Kept H22698 open. Only two of seven examples without the nearby royal formula individually favored 祭 (*jì*).
+
+[Study](docs/eight-sources.md) · [Notebook 55](notebooks/55-eight-sources.ipynb)
+
 ### Matching drawings to Huayuanzhuang rubbings
 
 - Flagged 31 likely shifts among 71 selected figures, including HD267 and HD142. Left the source index unchanged.
