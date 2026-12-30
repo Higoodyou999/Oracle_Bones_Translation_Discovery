@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[V7.4 anonymous outcomes](V7.4.json) · [Comparison chart](V7.4-comparison.svg) · [Study](../docs/lower-marks.md) · [Notebook 66](../notebooks/66-lower-marks.ipynb). Run `python -B tools/lower_marks.py` from the repository root to recover the paired image gains, class-balanced grammar results and conditional intervals. The file contains counts of outcome patterns for 382 drawing pairs, 61 held identities and 35 recorded variants. The 60 nearby grammar cases overlap the 256 two-action cases, which in turn belong to the twelve-action test.
+
 [V7.3 anonymous outcomes](V7.3.json) · [Evidence chart](V7.3-roles.svg) · [Study](../docs/roles.md) · [Notebook 65](../notebooks/65-roles.ipynb). Run `python -B tools/roles.py` from the project root to check all 97 paired spelling outcomes, redraw the chart in memory and compare vision results with and without bronze training.
 
 [V7.2 paired outcomes](V7.2.json) · [Repeated passages](V7.2-context.svg) · [Notebook 64](../notebooks/64-checks.ipynb) · [Study](../docs/checks.md). Run `python -B tools/checks.py` to reproduce gains and losses. Each compact grammar row has twelve binary outcomes and a frequency. The methods are alignment, single passage and companion passage, each with one, three, eight and deduplicated uses. The image and day comparisons use the same five-column count format as V7.

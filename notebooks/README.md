@@ -73,6 +73,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [63 · One sign or two](63-marks.ipynb) | Recreate the paired image comparison, measure false splits, and separate [two proposed readings of a ten-day question](../docs/marks.md) from a new identification. |
 | [64 · Reading the same sign across bones](64-checks.ipynb) | Recover the hidden-spelling comparisons, measure how often the model declines to answer and inspect [the royal rite on H22698](../docs/checks.md). |
 | [65 · Reading an unnamed sign in context](65-roles.ipynb) | Compare hidden spellings one passage at a time, remove the right category and follow the [wine vessel example](../docs/roles.md) through both image galleries. |
+| [66 · Distinguishing a lower mark from a second sign](66-lower-marks.ipynb) | Reconstruct changes in two-way image retrieval, compute uncertainty for the two-action test and follow the [H32673 comparison](../docs/lower-marks.md). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

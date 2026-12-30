@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**118 releases across seven phases** · From V1.1.1 through V7.3
+**119 releases across seven phases** · From V1.1.1 through V7.4
 
 V7 begins the comparison across sources. V7.1 records the first set of findings about the parts of a sign. Research runs do not receive release numbers. Older labels retain the phase, series and patch format. Find a previous label in the [release index](releases.md).
 
@@ -14,7 +14,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
 - [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 79 patches
 - [V6 · Character discovery](patch-guide.md#v6) · 1 milestone
-- [V7 · Reading across sources](patch-guide.md#v7) · 4 milestones
+- [V7 · Reading across sources](patch-guide.md#v7) · 5 milestones
 
 ## V1
 
@@ -254,6 +254,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V7.1** | Moving the cut in a joined sign recovered 118 of 701 unfamiliar pairs, up from 81. Drawings alone gave 181. We checked a ten-day sign against two earlier proposals and a disputed ritual against a bronze date. The reader separates published parallels from open priorities and reviews 29 passages. [Study](marks.md) · [Notebook](../notebooks/63-marks.ipynb) |
 | **V7.2** | Eight contexts recovered 32 of 48 known spellings. With no correct answer available, the image check still made eight false matches. A date on H17314 was corrected. Two distinct forms on H35530 keep the royal rite open. [Study](checks.md) · [Notebook](../notebooks/64-checks.ipynb) |
 | **V7.3** | Eight groups helped identify 53 of 97 known roles. Even after the right answer disappeared, 35 wrong choices remained stable. Wine and cattle examples show the consequences. [Study](roles.md) · [Notebook](../notebooks/65-roles.ipynb) |
+| **V7.4** | On H32673 the oracle drawing suggests a burnt offering. The context favors a different rite. Testing actual two-sign crops shows why the lower mark matters. [Study](lower-marks.md) · [Notebook](../notebooks/66-lower-marks.ipynb) |
 
 ## Further reading
 

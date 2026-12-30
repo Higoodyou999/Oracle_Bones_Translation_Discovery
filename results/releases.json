@@ -1178,5 +1178,15 @@
     "series_title": "Reading across sources",
     "patch": 3,
     "legacy_name": "Run 116"
+  },
+  "117": {
+    "name": "V7.4",
+    "phase": "Reading across sources",
+    "title": "The lower box and two rites for Father Ding",
+    "version": 7,
+    "series": 1,
+    "series_title": "Reading across sources",
+    "patch": 4,
+    "legacy_name": "Run 117"
   }
 }

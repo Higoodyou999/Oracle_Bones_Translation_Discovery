@@ -42,6 +42,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Comparison across sources
 
+[The lower-mark study](lower-marks.md) records the selection and overlap rules for 484 early drawing pairs from [Wang et al., S1 Dataset](https://doi.org/10.1371/journal.pone.0272974.s003) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The comparison uses two published drawings per retained folder. They count as one paired reference and zero excavated objects. The study also documents the five separately retained Kyoto images, the Unicode sound indices, known inscription tests and the published notation for the H32673 group.
+
 The [V7.3 study](roles.md) distinguishes printed identifications of a wine vessel, competing cattle interpretations, and an instruction on HD157.2. It links the primary editions, the museum comparison, the datasets and the sound reference. A later drawing of a known object contributes no additional independent vote.
 
 The [V7.2 source notes](checks.md#checking-the-source-pages) identify an early impression and commentary for H17314, six independently located drawings and regular-day controls. Of 21 relevant full pages, 16 were new to the archive and five were reused. External plates and scholarly transcriptions were reserved for checking interpretations. The [public outcome file](../results/V7.2.json) contains counts and anonymous combinations of correct and incorrect decisions.

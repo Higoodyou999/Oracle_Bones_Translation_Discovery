@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="624" viewBox="0 0 1000 624" role="img" aria-labelledby="title desc">
+<title id="title">Transferring between scripts and across collections</title>
+<desc id="desc">With layout features the model recovered 141 bronze and 126 oracle drawings among 382 choices in each direction. In a separate grammar trial, balanced accuracy fell when a whole catalogue range was excluded from the examples. Whiskers show conditional central 95% intervals.</desc>
+<rect width="1000" height="624" rx="18" fill="#f8f7f1"/>
+<g fill="#183b39" font-family="DejaVu Sans,Arial,sans-serif">
+<text x="38" y="44" font-size="28" fill="#183b39" font-weight="700" text-anchor="start">Two tests of generalization</text>
+<text x="958" y="42" font-size="16" fill="#08645a" font-weight="700" text-anchor="end">V7.4    /    KNOWN SIGNS</text>
+<rect x="38" y="64" width="924.0" height="1" fill="#c9d4ce" rx="0"/>
+<text x="38" y="99" font-size="20" fill="#183b39" font-weight="700" text-anchor="start">01    Drawing retrieval</text>
+<text x="38" y="128" font-size="17" fill="#5c7371" font-weight="400" text-anchor="start">Correct first choices in a library of 382 pairs</text>
+<rect x="600" y="111" width="15.0" height="15" fill="#5c7371" rx="2"/>
+<text x="624" y="125" font-size="16" fill="#5c7371" font-weight="700" text-anchor="start">Image only</text>
+<rect x="774" y="111" width="15.0" height="15" fill="#08645a" rx="2"/>
+<text x="798" y="125" font-size="16" fill="#08645a" font-weight="700" text-anchor="start">With layout</text>
+<text x="38" y="173" font-size="17" fill="#183b39" font-weight="700" text-anchor="start">Find the bronze</text>
+<rect x="255" y="150" width="544.0" height="29" fill="#e5ebe7" rx="4"/>
+<rect x="255" y="151" width="185.1" height="12" fill="#5c7371" rx="2"/>
+<text x="851" y="173" font-size="20" fill="#5c7371" font-weight="700" text-anchor="middle">130</text>
+<rect x="255" y="166" width="200.8" height="12" fill="#08645a" rx="2"/>
+<text x="926" y="173" font-size="20" fill="#08645a" font-weight="700" text-anchor="middle">141</text>
+<text x="38" y="225" font-size="17" fill="#183b39" font-weight="700" text-anchor="start">Find the oracle</text>
+<rect x="255" y="202" width="544.0" height="29" fill="#e5ebe7" rx="4"/>
+<rect x="255" y="203" width="169.5" height="12" fill="#5c7371" rx="2"/>
+<text x="851" y="225" font-size="20" fill="#5c7371" font-weight="700" text-anchor="middle">119</text>
+<rect x="255" y="218" width="179.4" height="12" fill="#08645a" rx="2"/>
+<text x="926" y="225" font-size="20" fill="#08645a" font-weight="700" text-anchor="middle">126</text>
+<text x="38" y="277" font-size="17" fill="#183b39" font-weight="700" text-anchor="start">Both directions</text>
+<rect x="255" y="254" width="544.0" height="29" fill="#e5ebe7" rx="4"/>
+<rect x="255" y="255" width="131.0" height="12" fill="#5c7371" rx="2"/>
+<text x="851" y="277" font-size="20" fill="#5c7371" font-weight="700" text-anchor="middle">92</text>
+<rect x="255" y="270" width="149.5" height="12" fill="#08645a" rx="2"/>
+<text x="926" y="277" font-size="20" fill="#08645a" font-weight="700" text-anchor="middle">105</text>
+<text x="38" y="316" font-size="17" fill="#974a1d" font-weight="700" text-anchor="start">Mean change  +2.36 pp     ·     Paired 95% interval  -0.13 to +4.84 pp</text>
+<rect x="38" y="337" width="924.0" height="1" fill="#c9d4ce" rx="0"/>
+<text x="38" y="374" font-size="20" fill="#183b39" font-weight="700" text-anchor="start">02    Two ritual actions</text>
+<text x="38" y="402" font-size="17" fill="#5c7371" font-weight="400" text-anchor="start">Equal weight for each action. The references stay fixed during resampling.</text>
+<rect x="256.0" y="433" width="1.0" height="93" fill="#cbdad3" rx="0"/>
+<text x="256.0" y="547" font-size="14" fill="#5c7371" font-weight="400" text-anchor="middle">0%</text>
+<rect x="387.8" y="433" width="1.0" height="93" fill="#cbdad3" rx="0"/>
+<text x="387.8" y="547" font-size="14" fill="#5c7371" font-weight="400" text-anchor="middle">25%</text>
+<rect x="519.5" y="433" width="1.0" height="93" fill="#cbdad3" rx="0"/>
+<text x="519.5" y="547" font-size="14" fill="#5c7371" font-weight="400" text-anchor="middle">50%</text>
+<rect x="651.2" y="433" width="1.0" height="93" fill="#cbdad3" rx="0"/>
+<text x="651.2" y="547" font-size="14" fill="#5c7371" font-weight="400" text-anchor="middle">75%</text>
+<rect x="783.0" y="433" width="1.0" height="93" fill="#cbdad3" rx="0"/>
+<text x="783.0" y="547" font-size="14" fill="#5c7371" font-weight="400" text-anchor="middle">100%</text>
+<text x="38" y="462" font-size="17" fill="#183b39" font-weight="700" text-anchor="start">Across groups</text>
+<rect x="665.3" y="454" width="50.7" height="4" fill="#08645a" rx="0"/>
+<rect x="663.8" y="447" width="3.0" height="18" fill="#08645a" rx="0"/>
+<rect x="714.5" y="447" width="3.0" height="18" fill="#08645a" rx="0"/>
+<circle cx="691.1" cy="456" r="9" fill="#08645a"/>
+<text x="820" y="462" font-size="19" fill="#08645a" font-weight="700" text-anchor="start">82.6%</text>
+<text x="959" y="462" font-size="16" fill="#183b39" font-weight="400" text-anchor="end">213/256</text>
+<text x="38" y="514" font-size="17" fill="#183b39" font-weight="700" text-anchor="start">Range held out</text>
+<rect x="548.8" y="506" width="146.4" height="4" fill="#974a1d" rx="0"/>
+<rect x="547.3" y="499" width="3.0" height="18" fill="#974a1d" rx="0"/>
+<rect x="693.7" y="499" width="3.0" height="18" fill="#974a1d" rx="0"/>
+<circle cx="624.9" cy="508" r="9" fill="#974a1d"/>
+<text x="820" y="514" font-size="19" fill="#974a1d" font-weight="700" text-anchor="start">70.0%</text>
+<text x="959" y="514" font-size="16" fill="#183b39" font-weight="400" text-anchor="end">43/60</text>
+<text x="38" y="591" font-size="16" fill="#5c7371" font-weight="400" text-anchor="start">Whiskers show 95% intervals. Counts on the right give unweighted totals.</text>
+</g>
+</svg>

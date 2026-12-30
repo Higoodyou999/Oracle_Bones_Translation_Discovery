@@ -985,6 +985,7 @@ def check_archive_notes(labels):
     require(len(notebooks) >= 63 and notebooks[62].name == "63-marks.ipynb", "V7.1 notebook")
     require(len(notebooks) >= 64 and notebooks[63].name == "64-checks.ipynb", "V7.2 notebook")
     require(len(notebooks) >= 65 and notebooks[64].name == "65-roles.ipynb", "V7.3 notebook")
+    require(len(notebooks) >= 66 and notebooks[65].name == "66-lower-marks.ipynb", "V7.4 notebook")
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
@@ -1533,7 +1534,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 118 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 119 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -2016,6 +2017,13 @@ def main():
     else:
         from roles import verify_files as verify_role_files
     verify_role_files()
+    require(labels["117"]["name"] == "V7.4" and labels["117"]["patch"] == 4 and
+            labels["117"]["phase"] == labels["113"]["phase"], "V7.4 label")
+    if __package__:
+        from .lower_marks import verify_files as verify_mark_files
+    else:
+        from lower_marks import verify_files as verify_mark_files
+    verify_mark_files()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

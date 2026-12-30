@@ -8,6 +8,17 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.4 · The lower box and two rites for Father Ding
+
+H32673 now leads the research list. A rite for Father Ding is clear enough to translate. The exact action remains open. The oracle comparison favors 燎 (*liáo*, burn in offering), while the larger grammar test favors 歲 (*suì*, a sacrificial rite).
+
+- **Read the evidence.** Compare whole signs with their upper and lower parts. In 20 real two-sign sequences, both the whole crop and the upper region recovered the first sign. A plausible match can survive the wrong boundary.
+- **Inspect the alternatives.** The reader compares 31 passages from 29 plates and revises 15 interpretations in Chinese, pinyin and English.
+- **Check the model.** Grammar separated two known actions in 213 of 256 cases. With the nearby catalogue range held out, it recovered 43 of 60. A stricter image test still confused a female marker with cattle.
+- **Trace the sources.** The 484 additional drawing pairs expand the comparisons. They add no new physical confirmations. No new translation met every requirement.
+
+[Study](docs/lower-marks.md) · [Notebook 66](notebooks/66-lower-marks.ipynb) · [Comparison chart](results/V7.4-comparison.svg) · [Tests](tools/lower_marks.py)
+
 ## V7.3 · Wine measures, cattle terms and the limits of agreement
 
 With one passage group the model recovered 32 of 97 known word roles. With eight it recovered 53. Removing the correct choice still left 35 consistent wrong answers. The new review keeps exact readings separate from guesses about a word’s role.

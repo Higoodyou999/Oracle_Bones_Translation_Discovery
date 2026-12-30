@@ -6,6 +6,9 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 31 December 2026
 
+- [V7.4 · The lower mark on H32673](lower-marks.md) · The two candidate actions can both precede Father Ding. The drawing and the wider grammatical comparison favor different explanations. H32742 also differs from the pooled result.
+- [Notebook 66](../notebooks/66-lower-marks.ipynb) · Reconstruct the paired image gains, the held-range grammar test and the separate limits of Old Chinese sound evidence.
+
 - [V7.3 · Wine measures and cattle terms](roles.md) · The text and two bronze-trained models agree on 卣 (*yǒu*, wine vessel) in a published passage. An earlier edition resolves the opening of HD157.2. The proposed identification on H4493 remains open.
 - [Notebook 65](../notebooks/65-roles.ipynb) · Reproduce the comparison of one to eight groups, 35 stable errors after deleting the answer, and two image tests that differ on the value of bronze training.
 
