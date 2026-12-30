@@ -55,6 +55,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [45 · When a combined score is misleading](45-combined-evidence.ipynb) | Reproduce the [reference-removal test](../results/V6-combined-evidence.json) and follow [three readings](../docs/combined-evidence.md) through their strongest counterexamples. |
 | [46 · Distinguishing a resemblance from a reading](46-image-rivals.ipynb) | Inspect a broken reference on [H32673](../docs/image-rivals.md) and separate the [results for familiar and unfamiliar forms](../results/V6-image-rivals.json). |
 | [47 · Checking the words around a missing sign](47-restoring-neighbors.ipynb) | Track the gains on rare words and follow [four failed predictions](../docs/restoring-neighbors.md) through [matched removals](../results/V6-restoring-neighbors.json). |
+| [59 · Matching parallel passages](59-parallel-passages.ipynb) | Check [H16779 and 18 local lookups](../docs/parallel-passages.md) and trace false matches when no correct answer is available. |
 | [58 · Reading the neighboring animal](58-animal-context.ipynb) | Check [the H15918 hypothesis](../docs/animal-context.md) against held-out verbs, related drawings and a contested reference. |
 | [57 · Comparing written forms](57-written-forms.ipynb) | Reconstruct the [alternative comparisons](../docs/written-forms.md), from 98 possible answers to a separate panel of 115 objects. |
 | [56 · A visible marker](56-visible-marker.ipynb) | Recalculate the [paired tests](../docs/visible-marker.md), separate out 于 and test for missing alternatives. |

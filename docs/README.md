@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Matching parallel passages](parallel-passages.md) · Compare two questions on H16779 and trace the source of 18 incorrect figure lookups.
+
 [Reading the neighboring animal](animal-context.md) · Test a damaged ending against known verbs, direct visual matches and competing animal labels.
 
 [Comparing written forms](written-forms.md) · Check how alternative spellings, reference choices and omitted answers change a prediction.

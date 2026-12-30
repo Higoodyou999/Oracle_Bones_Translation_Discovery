@@ -1,0 +1,314 @@
+{
+ "title": "Matching parallel passages",
+ "series": "V6",
+ "fits": {
+  "pairedImages": {
+   "runs": 3,
+   "positions": 12378,
+   "groups": 3540,
+   "labels": 228
+  },
+  "contexts": {
+   "runs": 3,
+   "groups": 593,
+   "pairs": 10721,
+   "matching": 1118,
+   "spellings": 178
+  }
+ },
+ "sourceCounts": {
+  "newLookups": 39,
+  "localFigureChecks": 18,
+  "earlierChecks": 7,
+  "laterChecks": 6,
+  "hold": [
+   27572,
+   27596
+  ],
+  "selectedLocalToPrinted": [
+   [
+    "H16776",
+    27574,
+    27573
+   ],
+   [
+    "H16779",
+    27575,
+    27574
+   ],
+   [
+    "H16785",
+    27576,
+    27575
+   ],
+   [
+    "H16792",
+    27577,
+    27576
+   ],
+   [
+    "H16797",
+    27578,
+    27577
+   ],
+   [
+    "H16798",
+    27579,
+    27578
+   ],
+   [
+    "H16818",
+    27581,
+    27580
+   ],
+   [
+    "H16821",
+    27583,
+    27582
+   ],
+   [
+    "H16826",
+    27585,
+    27584
+   ],
+   [
+    "H16829",
+    27587,
+    27586
+   ],
+   [
+    "H16833",
+    27588,
+    27587
+   ],
+   [
+    "H16834",
+    27589,
+    27588
+   ],
+   [
+    "H16836",
+    27590,
+    27589
+   ],
+   [
+    "H16841",
+    27591,
+    27590
+   ],
+   [
+    "H16842",
+    27592,
+    27591
+   ],
+   [
+    "H16843",
+    27593,
+    27592
+   ],
+   [
+    "H16844",
+    27594,
+    27593
+   ],
+   [
+    "H16849",
+    27596,
+    27595
+   ]
+  ]
+ },
+ "samePlate": {
+  "target": "Find a written counterpart in another passage on the same plate. Different occurrences of an answer count as separate choices but any correct occurrence gets credit. One query per held-out group for known tests.",
+  "development": {
+   "groups": 236,
+   "terms": 2334,
+   "queries": 236,
+   "pairs": 2098,
+   "true": 118,
+   "positive": 89,
+   "differentTargets": 89,
+   "newpairs": 2098,
+   "fullyNew": 236
+  },
+  "heldOut": {
+   "groups": 491,
+   "terms": 4833,
+   "queries": 491,
+   "pairs": 4342,
+   "true": 271,
+   "positive": 220,
+   "differentTargets": 123,
+   "newpairs": 4340,
+   "fullyNew": 489
+  },
+  "heldWithMateSpellings": 78,
+  "parameters": {
+   "weight": 0.24,
+   "margin": 0.5582108497619629,
+   "rotation": false
+  },
+  "first": {
+   "images": 210,
+   "grammar": 148,
+   "combined": 214,
+   "topTwo": 219,
+   "gained": 6,
+   "lost": 2
+  },
+  "acceptance": {
+   "right": 67,
+   "wrongWithMate": 0,
+   "wrongAbsent": 1,
+   "wrongRemoved": 1
+  },
+  "diagnostics": {
+   "eraseBothSpellings": {
+    "first": 214,
+    "retainedRight": 66,
+    "wrongWithMate": 0,
+    "wrongAbsent": 1,
+    "wrongRemoved": 1
+   },
+   "eraseNeighbors": {
+    "first": 213,
+    "retainedRight": 55,
+    "wrongWithMate": 0,
+    "wrongAbsent": 0,
+    "wrongRemoved": 2
+   },
+   "unpenalizedInversion": {
+    "first": 213,
+    "retainedRight": 56,
+    "wrongWithMate": 0,
+    "wrongAbsent": 1,
+    "wrongRemoved": 1
+   }
+  },
+  "study": {
+   "queries": 215,
+   "groups": 122,
+   "cleared": 18,
+   "pairs": 11,
+   "sharedLabels": 10,
+   "likelyGap": "H16779",
+   "provisionalCharacter": "旬"
+  },
+  "errors": [
+   {
+    "id": "H30518",
+    "problem": "absent",
+    "known": "日",
+    "predicted": "丁"
+   },
+   {
+    "id": "H32628",
+    "problem": "removed",
+    "known": "歲",
+    "predicted": "于"
+   }
+  ]
+ },
+ "crossPlate": {
+  "labels": 98,
+  "primary": {
+   "n": 688,
+   "picture": {
+    "previous": 457,
+    "first": 476,
+    "gained": 38,
+    "lost": 19
+   },
+   "combined": {
+    "previous": 486,
+    "first": 488,
+    "gained": 31,
+    "lost": 29,
+    "retainedRight": 44,
+    "wrongWithheld": 0
+   }
+  },
+  "additional": {
+   "n": 115,
+   "picture": {
+    "previous": 88,
+    "first": 89,
+    "gained": 6,
+    "lost": 5
+   },
+   "combined": {
+    "previous": 89,
+    "first": 89,
+    "gained": 4,
+    "lost": 4,
+    "retainedRight": 3,
+    "wrongWithheld": 1
+   }
+  },
+  "referenceDraws": 128,
+  "screened": 1000,
+  "initial": 4,
+  "repeats": [
+   {
+    "plate": "H5253",
+    "spelling": "去",
+    "intact": 9,
+    "hideLeft": 0,
+    "hideRight": 17,
+    "hideBoth": 0
+   },
+   {
+    "plate": "H5256",
+    "spelling": "去",
+    "intact": 5,
+    "hideLeft": 0,
+    "hideRight": 8,
+    "hideBoth": 1
+   },
+   {
+    "plate": "H5280",
+    "spelling": "去",
+    "intact": 10,
+    "hideLeft": 0,
+    "hideRight": 16,
+    "hideBoth": 0
+   },
+   {
+    "plate": "H31969",
+    "spelling": "禱",
+    "intact": 40,
+    "hideLeft": 20,
+    "hideRight": 36,
+    "hideBoth": 6
+   }
+  ],
+  "anonymous": {
+   "positions": 982,
+   "pairs": 499,
+   "wrong": 34,
+   "sevenMatchesWithError": 11
+  },
+  "exploratory": {
+   "checked": 2808,
+   "groups": 1759,
+   "tags": {
+    "unmapped": 1684,
+    "disputed": 267,
+    "diagnostic": 487,
+    "unlabelled": 370
+   },
+   "visible": {
+    "unmapped": 1262,
+    "diagnostic": 323,
+    "disputed": 150,
+    "unlabelled": 112
+   },
+   "different": {
+    "unmapped": 112,
+    "regular": 28
+   },
+   "strongPairs": 4937
+  }
+ },
+ "acceptedReadings": []
+}

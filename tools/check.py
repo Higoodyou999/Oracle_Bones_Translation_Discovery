@@ -1965,6 +1965,11 @@ def main():
     else:
         from animal_context import check as check_animals
     check_animals()
+    if __package__:
+        from .parallel_passages import check as check_parallels
+    else:
+        from parallel_passages import check as check_parallels
+    check_parallels()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

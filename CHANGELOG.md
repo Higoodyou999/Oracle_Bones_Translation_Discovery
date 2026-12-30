@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Parallel passages and a catalogue repair
+
+- Matched an unlabelled sign on H16779 to 旬 (*xún*, ten days) in the other question on the same piece.
+- Corrected 18 local image lookups by comparing the printed figures with the actual outlines. Preserved the original index.
+- Added an abstention test with 271 unmatched questions and a separate trial with the correct choices removed. Each exposed a false match.
+
+[Study](docs/parallel-passages.md) · [Notebook 59](notebooks/59-parallel-passages.ipynb)
+
 ### Animal clauses and reference conflicts
 
 - Added an animal test on 54 unseen objects. Showing the animal to the grammar model helped in eight cases. It still missed every example of 射.

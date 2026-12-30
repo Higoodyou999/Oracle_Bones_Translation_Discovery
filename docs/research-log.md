@@ -6,6 +6,8 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+- [Parallel passages](parallel-passages.md) · With grammar the model found 214 of 220 available matches. Of 11 pairs retained on study plates, ten repeat a catalogue identifier and H16779 likely fills a missing entry for 旬 (*xún*). No new translation passed.
+
 - [Animal clauses](animal-context.md) · The selected model recovered 18 of 54 verbs. A separate model with grammatical roles got 26 but missed all four cases of 射. The only direct image match for H15918 has a different word order.
 
 - [Comparing written forms](written-forms.md) · Alternate forms cost 61 correct answers on 323 queries. Drawing plus grammar got 89 of 115 additional cases right, one more than drawing alone. H31969 already has a reading. H5253 and H5280 lost strict support without 王.
