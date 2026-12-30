@@ -6,6 +6,8 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+- [Comparing written forms](written-forms.md) · Alternate forms cost 61 correct answers on 323 queries. Drawing plus grammar got 89 of 115 additional cases right, one more than drawing alone. H31969 already has a reading. H5253 and H5280 lost strict support without 王.
+
 - [A visible marker](visible-marker.md) · The model recovered 15 additional contexts. Most of the repeat-test gain came from 于. The H313 family changed answers with its neighbors. No reading advanced.
 
 - [Eight sources](eight-sources.md) · Grouped joined fragments before retesting. The combined approach got 27 of 51 fresh sets right and grammar alone 23. Grammar led when each word counted equally. A repeated royal expression drove most of the support for 祭 on H22698.

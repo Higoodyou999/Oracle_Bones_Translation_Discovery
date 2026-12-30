@@ -1,0 +1,641 @@
+{
+ "alternate": {
+  "fit": [
+   19578,
+   4589,
+   324,
+   609
+  ],
+  "labels": 38,
+  "condition": {
+   "other_1": {
+    "n": 323,
+    "first": 219,
+    "accepted": 24,
+    "right": 24,
+    "falseWhenOmitted": 1
+   },
+   "same_1": {
+    "n": 323,
+    "first": 280,
+    "accepted": 47,
+    "right": 47,
+    "falseWhenOmitted": 2
+   },
+   "other_3": {
+    "n": 107,
+    "first": 90,
+    "accepted": 17,
+    "right": 17,
+    "falseWhenOmitted": 0
+   },
+   "same_3": {
+    "n": 107,
+    "first": 106,
+    "accepted": 24,
+    "right": 24,
+    "falseWhenOmitted": 0
+   }
+  },
+  "selected": [
+   "登",
+   "河",
+   "艱",
+   "尋"
+  ],
+  "examples": {
+   "other": [
+    [
+     "河",
+     9,
+     0
+    ],
+    [
+     "艱",
+     6,
+     0
+    ],
+    [
+     "登",
+     9,
+     0
+    ],
+    [
+     "尋",
+     6,
+     0
+    ]
+   ],
+   "same": [
+    [
+     "河",
+     9,
+     8
+    ],
+    [
+     "艱",
+     6,
+     6
+    ],
+    [
+     "登",
+     9,
+     9
+    ],
+    [
+     "尋",
+     6,
+     5
+    ]
+   ]
+  }
+ },
+ "coverage": {
+  "fit": [
+   12378,
+   3540,
+   228,
+   394
+  ],
+  "labels": 98,
+  "tested": 97,
+  "condition": {
+   "full1": {
+    "n": 688,
+    "first": 429,
+    "accepted": 27,
+    "right": 27,
+    "falseWhenOmitted": 2
+   },
+   "expanded1": {
+    "n": 333,
+    "first": 208,
+    "accepted": 7,
+    "right": 7,
+    "falseWhenOmitted": 0
+   },
+   "short1": {
+    "n": 333,
+    "first": 252,
+    "accepted": 19,
+    "right": 19,
+    "falseWhenOmitted": 0
+   },
+   "extra1": {
+    "n": 355,
+    "first": 221,
+    "accepted": 20,
+    "right": 20,
+    "falseWhenOmitted": 2
+   },
+   "full3": {
+    "n": 215,
+    "first": 180,
+    "accepted": 15,
+    "right": 15,
+    "falseWhenOmitted": 0
+   },
+   "expanded3": {
+    "n": 110,
+    "first": 95,
+    "accepted": 5,
+    "right": 5,
+    "falseWhenOmitted": 0
+   },
+   "short3": {
+    "n": 110,
+    "first": 104,
+    "accepted": 11,
+    "right": 11,
+    "falseWhenOmitted": 0
+   },
+   "extra3": {
+    "n": 105,
+    "first": 85,
+    "accepted": 10,
+    "right": 10,
+    "falseWhenOmitted": 0
+   }
+  },
+  "spelling": 7,
+  "pigs": [
+   24,
+   6,
+   6,
+   652
+  ]
+ },
+ "language": {
+  "dev": {
+   "n": 134,
+   "labels": 15,
+   "first": {
+    "drawing": 121,
+    "rubbing": 102,
+    "visual": 120,
+    "empty": 26,
+    "hidden": 26,
+    "neighbors": 32,
+    "structure": 26,
+    "joint_empty": 123,
+    "joint_hidden": 123,
+    "joint_neighbors": 121,
+    "joint_structure": 122,
+    "blend": 127
+   },
+   "changes": {
+    "empty-hidden": [
+     20,
+     6,
+     6,
+     102
+    ],
+    "hidden-neighbors": [
+     21,
+     11,
+     5,
+     97
+    ],
+    "neighbors-structure": [
+     20,
+     6,
+     12,
+     96
+    ],
+    "joint_hidden-joint_neighbors": [
+     119,
+     2,
+     4,
+     9
+    ],
+    "joint_neighbors-joint_structure": [
+     119,
+     3,
+     2,
+     10
+    ],
+    "visual-blend": [
+     118,
+     9,
+     2,
+     5
+    ],
+    "drawing-blend": [
+     121,
+     6,
+     0,
+     7
+    ]
+   },
+   "gate": {
+    "accepted": 16,
+    "right": 16,
+    "wrongWhenOmitted": 0
+   }
+  },
+  "test": {
+   "n": 688,
+   "labels": 97,
+   "first": {
+    "drawing": 457,
+    "rubbing": 287,
+    "visual": 393,
+    "empty": 101,
+    "hidden": 99,
+    "neighbors": 113,
+    "structure": 102,
+    "joint_empty": 434,
+    "joint_hidden": 439,
+    "joint_neighbors": 446,
+    "joint_structure": 443,
+    "blend": 486
+   },
+   "changes": {
+    "empty-hidden": [
+     81,
+     18,
+     20,
+     569
+    ],
+    "hidden-neighbors": [
+     77,
+     36,
+     22,
+     553
+    ],
+    "neighbors-structure": [
+     88,
+     14,
+     25,
+     561
+    ],
+    "joint_hidden-joint_neighbors": [
+     420,
+     26,
+     19,
+     223
+    ],
+    "joint_neighbors-joint_structure": [
+     429,
+     14,
+     17,
+     228
+    ],
+    "visual-blend": [
+     377,
+     109,
+     16,
+     186
+    ],
+    "drawing-blend": [
+     446,
+     40,
+     11,
+     191
+    ]
+   },
+   "gate": {
+    "accepted": 28,
+    "right": 28,
+    "wrongWhenOmitted": 0
+   }
+  },
+  "fresh": {
+   "n": 115,
+   "labels": 28,
+   "first": {
+    "drawing": 88,
+    "rubbing": 61,
+    "visual": 84,
+    "empty": 9,
+    "hidden": 12,
+    "neighbors": 9,
+    "structure": 6,
+    "joint_empty": 77,
+    "joint_hidden": 77,
+    "joint_neighbors": 81,
+    "joint_structure": 78,
+    "blend": 89
+   },
+   "changes": {
+    "empty-hidden": [
+     8,
+     4,
+     1,
+     102
+    ],
+    "hidden-neighbors": [
+     6,
+     3,
+     6,
+     100
+    ],
+    "neighbors-structure": [
+     5,
+     1,
+     4,
+     105
+    ],
+    "joint_hidden-joint_neighbors": [
+     77,
+     4,
+     0,
+     34
+    ],
+    "joint_neighbors-joint_structure": [
+     78,
+     0,
+     3,
+     34
+    ],
+    "visual-blend": [
+     79,
+     10,
+     5,
+     21
+    ],
+    "drawing-blend": [
+     87,
+     2,
+     1,
+     25
+    ]
+   },
+   "gate": {
+    "accepted": 4,
+    "right": 4,
+    "wrongWhenOmitted": 1
+   }
+  }
+ },
+ "hooks": {
+  "drawing": {
+   "dog": {
+    "dog": 12,
+    "pig": 6,
+    "pass": 2
+   },
+   "pig": {
+    "pig": 27,
+    "pass": 12
+   }
+  },
+  "rubbing": {
+   "dog": {
+    "dog": 8,
+    "pig": 4,
+    "pass": 8
+   },
+   "pig": {
+    "pass": 21,
+    "pig": 18
+   }
+  },
+  "pair": {
+   "dog": {
+    "dog": 8,
+    "pig": 4,
+    "pass": 8
+   },
+   "pig": {
+    "pass": 21,
+    "pig": 18
+   }
+  }
+ },
+ "cautions": {
+  "eligibleForms": 9,
+  "unmapped": 854,
+  "passes": 0,
+  "pigControl": {
+   "earlier": {
+    "豕": 7,
+    "豖": 1
+   },
+   "repeat": {
+    "豕": 6,
+    "豭": 2
+   }
+  }
+ },
+ "version": "V6",
+ "gpuFits": [
+  15,
+  12,
+  12
+ ],
+ "acceptedReadings": 0,
+ "fields": {
+  "fit": [
+   "positions",
+   "source groups",
+   "spellings",
+   "subtypes"
+  ],
+  "changes": [
+   "both correct",
+   "gain",
+   "loss",
+   "both wrong"
+  ],
+  "pigs": [
+   "correct broad matches",
+   "misses",
+   "false positives",
+   "other answers"
+  ],
+  "n": "query positions or non-overlapping trios within a condition"
+ },
+ "challenge": {
+  "draws": 128,
+  "fields": [
+   "intact",
+   "left hidden",
+   "right hidden",
+   "both hidden"
+  ],
+  "labels": [
+   "first with original references",
+   "strict with original references",
+   "agreement over 128 redraws",
+   "agreement and strict pass over 128 redraws"
+  ],
+  "examples": {
+   "H5253": {
+    "answer": "去",
+    "byCondition": [
+     "去",
+     "去",
+     "去",
+     "去"
+    ],
+    "strict": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "same": [
+     127,
+     127,
+     127,
+     127
+    ],
+    "pass": [
+     12,
+     0,
+     20,
+     0
+    ]
+   },
+   "H5280": {
+    "answer": "去",
+    "byCondition": [
+     "去",
+     "去",
+     "去",
+     "去"
+    ],
+    "strict": [
+     1,
+     0,
+     1,
+     0
+    ],
+    "same": [
+     128,
+     128,
+     127,
+     127
+    ],
+    "pass": [
+     7,
+     0,
+     8,
+     0
+    ]
+   },
+   "H31969": {
+    "answer": "禱",
+    "byCondition": [
+     "禱",
+     "禱",
+     "禱",
+     "禱"
+    ],
+    "strict": [
+     1,
+     0,
+     0,
+     0
+    ],
+    "same": [
+     128,
+     128,
+     128,
+     128
+    ],
+    "pass": [
+     39,
+     19,
+     36,
+     6
+    ]
+   },
+   "H30319": {
+    "answer": "禱",
+    "byCondition": [
+     "禱",
+     "禱",
+     "禱",
+     "禱"
+    ],
+    "strict": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "same": [
+     128,
+     128,
+     128,
+     128
+    ],
+    "pass": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "HD142": {
+    "answer": "豕",
+    "byCondition": [
+     "豕",
+     "豕",
+     "豕",
+     "豕"
+    ],
+    "strict": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "same": [
+     67,
+     69,
+     67,
+     69
+    ],
+    "pass": [
+     0,
+     0,
+     0,
+     0
+    ]
+   },
+   "HD267": {
+    "answer": "豕",
+    "byCondition": [
+     "豕",
+     "豕",
+     "豕",
+     "豕"
+    ],
+    "strict": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "same": [
+     21,
+     20,
+     27,
+     39
+    ],
+    "pass": [
+     0,
+     0,
+     0,
+     0
+    ]
+   }
+  }
+ },
+ "selection": {
+  "devChoices": 15,
+  "devQueries": 134,
+  "testChoices": 98,
+  "coefficient": 0.28,
+  "vision": "drawing",
+  "language": "hidden",
+  "notes": "Macro top-1 on development, then exact hits and reciprocal rank. The blend uses masked-neighbor grammar. The omission check requires the correct option to be withdrawn before recomputing all scores. A strict check additionally uses the rubbing."
+ },
+ "confirmation": {
+  "test": 0.668643,
+  "fresh": 0.734892
+ }
+}

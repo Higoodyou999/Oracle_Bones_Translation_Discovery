@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Broader comparisons and unknown readings
+
+- Added 98-way comparisons and a direct check on alternate written forms.
+- Tested a drawing and grammar model on another 115 objects. It gained one correct first choice over drawing alone.
+- Separated the catalogue gap on H31969, the disputed ritual on H5253 and the ambiguous animal on HD267 from discovery candidates.
+
+[Study](docs/written-forms.md) · [Notebook 57](notebooks/57-written-forms.ipynb)
+
 ### One marker, two ways to measure progress
 
 - Restored 㞢 in a controlled test of known words. First choices improved from 33 to 47 of 75.

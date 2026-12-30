@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Written forms](V6-written-forms.json) · [Notebook 57](../notebooks/57-written-forms.ipynb). Comparison lists, paired performance, 115 additional objects and repeated reference tests.
+
 [Visible marker](V6-visible-marker.json) · [Notebook 56](../notebooks/56-visible-marker.ipynb). Paired counts by spelling, four internal blocks, omission controls and cue sensitivity.
 
 [Eight sources](V6-eight-sources.json) · [Notebook 55](../notebooks/55-eight-sources.ipynb). Includes 51 sets of ranks, test counts, omissions and the H22698 comparison.

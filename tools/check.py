@@ -1955,6 +1955,11 @@ def main():
     else:
         from visible_marker import check as check_marker
     check_marker()
+    if __package__:
+        from .written_forms import check as check_forms
+    else:
+        from written_forms import check as check_forms
+    check_forms()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 
