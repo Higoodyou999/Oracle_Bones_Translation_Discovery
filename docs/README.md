@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[A visible marker](visible-marker.md) · Separate gains on common phrases from rare words. Inspect the missing options on H4271 and H10303.
+
 [Eight sources for one word](eight-sources.md) · Compare 507 fresh examples and trace a misleading ritual prediction back to repeated wording.
 
 [Locating the right drawing](picture-index.md) · Follow two index discrepancies and see why the different animal forms on HD267 need separate review.

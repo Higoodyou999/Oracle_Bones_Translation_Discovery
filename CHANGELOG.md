@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### One marker, two ways to measure progress
+
+- Restored 㞢 in a controlled test of known words. First choices improved from 33 to 47 of 75.
+- Repeated the comparison on four internal blocks. The frequent 于 accounted for 16 of 18 net gains. Other labels lost ground when each word counted equally.
+- Kept the marker as a review aid. A separate experiment showed how agreement can hide a missing option.
+
+[Study](docs/visible-marker.md) · [Notebook 56](notebooks/56-visible-marker.ipynb)
+
 ### Matching hidden words across independent passages
 
 - Added a check for repeated drawings and joined fragments. This reduced the comparison groups by 124.

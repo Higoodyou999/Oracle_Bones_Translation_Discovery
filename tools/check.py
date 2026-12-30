@@ -1950,6 +1950,11 @@ def main():
     else:
         from eight_sources import check as check_eight
     check_eight()
+    if __package__:
+        from .visible_marker import check as check_marker
+    else:
+        from visible_marker import check as check_marker
+    check_marker()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

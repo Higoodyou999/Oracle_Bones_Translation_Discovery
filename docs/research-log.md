@@ -6,6 +6,8 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+- [A visible marker](visible-marker.md) · The model recovered 15 additional contexts. Most of the repeat-test gain came from 于. The H313 family changed answers with its neighbors. No reading advanced.
+
 - [Eight sources](eight-sources.md) · Grouped joined fragments before retesting. The combined approach got 27 of 51 fresh sets right and grammar alone 23. Grammar led when each word counted equally. A repeated royal expression drove most of the support for 祭 on H22698.
 
 - [Picture index](picture-index.md) · Matched 31 printed figures to rubbings listed one entry later. The visual review distinguishes the form on HD267 line 10 from the one on lines 4–6. An experiment on person references and dates improved from 139 to 157 of 182 with peers, while the simpler first-word comparison gave 158. Preserved all source readings.
