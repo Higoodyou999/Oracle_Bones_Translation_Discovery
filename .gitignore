@@ -199,3 +199,5 @@
 !/notebooks/59-parallel-passages.ipynb
 !/results/V6-command-roles.json
 !/notebooks/60-command-roles.ipynb
+!/results/V6-rejection.json
+!/notebooks/61-rejection.ipynb

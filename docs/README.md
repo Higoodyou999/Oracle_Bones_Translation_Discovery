@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Character discovery
 
+[Recognizing unreliable matches](rejection.md) · Held-out spellings, the cost of abstaining and competing readings of a hunting tally.
+
 [A name in a fishing passage](command-roles.md) · H10471, the known examples that fooled the model and the problem with reading 夾 (*jiā*) from a damaged image.
 
 [Matching parallel passages](parallel-passages.md) · Compare two questions on H16779 and trace the source of 18 incorrect figure lookups.

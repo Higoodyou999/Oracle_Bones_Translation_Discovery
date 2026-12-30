@@ -6,6 +6,8 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+- [Recognition with missing answers](rejection.md) · Separating abstention from accuracy reduced the number of cases worth inspecting. The image match on H10307 has publication history and the grammar test missed both known hunting examples.
+
 - [Roles in commands and fishing](command-roles.md) · The 69-example model scored 59 of 74. The rule scored 61. We kept H10471 out of the ordinary-word list after checking an earlier personal-name reading. Neither of the two wider word searches cleared the threshold.
 
 - [Parallel passages](parallel-passages.md) · With grammar the model found 214 of 220 available matches. Of 11 pairs retained on study plates, ten repeat a catalogue identifier and H16779 likely fills a missing entry for 旬 (*xún*). No new translation passed.

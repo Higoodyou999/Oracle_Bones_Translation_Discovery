@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Character discovery
 
+[Decision rules for unfamiliar shapes](V6-rejection.json) · [Notebook 61](../notebooks/61-rejection.ipynb). Aggregate counts by family, response overlap and variant sensitivity.
+
 [Commands and capture passages](V6-command-roles.json) · [Notebook 60](../notebooks/60-command-roles.ipynb). Paired decisions, held-spelling tests, larger candidate lists and source corrections.
 
 [Parallel passages](V6-parallel-passages.json) · [Notebook 59](../notebooks/59-parallel-passages.ipynb). Within-object retrieval, missing answers, reference changes and 18 inspected plate numbers.

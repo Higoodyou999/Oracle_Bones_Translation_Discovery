@@ -10,6 +10,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 ## V6 · Character discovery
 
+### Rejecting unsupported image matches
+
+- Tested 747 unseen positions with the expected spelling family withheld. The stricter rule cut false choices from 146 to 4. It answered only 39 times with the normal list.
+- Checked the seven surviving image matches against grammar, earlier readings and recurring positions. All stay unconfirmed.
+- Registered 51 earlier impressions and added side-by-side sources for 14 revised passages in the local reader.
+
+[Study notes](docs/rejection.md) · [Notebook 61](notebooks/61-rejection.ipynb)
+
 ### Separating a likely name from an action
 
 - Trained on 69 commands and checked 74 other examples. The model recovered more participants, while a simple rule won overall by two.

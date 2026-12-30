@@ -1975,6 +1975,11 @@ def main():
     else:
         from command_roles import check as check_commands
     check_commands()
+    if __package__:
+        from .rejection import check as check_rejection
+    else:
+        from rejection import check as check_rejection
+    check_rejection()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 
