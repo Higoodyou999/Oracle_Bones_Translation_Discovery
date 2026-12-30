@@ -2,11 +2,19 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Full patch guide](patch-guide.md) · [Machine-readable index](../results/releases.json)
 
-**V6 · Character discovery** opens a new phase. A short label such as **V6.1** marks a later milestone in the same phase. Related tests, training runs and small reader fixes stay together until a result or a reader change warrants a release. A new phase starts when the project's main question changes.
+**V7 · Reading across sources** opens a new phase. A short label such as **V7.1** marks a later milestone in the same phase. Related tests, training runs and small reader fixes stay together until a result or a reader change warrants a release. A new phase starts when the project's main question changes.
 
 Labels through **V5.12.2** retain their original phase, series and patch numbers. For example, **V5.5.3** identifies phase 5, series 5, patch 3.
 
 The original labels and run IDs below let you trace older links, downloads and experiments. The files keep their existing paths. J3 and J4 identify two early joint models with separate reports.
+
+## V7 · Reading across sources
+
+### Published milestones
+
+| Release | What changed | Original label | Run ID |
+| --- | --- | --- | --- |
+| V7 | Bronze inscriptions and the language of offerings | Run 113 | 113 |
 
 ## V6 · Character discovery
 

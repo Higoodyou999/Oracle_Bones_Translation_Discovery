@@ -1138,5 +1138,15 @@
     "series_title": "Character discovery",
     "patch": 0,
     "legacy_name": "Run 112"
+  },
+  "113": {
+    "name": "V7",
+    "phase": "Reading across sources",
+    "title": "Bronze inscriptions and the language of offerings",
+    "version": 7,
+    "series": 1,
+    "series_title": "Reading across sources",
+    "patch": 0,
+    "legacy_name": "Run 113"
   }
 }

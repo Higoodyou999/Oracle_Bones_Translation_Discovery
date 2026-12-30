@@ -40,6 +40,10 @@ These links identify sources recorded in the archive. The table distinguishes th
 
 The archive keeps an item-level source register and a separate record of terms. This documentation repository includes no source image collection, bulk transcriptions, trained weights, private paths or credentials. No redistribution rights to external collections or models are granted here.
 
+## Comparison across sources
+
+The [V7 study](bronze.md) distinguishes other editions of known oracle objects, dated Shang and Western Zhou texts, graphic references and historical sound reconstructions. The study links to the editions and prior discussions next to each claim. Its [aggregate measurements](../results/V7.json) exclude source images and full transcriptions. Consult the license and attribution terms of each original collection before reuse. Neither Mandarin spelling nor a modern catalogue heading establishes the value of an unresolved sign.
+
 ## Published readings
 
 [V5.8.8](V5-Patch-58.md) compares the [published join](https://doi.org/10.5281/zenodo.17749727), [a discussion of 䍡 (lù)](https://gredos.usal.es/bitstream/handle/10366/139771/DLE_XuJ_Sufijos.pdf?sequence=1#page=90), [Chen on netting](https://cccp.uchicago.edu/archive/2008_IFBSD/Chen_Jian_2008_IFBSD.pdf#page=18), [the dictionary entry for 罞 (méng)](https://dict.variants.moe.edu.tw/dictView.jsp?ID=67123), [the Ěryǎ](https://ctext.org/er-ya/shi-qi/zh), [the NTU study of forecasts](https://tdr.lib.ntu.edu.tw/bitstream/123456789/3870/1/ntu-105-1.pdf#page=124), [Zuo on hunting charges](https://chinese.thu.edu.tw/upload/newspaper_upload/33/03-%E5%B7%A6%E5%AE%B6%E7%B6%B8.pdf#page=20) and [Tiānyǐtáng](https://eoracle.asia/). The [H10726 transcription](https://www.guoxuedashi.com/jgwhj/?bh=10726) is an editorial comparison. It cannot count as an independent instance.

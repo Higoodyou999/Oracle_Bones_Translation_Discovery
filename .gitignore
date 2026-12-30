@@ -201,3 +201,6 @@
 !/notebooks/60-command-roles.ipynb
 !/results/V6-rejection.json
 !/notebooks/61-rejection.ipynb
+!/results/V7.json
+!/results/V7-coverage.svg
+!/notebooks/62-bronze.ipynb

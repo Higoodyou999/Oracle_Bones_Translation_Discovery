@@ -981,6 +981,7 @@ def check_archive_notes(labels):
             "Recurring signs")
     book_dir = ROOT / "notebooks"
     notebooks = sorted(book_dir.glob("[0-9][0-9]-*.ipynb"))
+    require(len(notebooks) >= 62 and notebooks[61].name == "62-bronze.ipynb", "V7 notebook")
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
@@ -1524,7 +1525,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 114 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 115 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -1980,6 +1981,12 @@ def main():
     else:
         from rejection import check as check_rejection
     check_rejection()
+    require(labels["113"]["name"] == "V7" and labels["113"]["version"] == 7, "V7 label")
+    if __package__:
+        from .bronze import verify_files as verify_bronze_files
+    else:
+        from bronze import verify_files as verify_bronze_files
+    verify_bronze_files()
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
 

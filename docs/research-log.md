@@ -6,6 +6,9 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 30 December 2026
 
+- [V7 · The language of offerings](bronze.md) · The images suggested 饗 (*xiǎng*, present a feast). None of nine dated records with the spelling puts a number immediately after it. On H8032 one uncertain neighbor flips the leading verb between 宜 (*yí*) and 尞 (*liáo*). H14552 has both verbs with ten cattle.
+- [Paired error analysis](../notebooks/62-bronze.ipynb) · A broader list recovered 170 answers and lost 21. Of those recoveries, 161 came from newly available options. A diagnostic on roles reached 47.29% average recall. No sound match had the independent component evidence required for a new translation.
+
 - [Recognition with missing answers](rejection.md) · Separating abstention from accuracy reduced the number of cases worth inspecting. The image match on H10307 has publication history and the grammar test missed both known hunting examples.
 
 - [Roles in commands and fishing](command-roles.md) · The 69-example model scored 59 of 74. The rule scored 61. We kept H10471 out of the ordinary-word list after checking an earlier personal-name reading. Neither of the two wider word searches cleared the threshold.

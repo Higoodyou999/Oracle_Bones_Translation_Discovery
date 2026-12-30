@@ -4,9 +4,20 @@
 
 Major findings and reader improvements appear here, newest first. The [research log](docs/research-log.md) covers work in progress.
 
-**Release names** &nbsp; V6 opens a research phase. A later milestone in the same phase will be V6.1. Routine training runs, checks and reader fixes share the next substantial update. Older releases keep their original names.
+**Release names** &nbsp; V7 opens a research phase. A later milestone in the same phase will be V7.1. Routine training runs, checks and reader fixes share the next substantial update. Older releases keep their original names.
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
+
+## V7 · Reading across sources
+
+### Bronze forms and the language of offerings
+
+- Added 122 dated bronze inscriptions and compared 16 oracle plates across editions. Other impressions of the same object contribute no extra votes.
+- Training with bronze shapes raised first-choice recognition from 153 to 167 of 747 on a known-sign test. Giving bronze evidence a separate vote cost three first choices on a different 557-case test.
+- Opened the choice list to spellings suggested by the images. On the 557 cases the result moved from 304 correct with images alone to 317. A separate set of 57 objects exposed a regression against the original list.
+- Put the H4493 evidence beside H8032 and the two different rites on H14552 in the local reader. The review links twenty passages, labels the source views and keeps uncertain readings separate. No new translation passed the checks.
+
+[Study and evidence](docs/bronze.md) · [Notebook 62](notebooks/62-bronze.ipynb) · [Test results](results/V7.json)
 
 ## V6 · Character discovery
 

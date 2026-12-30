@@ -4,6 +4,10 @@
 
 Each study links to the measurements behind it. We test sign recognition, reading order and interpretation separately. A model can identify every sign in a line and still misunderstand the sentence.
 
+## Reading across sources
+
+[V7 measurements](V7.json) · [Paired gains and losses](V7-coverage.svg) · [Notebook 62](../notebooks/62-bronze.ipynb) · [Study notes](../docs/bronze.md). Run `python -B tools/bronze.py` from the repository root to reproduce changes by spelling family, check the figure and test rejection of inconsistent counts.
+
 ## Character discovery
 
 [Decision rules for unfamiliar shapes](V6-rejection.json) · [Notebook 61](../notebooks/61-rejection.ipynb). Aggregate counts by family, response overlap and variant sensitivity.

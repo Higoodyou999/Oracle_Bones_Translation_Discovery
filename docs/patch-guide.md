@@ -2,9 +2,9 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**114 releases across six phases** · From V1.1.1 through V6
+**115 releases across seven phases** · From V1.1.1 through V7
 
-V6 starts a new research phase. A later milestone in this phase will be V6.1. Research runs do not receive release numbers. Older labels retain the phase, series and patch format. Find a previous label in the [release index](releases.md).
+V7 begins the comparison across sources. The next milestone in this phase will be V7.1. Research runs do not receive release numbers. Older labels retain the phase, series and patch format. Find a previous label in the [release index](releases.md).
 
 A **position** is one occurrence of a sign. A **reading** is a proposed way to interpret it. One reading can apply to many positions. Pinyin gives the modern Mandarin pronunciation. A plausible role in a sentence can still leave the exact character unknown.
 
@@ -14,6 +14,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
 - [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 79 patches
 - [V6 · Character discovery](patch-guide.md#v6) · 1 milestone
+- [V7 · Reading across sources](patch-guide.md#v7) · 1 milestone
 
 ## V1
 
@@ -243,6 +244,14 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | --- | --- |
 | **V6** | Test a word for division, separate the top and base on H35903 and compare two shapes on H17248. Inspect 35 reviewed readings and the 109 modern matches on known signs. [Study](V6.md) · [Notebook](../notebooks/19-distinguishing-strokes.ipynb) |
 
+## V7
+
+### Reading across sources
+
+| Release | Research and reader changes |
+| --- | --- |
+| **V7** | We checked 122 additional bronze texts, 16 oracle plates in a 1937 print, and five bronze comparisons. Training with bronze shapes improved the image test from 153 to 167 correct out of 747. Forcing a bronze vote into the final choice made familiar words harder to recover. The new review of H4493 separates a possible offering from its exact name. [Study](bronze.md) · [Notebook](../notebooks/62-bronze.ipynb) |
+
 ## Further reading
 
 [Patch Notes](../CHANGELOG.md) · [Results by study](../results/README.md) · [Evaluation](evaluation.md)
@@ -253,4 +262,4 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [Offering terms](V3-Patch-5.md) and [the two white animals](animal-review.md)
 - [How a catalogue gap can hide a known sign](V4-Patch-5.md)
 
-This guide summarizes the archive’s research reports through V6. The project keeps full inscriptions, images, models and the working reader in the local research archive.
+This guide summarizes the archive’s research reports through V7. The project keeps full inscriptions, images, models and the working reader in the local research archive.

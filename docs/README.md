@@ -4,6 +4,10 @@
 
 Follow work in progress in the [research log](research-log.md), browse the [full patch guide](patch-guide.md) or read the [notebook series](../notebooks/README.md). **H** and **HD** numbers identify catalogue records. A square (□) marks an open position in a transcription. Pinyin gives a modern Mandarin reading where one is available.
 
+## Reading across sources
+
+[The language of offerings](bronze.md) follows a disputed sign through oracle and bronze images, Shang wording, reconstructed sounds and prior publications. [Notebook 62](../notebooks/62-bronze.ipynb) separates gains from better recognition and gains from a wider choice of spellings. [View the error comparison](../results/V7-coverage.svg).
+
 ## Character discovery
 
 [Recognizing unreliable matches](rejection.md) · Held-out spellings, the cost of abstaining and competing readings of a hunting tally.
