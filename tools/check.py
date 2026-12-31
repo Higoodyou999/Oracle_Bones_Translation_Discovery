@@ -1537,7 +1537,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 122 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 123 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -2047,6 +2047,13 @@ def main():
         from .shared_sources import verify_files as verify_source_files
     else:
         from shared_sources import verify_files as verify_source_files
+    require(labels["121"]["name"] == "V7.8" and labels["121"]["patch"] == 8 and
+            labels["121"]["phase"] == labels["113"]["phase"], "V7.8 label")
+    if __package__:
+        from .neighbours import verify_files as verify_neighbours
+    else:
+        from neighbours import verify_files as verify_neighbours
+    verify_neighbours()
     verify_source_files(render=args.render)
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")

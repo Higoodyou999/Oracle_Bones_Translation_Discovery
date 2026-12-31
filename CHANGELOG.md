@@ -8,6 +8,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.8 · Finding a comparable line and testing a word on another bone
+
+[Reader guide](docs/neighbours.md) · [Counts](results/V7.8.json) · [Verification tool](tools/neighbours.py)
+
+- **Read the sign in its line.** The passage search recovered a known sign and a neighbour in 792 of 1,356 eligible cases. Adding HUST drawings to the local model fixed 63 matches and lost 53. For rare signs alone, drawings still lead.
+- **Check the source.** Removing one linked object broke 65 of 165 initial agreements across 1,913 unassigned positions. H3140 went from six matches for 叀 (*zhuān*) to one.
+- **Open the images.** The local reader now has 20 annotated comparisons and 1,168 Anyang rubbings with selectable areas. H32673 remains open. The release adds no confirmed word and changes no passage score.
+
 ## V7.7 · A second look at the lower box and 65 source comparisons
 
 [Study](docs/shared-sources.md) · [Source audit](docs/source-audit.md) · [Notebook 69](notebooks/69-shared-sources.ipynb) · [Figure](results/V7.7-comparison.svg) · [Tests](tools/test_shared_sources.py)

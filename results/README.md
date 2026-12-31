@@ -6,6 +6,10 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[V7.8 counts](V7.8.json) · [Reader guide](../docs/neighbours.md) · [Verification tool](../tools/neighbours.py)
+
+The passage search found 792 known targets with a matching neighbour in 1,356 eligible cases. In another check, 24 of 77 unanimous matches were still wrong after omitting the first source. The [tool](../tools/neighbours.py) can include every query and display the smaller result when references are missing.
+
 [V7.7 results](V7.7.json) · [Anonymous paired counts](V7.7-pairs.json) · [Figure](V7.7-comparison.svg) · [Study](../docs/shared-sources.md) · [Notebook 69](../notebooks/69-shared-sources.ipynb)
 
 The paired tables record frequencies of the same pattern of gains, losses and unchanged answers by heading and object group. Run `python tools/shared_sources.py --resample` from the repository root for an independent repeat. A positive mean change on four panels did not meet the heading-based lower bound on difficult passages.

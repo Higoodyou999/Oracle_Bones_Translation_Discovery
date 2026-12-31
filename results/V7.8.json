@@ -1,0 +1,443 @@
+{
+  "version": "V7.8",
+  "reader": {
+    "positions": 1913,
+    "examined": 20,
+    "windows": 1169,
+    "one": 745,
+    "two": 249,
+    "sheets": 1168,
+    "numbers": 1149,
+    "paths": 5990,
+    "linked": 1096,
+    "printed": 16,
+    "newReadings": 0,
+    "changedTranslations": 0
+  },
+  "inventory": {
+    "files": 9306,
+    "sheets": 9134,
+    "shared": 172,
+    "boxes": 51684,
+    "repeatedBoxes": 745,
+    "indexed": 9132,
+    "noUsableRows": 2,
+    "geometry": 51656,
+    "usable": 51512,
+    "samePrimary": 853
+  },
+  "outside": {
+    "sheets": 1369,
+    "groups": 1278,
+    "boxes": 19403,
+    "removed": {
+      "short": 6773,
+      "related": 84,
+      "ambiguous": 45,
+      "knownOrDuplicate": 861
+    }
+  },
+  "pages": {
+    "pages": 44,
+    "counters": {
+      "reuse": 32,
+      "new": 12
+    },
+    "added": 901933,
+    "reused": 2474126,
+    "translationVotes": 0,
+    "modelExamples": 0
+  },
+  "training": {
+    "passage": {
+      "windows": 6578,
+      "paths": 2627,
+      "groups": 1349,
+      "selected": 330676
+    },
+    "sign": {
+      "training": 1980,
+      "distinct": 110,
+      "groups": 1533,
+      "pairs": 98246,
+      "anchors": 54
+    }
+  },
+  "primary": {
+    "queries": 2366,
+    "groups": 1252,
+    "headings": 208,
+    "paired": 1356,
+    "central": 2225,
+    "allThree": 519,
+    "methods": {
+      "center": {
+        "same": 1493,
+        "anchored": 280,
+        "exact": 88,
+        "withExtraImages": {
+          "both": 238,
+          "gain": 554,
+          "loss": 42,
+          "neither": 1532
+        },
+        "groupsByNetChange": [
+          411,
+          31,
+          810
+        ]
+      },
+      "mean": {
+        "same": 866,
+        "anchored": 628,
+        "exact": 386,
+        "withExtraImages": {
+          "both": 528,
+          "gain": 264,
+          "loss": 100,
+          "neither": 1474
+        },
+        "groupsByNetChange": [
+          210,
+          72,
+          970
+        ]
+      },
+      "stronger": {
+        "same": 1281,
+        "anchored": 681,
+        "exact": 198,
+        "withExtraImages": {
+          "both": 575,
+          "gain": 217,
+          "loss": 106,
+          "neither": 1468
+        },
+        "groupsByNetChange": [
+          174,
+          87,
+          991
+        ]
+      },
+      "local": {
+        "same": 1034,
+        "anchored": 782,
+        "exact": 270,
+        "withExtraImages": {
+          "both": 729,
+          "gain": 63,
+          "loss": 53,
+          "neither": 1521
+        },
+        "groupsByNetChange": [
+          57,
+          51,
+          1144
+        ]
+      },
+      "shared": {
+        "same": 1014,
+        "anchored": 792,
+        "exact": 294,
+        "withExtraImages": {
+          "both": 792,
+          "gain": 0,
+          "loss": 0,
+          "neither": 1574
+        },
+        "groupsByNetChange": [
+          0,
+          0,
+          1252
+        ]
+      }
+    }
+  },
+  "reboxed": {
+    "queries": 2366,
+    "groups": 1252,
+    "headings": 208,
+    "paired": 170,
+    "central": 731,
+    "allThree": 17,
+    "methods": {
+      "center": {
+        "same": 393,
+        "anchored": 88,
+        "exact": 4,
+        "withExtraImages": {
+          "both": 64,
+          "gain": 62,
+          "loss": 24,
+          "neither": 2216
+        },
+        "groupsByNetChange": [
+          58,
+          21,
+          1173
+        ]
+      },
+      "mean": {
+        "same": 196,
+        "anchored": 105,
+        "exact": 14,
+        "withExtraImages": {
+          "both": 93,
+          "gain": 33,
+          "loss": 12,
+          "neither": 2228
+        },
+        "groupsByNetChange": [
+          28,
+          12,
+          1212
+        ]
+      },
+      "stronger": {
+        "same": 339,
+        "anchored": 119,
+        "exact": 9,
+        "withExtraImages": {
+          "both": 103,
+          "gain": 23,
+          "loss": 16,
+          "neither": 2224
+        },
+        "groupsByNetChange": [
+          22,
+          15,
+          1215
+        ]
+      },
+      "local": {
+        "same": 226,
+        "anchored": 117,
+        "exact": 14,
+        "withExtraImages": {
+          "both": 115,
+          "gain": 11,
+          "loss": 2,
+          "neither": 2238
+        },
+        "groupsByNetChange": [
+          11,
+          2,
+          1239
+        ]
+      },
+      "shared": {
+        "same": 223,
+        "anchored": 126,
+        "exact": 16,
+        "withExtraImages": {
+          "both": 126,
+          "gain": 0,
+          "loss": 0,
+          "neither": 2240
+        },
+        "groupsByNetChange": [
+          0,
+          0,
+          1252
+        ]
+      }
+    }
+  },
+  "earlier": {
+    "drawing": {
+      "rare": [
+        128,
+        287,
+        250
+      ],
+      "all": [
+        2420,
+        3087,
+        3050
+      ]
+    },
+    "rubbing": {
+      "rare": [
+        54,
+        287,
+        250
+      ],
+      "all": [
+        1637,
+        3087,
+        3050
+      ]
+    },
+    "paired": {
+      "rare": [
+        105,
+        287,
+        250
+      ],
+      "all": [
+        2344,
+        3087,
+        3050
+      ]
+    },
+    "relative": {
+      "rare": [
+        121,
+        287,
+        250
+      ],
+      "all": [
+        2322,
+        3087,
+        3050
+      ]
+    },
+    "images": {
+      "rare": [
+        114,
+        287,
+        250
+      ],
+      "all": [
+        2321,
+        3087,
+        3050
+      ]
+    },
+    "context": {
+      "rare": [
+        105,
+        287,
+        250
+      ],
+      "all": [
+        2362,
+        3087,
+        3050
+      ]
+    }
+  },
+  "additional": {
+    "drawing": {
+      "rare": [
+        126,
+        575,
+        374
+      ],
+      "all": [
+        280,
+        801,
+        600
+      ]
+    },
+    "rubbing": {
+      "rare": [
+        46,
+        575,
+        374
+      ],
+      "all": [
+        122,
+        801,
+        600
+      ]
+    },
+    "paired": {
+      "rare": [
+        100,
+        575,
+        374
+      ],
+      "all": [
+        237,
+        801,
+        600
+      ]
+    },
+    "relative": {
+      "rare": [
+        121,
+        575,
+        374
+      ],
+      "all": [
+        257,
+        801,
+        600
+      ]
+    },
+    "images": {
+      "rare": [
+        98,
+        575,
+        374
+      ],
+      "all": [
+        241,
+        801,
+        600
+      ]
+    },
+    "context": {
+      "rare": [
+        106,
+        575,
+        374
+      ],
+      "all": [
+        248,
+        801,
+        600
+      ]
+    }
+  },
+  "removal": {
+    "held": {
+      "sites": 3087,
+      "sameHeadline": 1478,
+      "singleObject": 132,
+      "allAfter": 1290,
+      "lost": 188,
+      "noneAfter": 21,
+      "right": 1435,
+      "stillRight": 1274,
+      "wrong": 43,
+      "stillWrong": 16,
+      "correctLost": 161,
+      "incorrectLost": 27
+    },
+    "additional": {
+      "sites": 801,
+      "sameHeadline": 124,
+      "singleObject": 37,
+      "allAfter": 77,
+      "lost": 47,
+      "noneAfter": 12,
+      "right": 79,
+      "stillRight": 53,
+      "wrong": 45,
+      "stillWrong": 24,
+      "correctLost": 26,
+      "incorrectLost": 21
+    },
+    "open": {
+      "sites": 1913,
+      "sameHeadline": 165,
+      "singleObject": 34,
+      "allAfter": 100,
+      "lost": 65,
+      "noneAfter": 15
+    }
+  },
+  "peers": {
+    "references": 1913,
+    "groups": 1324,
+    "sameReference": 139,
+    "depth": 12,
+    "minimum": 11,
+    "shortRows": 1,
+    "reciprocalBest": 340,
+    "reciprocalAll": 26
+  },
+  "references": 82167
+}

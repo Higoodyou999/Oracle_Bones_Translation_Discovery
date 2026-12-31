@@ -6,6 +6,7 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 31 December 2026
 
+- [V7.8 · Passage search and source removal](neighbours.md) · Training on nearby shapes helped locate another line. Additional images added 10 net matches across 2,366 known targets. On the separate test of 801 known positions, 24 of 77 remaining agreements were wrong even after removing the first source. The six comparisons share evidence. The 100 stable matches on catalogue gaps require individual checks.
 - [V7.7 · Shared sources](shared-sources.md) · Across six seeds, training for the exact cut improved drawing-to-rubbing matching but lost matches for the same spelling on other bones. A second experiment traced a net loss of 16 correct choices to missing coverage in the added index. The new rule gained 26 on the difficult set and missed the adoption threshold by heading. The [source audit](source-audit.md) accounts for all 13 source groups. No unassigned sign was translated automatically.
 - [V7.6 · Seven locations](folios.md) · The model gained 261 exact rubbing matches overall and lost 189 matches on different objects. Masked context improved the learned shape comparison by 110 of 1,409 supported positions. Removing the right spelling still led to 25 false proposals in 1,494 held trials. Seven of eight comparisons for the lower enclosure chose the same bronze image. No new translation passed.
 
