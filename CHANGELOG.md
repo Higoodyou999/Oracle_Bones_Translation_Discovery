@@ -8,6 +8,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.6 · Seven locations and the mark below the sign
+
+[Study](docs/folios.md) · [Notebook 68](notebooks/68-folios.ipynb) · [Comparison chart](results/V7.6-comparison.svg) · [Tests](tools/folios.py)
+
+- **Image search.** The new model found the exact rubbing 1,192 times in 1,494 trials, up from 931. When the same cut was removed it lost 189 correct first choices overall. We use it to check positions and retain the earlier model for comparing different bones.
+- **New words.** Eight examples recovered 21 of 54 known bronze spellings, up from 14. The leading comparison for H32673 relied heavily on one bronze image. No proposed modern reading passed. The study also corrects an attribution to the neighboring sign on H10817.
+- **Reader.** Compare seven cited locations, inspect the lower mark in the ritual group and open 42 ranked passages on 40 plates. The source search covers 1,767 sheets. The progress panel shows both correct choices and errors after the right answer is removed.
+
 ## V7.5 · A verb before the king and a turn between columns
 
 [Study](docs/print-order.md) · [Notebook 67](notebooks/67-print-order.ipynb) · [Comparison chart](results/V7.5-comparison.svg) · [Tests](tools/print_order.py)

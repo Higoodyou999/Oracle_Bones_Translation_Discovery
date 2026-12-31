@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[V7.6 paired outcomes](V7.6.json) · [Comparison chart](V7.6-comparison.svg) · [Study](../docs/folios.md) · [Notebook 68](../notebooks/68-folios.ipynb). Run `python -B tools/folios.py` to verify paired outcomes, resample headings and linked objects, and check the missing-answer trials.
+
 [V7.5 anonymous outcomes](V7.5.json) · [Comparison chart](V7.5-comparison.svg) · [Study](../docs/print-order.md) · [Notebook 67](../notebooks/67-print-order.ipynb). Run `python -B tools/print_order.py` at the repository root to verify the results and resample 706 test pages.
 
 [V7.4 anonymous outcomes](V7.4.json) · [Comparison chart](V7.4-comparison.svg) · [Study](../docs/lower-marks.md) · [Notebook 66](../notebooks/66-lower-marks.ipynb). Run `python -B tools/lower_marks.py` from the repository root to recover the paired image gains, class-balanced grammar results and conditional intervals. The file contains counts of outcome patterns for 382 drawing pairs, 61 held identities and 35 recorded variants. The 60 nearby grammar cases overlap the 256 two-action cases, which in turn belong to the twelve-action test.

@@ -6,6 +6,8 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 31 December 2026
 
+- [V7.6 · Seven locations](folios.md) · The model gained 261 exact rubbing matches overall and lost 189 matches on different objects. Masked context improved the learned shape comparison by 110 of 1,409 supported positions. Removing the right spelling still led to 25 false proposals in 1,494 held trials. Seven of eight comparisons for the lower enclosure chose the same bronze image. No new translation passed.
+
 - [V7.5 · A verb before the king](print-order.md) · The printed parallel for H6734 and H1464 can clarify a negative inquiry. It adds no independent witness. On 706 held pages the new rule removed 44 crossings overall and lost 14 correct links. Its advantage over a geometry-only model remains uncertain.
 
 - [V7.4 · The lower mark on H32673](lower-marks.md) · The two candidate actions can both precede Father Ding. The drawing and the wider grammatical comparison favor different explanations. H32742 also differs from the pooled result.

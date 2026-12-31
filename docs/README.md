@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[Seven locations and the mark below the sign](folios.md) follows a drawing through early prints, two neighboring signs and an apparent bronze match. [Notebook 68](../notebooks/68-folios.ipynb) compares retrieval across objects and tests decisions when the right answer disappears.
+
 [A verb before the king and a turn between columns](print-order.md) locates a shared search result in an old book and tests two ways of reading the columns. [Notebook 67](../notebooks/67-print-order.ipynb) measures the cost of fewer passage crossings.
 
 [The lower mark on H32673](lower-marks.md) follows two competing rites through drawings, original inscriptions, grammar and historical sound. [Notebook 66](../notebooks/66-lower-marks.ipynb) shows how a plausible written match survives a wrong sign boundary.
