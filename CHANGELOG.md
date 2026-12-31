@@ -8,6 +8,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.7 · A second look at the lower box and 65 source comparisons
+
+[Study](docs/shared-sources.md) · [Source audit](docs/source-audit.md) · [Notebook 69](notebooks/69-shared-sources.ipynb) · [Figure](results/V7.7-comparison.svg) · [Tests](tools/test_shared_sources.py)
+
+- **New words.** Only three of nine ritual examples support both a split and the same lower sign in each view. H32673 and H32742 remain unresolved. Two matches among 1,903 unlabelled positions survived reference removal. An extra stroke and a faint rubbing prevent confirmation.
+- **Training.** We used HUST-OBC, EVOBC and OBIMD together. The retrained model gained 17 first choices on the first test and lost 16 on additional groups. The original model stays in use.
+- **Missing references.** Protecting local answers that the extra index cannot represent recovered 49 choices and lost 23 on difficult passages. The result still depends on the mix of signs. The rule remains experimental.
+- **Reader.** Compare 65 passages against drawings and rubbings. The reader distinguishes a located print from a page that still needs checking. Thirteen dictionary entries include later comparisons with source references.
+
 ## V7.6 · Seven locations and the mark below the sign
 
 [Study](docs/folios.md) · [Notebook 68](notebooks/68-folios.ipynb) · [Comparison chart](results/V7.6-comparison.svg) · [Tests](tools/folios.py)

@@ -1208,5 +1208,15 @@
     "series_title": "Reading across sources",
     "patch": 6,
     "legacy_name": "Run 119"
+  },
+  "120": {
+    "name": "V7.7",
+    "phase": "Reading across sources",
+    "title": "A second look at the lower box and 65 source comparisons",
+    "version": 7,
+    "series": 1,
+    "series_title": "Reading across sources",
+    "patch": 7,
+    "legacy_name": "Run 120"
   }
 }

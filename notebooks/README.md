@@ -76,6 +76,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [66 · Distinguishing a lower mark from a second sign](66-lower-marks.ipynb) | Reconstruct changes in two-way image retrieval, compute uncertainty for the two-action test and follow the [H32673 comparison](../docs/lower-marks.md). |
 | [67 · A verb before the king and a turn between columns](67-print-order.ipynb) | Resample 706 pages, compare the costs of missed links and crossings, and trace an apparent new match to a [known join](../docs/print-order.md). |
 | [68 · Seven locations and the mark below the sign](68-folios.ipynb) | Compare the same cut with a different bone, remove the true answer, and test how often eight matches share [one bronze image](../docs/folios.md). |
+| [69 · Missing references and the same sign on another bone](69-shared-sources.ipynb) | Reconstruct paired gains and losses, test a partial dictionary and repeat the uncertainty analysis using [anonymous counts](../results/V7.7-pairs.json). |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

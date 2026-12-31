@@ -6,6 +6,10 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[V7.7 results](V7.7.json) · [Anonymous paired counts](V7.7-pairs.json) · [Figure](V7.7-comparison.svg) · [Study](../docs/shared-sources.md) · [Notebook 69](../notebooks/69-shared-sources.ipynb)
+
+The paired tables record frequencies of the same pattern of gains, losses and unchanged answers by heading and object group. Run `python tools/shared_sources.py --resample` from the repository root for an independent repeat. A positive mean change on four panels did not meet the heading-based lower bound on difficult passages.
+
 [V7.6 paired outcomes](V7.6.json) · [Comparison chart](V7.6-comparison.svg) · [Study](../docs/folios.md) · [Notebook 68](../notebooks/68-folios.ipynb). Run `python -B tools/folios.py` to verify paired outcomes, resample headings and linked objects, and check the missing-answer trials.
 
 [V7.5 anonymous outcomes](V7.5.json) · [Comparison chart](V7.5-comparison.svg) · [Study](../docs/print-order.md) · [Notebook 67](../notebooks/67-print-order.ipynb). Run `python -B tools/print_order.py` at the repository root to verify the results and resample 706 test pages.

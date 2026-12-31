@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[Missing references and the same sign on another bone](shared-sources.md) traces 29 gains and 45 losses to the mix of available drawings. The [source audit](source-audit.md) follows the 13 entries in AlphaOracle’s supplement, including the material we could not reproduce. [Notebook 69](../notebooks/69-shared-sources.ipynb) works through the paired counts.
+
 [Seven locations and the mark below the sign](folios.md) follows a drawing through early prints, two neighboring signs and an apparent bronze match. [Notebook 68](../notebooks/68-folios.ipynb) compares retrieval across objects and tests decisions when the right answer disappears.
 
 [A verb before the king and a turn between columns](print-order.md) locates a shared search result in an old book and tests two ways of reading the columns. [Notebook 67](../notebooks/67-print-order.ipynb) measures the cost of fewer passage crossings.
