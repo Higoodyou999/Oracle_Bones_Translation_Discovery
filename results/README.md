@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[Repeated contexts](../docs/across-bones.md) · [Summary](across-bones.json) · [Anonymous paired counts](across-bones.csv) · [Chart](across-bones.svg) · [Notebook](../notebooks/70-across-bones.ipynb) · [Check](../tools/across_bones.py)
+
 [Shape checks](../docs/shape-controls.md) · [Outcomes](shape-controls.json) · [Coverage by training exposure](shape-coverage.json) · [Verification tool](../tools/shape_controls.py)
 
 The new comparison recovered 19,638 of 26,679 known signs. Only 71 of 9,156 signs from withheld families passed the strict checks. No unassigned position cleared them.

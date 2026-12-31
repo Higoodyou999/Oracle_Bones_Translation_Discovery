@@ -12,6 +12,7 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Reader guide](docs/neighbours.md) · [Counts](results/V7.8.json) · [Verification tool](tools/neighbours.py)
 
+- [**Compare repeated contexts.**](docs/across-bones.md) Across eight settings per trial, the balanced model recovered 75 of 181 rare cases, up from 18. The H34622 rubbing repeats a formula from H32742. The proposed 歲 (*suì*) reading on H32673 stays open. [Notebook 70](notebooks/70-across-bones.ipynb) shows gains, losses and a separate test on 59 objects.
 - **Read the sign in its line.** The passage search recovered a known sign and a neighbour in 792 of 1,356 eligible cases. Adding HUST drawings to the local model fixed 63 matches and lost 53. For rare signs alone, drawings still lead.
 - **Check the source.** Removing one linked object broke 65 of 165 initial agreements across 1,913 unassigned positions. H3140 went from six matches for 叀 (*zhuān*) to one.
 - [**Compare the strokes.**](docs/shape-controls.md) On 26,679 known targets, checking enclosed spaces and branches fixed 2,060 errors and lost 590 correct answers. All six apparent 早 (*zǎo*) matches among the nine disputed forms changed after one catalogue range was removed.

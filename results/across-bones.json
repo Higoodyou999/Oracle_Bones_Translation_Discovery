@@ -1,0 +1,830 @@
+{
+  "title": "Across bones",
+  "release": "V7.8",
+  "modelOrder": [
+    "earlier",
+    "balanced",
+    "frequency"
+  ],
+  "rareTrainingRange": [
+    3,
+    16
+  ],
+  "sourceTraining": {
+    "rows": 19522,
+    "objects": 3390,
+    "words": 445,
+    "frames": 17066,
+    "new": 0
+  },
+  "ruleTraining": {
+    "rows": 8987,
+    "objects": 1420,
+    "words": 384,
+    "frames": 8535,
+    "new": 8441
+  },
+  "sourceModelRuns": 66,
+  "checks": {
+    "main": {
+      "rows": 25255,
+      "objects": 3188,
+      "masks": {
+        "1": {
+          "menus": {
+            "445": {
+              "eligible": 24247,
+              "labels": 432,
+              "first": [
+                5178,
+                6456,
+                8260
+              ],
+              "rare": [
+                317,
+                404,
+                226
+              ],
+              "rareTrials": 2925,
+              "topFive": [
+                11561,
+                12734,
+                15103
+              ]
+            },
+            "60": {
+              "eligible": 6409,
+              "labels": 60,
+              "first": [
+                2054,
+                2612,
+                3115
+              ],
+              "rare": [
+                14,
+                25,
+                14
+              ],
+              "rareTrials": 184,
+              "topFive": [
+                3886,
+                4263,
+                4810
+              ]
+            }
+          },
+          "review": {
+            "n": 25255,
+            "threshold": 3.8468852043151855,
+            "right": 320,
+            "wrong": 23,
+            "outside": 56,
+            "excluded": 18846,
+            "omitted": 49,
+            "inside": 6409
+          }
+        },
+        "2": {
+          "menus": {
+            "445": {
+              "eligible": 11693,
+              "labels": 391,
+              "first": [
+                4035,
+                4798,
+                5245
+              ],
+              "rare": [
+                160,
+                268,
+                102
+              ],
+              "rareTrials": 1324,
+              "topFive": [
+                7587,
+                8088,
+                8575
+              ]
+            },
+            "60": {
+              "eligible": 3101,
+              "labels": 59,
+              "first": [
+                1438,
+                1779,
+                1945
+              ],
+              "rare": [
+                5,
+                18,
+                4
+              ],
+              "rareTrials": 88,
+              "topFive": [
+                2338,
+                2486,
+                2611
+              ]
+            }
+          },
+          "review": {
+            "n": 11986,
+            "threshold": 3.3674657344818115,
+            "right": 160,
+            "wrong": 2,
+            "outside": 4,
+            "excluded": 8885,
+            "omitted": 6,
+            "inside": 3101
+          }
+        },
+        "3": {
+          "menus": {
+            "445": {
+              "eligible": 7651,
+              "labels": 349,
+              "first": [
+                3297,
+                3875,
+                3835
+              ],
+              "rare": [
+                86,
+                196,
+                53
+              ],
+              "rareTrials": 786,
+              "topFive": [
+                5619,
+                5946,
+                5963
+              ]
+            },
+            "60": {
+              "eligible": 2049,
+              "labels": 58,
+              "first": [
+                1152,
+                1407,
+                1402
+              ],
+              "rare": [
+                1,
+                15,
+                1
+              ],
+              "rareTrials": 53,
+              "topFive": [
+                1703,
+                1791,
+                1807
+              ]
+            }
+          },
+          "review": {
+            "n": 7788,
+            "threshold": 3.120323657989502,
+            "right": 135,
+            "wrong": 0,
+            "outside": 1,
+            "excluded": 5739,
+            "omitted": 1,
+            "inside": 2049
+          }
+        },
+        "4": {
+          "menus": {
+            "445": {
+              "eligible": 5650,
+              "labels": 325,
+              "first": [
+                2743,
+                3257,
+                3049
+              ],
+              "rare": [
+                61,
+                166,
+                39
+              ],
+              "rareTrials": 540,
+              "topFive": [
+                4417,
+                4731,
+                4560
+              ]
+            },
+            "60": {
+              "eligible": 1521,
+              "labels": 58,
+              "first": [
+                955,
+                1156,
+                1122
+              ],
+              "rare": [
+                1,
+                12,
+                0
+              ],
+              "rareTrials": 38,
+              "topFive": [
+                1328,
+                1399,
+                1366
+              ]
+            }
+          },
+          "review": {
+            "n": 5725,
+            "threshold": 3.0283029079437256,
+            "right": 96,
+            "wrong": 0,
+            "outside": 1,
+            "excluded": 4204,
+            "omitted": 0,
+            "inside": 1521
+          }
+        },
+        "7": {
+          "menus": {
+            "445": {
+              "eligible": 3085,
+              "labels": 249,
+              "first": [
+                1807,
+                2136,
+                1872
+              ],
+              "rare": [
+                27,
+                95,
+                18
+              ],
+              "rareTrials": 223,
+              "topFive": [
+                2633,
+                2850,
+                2617
+              ]
+            },
+            "60": {
+              "eligible": 846,
+              "labels": 51,
+              "first": [
+                644,
+                731,
+                677
+              ],
+              "rare": [
+                0,
+                7,
+                0
+              ],
+              "rareTrials": 16,
+              "topFive": [
+                787,
+                825,
+                798
+              ]
+            }
+          },
+          "review": {
+            "n": 3111,
+            "threshold": 2.954136848449707,
+            "right": 63,
+            "wrong": 0,
+            "outside": 1,
+            "excluded": 2265,
+            "omitted": 0,
+            "inside": 846
+          }
+        },
+        "8": {
+          "menus": {
+            "445": {
+              "eligible": 2665,
+              "labels": 235,
+              "first": [
+                1612,
+                1914,
+                1624
+              ],
+              "rare": [
+                18,
+                75,
+                12
+              ],
+              "rareTrials": 181,
+              "topFive": [
+                2311,
+                2486,
+                2270
+              ]
+            },
+            "60": {
+              "eligible": 733,
+              "labels": 51,
+              "first": [
+                560,
+                648,
+                582
+              ],
+              "rare": [
+                0,
+                8,
+                0
+              ],
+              "rareTrials": 13,
+              "topFive": [
+                691,
+                715,
+                683
+              ]
+            }
+          },
+          "review": {
+            "n": 2684,
+            "threshold": 2.9540512561798096,
+            "right": 41,
+            "wrong": 0,
+            "outside": 0,
+            "excluded": 1951,
+            "omitted": 0,
+            "inside": 733
+          }
+        }
+      }
+    },
+    "separate": {
+      "rows": 569,
+      "objects": 59,
+      "masks": {
+        "1": {
+          "menus": {
+            "445": {
+              "eligible": 552,
+              "labels": 186,
+              "first": [
+                142,
+                188,
+                226
+              ],
+              "rare": [
+                18,
+                28,
+                16
+              ],
+              "rareTrials": 88,
+              "topFive": [
+                308,
+                337,
+                376
+              ]
+            },
+            "60": {
+              "eligible": 145,
+              "labels": 41,
+              "first": [
+                51,
+                62,
+                75
+              ],
+              "rare": [
+                0,
+                1,
+                0
+              ],
+              "rareTrials": 5,
+              "topFive": [
+                89,
+                102,
+                113
+              ]
+            }
+          },
+          "review": {
+            "n": 569,
+            "threshold": 3.8468852043151855,
+            "right": 10,
+            "wrong": 1,
+            "outside": 1,
+            "excluded": 424,
+            "omitted": 1,
+            "inside": 145
+          }
+        },
+        "2": {
+          "menus": {
+            "445": {
+              "eligible": 211,
+              "labels": 97,
+              "first": [
+                99,
+                118,
+                128
+              ],
+              "rare": [
+                3,
+                6,
+                5
+              ],
+              "rareTrials": 17,
+              "topFive": [
+                164,
+                179,
+                185
+              ]
+            },
+            "60": {
+              "eligible": 60,
+              "labels": 31,
+              "first": [
+                33,
+                41,
+                40
+              ],
+              "rare": [
+                0,
+                1,
+                0
+              ],
+              "rareTrials": 2,
+              "topFive": [
+                49,
+                52,
+                54
+              ]
+            }
+          },
+          "review": {
+            "n": 211,
+            "threshold": 3.3674657344818115,
+            "right": 4,
+            "wrong": 0,
+            "outside": 0,
+            "excluded": 151,
+            "omitted": 0,
+            "inside": 60
+          }
+        },
+        "3": {
+          "menus": {
+            "445": {
+              "eligible": 112,
+              "labels": 64,
+              "first": [
+                65,
+                80,
+                84
+              ],
+              "rare": [
+                0,
+                0,
+                0
+              ],
+              "rareTrials": 2,
+              "topFive": [
+                100,
+                105,
+                105
+              ]
+            },
+            "60": {
+              "eligible": 34,
+              "labels": 23,
+              "first": [
+                22,
+                29,
+                30
+              ],
+              "rare": [
+                0,
+                0,
+                0
+              ],
+              "rareTrials": 0,
+              "topFive": [
+                33,
+                33,
+                34
+              ]
+            }
+          },
+          "review": {
+            "n": 112,
+            "threshold": 3.120323657989502,
+            "right": 4,
+            "wrong": 0,
+            "outside": 0,
+            "excluded": 78,
+            "omitted": 0,
+            "inside": 34
+          }
+        },
+        "4": {
+          "menus": {
+            "445": {
+              "eligible": 73,
+              "labels": 45,
+              "first": [
+                47,
+                54,
+                58
+              ],
+              "rare": [
+                0,
+                0,
+                0
+              ],
+              "rareTrials": 2,
+              "topFive": [
+                66,
+                72,
+                69
+              ]
+            },
+            "60": {
+              "eligible": 20,
+              "labels": 14,
+              "first": [
+                17,
+                18,
+                18
+              ],
+              "rare": [
+                0,
+                0,
+                0
+              ],
+              "rareTrials": 0,
+              "topFive": [
+                20,
+                20,
+                20
+              ]
+            }
+          },
+          "review": {
+            "n": 73,
+            "threshold": 3.0283029079437256,
+            "right": 3,
+            "wrong": 0,
+            "outside": 0,
+            "excluded": 53,
+            "omitted": 0,
+            "inside": 20
+          }
+        },
+        "7": {
+          "menus": {
+            "445": {
+              "eligible": 23,
+              "labels": 14,
+              "first": [
+                19,
+                21,
+                22
+              ],
+              "rare": [
+                0,
+                0,
+                0
+              ],
+              "rareTrials": 0,
+              "topFive": [
+                23,
+                23,
+                23
+              ]
+            },
+            "60": {
+              "eligible": 4,
+              "labels": 2,
+              "first": [
+                4,
+                4,
+                4
+              ],
+              "rare": [
+                0,
+                0,
+                0
+              ],
+              "rareTrials": 0,
+              "topFive": [
+                4,
+                4,
+                4
+              ]
+            }
+          },
+          "review": {
+            "n": 23,
+            "threshold": 2.954136848449707,
+            "right": 1,
+            "wrong": 0,
+            "outside": 0,
+            "excluded": 19,
+            "omitted": 0,
+            "inside": 4
+          }
+        },
+        "8": {
+          "menus": {
+            "445": {
+              "eligible": 18,
+              "labels": 10,
+              "first": [
+                16,
+                15,
+                16
+              ],
+              "rare": [
+                0,
+                0,
+                0
+              ],
+              "rareTrials": 0,
+              "topFive": [
+                18,
+                18,
+                18
+              ]
+            },
+            "60": {
+              "eligible": 3,
+              "labels": 2,
+              "first": [
+                3,
+                3,
+                3
+              ],
+              "rare": [
+                0,
+                0,
+                0
+              ],
+              "rareTrials": 0,
+              "topFive": [
+                3,
+                3,
+                3
+              ]
+            }
+          },
+          "review": {
+            "n": 18,
+            "threshold": 2.9540512561798096,
+            "right": 0,
+            "wrong": 0,
+            "outside": 0,
+            "excluded": 15,
+            "omitted": 0,
+            "inside": 3
+          }
+        }
+      }
+    }
+  },
+  "outcomes": [
+    "none",
+    "frequency",
+    "balanced",
+    "both_new",
+    "earlier",
+    "earlier_frequency",
+    "earlier_balanced",
+    "all_three"
+  ],
+  "order": "Earlier, balanced and frequency, binary indicators of first-choice recovery",
+  "fixedDigest": "cd45d1cbe8ce205bcc6ee75706cd3c441e05d9a04838156fe465e60bc7aaab49",
+  "h32673": {
+    "plate": "H32673",
+    "comparison": "歲",
+    "settings": [
+      {
+        "plate": "H30304",
+        "earlier": false,
+        "balanced": false,
+        "earlierWithout": false,
+        "balancedWithout": true
+      },
+      {
+        "plate": "H30333",
+        "earlier": false,
+        "balanced": false,
+        "earlierWithout": true,
+        "balancedWithout": true
+      },
+      {
+        "plate": "H30692",
+        "earlier": false,
+        "balanced": false,
+        "earlierWithout": true,
+        "balancedWithout": true
+      },
+      {
+        "plate": "H30940",
+        "earlier": false,
+        "balanced": true,
+        "earlierWithout": true,
+        "balancedWithout": true
+      },
+      {
+        "plate": "H32645",
+        "earlier": true,
+        "balanced": true,
+        "earlierWithout": true,
+        "balancedWithout": true
+      },
+      {
+        "plate": "H32673",
+        "earlier": false,
+        "balanced": true,
+        "earlierWithout": true,
+        "balancedWithout": true
+      },
+      {
+        "plate": "H32742",
+        "earlier": false,
+        "balanced": true,
+        "earlierWithout": true,
+        "balancedWithout": true
+      }
+    ],
+    "score": 1.623549,
+    "threshold": 2.954136848449707,
+    "extra": "H34622",
+    "sameFrameAs": "H32742",
+    "extraVotes": 0,
+    "completeShapePasses": 0,
+    "directAlternatives": [
+      "歲",
+      "禱",
+      "尞"
+    ],
+    "broaderAlternatives": [
+      "歲",
+      "用",
+      "禱"
+    ],
+    "shapeForms": 9,
+    "assigned": false
+  },
+  "confirmed": 0,
+  "changedTranslations": 0,
+  "images": {
+    "search": {
+      "previous": 46310,
+      "added": 27761,
+      "combined": 74071,
+      "sheets": 1920,
+      "frames": 6429,
+      "unique": 74071
+    },
+    "proposals": 43231,
+    "local": {
+      "ink": {
+        "top": 1558,
+        "n": 6407,
+        "print": 40
+      },
+      "rubbing": {
+        "top": 4706,
+        "n": 6407,
+        "print": 101
+      },
+      "paired": {
+        "top": 5072,
+        "n": 6407,
+        "print": 107
+      }
+    },
+    "printEligible": 137,
+    "printSui": 0,
+    "split": 17,
+    "additional": 7,
+    "lost": 1,
+    "separate": 247,
+    "falseMerges": 0,
+    "mainControls": {
+      "魚": [
+        26,
+        17,
+        9,
+        0,
+        26103
+      ],
+      "豕": [
+        29,
+        29,
+        4,
+        2,
+        26013
+      ]
+    }
+  },
+  "testScope": "Only the main evaluation was inspected in aggregate before the balancing experiment. The separate language evaluation had no fitting overlap. Pictures from the separate groups were previously inspected.",
+  "limits": "Conditional on known group membership. Repeat sizes share examples. Counts are not independent across grouping sizes. No independent decipherment."
+}

@@ -229,3 +229,7 @@
 !/results/V7.8.json
 !/results/shape-controls.json
 !/results/shape-coverage.json
+!/notebooks/70-across-bones.ipynb
+!/results/across-bones.json
+!/results/across-bones.csv
+!/results/across-bones.svg

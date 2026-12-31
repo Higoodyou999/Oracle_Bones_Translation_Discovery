@@ -42,6 +42,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Comparison across sources
 
+[Across bones](across-bones.md) combines known local targets with a comparison of early public-domain impressions. A second print of the same bone never supplies a second vote. [The published join in example 15](https://www1.ihp.sinica.edu.tw/storage/w2_file/3643WTGacxg.pdf#page=9) and [a review of rain vocabulary](https://case.ntu.edu.tw/blog/?p=42796) provide checks on duplicate sources and proposed readings. Only aggregate outcomes, a few catalogue identifiers and the methods appear here.
+
 For [V7.8](neighbours.md), the [Anyang detection annotations](https://jgw.aynu.edu.cn/home/down/detail/index.html?sysid=3) supply positions for local inspection. Of 9,306 files, 172 repeat an annotation set. Two of the 9,134 remaining sheets each have a single box below six pixels on its shortest side. The 9,132 indexed scans yield 51,512 valid positions after geometry and sign checks. We exclude short and related records before building the separate image index. The 44 [Dàxì pages](https://eoracle.asia/) for checking printed forms include 32 reused pages and 12 newly obtained ones. Neither source supplies a translation label.
 
 The [V7.7 source audit](source-audit.md) distinguishes training images, reference drawings, locators, earlier readings and unavailable originals for all 13 entries in AlphaOracle’s supplement. See the [comparison study](shared-sources.md) for the consequences of a missing heading.

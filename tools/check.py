@@ -989,6 +989,7 @@ def check_archive_notes(labels):
     require(len(notebooks) >= 67 and notebooks[66].name == "67-print-order.ipynb", "V7.5 notebook")
     require(len(notebooks) >= 68 and notebooks[67].name == "68-folios.ipynb", "V7.6 notebook")
     require(len(notebooks) >= 69 and notebooks[68].name == "69-shared-sources.ipynb", "V7.7 notebook")
+    require(len(notebooks) >= 70 and notebooks[69].name == "70-across-bones.ipynb", "Repeated settings notebook")
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
@@ -2059,6 +2060,11 @@ def main():
     else:
         from shape_controls import verify_files as verify_shape_files
     verify_shape_files()
+    if __package__:
+        from .across_bones import verify_files as verify_contexts
+    else:
+        from across_bones import verify_files as verify_contexts
+    verify_contexts(render=args.render)
     verify_source_files(render=args.render)
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")

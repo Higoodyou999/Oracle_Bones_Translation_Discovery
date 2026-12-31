@@ -4,6 +4,10 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 1 January 2027
+
+- [V7.8 · Rare words across bones](across-bones.md) · Among 92 rare labels tested with eight settings, 38 improved and 54 were unchanged. The balanced method recovered 75 of 181 trials. On separate objects it improved from 18 to 28 of 88 rare singletons. No rare eight-setting trial was available on those objects. The H34622 parallel adds an image but repeats the wording on H32742. No new translation was approved.
+
 ## 31 December 2026
 
 - [V7.8 · Stroke checks and source dependence](shape-controls.md) · The visual comparison improved from 5,104 to 5,882 correct on 9,156 examples from sign families withheld during fitting. Only 71 passed the strict rule. When a reference heading was deliberately suppressed, two known 夕 (*xī*) still passed as 月 (*yuè*). The reader preserves the H32673 gap and shows all nine forms, the grammar comparisons and every image check.
