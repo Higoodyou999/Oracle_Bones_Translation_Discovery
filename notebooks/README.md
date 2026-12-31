@@ -78,6 +78,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [68 · Seven locations and the mark below the sign](68-folios.ipynb) | Compare the same cut with a different bone, remove the true answer, and test how often eight matches share [one bronze image](../docs/folios.md). |
 | [69 · Missing references and the same sign on another bone](69-shared-sources.ipynb) | Reconstruct paired gains and losses, test a partial dictionary and repeat the uncertainty analysis using [anonymous counts](../results/V7.7-pairs.json). |
 | [70 · Comparing repeated contexts across bones](70-across-bones.ipynb) | Rebuild a rare-word test from [paired outcomes](../results/across-bones.csv), remove each label in turn and follow the proposed reading of H32673. |
+| [71 · The cost of a plausible substitute](71-missing-answer.ipynb) | Reconstruct the [paired 748-label test](../results/missing-answer.csv), compare equal weighting by label and object, and examine a wrong answer that survived seven settings. |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

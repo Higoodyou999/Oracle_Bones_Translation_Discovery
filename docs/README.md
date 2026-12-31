@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[The cost of a plausible substitute](missing-answer.md) compares the same 5,269 positions with three models. [Notebook 71](../notebooks/71-missing-answer.ipynb) shows why improved accuracy per position can coexist with weaker recognition per character.
+
 [Repeated contexts and rare words](across-bones.md) follows a ritual verb on H32673 through seven distinct settings. [Notebook 70](../notebooks/70-across-bones.ipynb) reconstructs the gains and losses on the same hidden signs.
 
 [Shape checks in the reader](shape-controls.md) follows H32673 through its nine forms, the repeated ritual formula and a test with the correct answer deliberately removed.

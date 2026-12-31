@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 508" role="img" aria-labelledby="title description">
+<title id="title">A gain on frequent signs can hide a loss on rare ones</title>
+<desc id="description">Paired changes in correct first choices on held-out objects. Detailed numbers follow.</desc>
+<rect width="920" height="508" fill="#FCFBF7"/>
+<g font-family="Arial, sans-serif" fill="#183A39">
+<text x="32" y="39" font-size="14" letter-spacing="2">KNOWN SIGNS   /   MATCHED COMPARISON</text>
+<text x="32" y="80" font-size="28" font-weight="bold">A gain on frequent signs can hide a loss on rare ones</text>
+<text x="32" y="112" font-size="17">Change in first-choice accuracy, in percentage points</text>
+<path stroke="#D8DFD9" d="M329 156V438"/>
+<text x="329" y="147" text-anchor="middle" font-size="14">-6</text>
+<path stroke="#D8DFD9" d="M407 156V438"/>
+<text x="407" y="147" text-anchor="middle" font-size="14">-4</text>
+<path stroke="#D8DFD9" d="M485 156V438"/>
+<text x="485" y="147" text-anchor="middle" font-size="14">-2</text>
+<path stroke="#607D79" d="M563 156V438"/>
+<text x="563" y="147" text-anchor="middle" font-size="14">0</text>
+<path stroke="#D8DFD9" d="M641 156V438"/>
+<text x="641" y="147" text-anchor="middle" font-size="14">+2</text>
+<path stroke="#D8DFD9" d="M719 156V438"/>
+<text x="719" y="147" text-anchor="middle" font-size="14">+4</text>
+<path stroke="#D8DFD9" d="M797 156V438"/>
+<text x="797" y="147" text-anchor="middle" font-size="14">+6</text>
+<text x="32" y="182" font-size="18" font-weight="bold">All positions</text>
+<text x="32" y="201" font-size="14" fill="#475D5C">5,269 positions</text>
+<rect x="563.000" y="172" width="143.595" height="22" fill="#0E695F"/>
+<text x="880" y="189" text-anchor="end" font-size="18" fill="#0E695F" font-weight="bold">+3.68</text>
+<text x="32" y="238" font-size="18" font-weight="bold">Each object equally</text>
+<text x="32" y="257" font-size="14" fill="#475D5C">713 objects</text>
+<rect x="563.000" y="228" width="148.080" height="22" fill="#0E695F"/>
+<text x="880" y="245" text-anchor="end" font-size="18" fill="#0E695F" font-weight="bold">+3.80</text>
+<text x="32" y="294" font-size="18" font-weight="bold">Each label equally</text>
+<text x="32" y="313" font-size="14" fill="#475D5C">541 labels</text>
+<rect x="473.832" y="284" width="89.168" height="22" fill="#A34525"/>
+<text x="880" y="301" text-anchor="end" font-size="18" fill="#A34525" font-weight="bold">-2.29</text>
+<text x="32" y="350" font-size="18" font-weight="bold">Rare positions</text>
+<text x="32" y="369" font-size="14" fill="#475D5C">421 positions</text>
+<rect x="396.254" y="340" width="166.746" height="22" fill="#A34525"/>
+<text x="880" y="357" text-anchor="end" font-size="18" fill="#A34525" font-weight="bold">-4.28</text>
+<text x="32" y="406" font-size="18" font-weight="bold">Rare labels equally</text>
+<text x="32" y="425" font-size="14" fill="#475D5C">164 labels</text>
+<rect x="317.354" y="396" width="245.646" height="22" fill="#A34525"/>
+<text x="880" y="413" text-anchor="end" font-size="18" fill="#A34525" font-weight="bold">-6.30</text>
+<text x="32" y="462" font-size="15">Both models rank 748 labels on the same examples. Equal weighting changes the conclusion.</text>
+<text x="32" y="486" font-size="15">Rare labels have at most 16 examples in the protected grammar training set.</text>
+</g>
+</svg>

@@ -6,6 +6,8 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 1 January 2027
 
+- [V7.8 · A missing answer](missing-answer.md) · The new scorer recovered 347 positions and lost 153 among 5,269 known examples. Giving all 541 labels equal weight reverses that gain. In separate withdrawal tests, seven settings agreed on the wrong numeral. The image search recovered 71 of 72 same-group neighbours around H32673. The proposed 歲 (*suì*) still ranked 216th of 748 across the seven usable contexts. No new reading passed.
+
 - [V7.8 · Rare words across bones](across-bones.md) · Among 92 rare labels tested with eight settings, 38 improved and 54 were unchanged. The balanced method recovered 75 of 181 trials. On separate objects it improved from 18 to 28 of 88 rare singletons. No rare eight-setting trial was available on those objects. The H34622 parallel adds an image but repeats the wording on H32742. No new translation was approved.
 
 ## 31 December 2026

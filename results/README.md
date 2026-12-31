@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[Missing-answer test](../docs/missing-answer.md) · [Summary](missing-answer.json) · [Anonymous object and label counts](missing-answer.csv) · [Chart](missing-answer.svg) · [Notebook](../notebooks/71-missing-answer.ipynb) · [Check](../tools/missing_answer.py)
+
 [Repeated contexts](../docs/across-bones.md) · [Summary](across-bones.json) · [Anonymous paired counts](across-bones.csv) · [Chart](across-bones.svg) · [Notebook](../notebooks/70-across-bones.ipynb) · [Check](../tools/across_bones.py)
 
 [Shape checks](../docs/shape-controls.md) · [Outcomes](shape-controls.json) · [Coverage by training exposure](shape-coverage.json) · [Verification tool](../tools/shape_controls.py)
