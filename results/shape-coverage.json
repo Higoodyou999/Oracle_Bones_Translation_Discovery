@@ -1,0 +1,213 @@
+{
+  "measure": "Known targets by training exposure",
+  "status": "V7.8",
+  "counts": {
+    "held": {
+      "fitted": {
+        "queries": 7460,
+        "labels": 154,
+        "hits": [
+          5984,
+          6154,
+          6258
+        ],
+        "gains": 427,
+        "losses": 153,
+        "stages": {
+          "stable": {
+            "hits": 5896,
+            "errors": 625,
+            "hiddenErrors": 4539,
+            "distinctLabels": 115
+          },
+          "survive": {
+            "hits": 4330,
+            "errors": 146,
+            "hiddenErrors": 1610,
+            "distinctLabels": 96
+          },
+          "strict": {
+            "hits": 189,
+            "errors": 0,
+            "hiddenErrors": 2,
+            "distinctLabels": 8
+          }
+        }
+      },
+      "withheld": {
+        "queries": 4467,
+        "labels": 248,
+        "hits": [
+          2632,
+          2810,
+          2977
+        ],
+        "gains": 452,
+        "losses": 107,
+        "stages": {
+          "stable": {
+            "hits": 2529,
+            "errors": 689,
+            "hiddenErrors": 2343,
+            "distinctLabels": 100
+          },
+          "survive": {
+            "hits": 1377,
+            "errors": 150,
+            "hiddenErrors": 671,
+            "distinctLabels": 74
+          },
+          "strict": {
+            "hits": 35,
+            "errors": 0,
+            "hiddenErrors": 0,
+            "distinctLabels": 3
+          }
+        }
+      },
+      "absent": {
+        "queries": 259,
+        "labels": 217,
+        "hits": [
+          0,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0,
+        "stages": {
+          "stable": {
+            "hits": 0,
+            "errors": 115,
+            "hiddenErrors": 0,
+            "distinctLabels": 0
+          },
+          "survive": {
+            "hits": 0,
+            "errors": 20,
+            "hiddenErrors": 0,
+            "distinctLabels": 0
+          },
+          "strict": {
+            "hits": 0,
+            "errors": 0,
+            "hiddenErrors": 0,
+            "distinctLabels": 0
+          }
+        }
+      }
+    },
+    "additional": {
+      "fitted": {
+        "queries": 9108,
+        "labels": 162,
+        "hits": [
+          7080,
+          7320,
+          7498
+        ],
+        "gains": 635,
+        "losses": 217,
+        "stages": {
+          "stable": {
+            "hits": 6984,
+            "errors": 842,
+            "hiddenErrors": 5485,
+            "distinctLabels": 118
+          },
+          "survive": {
+            "hits": 4845,
+            "errors": 221,
+            "hiddenErrors": 1827,
+            "distinctLabels": 102
+          },
+          "strict": {
+            "hits": 171,
+            "errors": 0,
+            "hiddenErrors": 0,
+            "distinctLabels": 9
+          }
+        }
+      },
+      "withheld": {
+        "queries": 4689,
+        "labels": 277,
+        "hits": [
+          2472,
+          2710,
+          2905
+        ],
+        "gains": 546,
+        "losses": 113,
+        "stages": {
+          "stable": {
+            "hits": 2460,
+            "errors": 874,
+            "hiddenErrors": 2556,
+            "distinctLabels": 103
+          },
+          "survive": {
+            "hits": 1283,
+            "errors": 170,
+            "hiddenErrors": 699,
+            "distinctLabels": 67
+          },
+          "strict": {
+            "hits": 36,
+            "errors": 0,
+            "hiddenErrors": 0,
+            "distinctLabels": 3
+          }
+        }
+      },
+      "absent": {
+        "queries": 696,
+        "labels": 309,
+        "hits": [
+          0,
+          0,
+          0
+        ],
+        "gains": 0,
+        "losses": 0,
+        "stages": {
+          "stable": {
+            "hits": 0,
+            "errors": 298,
+            "hiddenErrors": 0,
+            "distinctLabels": 0
+          },
+          "survive": {
+            "hits": 0,
+            "errors": 55,
+            "hiddenErrors": 0,
+            "distinctLabels": 0
+          },
+          "strict": {
+            "hits": 0,
+            "errors": 0,
+            "hiddenErrors": 0,
+            "distinctLabels": 0
+          }
+        }
+      }
+    }
+  },
+  "strictLabels": {
+    "不": 2,
+    "且": 1,
+    "乎": 1,
+    "今": 36,
+    "其": 104,
+    "卜": 30,
+    "多": 3,
+    "庚": 12,
+    "王": 1,
+    "癸": 1,
+    "貞": 169,
+    "辛": 1,
+    "酉": 4,
+    "雨": 66
+  },
+  "edits": 0
+}

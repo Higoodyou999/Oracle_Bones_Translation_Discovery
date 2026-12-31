@@ -2054,6 +2054,11 @@ def main():
     else:
         from neighbours import verify_files as verify_neighbours
     verify_neighbours()
+    if __package__:
+        from .shape_controls import verify_files as verify_shape_files
+    else:
+        from shape_controls import verify_files as verify_shape_files
+    verify_shape_files()
     verify_source_files(render=args.render)
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")

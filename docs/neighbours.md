@@ -1,6 +1,6 @@
 # Comparing a line and checking its source
 
-[Patch notes](../CHANGELOG.md) · [Aggregate counts](../results/V7.8.json) · [Source register](source-audit.md)
+[Patch notes](../CHANGELOG.md) · [Aggregate counts](../results/V7.8.json) · [Source register](source-audit.md) · [Shape checks](shape-controls.md)
 
 The V7.8 reader lets us see whether a suggested reading depends on a single bone. **H3140** illustrates the problem. All six searches returned **叀** (*zhuān*, the reference heading). They all used H32331. With that group removed, just one kept 叀. The first drawing now pointed to **祼** (*guàn*, pour a libation). Neither comparison supplies a translation for the gap.
 
@@ -38,6 +38,8 @@ Remove every record in the group behind the first drawing match. Rebuild the ref
 On the additional check this removed **21 wrong** and **26 correct** matches. Even after removal, **24 of the 77** remaining matches were wrong. On the 1,913 positions without assigned headings, 165 unanimous matches fell to 100. Those 100 have no answer key. They remain comparisons for review.
 
 The lead on H32673 is a ritual action. Four comparisons retained **尞** (*liáo*, a burning rite), while the rubbing and the lower strokes leave the word boundary open. H4493 and H6734 change their first drawing matches after removal. The prayer reading **禱** (*dǎo*) near H14874 is an earlier identification. No new ordinary word was accepted.
+
+The later [whole-sign comparison](shape-controls.md) examines the original images under 472 headings. The full form of 尞 ranks 334th for H32673. The full grammatical frame favours 歲 (*suì*), which ranks 81st. These two results address different questions. The modern translation stays open.
 
 ## Check the counts
 

@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[Shape checks in the reader](shape-controls.md) follows H32673 through its nine forms, the repeated ritual formula and a test with the correct answer deliberately removed.
+
 [Comparing a line and checking its source](neighbours.md) shows how to inspect the first drawing, remove a whole group and find the same position in a rubbing. It includes the case of H3140 and an offline check of the totals.
 
 [Missing references and the same sign on another bone](shared-sources.md) traces 29 gains and 45 losses to the mix of available drawings. The [source audit](source-audit.md) follows the 13 entries in AlphaOracle’s supplement, including the material we could not reproduce. [Notebook 69](../notebooks/69-shared-sources.ipynb) works through the paired counts.

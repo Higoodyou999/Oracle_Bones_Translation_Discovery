@@ -6,6 +6,10 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[Shape checks](../docs/shape-controls.md) · [Outcomes](shape-controls.json) · [Coverage by training exposure](shape-coverage.json) · [Verification tool](../tools/shape_controls.py)
+
+The new comparison recovered 19,638 of 26,679 known signs. Only 71 of 9,156 signs from withheld families passed the strict checks. No unassigned position cleared them.
+
 [V7.8 counts](V7.8.json) · [Reader guide](../docs/neighbours.md) · [Verification tool](../tools/neighbours.py)
 
 The passage search found 792 known targets with a matching neighbour in 1,356 eligible cases. In another check, 24 of 77 unanimous matches were still wrong after omitting the first source. The [tool](../tools/neighbours.py) can include every query and display the smaller result when references are missing.
