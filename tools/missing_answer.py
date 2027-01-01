@@ -72,9 +72,12 @@ def check_summary(t):
     n, inside = t["n"], t["menu"]
     require(all(type(v) is int and v >= 0 for v in t.values()), "Non-integer count")
     require(t["first"] <= t["five"] <= inside <= n, "Impossible answer coverage")
-    require(t["absent"] <= n-inside and t["wrong"] + t["absent"] <= t["inspect"] <= n,
-            "Impossible number of accepted mistakes")
-    require(t["inspect"] - t["absent"] - t["wrong"] <= t["first"], "Impossible correct count")
+    # The original evaluation records correct reviews and the two kinds
+    # of mistaken review as three disjoint counts.
+    require(t["inspect"] <= t["first"], "More correct reviews than correct first choices")
+    require(t["wrong"] <= inside - t["first"], "Too many incorrect reviews with an available answer")
+    require(t["absent"] <= n - inside, "Too many reviews with an absent answer")
+    require(t["inspect"] + t["wrong"] + t["absent"] <= n, "Too many reviewed positions")
     require(t["removed"] <= inside and t["threeOut"] <= inside, "Missing-answer denominator")
 
 

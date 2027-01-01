@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[Eight similar signs](../docs/paired-evidence.md) · [Counts and paired decisions](paired-evidence.json) · [Chart](paired-evidence.svg) · [Notebook 72](../notebooks/72-paired-evidence.ipynb) · [Checks](../tools/paired_evidence.py)
+
 [Missing-answer test](../docs/missing-answer.md) · [Summary](missing-answer.json) · [Anonymous object and label counts](missing-answer.csv) · [Chart](missing-answer.svg) · [Notebook](../notebooks/71-missing-answer.ipynb) · [Check](../tools/missing_answer.py)
 
 [Repeated contexts](../docs/across-bones.md) · [Summary](across-bones.json) · [Anonymous paired counts](across-bones.csv) · [Chart](across-bones.svg) · [Notebook](../notebooks/70-across-bones.ipynb) · [Check](../tools/across_bones.py)

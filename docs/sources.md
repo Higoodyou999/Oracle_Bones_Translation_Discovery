@@ -42,6 +42,8 @@ The archive keeps an item-level source register and a separate record of terms. 
 
 ## Comparison across sources
 
+[Eight similar signs](paired-evidence.md#sources-and-reproduction) uses OBIMD for paired images and the placement of visible words. Li Hsiao-ting, Yao Zhihao and Wang Entian supply earlier readings for comparison. The [aggregate tables](../results/paired-evidence.json) contain counts and the sensitivity of a published case. No images or full inscriptions are included.
+
 [Missing-answer test](missing-answer.md) uses local paired OBIMD material for known-sign controls. The [Fudan register](https://www.fdgwz.org.cn/ZhuLuLab/Home) was consulted only to locate plates. [Wang Ziyang’s examples 4 and 5](https://www.ctwx.tsinghua.edu.cn/__local/9/E2/4B/64730A9110294F48D3B954288E0_3162DF66_941E6.pdf?e=.pdf#page=3) distinguish a typesetting substitute from a transcription. No comparison image from those sites entered training or the public data.
 
 [Across bones](across-bones.md) combines known local targets with a comparison of early public-domain impressions. A second print of the same bone never supplies a second vote. [The published join in example 15](https://www1.ihp.sinica.edu.tw/storage/w2_file/3643WTGacxg.pdf#page=9) and [a review of rain vocabulary](https://case.ntu.edu.tw/blog/?p=42796) provide checks on duplicate sources and proposed readings. Only aggregate outcomes, a few catalogue identifiers and the methods appear here.

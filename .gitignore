@@ -237,3 +237,6 @@
 !/results/missing-answer.json
 !/results/missing-answer.csv
 !/results/missing-answer.svg
+!/notebooks/72-paired-evidence.ipynb
+!/results/paired-evidence.json
+!/results/paired-evidence.svg

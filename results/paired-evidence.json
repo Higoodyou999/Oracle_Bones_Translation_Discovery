@@ -1,0 +1,265 @@
+{
+  "phase": "V7.8",
+  "confirmed": 0,
+  "reference": {
+    "studies": [
+      {
+        "total": 280,
+        "eligible": 179,
+        "absent": 101,
+        "before": 57,
+        "after": 72,
+        "fiveBefore": 95,
+        "fiveAfter": 111,
+        "gained": 19,
+        "lost": 4,
+        "withdrawnMistakes": 1,
+        "stricterPassed": 0
+      },
+      {
+        "total": 132,
+        "eligible": 87,
+        "absent": 45,
+        "before": 30,
+        "after": 35,
+        "fiveBefore": 57,
+        "fiveAfter": 60,
+        "gained": 10,
+        "lost": 5,
+        "withdrawnMistakes": 0,
+        "stricterPassed": 0
+      }
+    ],
+    "trial": [
+      {
+        "drop": "none",
+        "labels": 747,
+        "first": "焚",
+        "sui": 423,
+        "fen": 1
+      },
+      {
+        "drop": "twin",
+        "labels": 746,
+        "first": "焚",
+        "sui": 531,
+        "fen": 1
+      },
+      {
+        "drop": "H10685",
+        "labels": 747,
+        "first": "橐",
+        "sui": 431,
+        "fen": 28
+      },
+      {
+        "drop": "both",
+        "labels": 746,
+        "first": "橐",
+        "sui": 544,
+        "fen": 27
+      }
+    ],
+    "stable": 314,
+    "forms": 602,
+    "inspect": 0,
+    "sui": [
+      2,
+      387,
+      279,
+      423
+    ]
+  },
+  "retrieval": {
+    "known": {
+      "total": 1735,
+      "eligible": 1669,
+      "absent": 66,
+      "first": 1371,
+      "five": 1541,
+      "correct": 84,
+      "incorrect": 0,
+      "mutual": 58,
+      "wrong": 0,
+      "baseline": 1326,
+      "wins": 53,
+      "losses": 8,
+      "falseMissing": 0,
+      "variants": {
+        "eligible": 763,
+        "first": 331,
+        "five": 470,
+        "correct": 4,
+        "incorrect": 0,
+        "baseline": 304
+      }
+    },
+    "panels": {
+      "n": 1735,
+      "enough": 1472,
+      "first": 900,
+      "passing": 13,
+      "true": 13,
+      "wrong": 0,
+      "clearedCodes": 2,
+      "falseAbsent": 0,
+      "tried": 900,
+      "falseInsertion": 0,
+      "baseline": 783
+    },
+    "compounds": {
+      "total": 169,
+      "eligible": 165,
+      "first": 144,
+      "baseline": 144
+    },
+    "pool": {
+      "candidate": 983,
+      "kept": 744,
+      "uncodedGroups": 395,
+      "atLeastTwo": 378,
+      "quality": 212,
+      "protected": 24,
+      "withdrawn": 3,
+      "directed": 17,
+      "mutual": 5,
+      "panels": 9,
+      "greedy": 1,
+      "allUncoded": 0
+    }
+  },
+  "roles": {
+    "positions": {
+      "time": [
+        3,
+        0,
+        0,
+        1,
+        1,
+        2,
+        0,
+        7
+      ],
+      "ritual": [
+        16,
+        4,
+        2,
+        4,
+        4,
+        3,
+        30,
+        140
+      ]
+    },
+    "both": [
+      {
+        "method": "previous",
+        "count": 20,
+        "first": 10,
+        "second": 11,
+        "both": 5,
+        "neither": 4,
+        "order": 8
+      },
+      {
+        "method": "plain",
+        "count": 20,
+        "first": 10,
+        "second": 9,
+        "both": 1,
+        "neither": 2,
+        "order": 12
+      },
+      {
+        "method": "weighted",
+        "count": 20,
+        "first": 9,
+        "second": 10,
+        "both": 2,
+        "neither": 3,
+        "order": 9
+      },
+      {
+        "method": "hidden",
+        "count": 20,
+        "first": 7,
+        "second": 16,
+        "both": 4,
+        "neither": 1,
+        "order": 13
+      }
+    ],
+    "control": [
+      {
+        "method": "plain",
+        "classes": {
+          "TT": [
+            37,
+            82
+          ],
+          "RR": [
+            8,
+            22
+          ],
+          "RT": [
+            1,
+            2
+          ],
+          "TR": [
+            1,
+            7
+          ]
+        }
+      },
+      {
+        "method": "weighted",
+        "classes": {
+          "TT": [
+            29,
+            82
+          ],
+          "RR": [
+            10,
+            22
+          ],
+          "RT": [
+            1,
+            2
+          ],
+          "TR": [
+            4,
+            7
+          ]
+        }
+      },
+      {
+        "method": "hidden",
+        "classes": {
+          "TT": [
+            23,
+            82
+          ],
+          "RR": [
+            16,
+            22
+          ],
+          "RT": [
+            1,
+            2
+          ],
+          "TR": [
+            2,
+            7
+          ]
+        }
+      }
+    ],
+    "open": {
+      "eligible": 7,
+      "oldAction": 4,
+      "newAction": 7,
+      "total": 9,
+      "accepted": 0
+    }
+  }
+}

@@ -78,6 +78,17 @@ class Withdrawals(unittest.TestCase):
             v[k] = v["n"]+1
             with self.assertRaises(ValueError): m.check_summary(v)
 
+    def test_disjoint_review_outcomes(self):
+        v = dict(n=5, menu=3, first=2, five=2, inspect=0, wrong=1, absent=2,
+                 removed=0, threeOut=0)
+        m.check_summary(v)
+        m.check_summary(dict(v, inspect=2))
+        for change in (dict(inspect=3), dict(wrong=2), dict(absent=3)):
+            with self.assertRaises(ValueError):
+                m.check_summary({**v, "inspect": 2, **change})
+        r = self.info["samples"]["protected"]["positions"]["all"]
+        self.assertEqual((r["inspect"], r["wrong"], r["absent"]), (310, 0, 1))
+
     def test_chart(self):
         m.verify_files()
         svg = m.figure(self.data)

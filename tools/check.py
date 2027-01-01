@@ -991,6 +991,7 @@ def check_archive_notes(labels):
     require(len(notebooks) >= 69 and notebooks[68].name == "69-shared-sources.ipynb", "V7.7 notebook")
     require(len(notebooks) >= 70 and notebooks[69].name == "70-across-bones.ipynb", "Repeated settings notebook")
     require(len(notebooks) >= 71 and notebooks[70].name == "71-missing-answer.ipynb", "Answer removal notebook")
+    require(len(notebooks) >= 72 and notebooks[71].name == "72-paired-evidence.ipynb", "Paired evidence notebook")
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
@@ -2071,6 +2072,11 @@ def main():
     else:
         from missing_answer import verify_files as verify_withdrawals
     verify_withdrawals(render=args.render)
+    if __package__:
+        from .paired_evidence import verify_files as verify_paired_evidence
+    else:
+        from paired_evidence import verify_files as verify_paired_evidence
+    verify_paired_evidence(render=args.render)
     verify_source_files(render=args.render)
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
