@@ -993,6 +993,7 @@ def check_archive_notes(labels):
     require(len(notebooks) >= 71 and notebooks[70].name == "71-missing-answer.ipynb", "Answer removal notebook")
     require(len(notebooks) >= 72 and notebooks[71].name == "72-paired-evidence.ipynb", "Paired evidence notebook")
     require(len(notebooks) >= 73 and notebooks[72].name == "73-open-options.ipynb", "Open options notebook")
+    require(len(notebooks) >= 74 and notebooks[73].name == "74-mark-windows.ipynb", "Mark comparison notebook")
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
@@ -2083,6 +2084,11 @@ def main():
     else:
         from open_options import verify_files as verify_open_options
     verify_open_options(render=args.render)
+    if __package__:
+        from .mark_windows import verify_files as verify_mark_windows
+    else:
+        from mark_windows import verify_files as verify_mark_windows
+    verify_mark_windows(render=args.render)
     verify_source_files(render=args.render)
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")

@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[Reading a sign with a detached square](mark-windows.md) tests complete signs before comparing the separate marks. [Notebook 74](../notebooks/74-mark-windows.ipynb) isolates the gain from more examples and the cost of adjusting for common forms.
+
 [When the right word is missing](open-options.md) separates the strongest named comparison from an accepted reading. [Notebook 73](../notebooks/73-open-options.ipynb) reconstructs 87 gains, 20 losses and six remaining false assignments.
 
 [Eight similar signs and a missing meaning](paired-evidence.md) follows the H32673 case through a missing written form, a source withdrawal and a failed test on time and ritual words. [Notebook 72](../notebooks/72-paired-evidence.ipynb) computes the gains and losses.
