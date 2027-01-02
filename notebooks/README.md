@@ -80,6 +80,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [70 · Comparing repeated contexts across bones](70-across-bones.ipynb) | Rebuild a rare-word test from [paired outcomes](../results/across-bones.csv), remove each label in turn and follow the proposed reading of H32673. |
 | [71 · The cost of a plausible substitute](71-missing-answer.ipynb) | Reconstruct the [paired 748-label test](../results/missing-answer.csv), compare equal weighting by label and object, and examine a wrong answer that survived seven settings. |
 | [72 · Eight similar signs and a missing meaning](72-paired-evidence.ipynb) | Recompute [matched outcomes](../results/paired-evidence.json), inspect H32673 without its closest reference and see why a model that recovers more single words can fail on mixed passages. |
+| [73 · Reading a sign when every choice may be wrong](73-open-options.ipynb) | Use [group counts](../results/open-options.json) to separate new correct answers from lost ones. Test the cost of a missing word, inspect rare examples and follow H32673 to an open decision. |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

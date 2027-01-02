@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[When the right word is missing](open-options.md) separates the strongest named comparison from an accepted reading. [Notebook 73](../notebooks/73-open-options.ipynb) reconstructs 87 gains, 20 losses and six remaining false assignments.
+
 [Eight similar signs and a missing meaning](paired-evidence.md) follows the H32673 case through a missing written form, a source withdrawal and a failed test on time and ritual words. [Notebook 72](../notebooks/72-paired-evidence.ipynb) computes the gains and losses.
 
 [The cost of a plausible substitute](missing-answer.md) compares the same 5,269 positions with three models. [Notebook 71](../notebooks/71-missing-answer.ipynb) shows why improved accuracy per position can coexist with weaker recognition per character.

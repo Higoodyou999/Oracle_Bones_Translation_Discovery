@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[When the right word is missing](../docs/open-options.md) · [Anonymous group counts](open-options.json) · [Chart](open-options.svg) · [Notebook 73](../notebooks/73-open-options.ipynb) · [Checks](../tools/open_options.py)
+
 [Eight similar signs](../docs/paired-evidence.md) · [Counts and paired decisions](paired-evidence.json) · [Chart](paired-evidence.svg) · [Notebook 72](../notebooks/72-paired-evidence.ipynb) · [Checks](../tools/paired_evidence.py)
 
 [Missing-answer test](../docs/missing-answer.md) · [Summary](missing-answer.json) · [Anonymous object and label counts](missing-answer.csv) · [Chart](missing-answer.svg) · [Notebook](../notebooks/71-missing-answer.ipynb) · [Check](../tools/missing_answer.py)

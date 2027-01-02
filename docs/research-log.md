@@ -4,6 +4,10 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 2 January 2027
+
+- [V7.8 · When the right word is missing](open-options.md) · A model trained to leave positions open kept 169 correct answers and withheld 260 on the 429-position test. It made six errors on 2,297 positions outside the list, including one on 370 unfamiliar examples. [Notebook 73](../notebooks/73-open-options.ipynb) traces the paired changes by object. The local archive now links seven additional collections to their sources. **New words** · 燎 (*liáo*) led four of six scored H32673 comparisons, but none surpassed the no-match option. No translation changed.
+
 ## 1 January 2027
 
 - [V7.8 · Eight similar signs](paired-evidence.md) · Correct first matches rose from 57 to 72 of 179 eligible forms and from 30 to 35 of 87 on additional objects. For H32673 the strongest comparison changed when we removed one source. A refit recovered more individual ritual terms and fewer complete mixed passages. We kept the role predictions out of the translations. **New words** — No confirmed translation. Earlier use of 木丁 and 杏 remains separate from a modern reading. [Notebook 72](../notebooks/72-paired-evidence.ipynb) records the tests.
