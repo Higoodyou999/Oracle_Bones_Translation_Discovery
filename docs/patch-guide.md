@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**126 releases across seven phases** · From V1.1.1 through V7.11
+**127 releases across seven phases** · From V1.1.1 through V7.12
 
 V7 begins the comparison across sources. V7.1 records the first set of findings about the parts of a sign. Research runs do not receive release numbers. Older labels retain the phase, series and patch format. Find a previous label in the [release index](releases.md).
 
@@ -14,7 +14,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
 - [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 79 patches
 - [V6 · Character discovery](patch-guide.md#v6) · 1 milestone
-- [V7 · Reading across sources](patch-guide.md#v7) · 12 milestones
+- [V7 · Reading across sources](patch-guide.md#v7) · 13 milestones
 
 ## V1
 
@@ -262,6 +262,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V7.9** | Adding nearby text gained 428 known first choices. Compare 381 labels, remove the nearest object and inspect the effect of a shorter list on six related positions. [Study](context-holdout.md) · [Notebook 75](../notebooks/75-context-holdout.ipynb) |
 | **V7.10** | A shared word on nine objects weakens when the closest examples leave. The ink filter corrects 186 known cases and loses 28. [Study](shared-vote.md) · [Notebook 76](../notebooks/76-shared-vote.ipynb) |
 | **V7.11** | Test 467 possible readings with one visual source removed per word. Wider crops weaken the prayer comparison. The reader separates 58 local matches from 96 catalogue clues. [Study](source-removal.md) · [Notebook 77](../notebooks/77-source-removal.ipynb) |
+| **V7.12** | Withdraw the matching form on 7,977 known signs. Inspect stroke connections and compare longer wording on five surviving cases. No group qualifies for a new translation. [Study](form-transfer.md) · [Notebook 78](../notebooks/78-form-transfer.ipynb) |
 
 ## Further reading
 

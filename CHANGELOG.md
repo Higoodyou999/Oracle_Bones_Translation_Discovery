@@ -8,6 +8,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.12 · Recognizing unfamiliar written forms
+
+[Study notes](docs/form-transfer.md) · [Notebook 78](notebooks/78-form-transfer.ipynb) · [Chart](results/form-transfer.svg) · [Measurements](results/form-transfer.json)
+
+- **New words.** The images on H30765 favour 擒 (*qín*, capture). Its rank from wording alone falls from 34 to 88 as other passages enter. On H32673, 尞 (*liáo*, burn an offering) drops from second to 57th when its closest form leaves. Neither reading is confirmed.
+- **Recognition.** On 7,977 known signs, removing the matching form costs 1,342 more correct first choices than removing the same number of references at random. Counting each form once gives 49.52% accuracy even with all references, against 79.48% per position.
+- **Grammar.** A longer line helps slightly on its own. Adding the neighbouring passages erases that gain. Both experimental models stay out of the active ranking.
+- **Reader.** Compare five surviving local matches and inspect stroke connections on paired drawings and rubbings. None of the twelve groups passes the cross-bone criteria. Existing translations and passage order stand.
+
 ## V7.11 · Testing a word without its closest example
 
 [Study notes](docs/source-removal.md) · [Notebook 77](notebooks/77-source-removal.ipynb) · [Chart](results/source-removal.svg) · [Measurements](results/source-removal.json)

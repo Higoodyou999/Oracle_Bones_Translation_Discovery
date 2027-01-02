@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[Recognition across written forms](form-transfer.md) separates the value of seeing the same form from the benefit of seeing more examples. Follow the lower stroke on H30765, compare longer contexts and reconstruct the equal-form score in [Notebook 78](../notebooks/78-form-transfer.ipynb).
+
 [A word without its closest example](source-removal.md) follows rankings across 467 choices. An expanded list recovers 161 first choices but displaces 37 earlier answers. [Notebook 77](../notebooks/77-source-removal.ipynb) reproduces the rankings of 24 proposed words and the paired changes.
 
 [A shared answer on nine objects](shared-vote.md) tests 禱 (*dǎo*, pray) against missing answers, changes to the reference library and the lower part of the sign. [Notebook 76](../notebooks/76-shared-vote.ipynb) reproduces three false matches that persist on nine objects.

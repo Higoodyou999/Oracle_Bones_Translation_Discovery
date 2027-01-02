@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[V7.12 · Recognition across written forms](../docs/form-transfer.md) · [Anonymous patterns, paired counts and case ranks](form-transfer.json) · [Chart](form-transfer.svg) · [Notebook 78](../notebooks/78-form-transfer.ipynb)
+
 [V7.11 · A word without its closest example](../docs/source-removal.md) · [Rank tables and paired counts](source-removal.json) · [Chart](source-removal.svg) · [Notebook 77](../notebooks/77-source-removal.ipynb) · [Checks](../tools/source_removal.py)
 
 [V7.10 · A shared answer on nine objects](../docs/shared-vote.md) · [Grouped outcomes and ranks](shared-vote.json) · [Chart](shared-vote.svg) · [Notebook 76](../notebooks/76-shared-vote.ipynb) · [Checks](../tools/shared_vote.py)

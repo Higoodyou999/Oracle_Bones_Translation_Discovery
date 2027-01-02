@@ -997,6 +997,7 @@ def check_archive_notes(labels):
     require(len(notebooks) >= 75 and notebooks[74].name == "75-context-holdout.ipynb", "Context holdout notebook")
     require(len(notebooks) >= 76 and notebooks[75].name == "76-shared-vote.ipynb", "Shared vote notebook")
     require(len(notebooks) >= 77 and notebooks[76].name == "77-source-removal.ipynb", "Source removal notebook")
+    require(len(notebooks) >= 78 and notebooks[77].name == "78-form-transfer.ipynb", "Written form notebook")
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
@@ -1545,7 +1546,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 126 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 127 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -2113,6 +2114,13 @@ def main():
     else:
         from source_removal import verify_files as verify_source_removal
     verify_source_removal(render=args.render)
+    require(labels["125"]["name"] == "V7.12" and labels["125"]["patch"] == 12 and
+            labels["125"]["phase"] == labels["113"]["phase"], "V7.12 label")
+    if __package__:
+        from .form_transfer import verify_files as verify_form_transfer
+    else:
+        from form_transfer import verify_files as verify_form_transfer
+    verify_form_transfer(render=args.render)
     verify_source_files(render=args.render)
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")

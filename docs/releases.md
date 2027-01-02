@@ -26,6 +26,7 @@ The original labels and run IDs below let you trace older links, downloads and e
 | V7.9 | Comparing 381 readings with the surrounding text | Run 122 | 122 |
 | V7.10 | Checking one word across nine plates | Run 123 | 123 |
 | V7.11 | Testing a word without its closest example | Run 124 | 124 |
+| V7.12 | Recognizing unfamiliar written forms | Run 125 | 125 |
 
 ## V6 · Character discovery
 
