@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[A shared answer on nine objects](shared-vote.md) tests 禱 (*dǎo*, pray) against missing answers, changes to the reference library and the lower part of the sign. [Notebook 76](../notebooks/76-shared-vote.ipynb) reproduces three false matches that persist on nine objects.
+
 [What nearby words add](context-holdout.md) compares images alone, immediate neighbours and a wider text model. [Notebook 75](../notebooks/75-context-holdout.ipynb) shows the reversal on rare signs and the effect of removing one object.
 
 [Reading a sign with a detached square](mark-windows.md) tests complete signs before comparing the separate marks. [Notebook 74](../notebooks/74-mark-windows.ipynb) isolates the gain from more examples and the cost of adjusting for common forms.

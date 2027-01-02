@@ -8,6 +8,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.10 · Checking one word across nine plates
+
+[Study notes](docs/shared-vote.md) · [Notebook 76](notebooks/76-shared-vote.ipynb) · [Chart](results/shared-vote.svg) · [Data](results/shared-vote.json)
+
+- **Tested a proposed reading for H32673.** 禱 (*dǎo*, pray) reached the top five on seven of nine objects. Once the 14 closest reference objects left both the picture library and language training, it remained on just one. The lower box is still unexplained.
+- **Reproduced a convincing mistake.** With 雨 (*yǔ*, rain) hidden, 牢 (*láo*) appeared in the top five on all three initial objects and all six additional ones. The notebook checks how often a wrong answer survives the same test.
+- **Improved recognition near stray strokes.** Blending the original and filtered scores corrected 186 known examples and lost 28 of 4,892 flagged positions. The local reader shows each gain and loss, compares the paired images and separates cross-object ranks from single-plate ranks. No new translation or passage order was adopted.
+
 ## V7.9 · Comparing 381 readings with the surrounding text
 
 [Study notes](docs/context-holdout.md) · [Notebook 75](notebooks/75-context-holdout.ipynb) · [Outcomes](results/context-holdout.json) · [Checks](tools/context_holdout.py)

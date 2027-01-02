@@ -249,3 +249,6 @@
 !/notebooks/75-context-holdout.ipynb
 !/results/context-holdout.json
 !/results/context-holdout.svg
+!/notebooks/76-shared-vote.ipynb
+!/results/shared-vote.json
+!/results/shared-vote.svg

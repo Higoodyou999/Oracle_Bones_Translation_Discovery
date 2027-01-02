@@ -1238,5 +1238,15 @@
     "series_title": "Reading across sources",
     "patch": 9,
     "legacy_name": "Run 122"
+  },
+  "123": {
+    "name": "V7.10",
+    "phase": "Reading across sources",
+    "title": "Checking one word across nine plates",
+    "version": 7,
+    "series": 1,
+    "series_title": "Reading across sources",
+    "patch": 10,
+    "legacy_name": "Run 123"
   }
 }

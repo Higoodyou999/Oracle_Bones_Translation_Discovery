@@ -21,9 +21,10 @@ The original labels and run IDs below let you trace older links, downloads and e
 | V7.4 | The lower box and two rites for Father Ding | Run 117 | 117 |
 | V7.5 | A verb before the king and a turn between columns | Run 118 | 118 |
 | V7.6 | Seven locations and the mark below the sign | Run 119 | 119 |
+| V7.7 | A second look at the lower box and 65 source comparisons | Run 120 | 120 |
 | V7.8 | Finding a comparable line and testing a word on another bone | Run 121 | 121 |
 | V7.9 | Comparing 381 readings with the surrounding text | Run 122 | 122 |
-| V7.7 | A second look at the lower box and 65 source comparisons | Run 120 | 120 |
+| V7.10 | Checking one word across nine plates | Run 123 | 123 |
 
 ## V6 · Character discovery
 

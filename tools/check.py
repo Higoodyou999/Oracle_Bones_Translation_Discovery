@@ -995,6 +995,7 @@ def check_archive_notes(labels):
     require(len(notebooks) >= 73 and notebooks[72].name == "73-open-options.ipynb", "Open options notebook")
     require(len(notebooks) >= 74 and notebooks[73].name == "74-mark-windows.ipynb", "Mark comparison notebook")
     require(len(notebooks) >= 75 and notebooks[74].name == "75-context-holdout.ipynb", "Context holdout notebook")
+    require(len(notebooks) >= 76 and notebooks[75].name == "76-shared-vote.ipynb", "Shared vote notebook")
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
@@ -1543,7 +1544,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 124 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 125 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -2097,6 +2098,13 @@ def main():
     else:
         from context_holdout import verify_files as verify_context_holdout
     verify_context_holdout(render=args.render)
+    require(labels["123"]["name"] == "V7.10" and labels["123"]["patch"] == 10 and
+            labels["123"]["phase"] == labels["113"]["phase"], "V7.10 label")
+    if __package__:
+        from .shared_vote import verify_files as verify_shared_vote
+    else:
+        from shared_vote import verify_files as verify_shared_vote
+    verify_shared_vote(render=args.render)
     verify_source_files(render=args.render)
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")
