@@ -6,6 +6,7 @@ This log records work in progress, including tests that failed. Entries use Chin
 
 ## 2 January 2027
 
+- [V7.9 · Context and the influence of one object](context-holdout.md) · A grammar refit with 647 groups withheld recovered 916 of 1,008 eligible positions in longer lines. On a separate test of 287 rare labels, counts alone beat the full model by six. First places for 禱 (*dǎo*) dropped from four to one when the wider list was restored. [Notebook 75](../notebooks/75-context-holdout.ipynb) reproduces the paired changes.
 - [V7.8 · Two marks on H32673](mark-windows.md) · Adding 1,097 references gave 134 gains and 59 losses on 7,955 answerable positions. Context recovered six known square endings and lost one. The two views agree on one of nine upper marks. All nine readings remain open. [Notebook 74](../notebooks/74-mark-windows.ipynb) tracks the comparisons.
 - [V7.8 · When the right word is missing](open-options.md) · A model trained to leave positions open kept 169 correct answers and withheld 260 on the 429-position test. It made six errors on 2,297 positions outside the list, including one on 370 unfamiliar examples. [Notebook 73](../notebooks/73-open-options.ipynb) traces the paired changes by object. The local archive now links seven additional collections to their sources. **New words** · 燎 (*liáo*) led four of six scored H32673 comparisons, but none surpassed the no-match option. No translation changed.
 

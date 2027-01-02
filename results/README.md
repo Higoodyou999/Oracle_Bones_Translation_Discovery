@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[V7.9 · Context and the influence of one object](../docs/context-holdout.md) · [Eleven comparisons](context-holdout.json) · [Chart](context-holdout.svg) · [Notebook 75](../notebooks/75-context-holdout.ipynb) · [Checks](../tools/context_holdout.py)
+
 [Separate marks on H32673](../docs/mark-windows.md) · [Eight paired comparisons](mark-windows.json) · [Chart](mark-windows.svg) · [Notebook 74](../notebooks/74-mark-windows.ipynb) · [Checks](../tools/mark_windows.py)
 
 [When the right word is missing](../docs/open-options.md) · [Anonymous group counts](open-options.json) · [Chart](open-options.svg) · [Notebook 73](../notebooks/73-open-options.ipynb) · [Checks](../tools/open_options.py)

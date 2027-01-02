@@ -8,6 +8,14 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.9 · Comparing 381 readings with the surrounding text
+
+[Study notes](docs/context-holdout.md) · [Notebook 75](notebooks/75-context-holdout.ipynb) · [Outcomes](results/context-holdout.json) · [Checks](tools/context_holdout.py)
+
+- **Read both sides of the hidden sign.** The model recovered 7,274 of 7,955 known positions, up from 6,846 with images. The gain shrank to two on a separate test of 287 rare signs.
+- **Remove the closest comparison.** On H32673 the leading catalogue form fell to fifth without H740. 燎 (*liáo*) remained second when we removed its own closest source instead.
+- **Look beyond the shortlist.** 禱 (*dǎo*) led four times among 20 words and once among 381. The reader shows both rankings, the original image pairs and known mistakes. The printed-figure viewer checks 125 links. No new reading was accepted.
+
 ## V7.8 · Finding a comparable line and testing a word on another bone
 
 [Reader guide](docs/neighbours.md) · [Counts](results/V7.8.json) · [Verification tool](tools/neighbours.py)

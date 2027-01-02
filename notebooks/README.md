@@ -82,6 +82,7 @@ These notes follow one sign from the surface of a bone to a shortlist of Chinese
 | [72 · Eight similar signs and a missing meaning](72-paired-evidence.ipynb) | Recompute [matched outcomes](../results/paired-evidence.json), inspect H32673 without its closest reference and see why a model that recovers more single words can fail on mixed passages. |
 | [73 · Reading a sign when every choice may be wrong](73-open-options.ipynb) | Use [group counts](../results/open-options.json) to separate new correct answers from lost ones. Test the cost of a missing word, inspect rare examples and follow H32673 to an open decision. |
 | [74 · Recognition of rare signs and separate marks](74-mark-windows.ipynb) | Use [anonymous outcomes](../results/mark-windows.json) to separate the effect of adding 1,097 references from the scoring rule. Inspect a false split and the cost of using a misread neighbour. |
+| [75 · Context and the influence of a single object](75-context-holdout.ipynb) | Use [paired outcomes](../results/context-holdout.json) to separate nearby word counts from a wider grammar model. Test whether a six-object pattern depends on restricting the candidate list. |
 
 Read **04** and **05** together for the H471 comparison. The three earlier notebooks explain how a copied image, an incorrect passage boundary or a familiar formula can make the evidence seem stronger than it is.
 

@@ -2,7 +2,7 @@
 
 [← Patch Notes](../CHANGELOG.md) · [Research guide](README.md) · [Archive run IDs](releases.md)
 
-**123 releases across seven phases** · From V1.1.1 through V7.8
+**124 releases across seven phases** · From V1.1.1 through V7.9
 
 V7 begins the comparison across sources. V7.1 records the first set of findings about the parts of a sign. Research runs do not receive release numbers. Older labels retain the phase, series and patch format. Find a previous label in the [release index](releases.md).
 
@@ -14,7 +14,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 - [V4 · Checking the evidence](patch-guide.md#v4) · 8 patches
 - [V5 · Shang grammar and image evidence](patch-guide.md#v5) · 79 patches
 - [V6 · Character discovery](patch-guide.md#v6) · 1 milestone
-- [V7 · Reading across sources](patch-guide.md#v7) · 9 milestones
+- [V7 · Reading across sources](patch-guide.md#v7) · 10 milestones
 
 ## V1
 
@@ -259,6 +259,7 @@ A **position** is one occurrence of a sign. A **reading** is a proposed way to i
 | **V7.6** | Seven source locations clarify which sign a published comparison actually describes. Eight objects help recover bronze spellings, but a lower mark keeps H32673 open. [Study](folios.md) · [Notebook 68](../notebooks/68-folios.ipynb) |
 | **V7.7** | Extra references can displace a correct answer that they do not list. Four tests examine that effect. Sixty-five passages have source comparisons. No new reading passed. [Study](shared-sources.md) · [Notebook 69](../notebooks/69-shared-sources.ipynb) |
 | **V7.8** | Compare three adjacent signs and rerun the search with the first source group removed. The reader adds 20 comparisons and an index of 1,168 Anyang rubbings. [Guide](neighbours.md) · [Checks](../tools/neighbours.py) |
+| **V7.9** | Adding nearby text gained 428 known first choices. Compare 381 labels, remove the nearest object and inspect the effect of a shorter list on six related positions. [Study](context-holdout.md) · [Notebook 75](../notebooks/75-context-holdout.ipynb) |
 
 ## Further reading
 

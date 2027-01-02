@@ -1228,5 +1228,15 @@
     "series_title": "Reading across sources",
     "patch": 8,
     "legacy_name": "Run 121"
+  },
+  "122": {
+    "name": "V7.9",
+    "phase": "Reading across sources",
+    "title": "Comparing 381 readings with the surrounding text",
+    "version": 7,
+    "series": 1,
+    "series_title": "Reading across sources",
+    "patch": 9,
+    "legacy_name": "Run 122"
   }
 }

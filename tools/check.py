@@ -994,6 +994,7 @@ def check_archive_notes(labels):
     require(len(notebooks) >= 72 and notebooks[71].name == "72-paired-evidence.ipynb", "Paired evidence notebook")
     require(len(notebooks) >= 73 and notebooks[72].name == "73-open-options.ipynb", "Open options notebook")
     require(len(notebooks) >= 74 and notebooks[73].name == "74-mark-windows.ipynb", "Mark comparison notebook")
+    require(len(notebooks) >= 75 and notebooks[74].name == "75-context-holdout.ipynb", "Context holdout notebook")
     require(c["reader"]["public_notebooks"] == 4, "Original notebook series")
     d = json.loads((RESULTS / "V5-Patch-62.json").read_text(encoding="utf8"))
     require(d["release"] == labels["94"]["name"] and d["new_readings"] == 0, "Open comparisons")
@@ -1542,7 +1543,7 @@ def main():
     for key in ("n", "hits", "top3", "broad"):
         require(signals["previous"][key] + signals["additional"][key] == signals["types"][key], "Type split")
     patch = json.loads((RESULTS / "V5-Patch-8.json").read_text(encoding="utf8"))
-    require(len(labels) == 123 and patch["release"] == labels["40"]["name"], "Release history")
+    require(len(labels) == 124 and patch["release"] == labels["40"]["name"], "Release history")
     roles = patch["roles"]
     for split in roles["results"].values():
         for key in ("places", "recipients", "place", "recipient"):
@@ -2089,6 +2090,13 @@ def main():
     else:
         from mark_windows import verify_files as verify_mark_windows
     verify_mark_windows(render=args.render)
+    require(labels["122"]["name"] == "V7.9" and labels["122"]["patch"] == 9 and
+            labels["122"]["phase"] == labels["113"]["phase"], "V7.9 label")
+    if __package__:
+        from .context_holdout import verify_files as verify_context_holdout
+    else:
+        from context_holdout import verify_files as verify_context_holdout
+    verify_context_holdout(render=args.render)
     verify_source_files(render=args.render)
     check_links()
     print("Verified release numbering, milestone totals, benchmarks, figures, notebook structure and local links.")

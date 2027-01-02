@@ -6,6 +6,8 @@ Follow work in progress in the [research log](research-log.md), browse the [full
 
 ## Reading across sources
 
+[What nearby words add](context-holdout.md) compares images alone, immediate neighbours and a wider text model. [Notebook 75](../notebooks/75-context-holdout.ipynb) shows the reversal on rare signs and the effect of removing one object.
+
 [Reading a sign with a detached square](mark-windows.md) tests complete signs before comparing the separate marks. [Notebook 74](../notebooks/74-mark-windows.ipynb) isolates the gain from more examples and the cost of adjusting for common forms.
 
 [When the right word is missing](open-options.md) separates the strongest named comparison from an accepted reading. [Notebook 73](../notebooks/73-open-options.ipynb) reconstructs 87 gains, 20 losses and six remaining false assignments.
