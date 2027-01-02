@@ -6,6 +6,8 @@ Each study links to the measurements behind it. We test sign recognition, readin
 
 ## Reading across sources
 
+[V7.11 · A word without its closest example](../docs/source-removal.md) · [Rank tables and paired counts](source-removal.json) · [Chart](source-removal.svg) · [Notebook 77](../notebooks/77-source-removal.ipynb) · [Checks](../tools/source_removal.py)
+
 [V7.10 · A shared answer on nine objects](../docs/shared-vote.md) · [Grouped outcomes and ranks](shared-vote.json) · [Chart](shared-vote.svg) · [Notebook 76](../notebooks/76-shared-vote.ipynb) · [Checks](../tools/shared_vote.py)
 
 [V7.9 · Context and the influence of one object](../docs/context-holdout.md) · [Eleven comparisons](context-holdout.json) · [Chart](context-holdout.svg) · [Notebook 75](../notebooks/75-context-holdout.ipynb) · [Checks](../tools/context_holdout.py)

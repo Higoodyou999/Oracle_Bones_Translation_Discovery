@@ -4,6 +4,12 @@
 
 This log records work in progress, including tests that failed. Entries use China Standard Time (UTC+8), newest first. [Patch Notes](../CHANGELOG.md) covers changes adopted by the project.
 
+## 3 January 2027
+
+- [V7.11 · A word without its closest example](source-removal.md) · Keeping the earlier 381 scores fixed and adding 86 options recovered a net 124 known positions on the same 22,476 cases. A full refit gained only 62. The expanded reader still lost two of 529 rare answers.
+- [Known errors](../notebooks/77-source-removal.ipynb) · With the primary heading hidden, the group check accepted 夕 (*xī*, evening) in place of 月 (*yuè*, month or moon). Removing all directly co-listed alternatives closed that route. At individual positions, 753 false passes remain. Of 12 unresolved groups with enough sources and settings, none passed every check.
+- [Comparison across plates](../results/source-removal.svg) · Three matched sites remain in the illustrated prayer test after source and wording checks. An expanded crop leaves one top-five match. On H4493 the proposed libation depends on H30941. The reader now distinguishes the two positions on H32673 and separates catalogue clues from candidate words.
+
 ## 2 January 2027
 
 - [V7.10 · Removing the nearest sources](shared-vote.md) · 禱 (*dǎo*) falls from seven top-five appearances to one on nine objects. H32673 stays open. Hiding the correct heading left seven wrong answers in the top five across all nine examples of their codes. Three also passed the initial image and grammar checks. Filtering outside ink recovered a net 158 first choices on 4,892 flagged positions.

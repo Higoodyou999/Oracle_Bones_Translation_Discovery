@@ -252,3 +252,6 @@
 !/notebooks/76-shared-vote.ipynb
 !/results/shared-vote.json
 !/results/shared-vote.svg
+!/notebooks/77-source-removal.ipynb
+!/results/source-removal.json
+!/results/source-removal.svg

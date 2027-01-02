@@ -8,6 +8,15 @@ Major findings and reader improvements appear here, newest first. The [research 
 
 [Earlier updates](#earlier-updates) · [Full release guide](docs/patch-guide.md) · [Look up an old label](docs/releases.md)
 
+## V7.11 · Testing a word without its closest example
+
+[Study notes](docs/source-removal.md) · [Notebook 77](notebooks/77-source-removal.ipynb) · [Chart](results/source-removal.svg) · [Measurements](results/source-removal.json)
+
+- **New words.** 禱 (*dǎo*, pray) ranks in the first five on three matched plates. A wider margin leaves one, and none meets the grammar requirement. On H4493, 祼 (*guàn*, pour a libation) falls from 14 to 109 when H30941 leaves. No translation was added.
+- **Recognition.** Expanding from 381 to 467 possible answers recovers 161 positions and displaces 37 correct answers on 22,476 screened examples. Rare signs slip from 263 to 261 correct out of 529.
+- **Checks.** Even with every directly listed alternative hidden, 753 positions pass the strict local test with a wrong word. The reader shows the two views, candidate-specific source removal and wording separately.
+- **Reader.** Search by plate, word, pinyin or meaning. Each position opens its own passage. The 58 local matches and 96 catalogue clues have separate lists. No passage order or translation rank changed.
+
 ## V7.10 · Checking one word across nine plates
 
 [Study notes](docs/shared-vote.md) · [Notebook 76](notebooks/76-shared-vote.ipynb) · [Chart](results/shared-vote.svg) · [Data](results/shared-vote.json)
